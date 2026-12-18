@@ -1,0 +1,6213 @@
+{
+ "quelle": "Erzeugt von tools/import_api_catalog.py --plugins aus data/plugins/midi_out.params.json. Nicht von Hand ändern: das Plugin mit tools/plugin_params_lesen.py neu lesen und neu erzeugen.",
+ "plugin": "MIDI Out",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "eintraege": [
+  {
+   "id": "plugin.midi_out.param.0",
+   "name_de": "MIDI Out: General-MIDI-Patch",
+   "name_en": "MIDI Out: General-MIDI-Patch",
+   "beschreibung": "Stellt den Regler „General-MIDI-Patch“ (Parameter 0) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.1",
+   "name_de": "MIDI Out: Unbenannter Parameter 1",
+   "name_en": "MIDI Out: Unbenannter Parameter 1",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 1“ (Parameter 1) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 1
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.2",
+   "name_de": "MIDI Out: Unbenannter Parameter 2",
+   "name_en": "MIDI Out: Unbenannter Parameter 2",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 2“ (Parameter 2) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 2
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.3",
+   "name_de": "MIDI Out: Unbenannter Parameter 3",
+   "name_en": "MIDI Out: Unbenannter Parameter 3",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 3“ (Parameter 3) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 3
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.4",
+   "name_de": "MIDI Out: Unbenannter Parameter 4",
+   "name_en": "MIDI Out: Unbenannter Parameter 4",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 4“ (Parameter 4) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 4
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.5",
+   "name_de": "MIDI Out: Unbenannter Parameter 5",
+   "name_en": "MIDI Out: Unbenannter Parameter 5",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 5“ (Parameter 5) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 5
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.6",
+   "name_de": "MIDI Out: Unbenannter Parameter 6",
+   "name_en": "MIDI Out: Unbenannter Parameter 6",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 6“ (Parameter 6) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 6
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.7",
+   "name_de": "MIDI Out: Unbenannter Parameter 7",
+   "name_en": "MIDI Out: Unbenannter Parameter 7",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 7“ (Parameter 7) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 7
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.8",
+   "name_de": "MIDI Out: Unbenannter Parameter 8",
+   "name_en": "MIDI Out: Unbenannter Parameter 8",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 8“ (Parameter 8) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 8
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.9",
+   "name_de": "MIDI Out: Unbenannter Parameter 9",
+   "name_en": "MIDI Out: Unbenannter Parameter 9",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 9“ (Parameter 9) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 9
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.10",
+   "name_de": "MIDI Out: Unbenannter Parameter 10",
+   "name_en": "MIDI Out: Unbenannter Parameter 10",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 10“ (Parameter 10) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 10
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.11",
+   "name_de": "MIDI Out: Unbenannter Parameter 11",
+   "name_en": "MIDI Out: Unbenannter Parameter 11",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 11“ (Parameter 11) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 11
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.12",
+   "name_de": "MIDI Out: Unbenannter Parameter 12",
+   "name_en": "MIDI Out: Unbenannter Parameter 12",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 12“ (Parameter 12) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 12
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.13",
+   "name_de": "MIDI Out: Unbenannter Parameter 13",
+   "name_en": "MIDI Out: Unbenannter Parameter 13",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 13“ (Parameter 13) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 13
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.14",
+   "name_de": "MIDI Out: Unbenannter Parameter 14",
+   "name_en": "MIDI Out: Unbenannter Parameter 14",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 14“ (Parameter 14) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 14
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.15",
+   "name_de": "MIDI Out: Unbenannter Parameter 15",
+   "name_en": "MIDI Out: Unbenannter Parameter 15",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 15“ (Parameter 15) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 15
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.16",
+   "name_de": "MIDI Out: Unbenannter Parameter 16",
+   "name_en": "MIDI Out: Unbenannter Parameter 16",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 16“ (Parameter 16) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 16
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.17",
+   "name_de": "MIDI Out: Unbenannter Parameter 17",
+   "name_en": "MIDI Out: Unbenannter Parameter 17",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 17“ (Parameter 17) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 17
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.18",
+   "name_de": "MIDI Out: Unbenannter Parameter 18",
+   "name_en": "MIDI Out: Unbenannter Parameter 18",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 18“ (Parameter 18) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 18
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.19",
+   "name_de": "MIDI Out: Unbenannter Parameter 19",
+   "name_en": "MIDI Out: Unbenannter Parameter 19",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 19“ (Parameter 19) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 19
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.20",
+   "name_de": "MIDI Out: Unbenannter Parameter 20",
+   "name_en": "MIDI Out: Unbenannter Parameter 20",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 20“ (Parameter 20) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 20
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.21",
+   "name_de": "MIDI Out: Unbenannter Parameter 21",
+   "name_en": "MIDI Out: Unbenannter Parameter 21",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 21“ (Parameter 21) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 21
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.22",
+   "name_de": "MIDI Out: Unbenannter Parameter 22",
+   "name_en": "MIDI Out: Unbenannter Parameter 22",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 22“ (Parameter 22) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 22
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.23",
+   "name_de": "MIDI Out: Unbenannter Parameter 23",
+   "name_en": "MIDI Out: Unbenannter Parameter 23",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 23“ (Parameter 23) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 23
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.24",
+   "name_de": "MIDI Out: Unbenannter Parameter 24",
+   "name_en": "MIDI Out: Unbenannter Parameter 24",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 24“ (Parameter 24) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 24
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.25",
+   "name_de": "MIDI Out: Unbenannter Parameter 25",
+   "name_en": "MIDI Out: Unbenannter Parameter 25",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 25“ (Parameter 25) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 25
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.26",
+   "name_de": "MIDI Out: Unbenannter Parameter 26",
+   "name_en": "MIDI Out: Unbenannter Parameter 26",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 26“ (Parameter 26) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 26
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.27",
+   "name_de": "MIDI Out: Unbenannter Parameter 27",
+   "name_en": "MIDI Out: Unbenannter Parameter 27",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 27“ (Parameter 27) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 27
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.28",
+   "name_de": "MIDI Out: Unbenannter Parameter 28",
+   "name_en": "MIDI Out: Unbenannter Parameter 28",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 28“ (Parameter 28) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 28
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.29",
+   "name_de": "MIDI Out: Unbenannter Parameter 29",
+   "name_en": "MIDI Out: Unbenannter Parameter 29",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 29“ (Parameter 29) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 29
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.30",
+   "name_de": "MIDI Out: Unbenannter Parameter 30",
+   "name_en": "MIDI Out: Unbenannter Parameter 30",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 30“ (Parameter 30) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 30
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.31",
+   "name_de": "MIDI Out: Unbenannter Parameter 31",
+   "name_en": "MIDI Out: Unbenannter Parameter 31",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 31“ (Parameter 31) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 31
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.32",
+   "name_de": "MIDI Out: Unbenannter Parameter 32",
+   "name_en": "MIDI Out: Unbenannter Parameter 32",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 32“ (Parameter 32) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 32
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.33",
+   "name_de": "MIDI Out: Unbenannter Parameter 33",
+   "name_en": "MIDI Out: Unbenannter Parameter 33",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 33“ (Parameter 33) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 33
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.34",
+   "name_de": "MIDI Out: Unbenannter Parameter 34",
+   "name_en": "MIDI Out: Unbenannter Parameter 34",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 34“ (Parameter 34) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 34
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.35",
+   "name_de": "MIDI Out: Unbenannter Parameter 35",
+   "name_en": "MIDI Out: Unbenannter Parameter 35",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 35“ (Parameter 35) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 35
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.36",
+   "name_de": "MIDI Out: Unbenannter Parameter 36",
+   "name_en": "MIDI Out: Unbenannter Parameter 36",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 36“ (Parameter 36) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 36
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.37",
+   "name_de": "MIDI Out: Unbenannter Parameter 37",
+   "name_en": "MIDI Out: Unbenannter Parameter 37",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 37“ (Parameter 37) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 37
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.38",
+   "name_de": "MIDI Out: Unbenannter Parameter 38",
+   "name_en": "MIDI Out: Unbenannter Parameter 38",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 38“ (Parameter 38) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 38
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.39",
+   "name_de": "MIDI Out: Unbenannter Parameter 39",
+   "name_en": "MIDI Out: Unbenannter Parameter 39",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 39“ (Parameter 39) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 39
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.40",
+   "name_de": "MIDI Out: Unbenannter Parameter 40",
+   "name_en": "MIDI Out: Unbenannter Parameter 40",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 40“ (Parameter 40) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 40
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.41",
+   "name_de": "MIDI Out: Unbenannter Parameter 41",
+   "name_en": "MIDI Out: Unbenannter Parameter 41",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 41“ (Parameter 41) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 41
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.42",
+   "name_de": "MIDI Out: Unbenannter Parameter 42",
+   "name_en": "MIDI Out: Unbenannter Parameter 42",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 42“ (Parameter 42) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 42
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.43",
+   "name_de": "MIDI Out: Unbenannter Parameter 43",
+   "name_en": "MIDI Out: Unbenannter Parameter 43",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 43“ (Parameter 43) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 43
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.44",
+   "name_de": "MIDI Out: Unbenannter Parameter 44",
+   "name_en": "MIDI Out: Unbenannter Parameter 44",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 44“ (Parameter 44) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 44
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.45",
+   "name_de": "MIDI Out: Unbenannter Parameter 45",
+   "name_en": "MIDI Out: Unbenannter Parameter 45",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 45“ (Parameter 45) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 45
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.46",
+   "name_de": "MIDI Out: Unbenannter Parameter 46",
+   "name_en": "MIDI Out: Unbenannter Parameter 46",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 46“ (Parameter 46) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 46
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.47",
+   "name_de": "MIDI Out: Unbenannter Parameter 47",
+   "name_en": "MIDI Out: Unbenannter Parameter 47",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 47“ (Parameter 47) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 47
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.48",
+   "name_de": "MIDI Out: Unbenannter Parameter 48",
+   "name_en": "MIDI Out: Unbenannter Parameter 48",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 48“ (Parameter 48) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 48
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.49",
+   "name_de": "MIDI Out: Unbenannter Parameter 49",
+   "name_en": "MIDI Out: Unbenannter Parameter 49",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 49“ (Parameter 49) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 49
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.50",
+   "name_de": "MIDI Out: Unbenannter Parameter 50",
+   "name_en": "MIDI Out: Unbenannter Parameter 50",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 50“ (Parameter 50) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 50
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.51",
+   "name_de": "MIDI Out: Unbenannter Parameter 51",
+   "name_en": "MIDI Out: Unbenannter Parameter 51",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 51“ (Parameter 51) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 51
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.52",
+   "name_de": "MIDI Out: Unbenannter Parameter 52",
+   "name_en": "MIDI Out: Unbenannter Parameter 52",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 52“ (Parameter 52) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 52
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.53",
+   "name_de": "MIDI Out: Unbenannter Parameter 53",
+   "name_en": "MIDI Out: Unbenannter Parameter 53",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 53“ (Parameter 53) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 53
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.54",
+   "name_de": "MIDI Out: Unbenannter Parameter 54",
+   "name_en": "MIDI Out: Unbenannter Parameter 54",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 54“ (Parameter 54) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 54
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.55",
+   "name_de": "MIDI Out: Unbenannter Parameter 55",
+   "name_en": "MIDI Out: Unbenannter Parameter 55",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 55“ (Parameter 55) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 55
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.56",
+   "name_de": "MIDI Out: Unbenannter Parameter 56",
+   "name_en": "MIDI Out: Unbenannter Parameter 56",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 56“ (Parameter 56) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 56
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.57",
+   "name_de": "MIDI Out: Unbenannter Parameter 57",
+   "name_en": "MIDI Out: Unbenannter Parameter 57",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 57“ (Parameter 57) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 57
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.58",
+   "name_de": "MIDI Out: Unbenannter Parameter 58",
+   "name_en": "MIDI Out: Unbenannter Parameter 58",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 58“ (Parameter 58) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 58
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.59",
+   "name_de": "MIDI Out: Unbenannter Parameter 59",
+   "name_en": "MIDI Out: Unbenannter Parameter 59",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 59“ (Parameter 59) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 59
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.60",
+   "name_de": "MIDI Out: Unbenannter Parameter 60",
+   "name_en": "MIDI Out: Unbenannter Parameter 60",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 60“ (Parameter 60) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 60
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.61",
+   "name_de": "MIDI Out: Unbenannter Parameter 61",
+   "name_en": "MIDI Out: Unbenannter Parameter 61",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 61“ (Parameter 61) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 61
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.62",
+   "name_de": "MIDI Out: Unbenannter Parameter 62",
+   "name_en": "MIDI Out: Unbenannter Parameter 62",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 62“ (Parameter 62) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 62
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.63",
+   "name_de": "MIDI Out: Unbenannter Parameter 63",
+   "name_en": "MIDI Out: Unbenannter Parameter 63",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 63“ (Parameter 63) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 63
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.64",
+   "name_de": "MIDI Out: Unbenannter Parameter 64",
+   "name_en": "MIDI Out: Unbenannter Parameter 64",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 64“ (Parameter 64) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 64
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.65",
+   "name_de": "MIDI Out: Unbenannter Parameter 65",
+   "name_en": "MIDI Out: Unbenannter Parameter 65",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 65“ (Parameter 65) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 65
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.66",
+   "name_de": "MIDI Out: Unbenannter Parameter 66",
+   "name_en": "MIDI Out: Unbenannter Parameter 66",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 66“ (Parameter 66) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 66
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.67",
+   "name_de": "MIDI Out: Unbenannter Parameter 67",
+   "name_en": "MIDI Out: Unbenannter Parameter 67",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 67“ (Parameter 67) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 67
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.68",
+   "name_de": "MIDI Out: Unbenannter Parameter 68",
+   "name_en": "MIDI Out: Unbenannter Parameter 68",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 68“ (Parameter 68) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 68
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.69",
+   "name_de": "MIDI Out: Unbenannter Parameter 69",
+   "name_en": "MIDI Out: Unbenannter Parameter 69",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 69“ (Parameter 69) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 69
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.70",
+   "name_de": "MIDI Out: Unbenannter Parameter 70",
+   "name_en": "MIDI Out: Unbenannter Parameter 70",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 70“ (Parameter 70) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 70
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.71",
+   "name_de": "MIDI Out: Unbenannter Parameter 71",
+   "name_en": "MIDI Out: Unbenannter Parameter 71",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 71“ (Parameter 71) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 71
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.midi_out.param.72",
+   "name_de": "MIDI Out: Unbenannter Parameter 72",
+   "name_en": "MIDI Out: Unbenannter Parameter 72",
+   "beschreibung": "Stellt den Regler „Unbenannter Parameter 72“ (Parameter 72) des Plugins „MIDI Out“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "MIDI Out"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 72
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  }
+ ]
+}

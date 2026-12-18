@@ -1,0 +1,2397 @@
+{
+ "plugin": "Sytrus",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 597,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Main - Master-Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Main - Master LFO-Pegel"
+  },
+  {
+   "i": 2,
+   "name": "Main - Master-Tonhöhe"
+  },
+  {
+   "i": 3,
+   "name": "Main - Lautstärke-Attack"
+  },
+  {
+   "i": 4,
+   "name": "Main - Volume decay"
+  },
+  {
+   "i": 5,
+   "name": "Main - Lautstärke-Sustain"
+  },
+  {
+   "i": 6,
+   "name": "Main - Lautstärke-Release"
+  },
+  {
+   "i": 7,
+   "name": "Main - Filter-Attack"
+  },
+  {
+   "i": 8,
+   "name": "Main - Filter decay"
+  },
+  {
+   "i": 9,
+   "name": "Main - Filter-Sustain"
+  },
+  {
+   "i": 10,
+   "name": "Main - Filter-Release"
+  },
+  {
+   "i": 11,
+   "name": "Main - Unison-Ordnung"
+  },
+  {
+   "i": 12,
+   "name": "Main - Unison-Panning"
+  },
+  {
+   "i": 13,
+   "name": "Main - Unison-Lautstärke"
+  },
+  {
+   "i": 14,
+   "name": "Main - Unison-Tonhöhe"
+  },
+  {
+   "i": 15,
+   "name": "Main - Unison sub Pegel"
+  },
+  {
+   "i": 16,
+   "name": "Main - Unison-Phase"
+  },
+  {
+   "i": 17,
+   "name": "Main - Unison-Hüllkurvenvariation"
+  },
+  {
+   "i": 18,
+   "name": "Main - Modulation X"
+  },
+  {
+   "i": 19,
+   "name": "Main - Modulation Y"
+  },
+  {
+   "i": 20,
+   "name": "Operator 1 - Start-Phase"
+  },
+  {
+   "i": 21,
+   "name": "Operator 1 - Lautstärke"
+  },
+  {
+   "i": 22,
+   "name": "Operator 1 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 23,
+   "name": "Operator 1 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 24,
+   "name": "Operator 1 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 25,
+   "name": "Operator 1 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 26,
+   "name": "Operator 1 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 27,
+   "name": "Operator 1 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 28,
+   "name": "Operator 1 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 29,
+   "name": "Operator 1 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 30,
+   "name": "Operator 1 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 31,
+   "name": "Operator 1 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 32,
+   "name": "Operator 1 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 33,
+   "name": "Operator 1 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 34,
+   "name": "Operator 1 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 35,
+   "name": "Operator 1 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 36,
+   "name": "Operator 1 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 37,
+   "name": "Operator 1 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 38,
+   "name": "Operator 1 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 39,
+   "name": "Operator 1 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 40,
+   "name": "Operator 1 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 41,
+   "name": "Operator 1 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 42,
+   "name": "Operator 1 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 43,
+   "name": "Operator 1 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 44,
+   "name": "Operator 1 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 45,
+   "name": "Operator 1 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 46,
+   "name": "Operator 1 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 47,
+   "name": "Operator 1 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 48,
+   "name": "Operator 1 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 49,
+   "name": "Operator 1 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 50,
+   "name": "Operator 1 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 51,
+   "name": "Operator 1 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 52,
+   "name": "Operator 1 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 53,
+   "name": "Operator 1 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 54,
+   "name": "Operator 1 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 55,
+   "name": "Operator 1 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 56,
+   "name": "Operator 1 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 57,
+   "name": "Operator 1 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 58,
+   "name": "Operator 1 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 59,
+   "name": "Operator 1 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 60,
+   "name": "Operator 1 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 61,
+   "name": "Operator 1 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 62,
+   "name": "Operator 1 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 63,
+   "name": "Operator 1 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 64,
+   "name": "Operator 1 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 65,
+   "name": "Operator 1 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 66,
+   "name": "Operator 1 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 67,
+   "name": "Operator 1 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 68,
+   "name": "Operator 1 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 69,
+   "name": "Operator 1 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 70,
+   "name": "Operator 1 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 71,
+   "name": "Operator 2 - Start-Phase"
+  },
+  {
+   "i": 72,
+   "name": "Operator 2 - Lautstärke"
+  },
+  {
+   "i": 73,
+   "name": "Operator 2 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 74,
+   "name": "Operator 2 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 75,
+   "name": "Operator 2 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 76,
+   "name": "Operator 2 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 77,
+   "name": "Operator 2 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 78,
+   "name": "Operator 2 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 79,
+   "name": "Operator 2 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 80,
+   "name": "Operator 2 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 81,
+   "name": "Operator 2 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 82,
+   "name": "Operator 2 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 83,
+   "name": "Operator 2 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 84,
+   "name": "Operator 2 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 85,
+   "name": "Operator 2 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 86,
+   "name": "Operator 2 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 87,
+   "name": "Operator 2 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 88,
+   "name": "Operator 2 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 89,
+   "name": "Operator 2 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 90,
+   "name": "Operator 2 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 91,
+   "name": "Operator 2 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 92,
+   "name": "Operator 2 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 93,
+   "name": "Operator 2 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 94,
+   "name": "Operator 2 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 95,
+   "name": "Operator 2 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 96,
+   "name": "Operator 2 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 97,
+   "name": "Operator 2 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 98,
+   "name": "Operator 2 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 99,
+   "name": "Operator 2 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 100,
+   "name": "Operator 2 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 101,
+   "name": "Operator 2 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 102,
+   "name": "Operator 2 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 103,
+   "name": "Operator 2 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 104,
+   "name": "Operator 2 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 105,
+   "name": "Operator 2 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 106,
+   "name": "Operator 2 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 107,
+   "name": "Operator 2 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 108,
+   "name": "Operator 2 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 109,
+   "name": "Operator 2 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 110,
+   "name": "Operator 2 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 111,
+   "name": "Operator 2 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 112,
+   "name": "Operator 2 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 113,
+   "name": "Operator 2 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 114,
+   "name": "Operator 2 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 115,
+   "name": "Operator 2 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 116,
+   "name": "Operator 2 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 117,
+   "name": "Operator 2 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 118,
+   "name": "Operator 2 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 119,
+   "name": "Operator 2 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 120,
+   "name": "Operator 2 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 121,
+   "name": "Operator 2 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 122,
+   "name": "Operator 3 - Start-Phase"
+  },
+  {
+   "i": 123,
+   "name": "Operator 3 - Lautstärke"
+  },
+  {
+   "i": 124,
+   "name": "Operator 3 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 125,
+   "name": "Operator 3 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 126,
+   "name": "Operator 3 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 127,
+   "name": "Operator 3 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 128,
+   "name": "Operator 3 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 129,
+   "name": "Operator 3 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 130,
+   "name": "Operator 3 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 131,
+   "name": "Operator 3 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 132,
+   "name": "Operator 3 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 133,
+   "name": "Operator 3 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 134,
+   "name": "Operator 3 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 135,
+   "name": "Operator 3 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 136,
+   "name": "Operator 3 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 137,
+   "name": "Operator 3 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 138,
+   "name": "Operator 3 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 139,
+   "name": "Operator 3 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 140,
+   "name": "Operator 3 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 141,
+   "name": "Operator 3 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 142,
+   "name": "Operator 3 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 143,
+   "name": "Operator 3 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 144,
+   "name": "Operator 3 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 145,
+   "name": "Operator 3 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 146,
+   "name": "Operator 3 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 147,
+   "name": "Operator 3 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 148,
+   "name": "Operator 3 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 149,
+   "name": "Operator 3 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 150,
+   "name": "Operator 3 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 151,
+   "name": "Operator 3 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 152,
+   "name": "Operator 3 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 153,
+   "name": "Operator 3 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 154,
+   "name": "Operator 3 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 155,
+   "name": "Operator 3 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 156,
+   "name": "Operator 3 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 157,
+   "name": "Operator 3 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 158,
+   "name": "Operator 3 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 159,
+   "name": "Operator 3 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 160,
+   "name": "Operator 3 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 161,
+   "name": "Operator 3 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 162,
+   "name": "Operator 3 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 163,
+   "name": "Operator 3 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 164,
+   "name": "Operator 3 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 165,
+   "name": "Operator 3 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 166,
+   "name": "Operator 3 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 167,
+   "name": "Operator 3 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 168,
+   "name": "Operator 3 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 169,
+   "name": "Operator 3 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 170,
+   "name": "Operator 3 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 171,
+   "name": "Operator 3 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 172,
+   "name": "Operator 3 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 173,
+   "name": "Operator 4 - Start-Phase"
+  },
+  {
+   "i": 174,
+   "name": "Operator 4 - Lautstärke"
+  },
+  {
+   "i": 175,
+   "name": "Operator 4 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 176,
+   "name": "Operator 4 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 177,
+   "name": "Operator 4 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 178,
+   "name": "Operator 4 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 179,
+   "name": "Operator 4 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 180,
+   "name": "Operator 4 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 181,
+   "name": "Operator 4 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 182,
+   "name": "Operator 4 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 183,
+   "name": "Operator 4 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 184,
+   "name": "Operator 4 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 185,
+   "name": "Operator 4 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 186,
+   "name": "Operator 4 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 187,
+   "name": "Operator 4 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 188,
+   "name": "Operator 4 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 189,
+   "name": "Operator 4 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 190,
+   "name": "Operator 4 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 191,
+   "name": "Operator 4 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 192,
+   "name": "Operator 4 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 193,
+   "name": "Operator 4 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 194,
+   "name": "Operator 4 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 195,
+   "name": "Operator 4 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 196,
+   "name": "Operator 4 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 197,
+   "name": "Operator 4 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 198,
+   "name": "Operator 4 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 199,
+   "name": "Operator 4 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 200,
+   "name": "Operator 4 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 201,
+   "name": "Operator 4 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 202,
+   "name": "Operator 4 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 203,
+   "name": "Operator 4 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 204,
+   "name": "Operator 4 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 205,
+   "name": "Operator 4 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 206,
+   "name": "Operator 4 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 207,
+   "name": "Operator 4 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 208,
+   "name": "Operator 4 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 209,
+   "name": "Operator 4 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 210,
+   "name": "Operator 4 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 211,
+   "name": "Operator 4 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 212,
+   "name": "Operator 4 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 213,
+   "name": "Operator 4 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 214,
+   "name": "Operator 4 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 215,
+   "name": "Operator 4 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 216,
+   "name": "Operator 4 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 217,
+   "name": "Operator 4 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 218,
+   "name": "Operator 4 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 219,
+   "name": "Operator 4 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 220,
+   "name": "Operator 4 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 221,
+   "name": "Operator 4 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 222,
+   "name": "Operator 4 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 223,
+   "name": "Operator 4 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 224,
+   "name": "Operator 5 - Start-Phase"
+  },
+  {
+   "i": 225,
+   "name": "Operator 5 - Lautstärke"
+  },
+  {
+   "i": 226,
+   "name": "Operator 5 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 227,
+   "name": "Operator 5 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 228,
+   "name": "Operator 5 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 229,
+   "name": "Operator 5 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 230,
+   "name": "Operator 5 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 231,
+   "name": "Operator 5 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 232,
+   "name": "Operator 5 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 233,
+   "name": "Operator 5 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 234,
+   "name": "Operator 5 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 235,
+   "name": "Operator 5 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 236,
+   "name": "Operator 5 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 237,
+   "name": "Operator 5 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 238,
+   "name": "Operator 5 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 239,
+   "name": "Operator 5 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 240,
+   "name": "Operator 5 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 241,
+   "name": "Operator 5 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 242,
+   "name": "Operator 5 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 243,
+   "name": "Operator 5 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 244,
+   "name": "Operator 5 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 245,
+   "name": "Operator 5 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 246,
+   "name": "Operator 5 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 247,
+   "name": "Operator 5 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 248,
+   "name": "Operator 5 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 249,
+   "name": "Operator 5 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 250,
+   "name": "Operator 5 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 251,
+   "name": "Operator 5 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 252,
+   "name": "Operator 5 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 253,
+   "name": "Operator 5 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 254,
+   "name": "Operator 5 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 255,
+   "name": "Operator 5 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 256,
+   "name": "Operator 5 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 257,
+   "name": "Operator 5 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 258,
+   "name": "Operator 5 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 259,
+   "name": "Operator 5 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 260,
+   "name": "Operator 5 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 261,
+   "name": "Operator 5 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 262,
+   "name": "Operator 5 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 263,
+   "name": "Operator 5 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 264,
+   "name": "Operator 5 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 265,
+   "name": "Operator 5 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 266,
+   "name": "Operator 5 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 267,
+   "name": "Operator 5 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 268,
+   "name": "Operator 5 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 269,
+   "name": "Operator 5 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 270,
+   "name": "Operator 5 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 271,
+   "name": "Operator 5 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 272,
+   "name": "Operator 5 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 273,
+   "name": "Operator 5 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 274,
+   "name": "Operator 5 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 275,
+   "name": "Operator 6 - Start-Phase"
+  },
+  {
+   "i": 276,
+   "name": "Operator 6 - Lautstärke"
+  },
+  {
+   "i": 277,
+   "name": "Operator 6 - Tonhöhen-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 278,
+   "name": "Operator 6 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 279,
+   "name": "Operator 6 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 280,
+   "name": "Operator 6 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 281,
+   "name": "Operator 6 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 282,
+   "name": "Operator 6 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 283,
+   "name": "Operator 6 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 284,
+   "name": "Operator 6 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 285,
+   "name": "Operator 6 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 286,
+   "name": "Operator 6 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 287,
+   "name": "Operator 6 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 288,
+   "name": "Operator 6 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 289,
+   "name": "Operator 6 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 290,
+   "name": "Operator 6 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 291,
+   "name": "Operator 6 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 292,
+   "name": "Operator 6 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 293,
+   "name": "Operator 6 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 294,
+   "name": "Operator 6 - Eingangsmodulation - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 295,
+   "name": "Operator 6 - Eingangsmodulation - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 296,
+   "name": "Operator 6 - Eingangsmodulation - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 297,
+   "name": "Operator 6 - Eingangsmodulation - Release-Zeit Skalierung"
+  },
+  {
+   "i": 298,
+   "name": "Operator 6 - Eingangsmodulation - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 299,
+   "name": "Operator 6 - Eingangsmodulation - LFO-Spannung"
+  },
+  {
+   "i": 300,
+   "name": "Operator 6 - Eingangsmodulation - LFO-Schräglage"
+  },
+  {
+   "i": 301,
+   "name": "Operator 6 - Eingangsmodulation - LFO-Pulsbreite"
+  },
+  {
+   "i": 302,
+   "name": "Operator 6 - Tonhöhe - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 303,
+   "name": "Operator 6 - Tonhöhe - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 304,
+   "name": "Operator 6 - Tonhöhe - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 305,
+   "name": "Operator 6 - Tonhöhe - Release-Zeit Skalierung"
+  },
+  {
+   "i": 306,
+   "name": "Operator 6 - Tonhöhe - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 307,
+   "name": "Operator 6 - Tonhöhe - LFO-Spannung"
+  },
+  {
+   "i": 308,
+   "name": "Operator 6 - Tonhöhe - LFO-Schräglage"
+  },
+  {
+   "i": 309,
+   "name": "Operator 6 - Tonhöhe - LFO-Pulsbreite"
+  },
+  {
+   "i": 310,
+   "name": "Operator 6 - Phase - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 311,
+   "name": "Operator 6 - Phase - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 312,
+   "name": "Operator 6 - Phase - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 313,
+   "name": "Operator 6 - Phase - Release-Zeit Skalierung"
+  },
+  {
+   "i": 314,
+   "name": "Operator 6 - Phase - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 315,
+   "name": "Operator 6 - Phase - LFO-Spannung"
+  },
+  {
+   "i": 316,
+   "name": "Operator 6 - Phase - LFO-Schräglage"
+  },
+  {
+   "i": 317,
+   "name": "Operator 6 - Phase - LFO-Pulsbreite"
+  },
+  {
+   "i": 318,
+   "name": "Operator 6 - Pluck Dämpfung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 319,
+   "name": "Operator 6 - Pluck Dämpfung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 320,
+   "name": "Operator 6 - Pluck Dämpfung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 321,
+   "name": "Operator 6 - Pluck Dämpfung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 322,
+   "name": "Operator 6 - Pluck Dämpfung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 323,
+   "name": "Operator 6 - Pluck Dämpfung - LFO-Spannung"
+  },
+  {
+   "i": 324,
+   "name": "Operator 6 - Pluck Dämpfung - LFO-Schräglage"
+  },
+  {
+   "i": 325,
+   "name": "Operator 6 - Pluck Dämpfung - LFO-Pulsbreite"
+  },
+  {
+   "i": 326,
+   "name": "Filter 1 - Filter-Modus"
+  },
+  {
+   "i": 327,
+   "name": "Filter 1 - Cutoff-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 328,
+   "name": "Filter 1 - Cutoff Frequenz"
+  },
+  {
+   "i": 329,
+   "name": "Filter 1 - Resonanz / BW / Feedback"
+  },
+  {
+   "i": 330,
+   "name": "Filter 1 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 331,
+   "name": "Filter 1 - Band"
+  },
+  {
+   "i": 332,
+   "name": "Filter 1 - Hoch"
+  },
+  {
+   "i": 333,
+   "name": "Filter 1 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 334,
+   "name": "Filter 1 - Waveshaper Mix"
+  },
+  {
+   "i": 335,
+   "name": "Filter 1 - Zum nächsten Filter"
+  },
+  {
+   "i": 336,
+   "name": "Filter 1 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 337,
+   "name": "Filter 1 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 338,
+   "name": "Filter 1 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 339,
+   "name": "Filter 1 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 340,
+   "name": "Filter 1 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 341,
+   "name": "Filter 1 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 342,
+   "name": "Filter 1 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 343,
+   "name": "Filter 1 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 344,
+   "name": "Filter 1 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 345,
+   "name": "Filter 1 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 346,
+   "name": "Filter 1 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 347,
+   "name": "Filter 1 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 348,
+   "name": "Filter 1 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 349,
+   "name": "Filter 1 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 350,
+   "name": "Filter 1 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 351,
+   "name": "Filter 1 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 352,
+   "name": "Filter 1 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 353,
+   "name": "Filter 1 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 354,
+   "name": "Filter 1 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 355,
+   "name": "Filter 1 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 356,
+   "name": "Filter 1 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 357,
+   "name": "Filter 1 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 358,
+   "name": "Filter 1 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 359,
+   "name": "Filter 1 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 360,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 361,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 362,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 363,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - Release-Zeit Skalierung"
+  },
+  {
+   "i": 364,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 365,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - LFO-Spannung"
+  },
+  {
+   "i": 366,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - LFO-Schräglage"
+  },
+  {
+   "i": 367,
+   "name": "Filter 1 - Filterresonanz / BW / Feedback - LFO-Pulsbreite"
+  },
+  {
+   "i": 368,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 369,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 370,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 371,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 372,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 373,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 374,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 375,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 376,
+   "name": "Filter 1 - Filter Band - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 377,
+   "name": "Filter 1 - Filter Band - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 378,
+   "name": "Filter 1 - Filter Band - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 379,
+   "name": "Filter 1 - Filter Band - Release-Zeit Skalierung"
+  },
+  {
+   "i": 380,
+   "name": "Filter 1 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 381,
+   "name": "Filter 1 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 382,
+   "name": "Filter 1 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 383,
+   "name": "Filter 1 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 384,
+   "name": "Filter 1 - Filter Hoch - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 385,
+   "name": "Filter 1 - Filter Hoch - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 386,
+   "name": "Filter 1 - Filter Hoch - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 387,
+   "name": "Filter 1 - Filter Hoch - Release-Zeit Skalierung"
+  },
+  {
+   "i": 388,
+   "name": "Filter 1 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 389,
+   "name": "Filter 1 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 390,
+   "name": "Filter 1 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 391,
+   "name": "Filter 1 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 392,
+   "name": "Filter 1 - Waveshaper - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 393,
+   "name": "Filter 1 - Waveshaper - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 394,
+   "name": "Filter 1 - Waveshaper - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 395,
+   "name": "Filter 1 - Waveshaper - Release-Zeit Skalierung"
+  },
+  {
+   "i": 396,
+   "name": "Filter 1 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 397,
+   "name": "Filter 1 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 398,
+   "name": "Filter 1 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 399,
+   "name": "Filter 1 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 400,
+   "name": "Filter 2 - Filter-Modus"
+  },
+  {
+   "i": 401,
+   "name": "Filter 2 - Cutoff-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 402,
+   "name": "Filter 2 - Cutoff Frequenz"
+  },
+  {
+   "i": 403,
+   "name": "Filter 2 - Resonanz / BW / Feedback"
+  },
+  {
+   "i": 404,
+   "name": "Filter 2 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 405,
+   "name": "Filter 2 - Band"
+  },
+  {
+   "i": 406,
+   "name": "Filter 2 - Hoch"
+  },
+  {
+   "i": 407,
+   "name": "Filter 2 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 408,
+   "name": "Filter 2 - Waveshaper Mix"
+  },
+  {
+   "i": 409,
+   "name": "Filter 2 - Zum nächsten Filter"
+  },
+  {
+   "i": 410,
+   "name": "Filter 2 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 411,
+   "name": "Filter 2 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 412,
+   "name": "Filter 2 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 413,
+   "name": "Filter 2 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 414,
+   "name": "Filter 2 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 415,
+   "name": "Filter 2 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 416,
+   "name": "Filter 2 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 417,
+   "name": "Filter 2 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 418,
+   "name": "Filter 2 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 419,
+   "name": "Filter 2 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 420,
+   "name": "Filter 2 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 421,
+   "name": "Filter 2 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 422,
+   "name": "Filter 2 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 423,
+   "name": "Filter 2 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 424,
+   "name": "Filter 2 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 425,
+   "name": "Filter 2 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 426,
+   "name": "Filter 2 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 427,
+   "name": "Filter 2 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 428,
+   "name": "Filter 2 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 429,
+   "name": "Filter 2 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 430,
+   "name": "Filter 2 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 431,
+   "name": "Filter 2 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 432,
+   "name": "Filter 2 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 433,
+   "name": "Filter 2 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 434,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 435,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 436,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 437,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - Release-Zeit Skalierung"
+  },
+  {
+   "i": 438,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 439,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - LFO-Spannung"
+  },
+  {
+   "i": 440,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - LFO-Schräglage"
+  },
+  {
+   "i": 441,
+   "name": "Filter 2 - Filterresonanz / BW / Feedback - LFO-Pulsbreite"
+  },
+  {
+   "i": 442,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 443,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 444,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 445,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 446,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 447,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 448,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 449,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 450,
+   "name": "Filter 2 - Filter Band - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 451,
+   "name": "Filter 2 - Filter Band - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 452,
+   "name": "Filter 2 - Filter Band - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 453,
+   "name": "Filter 2 - Filter Band - Release-Zeit Skalierung"
+  },
+  {
+   "i": 454,
+   "name": "Filter 2 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 455,
+   "name": "Filter 2 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 456,
+   "name": "Filter 2 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 457,
+   "name": "Filter 2 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 458,
+   "name": "Filter 2 - Filter Hoch - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 459,
+   "name": "Filter 2 - Filter Hoch - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 460,
+   "name": "Filter 2 - Filter Hoch - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 461,
+   "name": "Filter 2 - Filter Hoch - Release-Zeit Skalierung"
+  },
+  {
+   "i": 462,
+   "name": "Filter 2 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 463,
+   "name": "Filter 2 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 464,
+   "name": "Filter 2 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 465,
+   "name": "Filter 2 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 466,
+   "name": "Filter 2 - Waveshaper - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 467,
+   "name": "Filter 2 - Waveshaper - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 468,
+   "name": "Filter 2 - Waveshaper - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 469,
+   "name": "Filter 2 - Waveshaper - Release-Zeit Skalierung"
+  },
+  {
+   "i": 470,
+   "name": "Filter 2 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 471,
+   "name": "Filter 2 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 472,
+   "name": "Filter 2 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 473,
+   "name": "Filter 2 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 474,
+   "name": "Filter 3 - Filter-Modus"
+  },
+  {
+   "i": 475,
+   "name": "Filter 3 - Cutoff-Hüllkurve/ LFO Modulationstiefe"
+  },
+  {
+   "i": 476,
+   "name": "Filter 3 - Cutoff Frequenz"
+  },
+  {
+   "i": 477,
+   "name": "Filter 3 - Resonanz / BW / Feedback"
+  },
+  {
+   "i": 478,
+   "name": "Filter 3 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 479,
+   "name": "Filter 3 - Band"
+  },
+  {
+   "i": 480,
+   "name": "Filter 3 - Hoch"
+  },
+  {
+   "i": 481,
+   "name": "Filter 3 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 482,
+   "name": "Filter 3 - Waveshaper Mix"
+  },
+  {
+   "i": 483,
+   "name": "Filter 3 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 484,
+   "name": "Filter 3 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 485,
+   "name": "Filter 3 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 486,
+   "name": "Filter 3 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 487,
+   "name": "Filter 3 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 488,
+   "name": "Filter 3 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 489,
+   "name": "Filter 3 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 490,
+   "name": "Filter 3 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 491,
+   "name": "Filter 3 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 492,
+   "name": "Filter 3 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 493,
+   "name": "Filter 3 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 494,
+   "name": "Filter 3 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 495,
+   "name": "Filter 3 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 496,
+   "name": "Filter 3 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 497,
+   "name": "Filter 3 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 498,
+   "name": "Filter 3 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 499,
+   "name": "Filter 3 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 500,
+   "name": "Filter 3 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 501,
+   "name": "Filter 3 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 502,
+   "name": "Filter 3 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 503,
+   "name": "Filter 3 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 504,
+   "name": "Filter 3 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 505,
+   "name": "Filter 3 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 506,
+   "name": "Filter 3 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 507,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 508,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 509,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 510,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - Release-Zeit Skalierung"
+  },
+  {
+   "i": 511,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 512,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - LFO-Spannung"
+  },
+  {
+   "i": 513,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - LFO-Schräglage"
+  },
+  {
+   "i": 514,
+   "name": "Filter 3 - Filterresonanz / BW / Feedback - LFO-Pulsbreite"
+  },
+  {
+   "i": 515,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 516,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 517,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 518,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - Release-Zeit Skalierung"
+  },
+  {
+   "i": 519,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 520,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 521,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 522,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 523,
+   "name": "Filter 3 - Filter Band - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 524,
+   "name": "Filter 3 - Filter Band - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 525,
+   "name": "Filter 3 - Filter Band - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 526,
+   "name": "Filter 3 - Filter Band - Release-Zeit Skalierung"
+  },
+  {
+   "i": 527,
+   "name": "Filter 3 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 528,
+   "name": "Filter 3 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 529,
+   "name": "Filter 3 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 530,
+   "name": "Filter 3 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 531,
+   "name": "Filter 3 - Filter Hoch - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 532,
+   "name": "Filter 3 - Filter Hoch - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 533,
+   "name": "Filter 3 - Filter Hoch - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 534,
+   "name": "Filter 3 - Filter Hoch - Release-Zeit Skalierung"
+  },
+  {
+   "i": 535,
+   "name": "Filter 3 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 536,
+   "name": "Filter 3 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 537,
+   "name": "Filter 3 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 538,
+   "name": "Filter 3 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 539,
+   "name": "Filter 3 - Waveshaper - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 540,
+   "name": "Filter 3 - Waveshaper - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 541,
+   "name": "Filter 3 - Waveshaper - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 542,
+   "name": "Filter 3 - Waveshaper - Release-Zeit Skalierung"
+  },
+  {
+   "i": 543,
+   "name": "Filter 3 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 544,
+   "name": "Filter 3 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 545,
+   "name": "Filter 3 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 546,
+   "name": "Filter 3 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 547,
+   "name": "Effekte - Panning"
+  },
+  {
+   "i": 548,
+   "name": "Effekte - Chorus order"
+  },
+  {
+   "i": 549,
+   "name": "Effekte - Chorus-Tiefe"
+  },
+  {
+   "i": 550,
+   "name": "Effekte - Chorus-Geschwindigkeit"
+  },
+  {
+   "i": 551,
+   "name": "Effekte - Chorus-Delay"
+  },
+  {
+   "i": 552,
+   "name": "Effekte - Chorus-Breite"
+  },
+  {
+   "i": 553,
+   "name": "Effekte - Chorus Übergangsfrequenz"
+  },
+  {
+   "i": 554,
+   "name": "Effekte - Chorus-Lautstärke"
+  },
+  {
+   "i": 555,
+   "name": "Effekte - Send-Pegel"
+  },
+  {
+   "i": 556,
+   "name": "Effekte - Delay Feedback-Pegel"
+  },
+  {
+   "i": 557,
+   "name": "Effekte - Delay-Zeit"
+  },
+  {
+   "i": 558,
+   "name": "Effekte - Delay-Zeit Stereo-Offset"
+  },
+  {
+   "i": 559,
+   "name": "Effekte - Delay-Lautstärke"
+  },
+  {
+   "i": 560,
+   "name": "Effekte - Delay Feedback-Modus"
+  },
+  {
+   "i": 561,
+   "name": "Effekte - Delay Feedback-Pegel"
+  },
+  {
+   "i": 562,
+   "name": "Effekte - Delay-Zeit"
+  },
+  {
+   "i": 563,
+   "name": "Effekte - Delay-Zeit Stereo-Offset"
+  },
+  {
+   "i": 564,
+   "name": "Effekte - Delay-Lautstärke"
+  },
+  {
+   "i": 565,
+   "name": "Effekte - Delay Feedback-Modus"
+  },
+  {
+   "i": 566,
+   "name": "Effekte - Delay Feedback-Pegel"
+  },
+  {
+   "i": 567,
+   "name": "Effekte - Delay-Zeit"
+  },
+  {
+   "i": 568,
+   "name": "Effekte - Delay-Zeit Stereo-Offset"
+  },
+  {
+   "i": 569,
+   "name": "Effekte - Delay-Lautstärke"
+  },
+  {
+   "i": 570,
+   "name": "Effekte - Delay Feedback-Modus"
+  },
+  {
+   "i": 571,
+   "name": "Effekte - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 572,
+   "name": "Effekte - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 573,
+   "name": "Effekte - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 574,
+   "name": "Effekte - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 575,
+   "name": "Effekte - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 576,
+   "name": "Effekte - Panning - LFO-Spannung"
+  },
+  {
+   "i": 577,
+   "name": "Effekte - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 578,
+   "name": "Effekte - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 579,
+   "name": "Effekte - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 580,
+   "name": "Effekte - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 581,
+   "name": "Effekte - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 582,
+   "name": "Effekte - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 583,
+   "name": "Effekte - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 584,
+   "name": "Effekte - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 585,
+   "name": "Effekte - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 586,
+   "name": "Effekte - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 587,
+   "name": "Main - EQ Band 1 Lautstärke"
+  },
+  {
+   "i": 588,
+   "name": "Main - EQ Band 2 Lautstärke"
+  },
+  {
+   "i": 589,
+   "name": "Main - EQ Band 3 Lautstärke"
+  },
+  {
+   "i": 590,
+   "name": "Main - EQ Band 1 Frequenz"
+  },
+  {
+   "i": 591,
+   "name": "Main - EQ Band 2 Frequenz"
+  },
+  {
+   "i": 592,
+   "name": "Main - EQ Band 3 Frequenz"
+  },
+  {
+   "i": 593,
+   "name": "Main - EQ Band 1 Breite"
+  },
+  {
+   "i": 594,
+   "name": "Main - EQ Band 2 Breite"
+  },
+  {
+   "i": 595,
+   "name": "Main - EQ Band 3 Breite"
+  },
+  {
+   "i": 596,
+   "name": "Main - Portamento"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fl-studio-mcp",
+  "version": "0.2.20",
+  "description": "Beta (test version, save your project first): See, control and explain FL Studio on macOS and Windows. MCP server with nine tools and a skill.",
+  "author": {"name": "Adam Classic"},
+  "mcpServers": {
+    "fl-studio": {
+      "command": "uv",
+      "args": ["run", "--frozen", "--directory", "${CLAUDE_PLUGIN_ROOT}", "fl-mcp"]
+    }
+  }
+}

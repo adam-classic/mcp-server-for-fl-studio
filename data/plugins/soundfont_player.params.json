@@ -1,0 +1,53 @@
+{
+ "plugin": "SoundFont Player",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 13,
+ "ohne_namen": 2,
+ "parameter": [
+  {
+   "i": 2,
+   "name": "Hall Send Level (Multiplikator)"
+  },
+  {
+   "i": 3,
+   "name": "Chorus Send-Lautstärke (Multiplikator)"
+  },
+  {
+   "i": 4,
+   "name": "Modulation"
+  },
+  {
+   "i": 5,
+   "name": "Env 2 attack time"
+  },
+  {
+   "i": 6,
+   "name": "LFO 2 Decay-Zeit"
+  },
+  {
+   "i": 7,
+   "name": "Env 2 Sustain-Pegel"
+  },
+  {
+   "i": 8,
+   "name": "LFO 2 Release-Zeit"
+  },
+  {
+   "i": 9,
+   "name": "LFO 2 Pre-Delay"
+  },
+  {
+   "i": 10,
+   "name": "LFO 2 Tiefe"
+  },
+  {
+   "i": 11,
+   "name": "LFO 2 Geschwindigkeit"
+  },
+  {
+   "i": 12,
+   "name": "Initialisierter filter cutoff"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "fenster": "Stempel-Menü der Piano Roll",
+ "fl_version": "26.2",
+ "gemessen": "2026-12-05, Windows 11, FL 26.2, Bildschirm 1920 x 1080 bei 100 %; Popup 340 x 993; Bilder und Lage unter Windows über die Texterkennung neu (windows/popup_einmessen.py, Checkliste 56). Mac: 2026-11-16",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "major": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.major.png"
+   }
+  },
+  "minor": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.minor.png"
+   }
+  },
+  "nichts": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -39,
+     -35,
+     80,
+     15
+    ],
+    "datei": "pianoroll_stamp.nichts.png"
+   }
+  },
+  "augmented": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.augmented.png"
+   }
+  },
+  "diminished": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.diminished.png"
+   }
+  },
+  "fifth": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.fifth.png"
+   }
+  },
+  "fifth_9th": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.fifth_9th.png"
+   }
+  },
+  "fifth_octave": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.fifth_octave.png"
+   }
+  },
+  "major_7th": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.major_7th.png"
+   }
+  },
+  "minor_7th": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.minor_7th.png"
+   }
+  },
+  "minor_9th": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.minor_9th.png"
+   }
+  },
+  "octave": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.octave.png"
+   }
+  },
+  "suspended_2": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.suspended_2.png"
+   }
+  },
+  "suspended_4": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -50,
+     -7,
+     100,
+     15
+    ],
+    "datei": "pianoroll_stamp.suspended_4.png"
+   }
+  }
+ }
+}

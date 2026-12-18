@@ -1,0 +1,57 @@
+{
+ "fenster": "Maximus",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 16 Etappe 2 (tests/abnahme/etappe2.py), befestigter Editor auf Mixer-Spur 5, Slot 0, Ecke 376, 232; Anker auf dem Anfang des Namens im Kopf",
+ "erkennung": {
+  "art": "os_plugin",
+  "anker": {
+   "bild": "maximus.anker.png",
+   "versatz": [
+    -40,
+    0
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "plugin_optionen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Maximus: Menü Plugin-Optionen öffnen",
+   "name_en": "Maximus: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Plugin-Optionen",
+   "x": 9,
+   "y": 11
+  },
+  "detaillierte_einstellungen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Detailierte Einstellungen",
+   "x": 28,
+   "y": 11
+  },
+  "preset_auswaehlen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Maximus: Preset-Liste öffnen",
+   "name_en": "Maximus: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben im Editor). Wählt selbst nichts; die Liste ist danach offen.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Preset auswählen",
+   "x": 505,
+   "y": 7
+  }
+ }
+}

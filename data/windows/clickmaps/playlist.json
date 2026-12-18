@@ -1,0 +1,87 @@
+{
+ "fenster": "Playlist",
+ "fl_version": "26.1.7",
+ "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %; Lage und Elemente aus der Mac-Karte (2026-11-16), Anker- und Referenzbilder unter Windows neu aufgenommen (windows/karten.py anker)",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widPlaylist",
+  "anker": {
+   "bild": "playlist.anker_kopf.png",
+   "bild_unfokussiert": "playlist.anker_kopf_unfokussiert.png",
+   "versatz": [
+    -254,
+    -2
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "menue": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Playlist: Menü Playlist-Optionen öffnen",
+   "name_en": "Playlist: open playlist options menu",
+   "beschreibung": "Öffnet das Menü der Playlist-Optionen (Pfeil oben links in der Playlist). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Playlist Optionen",
+   "x": 11,
+   "y": 15
+  },
+  "arrangements": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Playlist: Menü Arrangements öffnen",
+   "name_en": "Playlist: open arrangements menu",
+   "beschreibung": "Öffnet das Menü der Arrangements (Feld mit dem Namen des aktuellen Arrangements). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Current Arrangement",
+   "x": 377,
+   "y": 15,
+   "bild": {
+    "rahmen": [
+     -40,
+     -7,
+     80,
+     14
+    ],
+    "datei": "playlist.arrangements.png"
+   }
+  },
+  "fang": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "An Raster ausrichten",
+   "x": 29,
+   "y": 15
+  },
+  "clip_quelle": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Aktuelle Clip-Quelle",
+   "x": 455,
+   "y": 15
+  },
+  "werkzeug_stift": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Stift",
+   "x": 59,
+   "y": 15
+  },
+  "zelle": {
+   "messen": "playlist_zelle",
+   "art": "klick",
+   "hinweis": null
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "plugin": "Low Lifter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 15,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Aktiviert"
+  },
+  {
+   "i": 1,
+   "name": "Dry/Wet"
+  },
+  {
+   "i": 2,
+   "name": "Tiefband-Stärke"
+  },
+  {
+   "i": 3,
+   "name": "Abklingkurve der Obertöne"
+  },
+  {
+   "i": 4,
+   "name": "Vorlaufzeit (Lookahead)"
+  },
+  {
+   "i": 5,
+   "name": "Oberton-Polarität umkehren"
+  },
+  {
+   "i": 6,
+   "name": "Wellenform-Verstärkung"
+  },
+  {
+   "i": 7,
+   "name": "Diffusor-Mix"
+  },
+  {
+   "i": 8,
+   "name": "Diffusor-Koeffizient"
+  },
+  {
+   "i": 9,
+   "name": "Hochband-Pegel"
+  },
+  {
+   "i": 10,
+   "name": "Crossover Cutoff"
+  },
+  {
+   "i": 11,
+   "name": "Low cut"
+  },
+  {
+   "i": 12,
+   "name": "Multiband-Verarbeitung"
+  },
+  {
+   "i": 13,
+   "name": "Hohes Band"
+  },
+  {
+   "i": 14,
+   "name": "Tiefes Band"
+  }
+ ]
+}

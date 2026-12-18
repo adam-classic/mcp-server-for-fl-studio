@@ -1,0 +1,45 @@
+{
+ "plugin": "Gross Beat",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 9,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Zeit slot"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärke slot"
+  },
+  {
+   "i": 2,
+   "name": "Zeit-Mix"
+  },
+  {
+   "i": 3,
+   "name": "Lautstärke Mix"
+  },
+  {
+   "i": 4,
+   "name": "Lautstärken Glättung Attack"
+  },
+  {
+   "i": 5,
+   "name": "Lautstärken Glättung Release"
+  },
+  {
+   "i": 6,
+   "name": "Lautstärken Hüllkurvenspannung"
+  },
+  {
+   "i": 7,
+   "name": "Halte Verzögerung (Takt Wiederholung)"
+  },
+  {
+   "i": 8,
+   "name": "Zeit-Offset (scratchen)"
+  }
+ ]
+}

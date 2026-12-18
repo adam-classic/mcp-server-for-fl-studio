@@ -1,0 +1,21 @@
+{
+ "plugin": "BooBass",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 3,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Bass"
+  },
+  {
+   "i": 1,
+   "name": "Mitten"
+  },
+  {
+   "i": 2,
+   "name": "Höhen"
+  }
+ ]
+}

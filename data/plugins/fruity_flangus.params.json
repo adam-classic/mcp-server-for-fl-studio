@@ -1,0 +1,41 @@
+{
+ "plugin": "Fruity Flangus",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 8,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Ordnung"
+  },
+  {
+   "i": 1,
+   "name": "Tiefe"
+  },
+  {
+   "i": 2,
+   "name": "Rate"
+  },
+  {
+   "i": 3,
+   "name": "Delay"
+  },
+  {
+   "i": 4,
+   "name": "Verbreitern"
+  },
+  {
+   "i": 5,
+   "name": "Übergang"
+  },
+  {
+   "i": 6,
+   "name": "Dry Pegel"
+  },
+  {
+   "i": 7,
+   "name": "Wet-Pegel"
+  }
+ ]
+}

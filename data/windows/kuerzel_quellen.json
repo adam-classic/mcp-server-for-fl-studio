@@ -1,0 +1,4730 @@
+{
+ "quelle": {
+  "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm",
+  "titel": "Keyboard & Mouse Shortcuts",
+  "gelesen_am": "2026-11-22",
+  "text_sha256": "3ed7d34925a146e26dd0edda1a8d1c14ce58ee2682ba1f6e819aaed8f62668cc",
+  "regel": "Image-Lines Tabelle Windows ↔ Mac oben auf der Seite; bei zwei Fassungen steht Windows zuerst",
+  "werkzeug": "windows/kuerzel_quellen.py"
+ },
+ "zaehlung": {
+  "zeilen": 272,
+  "ids": 277,
+  "ausfuehrbar": 187,
+  "windows_live_bestanden": 166
+ },
+ "zeilen": [
+  {
+   "nr": 0,
+   "abschnitt": "Global Shortcuts",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+Z",
+   "aktion": "Undo step-by-step",
+   "windows": "Strg+Alt+Z",
+   "ziele": [
+    {
+     "id": "wissen.undo_step_by_step",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Alt+Z",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 1,
+   "abschnitt": "Global Shortcuts",
+   "handbuch": "Ctrl/Cmd+Z",
+   "aktion": "Undo/Redo last edit",
+   "windows": "Strg+Z",
+   "ziele": [
+    {
+     "id": "general.undo",
+     "route": "api",
+     "kuerzel_windows": "Strg+Z",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "api_schreibend_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "abschnitt": "File Operations",
+   "handbuch": "Alt/Opt+0,1..9",
+   "aktion": "Open recent files 0..9",
+   "windows": "Alt+0,1..9",
+   "ziele": [
+    {
+     "id": "wissen.open_recent_files_0_9",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+0,1..9",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+N",
+   "aktion": "Save new version",
+   "windows": "Strg+N",
+   "ziele": [
+    {
+     "id": "menue.datei.speichern_als_neue_version",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+N",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+O",
+   "aktion": "Open file",
+   "windows": "Strg+O",
+   "ziele": [
+    {
+     "id": "menue.datei.oeffnen",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+O",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+R",
+   "aktion": "Export wave file",
+   "windows": "Strg+R",
+   "ziele": [
+    {
+     "id": "menue.datei.exportieren.wave_datei",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+R",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+S",
+   "aktion": "Save file",
+   "windows": "Strg+S",
+   "ziele": [
+    {
+     "id": "menue.datei.speichern",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+S",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+Shift+H",
+   "aktion": "(Re)arrange windows",
+   "windows": "Strg+Umschalt+H",
+   "ziele": [
+    {
+     "id": "menue.ansicht.fenster_anordnen.neu_ausrichten",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+Umschalt+H",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+Shift+M",
+   "aktion": "Export MIDI file",
+   "windows": "Strg+Umschalt+M",
+   "ziele": [
+    {
+     "id": "menue.datei.exportieren.midi_datei",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+Umschalt+M",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+Shift+R",
+   "aktion": "Export mp3 file",
+   "windows": "Strg+Umschalt+R",
+   "ziele": [
+    {
+     "id": "menue.datei.exportieren.mp3_datei",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+Umschalt+R",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "abschnitt": "File Operations",
+   "handbuch": "Ctrl/Cmd+Shift+S",
+   "aktion": "Save As...",
+   "windows": "Strg+Umschalt+S",
+   "ziele": [
+    {
+     "id": "menue.datei.speichern_unter",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+Umschalt+S",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "1..9",
+   "aktion": "Select patterns 1..9",
+   "windows": "1..9 (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.select_patterns_1_9",
+     "route": "wissen",
+     "kuerzel_windows": "1..9 (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "+",
+   "aktion": "Next pattern",
+   "windows": "+ (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.next_pattern",
+     "route": "wissen",
+     "kuerzel_windows": "+ (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 13,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "-",
+   "aktion": "Previous pattern",
+   "windows": "- (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.previous_pattern",
+     "route": "wissen",
+     "kuerzel_windows": "- (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "Ctrl/Cmd+F4",
+   "aktion": "Next empty pattern",
+   "windows": "Strg+F4",
+   "ziele": [
+    {
+     "id": "menue.pattern.naechstes_leeres_finden_ohne_namenseingabe",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+F4",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 15,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "F2",
+   "aktion": "Open name editor for selected pattern. Repeated presses randomly choose colors.",
+   "windows": "F2",
+   "ziele": [
+    {
+     "id": "menue.pattern.umbenennen_und_farbe",
+     "route": "menubar",
+     "kuerzel_windows": "F2",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "abschnitt": "Pattern Selector (Numpad)",
+   "handbuch": "F4",
+   "aktion": "Next empty pattern with naming dialog",
+   "windows": "F4",
+   "ziele": [
+    {
+     "id": "menue.pattern.naechstes_leeres_finden",
+     "route": "menubar",
+     "kuerzel_windows": "F4",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 17,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "1...9, 0",
+   "aktion": "Mute/Unmute first 10 Channels",
+   "windows": "1...9, 0",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_mute_unmute_first_10_channels",
+     "route": "wissen",
+     "kuerzel_windows": "1...9, 0",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 18,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Down-Arrow",
+   "aktion": "Select Channel below",
+   "windows": "Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_select_channel_below",
+     "route": "keys",
+     "kuerzel_windows": "Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys.json"
+    }
+   ]
+  },
+  {
+   "nr": 19,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Page Down",
+   "aktion": "Select previous Channel Group",
+   "windows": "Bild ab",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_select_previous_channel_group",
+     "route": "keys",
+     "kuerzel_windows": "Bild ab",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 20,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Page Up",
+   "aktion": "Select next Channel Group",
+   "windows": "Bild auf",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_select_next_channel_group",
+     "route": "keys",
+     "kuerzel_windows": "Bild auf",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 21,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Up-Arrow",
+   "aktion": "Select Channel above",
+   "windows": "Pfeil hoch",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_select_channel_above",
+     "route": "keys",
+     "kuerzel_windows": "Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_teil_003.json"
+    }
+   ]
+  },
+  {
+   "nr": 22,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+C",
+   "aktion": "Clone selected Channels",
+   "windows": "Alt+C",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_clone_selected_channels",
+     "route": "keys",
+     "kuerzel_windows": "Alt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 23,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+Del",
+   "aktion": "Delete selected Channel/s",
+   "windows": "Alt+Entf",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_delete_selected_channel_s",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Entf",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 24,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+Down-Arrow",
+   "aktion": "Moves the selected Channel/s down",
+   "windows": "Alt+Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_moves_the_selected_channel_s_down",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 25,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+G",
+   "aktion": "Group selected Channels",
+   "windows": "Alt+G",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_group_selected_channels",
+     "route": "keys",
+     "kuerzel_windows": "Alt+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 26,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+M",
+   "aktion": "Toggle Mixer Track Selectors",
+   "windows": "Alt+M",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_toggle_mixer_track_selectors",
+     "route": "keys",
+     "kuerzel_windows": "Alt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "keys_nacht_sicht.json"
+    }
+   ]
+  },
+  {
+   "nr": 27,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+U",
+   "aktion": "Unzip selected Channel/s",
+   "windows": "Alt+U",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_unzip_selected_channel_s",
+     "route": "keys",
+     "kuerzel_windows": "Alt+U",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "keys_nacht_sicht.json"
+    }
+   ]
+  },
+  {
+   "nr": 28,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+Up-Arrow",
+   "aktion": "Moves the selected Channel/s up",
+   "windows": "Alt+Pfeil hoch",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_moves_the_selected_channel_s_up",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 29,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Alt/Opt+Z",
+   "aktion": "Zip selected Channel/s",
+   "windows": "Alt+Z",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_zip_selected_channel_s",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Z",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "keys_nacht_sicht.json"
+    }
+   ]
+  },
+  {
+   "nr": 30,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+1..9,0",
+   "aktion": "Solo/UnSolo first 10 Channels",
+   "windows": "Strg+1..9,0",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_solo_unsolo_first_10_channels",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+1..9,0",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 31,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+R",
+   "aktion": "Force restretch of all Audio Clip Channels",
+   "windows": "Strg+Alt+R",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_force_restretch_of_all_audio_clip_channels",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+R",
+     "sendet_der_mcp": true,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 32,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+C",
+   "aktion": "Copy Channel Steps/Score",
+   "windows": "Strg+C",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_copy_channel_steps_score",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+C",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 33,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+L",
+   "aktion": "Route selected Channel/s to free mixer track/s",
+   "windows": "Strg+L",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_route_selected_channel_s_to_free_mixer_track_s",
+     "route": "keys",
+     "kuerzel_windows": "Strg+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 34,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+V",
+   "aktion": "Paste Channel Steps/Score",
+   "windows": "Strg+V",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_paste_channel_steps_score",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+V",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 35,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl/Cmd+X",
+   "aktion": "Cut Channel Steps/Score",
+   "windows": "Strg+X",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_cut_channel_steps_score",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+X",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 36,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Ctrl+Enter/Cmd+Return",
+   "aktion": "Focus Playlist",
+   "windows": "Strg+Eingabe",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_focus_playlist",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 37,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Ctrl/Cmd+Left-Arrow",
+   "aktion": "Shift Steps Left",
+   "windows": "Umschalt+Strg+Pfeil links",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_shift_steps_left",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Umschalt+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 38,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Ctrl/Cmd+Right-Arrow",
+   "aktion": "Shift Steps Right",
+   "windows": "Umschalt+Strg+Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_shift_steps_right",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Umschalt+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 39,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Down-Arrow",
+   "aktion": "Moves Channel selection Down",
+   "windows": "Umschalt+Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_moves_channel_selection_down",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 40,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Mouse-wheel (on the Title Bar)",
+   "aktion": "Changes the selected Pattern",
+   "windows": "Umschalt+Mausrad (auf der Titelleiste)",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_changes_the_selected_pattern",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Mausrad (auf der Titelleiste)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 41,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Mouse-wheel",
+   "aktion": "Moves Selected Channel Up/Down",
+   "windows": "Umschalt+Mausrad",
+   "ziele": [
+    {
+     "id": "wissen.channel_rack_moves_selected_channel_up_down",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Mausrad",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 42,
+   "abschnitt": "Channel Rack & Step Sequencer",
+   "handbuch": "Shift+Up-Arrow",
+   "aktion": "Moves Channel selection Up",
+   "windows": "Umschalt+Pfeil hoch",
+   "ziele": [
+    {
+     "id": "taste.channel_rack_moves_channel_selection_up",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 43,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "0 (NumPad)",
+   "aktion": "Fast forward",
+   "windows": "0 (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.fast_forward",
+     "route": "wissen",
+     "kuerzel_windows": "0 (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 44,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "* (NumPad)",
+   "aktion": "Next bar (Song mode)",
+   "windows": "* (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.next_bar_song_mode",
+     "route": "wissen",
+     "kuerzel_windows": "* (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 45,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "/ (NumPad)",
+   "aktion": "Previous bar (Song mode)",
+   "windows": "/ (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.previous_bar_song_mode",
+     "route": "wissen",
+     "kuerzel_windows": "/ (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 46,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "L",
+   "aktion": "Switch Pattern/Song mode",
+   "windows": "L",
+   "ziele": [
+    {
+     "id": "transport.setLoopMode",
+     "route": "api",
+     "kuerzel_windows": "L",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 47,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "R",
+   "aktion": "Switch On/Off recording",
+   "windows": "R",
+   "ziele": [
+    {
+     "id": "transport.record",
+     "route": "api",
+     "kuerzel_windows": "R",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 48,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Backspace",
+   "aktion": "Toggle Line/None Snap",
+   "windows": "Rücktaste",
+   "ziele": [
+    {
+     "id": "ui.snapOnOff",
+     "route": "api",
+     "kuerzel_windows": "Rücktaste",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 49,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Space",
+   "aktion": "Start/Stop Playback",
+   "windows": "Leertaste",
+   "ziele": [
+    {
+     "id": "taste.start_stop_playback",
+     "route": "keys",
+     "kuerzel_windows": "Leertaste",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys.json"
+    }
+   ]
+  },
+  {
+   "nr": 50,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+B",
+   "aktion": "Toggle blend notes",
+   "windows": "Strg+B",
+   "ziele": [
+    {
+     "id": "fpt.overdub",
+     "route": "api",
+     "kuerzel_windows": "Strg+B",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 51,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+E",
+   "aktion": "Toggle Step Edit mode",
+   "windows": "Strg+E",
+   "ziele": [
+    {
+     "id": "fpt.step_edit",
+     "route": "api",
+     "kuerzel_windows": "Strg+E",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 52,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+H",
+   "aktion": "Stop sound (panic)",
+   "windows": "Strg+H",
+   "ziele": [
+    {
+     "id": "menue.tools.sound_ausgabe_stoppen",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+H",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar_nacht.json"
+    }
+   ]
+  },
+  {
+   "nr": 53,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+I",
+   "aktion": "Toggle wait for input to start recording",
+   "windows": "Strg+I",
+   "ziele": [
+    {
+     "id": "fpt.wait_for_input",
+     "route": "api",
+     "kuerzel_windows": "Strg+I",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 54,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+M",
+   "aktion": "Toggle metronome",
+   "windows": "Strg+M",
+   "ziele": [
+    {
+     "id": "fpt.metronome",
+     "route": "api",
+     "kuerzel_windows": "Strg+M",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 55,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+P",
+   "aktion": "Toggle recording metronome precount",
+   "windows": "Strg+P",
+   "ziele": [
+    {
+     "id": "fpt.count_down",
+     "route": "api",
+     "kuerzel_windows": "Strg+P",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 56,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+Space",
+   "aktion": "Start/Pause Playback",
+   "windows": "Strg+Leertaste",
+   "ziele": [
+    {
+     "id": "transport.start",
+     "route": "api",
+     "kuerzel_windows": "Strg+Leertaste",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 57,
+   "abschnitt": "Record/Playback/Transport",
+   "handbuch": "Ctrl/Cmd+T",
+   "aktion": "Toggle typing keypad to piano keypad",
+   "windows": "Strg+T",
+   "ziele": [
+    {
+     "id": "menue.optionen.tastatur_als_klaviatur",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+T",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 58,
+   "abschnitt": "Window Navigation",
+   "handbuch": "Enter",
+   "aktion": "Toggle Max/Min Playlist",
+   "windows": "Eingabe",
+   "ziele": [
+    {
+     "id": "taste.toggle_max_min_playlist",
+     "route": "keys",
+     "kuerzel_windows": "Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 59,
+   "abschnitt": "Window Navigation",
+   "handbuch": "Esc",
+   "aktion": "Closes a window",
+   "windows": "Esc",
+   "ziele": [
+    {
+     "id": "ui.escape",
+     "route": "api",
+     "kuerzel_windows": "Esc",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 60,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F1",
+   "aktion": "This Help",
+   "windows": "F1",
+   "ziele": [
+    {
+     "id": "fpt.f1",
+     "route": "api",
+     "kuerzel_windows": "F1",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 61,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F5",
+   "aktion": "Toggle Playlist",
+   "windows": "F5",
+   "ziele": [
+    {
+     "id": "menue.ansicht.playlist",
+     "route": "menubar",
+     "kuerzel_windows": "F5",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar_teil_004.json"
+    }
+   ]
+  },
+  {
+   "nr": 62,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F6",
+   "aktion": "Toggle Step Sequencer",
+   "windows": "F6",
+   "ziele": [
+    {
+     "id": "menue.ansicht.channel_rack",
+     "route": "menubar",
+     "kuerzel_windows": "F6",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 63,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F7",
+   "aktion": "Toggle Piano roll",
+   "windows": "F7",
+   "ziele": [
+    {
+     "id": "menue.ansicht.piano_roll",
+     "route": "menubar",
+     "kuerzel_windows": "F7",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 64,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F8",
+   "aktion": "Open Plugin Picker",
+   "windows": "F8",
+   "ziele": [
+    {
+     "id": "menue.hinzufuegen.plugin_picker",
+     "route": "menubar",
+     "kuerzel_windows": "F8",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 65,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F9",
+   "aktion": "Show/hide Mixer",
+   "windows": "F9",
+   "ziele": [
+    {
+     "id": "fpt.f9",
+     "route": "api",
+     "kuerzel_windows": "F9",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 66,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F10",
+   "aktion": "Show/hide MIDI settings",
+   "windows": "F10",
+   "ziele": [
+    {
+     "id": "fpt.f10",
+     "route": "api",
+     "kuerzel_windows": "F10",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 67,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F11",
+   "aktion": "Show/hide song info window",
+   "windows": "F11",
+   "ziele": [
+    {
+     "id": "fpt.f11",
+     "route": "api",
+     "kuerzel_windows": "F11",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 68,
+   "abschnitt": "Window Navigation",
+   "handbuch": "F12",
+   "aktion": "Close all windows",
+   "windows": "F12",
+   "ziele": [
+    {
+     "id": "fpt.f12",
+     "route": "api",
+     "kuerzel_windows": "F12",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 69,
+   "abschnitt": "Window Navigation",
+   "handbuch": "Tab",
+   "aktion": "Cycle nested windows",
+   "windows": "Tab",
+   "ziele": [
+    {
+     "id": "ui.selectWindow",
+     "route": "api",
+     "kuerzel_windows": "Tab",
+     "sendet_der_mcp": false,
+     "windows_live": "fehler",
+     "windows_beleg": "api_schreibend_frei.json"
+    }
+   ]
+  },
+  {
+   "nr": 70,
+   "abschnitt": "Window Navigation",
+   "handbuch": "Alt/Opt+F8",
+   "aktion": "Show/hide Sample Browser",
+   "windows": "Alt+F8",
+   "ziele": [
+    {
+     "id": "menue.ansicht.browser",
+     "route": "menubar",
+     "kuerzel_windows": "Alt+F8",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 71,
+   "abschnitt": "Window Navigation",
+   "handbuch": "Ctrl/Cmd+Shift+H",
+   "aktion": "Arrange windows",
+   "windows": "Strg+Umschalt+H",
+   "ziele": [
+    {
+     "id": "menue.ansicht.fenster_anordnen.neu_ausrichten",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+Umschalt+H",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 72,
+   "abschnitt": "Mixer",
+   "handbuch": "S",
+   "aktion": "Solo Current track",
+   "windows": "S",
+   "ziele": [
+    {
+     "id": "taste.mixer_solo_current_track",
+     "route": "keys",
+     "kuerzel_windows": "S",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 73,
+   "abschnitt": "Mixer",
+   "handbuch": "Alt/Opt+L",
+   "aktion": "Select the Channels Linked to the selected mixer track",
+   "windows": "Alt+L",
+   "ziele": [
+    {
+     "id": "taste.mixer_select_the_channels_linked_to_the_selected_mixer_track",
+     "route": "keys",
+     "kuerzel_windows": "Alt+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 74,
+   "abschnitt": "Mixer",
+   "handbuch": "Alt/Opt+Left-Arrow/Right-Arrow",
+   "aktion": "Move selected mixer track/s Left/Right",
+   "windows": "Alt+Pfeil links/Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.mixer_move_selected_mixer_track_s_left",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    },
+    {
+     "id": "taste.mixer_move_selected_mixer_track_s_right",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 75,
+   "abschnitt": "Mixer",
+   "handbuch": "Alt/Opt+R",
+   "aktion": "Render Armed tracks to .wav",
+   "windows": "Alt+R",
+   "ziele": [
+    {
+     "id": "taste.mixer_render_armed_tracks_to_wav",
+     "route": "keys",
+     "kuerzel_windows": "Alt+R",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 76,
+   "abschnitt": "Mixer",
+   "handbuch": "Alt/Opt+S",
+   "aktion": "Alt Solo - Activate Current track and all tracks Routed TO/FROM It",
+   "windows": "Alt+S",
+   "ziele": [
+    {
+     "id": "taste.mixer_alt_solo_activate_current_track_and_all_tracks_routed_to_from_it",
+     "route": "keys",
+     "kuerzel_windows": "Alt+S",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 77,
+   "abschnitt": "Mixer",
+   "handbuch": "Alt/Opt+W",
+   "aktion": "Toggle Peak-meter 'Wave' view",
+   "windows": "Alt+W",
+   "ziele": [
+    {
+     "id": "taste.mixer_toggle_peak_meter_wave_view",
+     "route": "keys",
+     "kuerzel_windows": "Alt+W",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "keys_nacht_sicht.json"
+    }
+   ]
+  },
+  {
+   "nr": 78,
+   "abschnitt": "Mixer",
+   "handbuch": "Ctrl/Cmd+A",
+   "aktion": "Select all mixer tracks",
+   "windows": "Strg+A",
+   "ziele": [
+    {
+     "id": "wissen.mixer_select_all_mixer_tracks",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+A",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 79,
+   "abschnitt": "Mixer",
+   "handbuch": "Ctrl/Cmd+L",
+   "aktion": "Link selected Channels to selected mixer track",
+   "windows": "Strg+L",
+   "ziele": [
+    {
+     "id": "taste.mixer_link_selected_channels_to_selected_mixer_track",
+     "route": "keys",
+     "kuerzel_windows": "Strg+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 80,
+   "abschnitt": "Mixer",
+   "handbuch": "Ctrl/Cmd+Shift+Left-Click",
+   "aktion": "Select multiple mixer tracks",
+   "windows": "Strg+Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.mixer_select_multiple_mixer_tracks",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 81,
+   "abschnitt": "Mixer",
+   "handbuch": "Ctrl/Cmd+Shift+S",
+   "aktion": "Save Mixer track state",
+   "windows": "Strg+Umschalt+S",
+   "ziele": [
+    {
+     "id": "wissen.mixer_save_mixer_track_state",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Umschalt+S",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 82,
+   "abschnitt": "Mixer",
+   "handbuch": "Ctrl+Enter/Ctrl+Return",
+   "aktion": "Show/hide the mixer track properties",
+   "windows": "Strg+Eingabe",
+   "ziele": [
+    {
+     "id": "taste.mixer_show_hide_the_mixer_track_properties",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "keys_nacht_sicht.json"
+    }
+   ]
+  },
+  {
+   "nr": 83,
+   "abschnitt": "Mixer",
+   "handbuch": "F2",
+   "aktion": "Rename selected mixer track",
+   "windows": "F2",
+   "ziele": [
+    {
+     "id": "wissen.mixer_rename_selected_mixer_track",
+     "route": "wissen",
+     "kuerzel_windows": "F2",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 84,
+   "abschnitt": "Mixer",
+   "handbuch": "Shift + mouse-wheel",
+   "aktion": "Move selected mixer track/s Left/Right",
+   "windows": "Umschalt+Mausrad",
+   "ziele": [
+    {
+     "id": "wissen.mixer_move_selected_mixer_track_s_left_right",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Mausrad",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 85,
+   "abschnitt": "Mixer",
+   "handbuch": "Shift+Ctrl/Cmd+L",
+   "aktion": "Link selected Channels STARTING From selected mixer track",
+   "windows": "Umschalt+Strg+L",
+   "ziele": [
+    {
+     "id": "taste.mixer_link_selected_channels_starting_from_selected_mixer_track",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Umschalt+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil.json"
+    }
+   ]
+  },
+  {
+   "nr": 86,
+   "abschnitt": "Playlist action",
+   "handbuch": "5",
+   "aktion": "Zoom on selection",
+   "windows": "5",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_on_selection",
+     "route": "keys",
+     "kuerzel_windows": "5",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 87,
+   "abschnitt": "Playlist action",
+   "handbuch": "6",
+   "aktion": "Zoom on Performance Clips",
+   "windows": "6",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_on_performance_clips",
+     "route": "keys",
+     "kuerzel_windows": "6",
+     "sendet_der_mcp": true,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 88,
+   "abschnitt": "Playlist action",
+   "handbuch": "7",
+   "aktion": "Transpose down",
+   "windows": "7",
+   "ziele": [
+    {
+     "id": "taste.playlist_transpose_down",
+     "route": "keys",
+     "kuerzel_windows": "7",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 89,
+   "abschnitt": "Playlist action",
+   "handbuch": "8",
+   "aktion": "Transpose up",
+   "windows": "8",
+   "ziele": [
+    {
+     "id": "taste.playlist_transpose_up",
+     "route": "keys",
+     "kuerzel_windows": "8",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 90,
+   "abschnitt": "Playlist action",
+   "handbuch": "9",
+   "aktion": "Reverse (Audio Clips)",
+   "windows": "9",
+   "ziele": [
+    {
+     "id": "taste.playlist_reverse_audio_clips",
+     "route": "keys",
+     "kuerzel_windows": "9",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 91,
+   "abschnitt": "Playlist action",
+   "handbuch": "B",
+   "aktion": "Paint tool",
+   "windows": "B",
+   "ziele": [
+    {
+     "id": "taste.playlist_paint_tool",
+     "route": "keys",
+     "kuerzel_windows": "B",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 92,
+   "abschnitt": "Playlist action",
+   "handbuch": "C",
+   "aktion": "Slice tool",
+   "windows": "C",
+   "ziele": [
+    {
+     "id": "taste.playlist_slice_tool",
+     "route": "keys",
+     "kuerzel_windows": "C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 93,
+   "abschnitt": "Playlist action",
+   "handbuch": "D",
+   "aktion": "Delete tool",
+   "windows": "D",
+   "ziele": [
+    {
+     "id": "taste.playlist_delete_tool",
+     "route": "keys",
+     "kuerzel_windows": "D",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 94,
+   "abschnitt": "Playlist action",
+   "handbuch": "E",
+   "aktion": "Select tool",
+   "windows": "E",
+   "ziele": [
+    {
+     "id": "taste.playlist_select_tool",
+     "route": "keys",
+     "kuerzel_windows": "E",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 95,
+   "abschnitt": "Playlist action",
+   "handbuch": "P",
+   "aktion": "Draw tool (pencil)",
+   "windows": "P",
+   "ziele": [
+    {
+     "id": "taste.playlist_draw_tool_pencil",
+     "route": "keys",
+     "kuerzel_windows": "P",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 96,
+   "abschnitt": "Playlist action",
+   "handbuch": "S",
+   "aktion": "Slip edit tool",
+   "windows": "S",
+   "ziele": [
+    {
+     "id": "taste.playlist_slip_edit_tool",
+     "route": "keys",
+     "kuerzel_windows": "S",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 97,
+   "abschnitt": "Playlist action",
+   "handbuch": "T",
+   "aktion": "Mute tool",
+   "windows": "T",
+   "ziele": [
+    {
+     "id": "taste.playlist_mute_tool",
+     "route": "keys",
+     "kuerzel_windows": "T",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 98,
+   "abschnitt": "Playlist action",
+   "handbuch": "Y",
+   "aktion": "Playback tool",
+   "windows": "Y",
+   "ziele": [
+    {
+     "id": "taste.playlist_playback_tool",
+     "route": "keys",
+     "kuerzel_windows": "Y",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 99,
+   "abschnitt": "Playlist action",
+   "handbuch": "Z",
+   "aktion": "Zoom tool",
+   "windows": "Z",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_tool",
+     "route": "keys",
+     "kuerzel_windows": "Z",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 100,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt",
+   "aktion": "Bypass snap",
+   "windows": "Alt",
+   "ziele": [
+    {
+     "id": "wissen.playlist_bypass_snap",
+     "route": "wissen",
+     "kuerzel_windows": "Alt",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 101,
+   "abschnitt": "Playlist action",
+   "handbuch": "Backspace",
+   "aktion": "Toggle Global Snap",
+   "windows": "Rücktaste",
+   "ziele": [
+    {
+     "id": "ui.snapOnOff",
+     "route": "api",
+     "kuerzel_windows": "Rücktaste",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 102,
+   "abschnitt": "Playlist action",
+   "handbuch": "Del",
+   "aktion": "Delete selected clip/pattern source data",
+   "windows": "Entf",
+   "ziele": [
+    {
+     "id": "wissen.playlist_delete_selected_clip_pattern_source_data",
+     "route": "wissen",
+     "kuerzel_windows": "Entf",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 103,
+   "abschnitt": "Playlist action",
+   "handbuch": "Double Left-click on clip/pattern",
+   "aktion": "Open properties",
+   "windows": "Doppelklick links auf Clip/Pattern",
+   "ziele": [
+    {
+     "id": "wissen.playlist_open_properties",
+     "route": "wissen",
+     "kuerzel_windows": "Doppelklick links auf Clip/Pattern",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 104,
+   "abschnitt": "Playlist action",
+   "handbuch": "Double Right-Click",
+   "aktion": "Activates the Mute tool",
+   "windows": "Doppelklick rechts",
+   "ziele": [
+    {
+     "id": "wissen.playlist_activates_the_mute_tool",
+     "route": "wissen",
+     "kuerzel_windows": "Doppelklick rechts",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 105,
+   "abschnitt": "Playlist action",
+   "handbuch": "Home",
+   "aktion": "Move playback marker to start",
+   "windows": "Pos1",
+   "ziele": [
+    {
+     "id": "taste.playlist_move_playback_marker_to_start",
+     "route": "keys",
+     "kuerzel_windows": "Pos1",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 106,
+   "abschnitt": "Playlist action",
+   "handbuch": "Insert Key",
+   "aktion": "Slice Clip at cursor position",
+   "windows": "Einfg",
+   "ziele": [
+    {
+     "id": "wissen.playlist_slice_clip_at_cursor_position",
+     "route": "wissen",
+     "kuerzel_windows": "Einfg",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 107,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Click",
+   "aktion": "Activates the Delete tool",
+   "windows": "Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_activates_the_delete_tool",
+     "route": "wissen",
+     "kuerzel_windows": "Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 108,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+/*",
+   "aktion": "Jump to Next/Previous song marker",
+   "windows": "Alt+/ bzw. Alt+* (Ziffernblock)",
+   "ziele": [
+    {
+     "id": "wissen.playlist_jump_to_next_previous_song_marker",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+/ bzw. Alt+* (Ziffernblock)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 109,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+G",
+   "aktion": "Ungroup selection",
+   "windows": "Alt+G",
+   "ziele": [
+    {
+     "id": "taste.playlist_ungroup_selection",
+     "route": "keys",
+     "kuerzel_windows": "Alt+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 110,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+Left-Click",
+   "aktion": "Grouped Tracks Mute switches - Mute/Unmute all",
+   "windows": "Alt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_grouped_tracks_mute_switches_mute_unmute_all",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 111,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+M",
+   "aktion": "Mute selection",
+   "windows": "Alt+M",
+   "ziele": [
+    {
+     "id": "taste.playlist_mute_selection",
+     "route": "keys",
+     "kuerzel_windows": "Alt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 112,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+P",
+   "aktion": "Open the Picker Panel",
+   "windows": "Alt+P",
+   "ziele": [
+    {
+     "id": "taste.playlist_open_the_picker_panel",
+     "route": "keys",
+     "kuerzel_windows": "Alt+P",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 113,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+Right-Click",
+   "aktion": "Audition the clip selected",
+   "windows": "Alt+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_audition_the_clip_selected",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 114,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+Right-Shift",
+   "aktion": "Engage snap free 'Slice Mode'",
+   "windows": "Alt+Umschalt rechts",
+   "ziele": [
+    {
+     "id": "wissen.playlist_engage_snap_free_slice_mode",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Umschalt rechts",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 115,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+Shift+M",
+   "aktion": "Unmute selection",
+   "windows": "Alt+Umschalt+M",
+   "ziele": [
+    {
+     "id": "taste.playlist_unmute_selection",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Umschalt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 116,
+   "abschnitt": "Playlist action",
+   "handbuch": "Alt/Opt+T",
+   "aktion": "Add Time marker",
+   "windows": "Alt+T",
+   "ziele": [
+    {
+     "id": "taste.playlist_add_time_marker",
+     "route": "keys",
+     "kuerzel_windows": "Alt+T",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 117,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+A",
+   "aktion": "Select All",
+   "windows": "Strg+A",
+   "ziele": [
+    {
+     "id": "wissen.playlist_select_all",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+A",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 118,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+C",
+   "aktion": "Consolidate selected Clips starting from first Clip",
+   "windows": "Strg+Alt+C",
+   "ziele": [
+    {
+     "id": "taste.playlist_consolidate_selected_clips_starting_from_first_clip",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 119,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+G",
+   "aktion": "Grid Color",
+   "windows": "Strg+Alt+G",
+   "ziele": [
+    {
+     "id": "wissen.playlist_grid_color",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Alt+G",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 120,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+Home",
+   "aktion": "Toggle Resizing from Left",
+   "windows": "Strg+Alt+Pos1",
+   "ziele": [
+    {
+     "id": "taste.playlist_toggle_resizing_from_left",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+Pos1",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 121,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+Shift+C",
+   "aktion": "Consolidate selected Clips from start of Playlist",
+   "windows": "Strg+Alt+Umschalt+C",
+   "ziele": [
+    {
+     "id": "taste.playlist_consolidate_selected_clips_from_start_of_playlist",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+Umschalt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 122,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+B",
+   "aktion": "Duplicate selection to the right",
+   "windows": "Strg+B",
+   "ziele": [
+    {
+     "id": "wissen.playlist_duplicate_selection_to_the_right",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+B",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 123,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+C",
+   "aktion": "Copy selection",
+   "windows": "Strg+C",
+   "ziele": [
+    {
+     "id": "wissen.playlist_copy_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+C",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 124,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+D",
+   "aktion": "Deselect selection",
+   "windows": "Strg+D",
+   "ziele": [
+    {
+     "id": "taste.playlist_deselect_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+D",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 125,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Del",
+   "aktion": "Delete space according to timeline selection",
+   "windows": "Strg+Entf",
+   "ziele": [
+    {
+     "id": "wissen.playlist_delete_space_according_to_timeline_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Entf",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 126,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+F8",
+   "aktion": "Open Project Picker",
+   "windows": "Strg+F8",
+   "ziele": [
+    {
+     "id": "menue.ansicht.project_picker",
+     "route": "menubar",
+     "kuerzel_windows": "Strg+F8",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 127,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Ins",
+   "aktion": "Add space according to timeline selection",
+   "windows": "Strg+Einfg",
+   "ziele": [
+    {
+     "id": "wissen.playlist_add_space_according_to_timeline_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Einfg",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 128,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Left-Arrow/Right-Arrow",
+   "aktion": "Select time before/after selection",
+   "windows": "Strg+Pfeil links/Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.playlist_select_time_before_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.playlist_select_time_after_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 129,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Left-click",
+   "aktion": "Select",
+   "windows": "Strg+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_select",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 130,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+P",
+   "aktion": "Toggle Performance Mode",
+   "windows": "Strg+P",
+   "ziele": [
+    {
+     "id": "wissen.playlist_toggle_performance_mode",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+P",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 131,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Right-Click",
+   "aktion": "Zoom on selection",
+   "windows": "Strg+Rechtsklick",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_on_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 132,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Shift+Left-click",
+   "aktion": "Add to selection",
+   "windows": "Strg+Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_add_to_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 133,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+Shift+Right-Click",
+   "aktion": "Zoom to selected Clip",
+   "windows": "Strg+Umschalt+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_zoom_to_selected_clip",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Umschalt+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 134,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+T",
+   "aktion": "Add Time Marker",
+   "windows": "Strg+T",
+   "ziele": [
+    {
+     "id": "taste.playlist_add_time_marker",
+     "route": "keys",
+     "kuerzel_windows": "Strg+T",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 135,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+V",
+   "aktion": "Paste selection",
+   "windows": "Strg+V",
+   "ziele": [
+    {
+     "id": "wissen.playlist_paste_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+V",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 136,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl/Cmd+X",
+   "aktion": "Cut selection",
+   "windows": "Strg+X",
+   "ziele": [
+    {
+     "id": "wissen.playlist_cut_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+X",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 137,
+   "abschnitt": "Playlist action",
+   "handbuch": "Ctrl+Enter/Cmd+Return",
+   "aktion": "Select time around selection",
+   "windows": "Strg+Eingabe",
+   "ziele": [
+    {
+     "id": "taste.playlist_select_time_around_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 138,
+   "abschnitt": "Playlist action",
+   "handbuch": "Left-Shift+Left-click",
+   "aktion": "Change resize mode to ripple editing",
+   "windows": "Umschalt links+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_change_resize_mode_to_ripple_editing",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt links+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 139,
+   "abschnitt": "Playlist action",
+   "handbuch": "Left-Shift+Right-Click",
+   "aktion": "Pan view",
+   "windows": "Umschalt links+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_pan_view",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt links+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 140,
+   "abschnitt": "Playlist action",
+   "handbuch": "Middle-Mouse-Click",
+   "aktion": "Pan view (hold & drag)",
+   "windows": "Mittelklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_pan_view_hold_drag",
+     "route": "wissen",
+     "kuerzel_windows": "Mittelklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 141,
+   "abschnitt": "Playlist action",
+   "handbuch": "Middle-Mouse-Click+Right-Click",
+   "aktion": "Open Playlist Context Tool Menu",
+   "windows": "Mittelklick+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_open_playlist_context_tool_menu",
+     "route": "wissen",
+     "kuerzel_windows": "Mittelklick+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 142,
+   "abschnitt": "Playlist action",
+   "handbuch": "PgUp/PgDown",
+   "aktion": "Zoom in/Zoom out",
+   "windows": "Bild auf/Bild ab",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_in",
+     "route": "keys",
+     "kuerzel_windows": "Bild auf",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.playlist_zoom_out",
+     "route": "keys",
+     "kuerzel_windows": "Bild ab",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 143,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Alt/Opt+Left-click",
+   "aktion": "Mute selected",
+   "windows": "Alt rechts (AltGr)+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_mute_selected",
+     "route": "wissen",
+     "kuerzel_windows": "Alt rechts (AltGr)+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 144,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Alt/Opt+Right-Click",
+   "aktion": "Quantize selected",
+   "windows": "Alt rechts (AltGr)+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_quantize_selected",
+     "route": "wissen",
+     "kuerzel_windows": "Alt rechts (AltGr)+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 145,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Alt/Opt+Right-Shift+Left-click",
+   "aktion": "Vertical Slice clip",
+   "windows": "Alt rechts (AltGr)+Umschalt rechts+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_vertical_slice_clip",
+     "route": "wissen",
+     "kuerzel_windows": "Alt rechts (AltGr)+Umschalt rechts+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 146,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Shift+Left-click",
+   "aktion": "Slice clip/pattern",
+   "windows": "Umschalt rechts+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_slice_clip_pattern",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt rechts+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 147,
+   "abschnitt": "Playlist action",
+   "handbuch": "Right-Shift+Right-Click",
+   "aktion": "Slice & delete smallest part",
+   "windows": "Umschalt rechts+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.playlist_slice_delete_smallest_part",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt rechts+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 148,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + 0 (zero)",
+   "aktion": "Center Playlist to play-head position",
+   "windows": "Umschalt+0 (Null)",
+   "ziele": [
+    {
+     "id": "taste.playlist_center_playlist_to_play_head_position",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+0",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 149,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + 1 to 3",
+   "aktion": "Horizontal Zoom levels 1 to 3",
+   "windows": "Umschalt+1 bis 3",
+   "ziele": [
+    {
+     "id": "wissen.playlist_horizontal_zoom_levels_1_to_3",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+1 bis 3",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 150,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + 4",
+   "aktion": "Horizontal Zoom, show all",
+   "windows": "Umschalt+4",
+   "ziele": [
+    {
+     "id": "taste.playlist_horizontal_zoom_show_all",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+4",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 151,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + 5",
+   "aktion": "Zoom to selection",
+   "windows": "Umschalt+5",
+   "ziele": [
+    {
+     "id": "taste.playlist_zoom_to_selection",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+5",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 152,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + 6",
+   "aktion": "Fit Performance Zone",
+   "windows": "Umschalt+6",
+   "ziele": [
+    {
+     "id": "taste.playlist_fit_performance_zone",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+6",
+     "sendet_der_mcp": true,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 153,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift + Mouse-wheel (Track area)",
+   "aktion": "Re-order Clip Tracks",
+   "windows": "Umschalt+Mausrad (Spurbereich)",
+   "ziele": [
+    {
+     "id": "wissen.playlist_re_order_clip_tracks",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Mausrad (Spurbereich)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 154,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Alt/Opt + Mouse-wheel (on Clips)",
+   "aktion": "Nudge Clip position",
+   "windows": "Umschalt+Alt+Mausrad (auf Clips)",
+   "ziele": [
+    {
+     "id": "wissen.playlist_nudge_clip_position",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Alt+Mausrad (auf Clips)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 155,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Alt/Opt+T",
+   "aktion": "Set a Time Signature",
+   "windows": "Umschalt+Alt+T",
+   "ziele": [
+    {
+     "id": "taste.playlist_set_a_time_signature",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Umschalt+T",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 156,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+C",
+   "aktion": "Select all Clips by source",
+   "windows": "Umschalt+C",
+   "ziele": [
+    {
+     "id": "taste.playlist_select_all_clips_by_source",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 157,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+G",
+   "aktion": "Group selected Clips",
+   "windows": "Umschalt+G",
+   "ziele": [
+    {
+     "id": "taste.playlist_group_selected_clips",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 158,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+I",
+   "aktion": "Invert selection",
+   "windows": "Umschalt+I",
+   "ziele": [
+    {
+     "id": "taste.playlist_invert_selection",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+I",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 159,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Left-Arrow/Right-Arrow",
+   "aktion": "Move selection Left/Right",
+   "windows": "Umschalt+Pfeil links/Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.playlist_move_selection_left",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.playlist_move_selection_right",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 160,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Left-click (on clip/pattern)",
+   "aktion": "Clone selection",
+   "windows": "Umschalt+Linksklick (auf Clip/Pattern)",
+   "ziele": [
+    {
+     "id": "wissen.playlist_clone_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Linksklick (auf Clip/Pattern)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 161,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+M",
+   "aktion": "Switch stretch mode",
+   "windows": "Umschalt+M",
+   "ziele": [
+    {
+     "id": "taste.playlist_switch_stretch_mode",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 162,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Q",
+   "aktion": "Quick quantize Clip start times",
+   "windows": "Umschalt+Q",
+   "ziele": [
+    {
+     "id": "taste.playlist_quick_quantize_clip_start_times",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Q",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 163,
+   "abschnitt": "Playlist action",
+   "handbuch": "Shift+Up-Arrow/Down-Arrow",
+   "aktion": "Move selection Up/Down",
+   "windows": "Umschalt+Pfeil hoch/Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.playlist_move_selection_up",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.playlist_move_selection_down",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 164,
+   "abschnitt": "Piano roll action",
+   "handbuch": "B",
+   "aktion": "Paint tool",
+   "windows": "B",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_paint_tool",
+     "route": "keys",
+     "kuerzel_windows": "B",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 165,
+   "abschnitt": "Piano roll action",
+   "handbuch": "C",
+   "aktion": "Slice tool",
+   "windows": "C",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_slice_tool",
+     "route": "keys",
+     "kuerzel_windows": "C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 166,
+   "abschnitt": "Piano roll action",
+   "handbuch": "D",
+   "aktion": "Delete tool",
+   "windows": "D",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_delete_tool",
+     "route": "keys",
+     "kuerzel_windows": "D",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 167,
+   "abschnitt": "Piano roll action",
+   "handbuch": "E",
+   "aktion": "Select tool",
+   "windows": "E",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_tool",
+     "route": "keys",
+     "kuerzel_windows": "E",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 168,
+   "abschnitt": "Piano roll action",
+   "handbuch": "F",
+   "aktion": "Show next property in event lane",
+   "windows": "F",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_show_next_property_in_event_lane",
+     "route": "keys",
+     "kuerzel_windows": "F",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 169,
+   "abschnitt": "Piano roll action",
+   "handbuch": "G",
+   "aktion": "Select the Channel above",
+   "windows": "G",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_the_channel_above",
+     "route": "keys",
+     "kuerzel_windows": "G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 170,
+   "abschnitt": "Piano roll action",
+   "handbuch": "H",
+   "aktion": "Select the Channel above with note data",
+   "windows": "H",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_the_channel_above_with_note_data",
+     "route": "keys",
+     "kuerzel_windows": "H",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 171,
+   "abschnitt": "Piano roll action",
+   "handbuch": "J",
+   "aktion": "Select the Channel below with note data",
+   "windows": "J",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_the_channel_below_with_note_data",
+     "route": "keys",
+     "kuerzel_windows": "J",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 172,
+   "abschnitt": "Piano roll action",
+   "handbuch": "K",
+   "aktion": "Select the Channel below",
+   "windows": "K",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_the_channel_below",
+     "route": "keys",
+     "kuerzel_windows": "K",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 173,
+   "abschnitt": "Piano roll action",
+   "handbuch": "M",
+   "aktion": "Keyboard view mode (toggle)",
+   "windows": "M",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_keyboard_view_mode_toggle",
+     "route": "keys",
+     "kuerzel_windows": "M",
+     "sendet_der_mcp": true,
+     "windows_live": "fehler",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 174,
+   "abschnitt": "Piano roll action",
+   "handbuch": "O",
+   "aktion": "Portamento (toggle)",
+   "windows": "O",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_portamento_toggle",
+     "route": "keys",
+     "kuerzel_windows": "O",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 175,
+   "abschnitt": "Piano roll action",
+   "handbuch": "P",
+   "aktion": "Draw tool (pencil)",
+   "windows": "P",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_draw_tool_pencil",
+     "route": "keys",
+     "kuerzel_windows": "P",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 176,
+   "abschnitt": "Piano roll action",
+   "handbuch": "S",
+   "aktion": "Slide note (toggle)",
+   "windows": "S",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_slide_note_toggle",
+     "route": "keys",
+     "kuerzel_windows": "S",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 177,
+   "abschnitt": "Piano roll action",
+   "handbuch": "T",
+   "aktion": "Mute tool",
+   "windows": "T",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_mute_tool",
+     "route": "keys",
+     "kuerzel_windows": "T",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 178,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Y",
+   "aktion": "Playback tool",
+   "windows": "Y",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_playback_tool",
+     "route": "keys",
+     "kuerzel_windows": "Y",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 179,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Z",
+   "aktion": "Zoom tool",
+   "windows": "Z",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_zoom_tool",
+     "route": "keys",
+     "kuerzel_windows": "Z",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 180,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt",
+   "aktion": "Bypass snap",
+   "windows": "Alt",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_bypass_snap",
+     "route": "wissen",
+     "kuerzel_windows": "Alt",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 181,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Backspace",
+   "aktion": "Global Snap (toggle)",
+   "windows": "Rücktaste",
+   "ziele": [
+    {
+     "id": "ui.snapOnOff",
+     "route": "api",
+     "kuerzel_windows": "Rücktaste",
+     "sendet_der_mcp": false,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "api_schreibend.json"
+    }
+   ]
+  },
+  {
+   "nr": 182,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Del",
+   "aktion": "Delete selected",
+   "windows": "Entf",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_delete_selected",
+     "route": "wissen",
+     "kuerzel_windows": "Entf",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 183,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Double Left-click on note",
+   "aktion": "Open note properties",
+   "windows": "Doppelklick links auf Note",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_open_note_properties",
+     "route": "wissen",
+     "kuerzel_windows": "Doppelklick links auf Note",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 184,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Double Right-Click on Ghost note",
+   "aktion": "Swap to Ghost Channel",
+   "windows": "Doppelklick rechts auf Geisternote",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_swap_to_ghost_channel",
+     "route": "wissen",
+     "kuerzel_windows": "Doppelklick rechts auf Geisternote",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 185,
+   "abschnitt": "Piano roll action",
+   "handbuch": "PgUp/PgDown",
+   "aktion": "Zoom in/Zoom out",
+   "windows": "Bild auf/Bild ab",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_zoom_in",
+     "route": "keys",
+     "kuerzel_windows": "Bild auf",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.piano_roll_zoom_out",
+     "route": "keys",
+     "kuerzel_windows": "Bild ab",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 186,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Right-Click",
+   "aktion": "Delete Selected Note/s",
+   "windows": "Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_delete_selected_note_s",
+     "route": "wissen",
+     "kuerzel_windows": "Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 187,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+A",
+   "aktion": "Arpeggiator",
+   "windows": "Alt+A",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_arpeggiator",
+     "route": "keys",
+     "kuerzel_windows": "Alt+A",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 188,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+Arrow keys",
+   "aktion": "Nudge position",
+   "windows": "Alt+Pfeiltasten",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_nudge_position",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Pfeiltasten",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 189,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+B",
+   "aktion": "View note helpers",
+   "windows": "Alt+B",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_view_note_helpers",
+     "route": "keys",
+     "kuerzel_windows": "Alt+B",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 190,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+C",
+   "aktion": "Change color of selected note/s",
+   "windows": "Alt+C",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_change_color_of_selected_note_s",
+     "route": "keys",
+     "kuerzel_windows": "Alt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 191,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+E",
+   "aktion": "Riff machine",
+   "windows": "Alt+E",
+   "ziele": [
+    {
+     "id": "menue.tools.riff_machine",
+     "route": "menubar",
+     "kuerzel_windows": "Alt+E",
+     "sendet_der_mcp": false,
+     "windows_live": "uebersprungen",
+     "windows_beleg": "menubar.json"
+    }
+   ]
+  },
+  {
+   "nr": 192,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+F",
+   "aktion": "Flam",
+   "windows": "Alt+F",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_flam",
+     "route": "keys",
+     "kuerzel_windows": "Alt+F",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 193,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+G",
+   "aktion": "Ungroup selected notes",
+   "windows": "Alt+G",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_ungroup_selected_notes",
+     "route": "keys",
+     "kuerzel_windows": "Alt+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 194,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+K",
+   "aktion": "Open Limit tool",
+   "windows": "Alt+K",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_limit_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+K",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 195,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+L",
+   "aktion": "Open Articulate tool",
+   "windows": "Alt+L",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_articulate_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 196,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+M",
+   "aktion": "Mute selection",
+   "windows": "Alt+M",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_mute_selection",
+     "route": "keys",
+     "kuerzel_windows": "Alt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 197,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+Mouse-wheel",
+   "aktion": "Change selected note property",
+   "windows": "Alt+Mausrad",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_change_selected_note_property",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Mausrad",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 198,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+N",
+   "aktion": "Switch waveform helper view",
+   "windows": "Alt+N",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_switch_waveform_helper_view",
+     "route": "keys",
+     "kuerzel_windows": "Alt+N",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 199,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+O",
+   "aktion": "Open LFO tool",
+   "windows": "Alt+O",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_lfo_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+O",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 200,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+Q",
+   "aktion": "Quantize",
+   "windows": "Alt+Q",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_quantize",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Q",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 201,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+R",
+   "aktion": "Open Randomize tool",
+   "windows": "Alt+R",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_randomize_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+R",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 202,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+S",
+   "aktion": "Open Strum tool",
+   "windows": "Alt+S",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_strum_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+S",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 203,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+Shift+M",
+   "aktion": "Unmute selection",
+   "windows": "Alt+Umschalt+M",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_unmute_selection",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Umschalt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 204,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+U",
+   "aktion": "Open Chop tool",
+   "windows": "Alt+U",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_chop_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+U",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 205,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+V",
+   "aktion": "Ghost Channels ON/OFF",
+   "windows": "Alt+V",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_ghost_channels_on_off",
+     "route": "keys",
+     "kuerzel_windows": "Alt+V",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 206,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+W",
+   "aktion": "Open Claw Machine tool",
+   "windows": "Alt+W",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_claw_machine_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+W",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 207,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+X",
+   "aktion": "Open Scale Levels tool",
+   "windows": "Alt+X",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_scale_levels_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+X",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 208,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Alt/Opt+Y",
+   "aktion": "Open Score Flipper tool",
+   "windows": "Alt+Y",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_open_score_flipper_tool",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Y",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 209,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+A",
+   "aktion": "Select All",
+   "windows": "Strg+A",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_select_all",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+A",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 210,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+G",
+   "aktion": "Grid Color",
+   "windows": "Strg+Alt+G",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_grid_color",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Alt+G",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 211,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Alt/Opt+Home",
+   "aktion": "Allow resizing from left",
+   "windows": "Strg+Alt+Pos1",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_allow_resizing_from_left",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+Pos1",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 212,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+B",
+   "aktion": "Duplicate selection to right",
+   "windows": "Strg+B",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_duplicate_selection_to_right",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+B",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 213,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+C",
+   "aktion": "Copy selection",
+   "windows": "Strg+C",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_copy_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+C",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 214,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+D",
+   "aktion": "Deselect selection",
+   "windows": "Strg+D",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_deselect_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+D",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 215,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Delete",
+   "aktion": "Delete space equal to selection",
+   "windows": "Strg+Entf",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_delete_space_equal_to_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Entf",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 216,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+G",
+   "aktion": "Glue selected notes",
+   "windows": "Strg+G",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_glue_selected_notes",
+     "route": "keys",
+     "kuerzel_windows": "Strg+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 217,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+I",
+   "aktion": "Insert current controller value",
+   "windows": "Strg+I",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_insert_current_controller_value",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+I",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 218,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Insert",
+   "aktion": "Insert space equal to selection",
+   "windows": "Strg+Einfg",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_insert_space_equal_to_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Einfg",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 219,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+L",
+   "aktion": "Quick legato",
+   "windows": "Strg+L",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_quick_legato",
+     "route": "keys",
+     "kuerzel_windows": "Strg+L",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 220,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Left-Arrow/Right-Arrow",
+   "aktion": "Select time before or after selection",
+   "windows": "Strg+Pfeil links/Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_time_before_or_after_selection_left",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.piano_roll_select_time_before_or_after_selection_right",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 221,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Left-click",
+   "aktion": "Select",
+   "windows": "Strg+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_select",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 222,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+M",
+   "aktion": "Import MIDI file",
+   "windows": "Strg+M",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_import_midi_file",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+M",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 223,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Opt+Q",
+   "aktion": "Quick Quantize",
+   "windows": "Strg+Q",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_quick_quantize",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Q",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 224,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Return",
+   "aktion": "Select time around selection",
+   "windows": "Strg+Eingabe",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_time_around_selection",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 225,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Right-Click",
+   "aktion": "Zoom on selection",
+   "windows": "Strg+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_zoom_on_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 226,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Shift+Left-click",
+   "aktion": "Add to selection",
+   "windows": "Strg+Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_add_to_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 227,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+U",
+   "aktion": "Quick Chop",
+   "windows": "Strg+U",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_quick_chop",
+     "route": "keys",
+     "kuerzel_windows": "Strg+U",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 228,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+Up-Arrow/Down-Arrow",
+   "aktion": "Transpose selection 1 Octave",
+   "windows": "Strg+Pfeil hoch/Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_transpose_selection_1_octave_up",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.piano_roll_transpose_selection_1_octave_down",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 229,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+V",
+   "aktion": "Paste selection",
+   "windows": "Strg+V",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_paste_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+V",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 230,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Ctrl/Cmd+X",
+   "aktion": "Cut selection",
+   "windows": "Strg+X",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_cut_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Strg+X",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 231,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Draw tool + Shift",
+   "aktion": "Extend note length",
+   "windows": "Stift-Werkzeug+Umschalt",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_extend_note_length",
+     "route": "wissen",
+     "kuerzel_windows": "Stift-Werkzeug+Umschalt",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 232,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Left-Alt/Opt+Right-Click",
+   "aktion": "Audio preview",
+   "windows": "Alt links+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_audio_preview",
+     "route": "wissen",
+     "kuerzel_windows": "Alt links+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 233,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Left-Shift+Left-click",
+   "aktion": "Add and resize notes",
+   "windows": "Umschalt links+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_add_and_resize_notes",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt links+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 234,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Left-Shift+Right-Click",
+   "aktion": "Pan view",
+   "windows": "Umschalt links+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_pan_view",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt links+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 235,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Middle-Mouse-Click",
+   "aktion": "Pan view (hold & drag)",
+   "windows": "Mittelklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_pan_view_hold_drag",
+     "route": "wissen",
+     "kuerzel_windows": "Mittelklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 236,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Middle-Mouse-Click+Right-Click",
+   "aktion": "Open Piano roll Context Tool Menu",
+   "windows": "Mittelklick+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_open_piano_roll_context_tool_menu",
+     "route": "wissen",
+     "kuerzel_windows": "Mittelklick+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 237,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Right-Alt/Opt+Right-Click",
+   "aktion": "Quantize selected",
+   "windows": "Alt rechts (AltGr)+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_quantize_selected",
+     "route": "wissen",
+     "kuerzel_windows": "Alt rechts (AltGr)+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 238,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Right-Shift+Left-click",
+   "aktion": "Slice notes",
+   "windows": "Umschalt rechts+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_slice_notes",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt rechts+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 239,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Right-Shift+Right-Click",
+   "aktion": "Slice notes & delete smallest part",
+   "windows": "Umschalt rechts+Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_slice_notes_delete_smallest_part",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt rechts+Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 240,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift + 0 (zero)",
+   "aktion": "Center Playlist to play-head position",
+   "windows": "Umschalt+0 (Null)",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_center_playlist_to_play_head_position",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+0",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 241,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift + 1 to 3",
+   "aktion": "Horizontal Zoom levels 1 to 3",
+   "windows": "Umschalt+1 bis 3",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_horizontal_zoom_levels_1_to_3",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+1 bis 3",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 242,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift + 4",
+   "aktion": "Horizontal Zoom, show all",
+   "windows": "Umschalt+4",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_horizontal_zoom_show_all",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+4",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 243,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift + 5",
+   "aktion": "Zoom to selection",
+   "windows": "Umschalt+5",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_zoom_to_selection",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+5",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 244,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift + Mouse-wheel (Track area)",
+   "aktion": "Re-order Clip Tracks",
+   "windows": "Umschalt+Mausrad (Spurbereich)",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_re_order_clip_tracks",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Mausrad (Spurbereich)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 245,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+Alt/Opt + Mouse-wheel (On notes)",
+   "aktion": "Nudge notes on mouse-over",
+   "windows": "Umschalt+Alt+Mausrad (auf Noten)",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_nudge_notes_on_mouse_over",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Alt+Mausrad (auf Noten)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 246,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+Alt/Opt+Mouse-wheel (on Clips)",
+   "aktion": "Nudge Clip position",
+   "windows": "Umschalt+Alt+Mausrad (auf Clips)",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_nudge_clip_position",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Alt+Mausrad (auf Clips)",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 247,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+Alt/Opt+T",
+   "aktion": "Set a Time Signature",
+   "windows": "Umschalt+Alt+T",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_set_a_time_signature",
+     "route": "keys",
+     "kuerzel_windows": "Alt+Umschalt+T",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 248,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+C",
+   "aktion": "Select by color",
+   "windows": "Umschalt+C",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_by_color",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+C",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 249,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+Ctrl/Cmd+V",
+   "aktion": "Paste from MIDI clipboard",
+   "windows": "Umschalt+Strg+V",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_paste_from_midi_clipboard",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Umschalt+V",
+     "sendet_der_mcp": true,
+     "windows_live": "nicht_pruefbar",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 250,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+D",
+   "aktion": "Discard selected note lengths",
+   "windows": "Umschalt+D",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_discard_selected_note_lengths",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+D",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 251,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+F",
+   "aktion": "Cycle through note properties",
+   "windows": "Umschalt+F",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_cycle_through_note_properties",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+F",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 252,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+G",
+   "aktion": "Group selected",
+   "windows": "Umschalt+G",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_group_selected",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+G",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 253,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+H",
+   "aktion": "Select next Channel with notes",
+   "windows": "Umschalt+H",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_next_channel_with_notes",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+H",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 254,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+I",
+   "aktion": "Invert selection",
+   "windows": "Umschalt+I",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_invert_selection",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+I",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 255,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+K",
+   "aktion": "Select the next Channel",
+   "windows": "Umschalt+K",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_the_next_channel",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+K",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 256,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+L-Arrow/R-Arrow",
+   "aktion": "Move selection Left/Right",
+   "windows": "Umschalt+Pfeil links/Pfeil rechts",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_move_selection_left",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil links",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.piano_roll_move_selection_right",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil rechts",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 257,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+L-Click",
+   "aktion": "Clone selection",
+   "windows": "Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.piano_roll_clone_selection",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 258,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+M",
+   "aktion": "Select groups of notes at random",
+   "windows": "Umschalt+M",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_groups_of_notes_at_random",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+M",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 259,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+N",
+   "aktion": "Turn off selected chord",
+   "windows": "Umschalt+N",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_turn_off_selected_chord",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+N",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 260,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+R",
+   "aktion": "Select at random",
+   "windows": "Umschalt+R",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_select_at_random",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+R",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 261,
+   "abschnitt": "Piano roll action",
+   "handbuch": "Shift+Up/Down-Arrow",
+   "aktion": "Move selection Up/Down",
+   "windows": "Umschalt+Pfeil hoch/Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.piano_roll_move_selection_up",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.piano_roll_move_selection_down",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden_sicht",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 262,
+   "abschnitt": "Browser action",
+   "handbuch": "Enter/Return",
+   "aktion": "Replace channel with item from Browser",
+   "windows": "Eingabe",
+   "ziele": [
+    {
+     "id": "taste.browser_replace_channel_with_item_from_browser",
+     "route": "keys",
+     "kuerzel_windows": "Eingabe",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 263,
+   "abschnitt": "Browser action",
+   "handbuch": "Ctrl + Alt + Click",
+   "aktion": "Replace channel with item from Browser",
+   "windows": "Strg+Alt+Klick",
+   "ziele": [
+    {
+     "id": "taste.browser_replace_channel_with_item_from_browser",
+     "route": "keys",
+     "kuerzel_windows": "Strg+Alt+Klick",
+     "sendet_der_mcp": false,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 264,
+   "abschnitt": "Browser action",
+   "handbuch": "Right-Click/Shift+Left-Click",
+   "aktion": "Start playback from cursor position",
+   "windows": "Rechtsklick/Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.browser_start_playback_from_cursor_position",
+     "route": "wissen",
+     "kuerzel_windows": "Rechtsklick/Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 265,
+   "abschnitt": "Browser action",
+   "handbuch": "Shift+Arrow Up/Down",
+   "aktion": "Step through items with preview",
+   "windows": "Umschalt+Pfeil hoch/Pfeil runter",
+   "ziele": [
+    {
+     "id": "taste.browser_step_through_items_with_preview_up",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil hoch",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    },
+    {
+     "id": "taste.browser_step_through_items_with_preview_down",
+     "route": "keys",
+     "kuerzel_windows": "Umschalt+Pfeil runter",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "l10_win_kuerzel.json"
+    }
+   ]
+  },
+  {
+   "nr": 266,
+   "abschnitt": "Browser action",
+   "handbuch": "Shift+Left-Click",
+   "aktion": "Select multiple items in Browser",
+   "windows": "Umschalt+Linksklick",
+   "ziele": [
+    {
+     "id": "wissen.browser_select_multiple_items_in_browser",
+     "route": "wissen",
+     "kuerzel_windows": "Umschalt+Linksklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 267,
+   "abschnitt": "Miscellaneous Commands",
+   "handbuch": "F3",
+   "aktion": "Open tool selector for active window",
+   "windows": "F3",
+   "ziele": [
+    {
+     "id": "taste.open_tool_selector_for_active_window",
+     "route": "keys",
+     "kuerzel_windows": "F3",
+     "sendet_der_mcp": true,
+     "windows_live": "bestanden",
+     "windows_beleg": "keys_nacht_teil_002.json"
+    }
+   ]
+  },
+  {
+   "nr": 268,
+   "abschnitt": "Miscellaneous Commands",
+   "handbuch": "Right-Click",
+   "aktion": "Multi-select menu options",
+   "windows": "Rechtsklick",
+   "ziele": [
+    {
+     "id": "wissen.multi_select_menu_options",
+     "route": "wissen",
+     "kuerzel_windows": "Rechtsklick",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 269,
+   "abschnitt": "Miscellaneous Commands",
+   "handbuch": "Alt/Opt+Ctrl/Cmd+Space",
+   "aktion": "Add a long space when entering text",
+   "windows": "Alt+Strg+Leertaste",
+   "ziele": [
+    {
+     "id": "wissen.add_a_long_space_when_entering_text",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Strg+Leertaste",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 270,
+   "abschnitt": "Miscellaneous Commands",
+   "handbuch": "Alt/Opt+Number-Pad 2-6",
+   "aktion": "Change octave of typing keyboard",
+   "windows": "Alt+Ziffernblock 2 bis 6",
+   "ziele": [
+    {
+     "id": "wissen.change_octave_of_typing_keyboard",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Ziffernblock 2 bis 6",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  },
+  {
+   "nr": 271,
+   "abschnitt": "Miscellaneous Commands",
+   "handbuch": "Alt/Opt+Shift+Space",
+   "aktion": "Add a short space when entering text",
+   "windows": "Alt+Umschalt+Leertaste",
+   "ziele": [
+    {
+     "id": "wissen.add_a_short_space_when_entering_text",
+     "route": "wissen",
+     "kuerzel_windows": "Alt+Umschalt+Leertaste",
+     "sendet_der_mcp": false,
+     "windows_live": null,
+     "windows_beleg": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1917 @@
+{
+  "quelle": "Windows-Messungen (windows/, Protokoll progress-windows.md); Aufbau wie data/fenster/dialoge.json; Schlüssel „stand“ statt „gemessen“: „gemessen“ ist in der Mac-Tabelle die Liste der gemessenen Dialoge (abnahme.dialog.GEMESSEN)",
+  "stand": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %",
+  "dialoge": [
+    {
+      "titel": "Claude Notes",
+      "groesse": [
+        494,
+        166
+      ],
+      "geoeffnet_von": "noten.schreiben und pianoroll.script_starten (Piano-Roll-Skript „Claude Notes“)",
+      "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Fensterklasse TScriptDialog, 494 x 166 wie am Mac, modal; geöffnet über pianoroll.script_starten (Klick-Weg), Bild per PrintWindow vorne (aktiv). Rahmen der Flächen aus der Mac-Tabelle (gleiche Lage). Inaktiv noch nicht gemessen: bild = bild_aktiv, ein inaktiv gezeichneter Dialog gilt darum als unbekannt (fail closed). Return übernimmt (zu nach 0,5 s, ein Verlaufs-Eintrag, wie am Mac).",
+      "text": "Skript-Dialog: oben rechts der Schalter „Preview“ (an), darunter der Text des Skripts, unten „Reset“ und „Regenerate“, rechts „Accept“; kein Abbrechen-Knopf. Laut AX modal. Return übernimmt (gemessen 16.11.: zu nach 0,1 s, ein Verlaufs-Eintrag „Piano Roll Skript“). „Accept“ gilt als destruktiv: Er übernimmt, was das Skript schreibt; die Noten-Route bestätigt selbst mit Return.",
+      "knoepfe": {
+        "ok": {
+          "rahmen": [
+            426,
+            126,
+            60,
+            20
+          ],
+          "destruktiv": true,
+          "bild": "claude_notes.ok.aktiv.png",
+          "bild_aktiv": "claude_notes.ok.aktiv.png"
+        }
+      },
+      "escape_sicher": false,
+      "meldung": {
+        "rahmen": [
+          8,
+          34,
+          260,
+          18
+        ],
+        "bild": "claude_notes.meldung.aktiv.png",
+        "bild_aktiv": "claude_notes.meldung.aktiv.png"
+      },
+      "escape_gemessen": "Unter Windows geht nie ein Escape an FL; dieser Dialog wird nur mit Return übernommen."
+    }
+  ],
+  "gemessen": [
+    {
+      "geoeffnet_von": "menue.ansicht.hintergrund.hintergrundfarbe_festlegen",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:03:07",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Farbauswahl“ (Fenstertitel aus FL, nur Daten), fl_fenster id 5703940 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.375,
+      "titel": "Farbauswahl",
+      "groesse": [
+        349.0,
+        538.0
+      ],
+      "rahmen": [
+        1322.0,
+        399.0,
+        349.0,
+        538.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.ansicht.hintergrund.hintergrundfarbe_festlegen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.016,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPaletteEditorForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 12.25
+    },
+    {
+      "geoeffnet_von": "menue.ansicht.plugin_leistungsanzeige",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:03:20",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.359,
+      "titel": "Plugin-Leistungsanzeige",
+      "groesse": [
+        516.0,
+        282.0
+      ],
+      "rahmen": [
+        170.0,
+        112.0,
+        516.0,
+        282.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.ansicht.plugin_leistungsanzeige.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPluginMonitorForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.45
+    },
+    {
+      "geoeffnet_von": "menue.ansicht.project_picker",
+      "route": "menubar",
+      "art": "overlay",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:10:38",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „PlugList“ (Fenstertitel aus FL, nur Daten), fl_fenster id 1313124 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.391,
+      "titel": "PlugList",
+      "groesse": [
+        1920.0,
+        1032.0
+      ],
+      "rahmen": [
+        0.0,
+        0.0,
+        1920.0,
+        1032.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.ansicht.project_picker.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "f8"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 20
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 20
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "hinweis": "Overlay ohne Titel: schließt live mit Escape an FL (Block 5, 2026-10-31)",
+      "windows": {
+        "klasse": "TPlugListForm",
+        "weg": "f8"
+      },
+      "dauer_s": 13.03
+    },
+    {
+      "geoeffnet_von": "menue.ansicht.skript_ausgabe",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:03:32",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.359,
+      "titel": "Skript Ausgabe",
+      "groesse": [
+        630.0,
+        680.0
+      ],
+      "rahmen": [
+        645.0,
+        176.0,
+        630.0,
+        680.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.ansicht.skript_ausgabe.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.016,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPythonForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.38
+    },
+    {
+      "geoeffnet_von": "menue.ansicht.touch_controller",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:03:44",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.344,
+      "titel": "Touch Tastatur",
+      "groesse": [
+        495.0,
+        388.0
+      ],
+      "rahmen": [
+        0.0,
+        0.0,
+        495.0,
+        388.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.ansicht.touch_controller.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TTouchKeybForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.41
+    },
+    {
+      "geoeffnet_von": "menue.hinzufuegen.effekt.weitere_plugins",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:03:55",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Select effect plugin“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2492638 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Select effect plugin",
+      "groesse": [
+        500.0,
+        1016.0
+      ],
+      "rahmen": [
+        710.0,
+        8.0,
+        500.0,
+        1016.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.hinzufuegen.effekt.weitere_plugins.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPluginListForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 15.12
+    },
+    {
+      "geoeffnet_von": "menue.hinzufuegen.pattern",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:14:32",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 395738 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.359,
+      "titel": "Pattern 3 Name",
+      "groesse": [
+        251.0,
+        51.0
+      ],
+      "rahmen": [
+        1373.0,
+        215.0,
+        251.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.hinzufuegen.pattern.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.015,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 59
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 59
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 9.27
+    },
+    {
+      "geoeffnet_von": "menue.hinzufuegen.plugin_picker",
+      "route": "menubar",
+      "art": "overlay",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:10:52",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „PlugList“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2296140 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.39,
+      "titel": "PlugList",
+      "groesse": [
+        1920.0,
+        1032.0
+      ],
+      "rahmen": [
+        0.0,
+        0.0,
+        1920.0,
+        1032.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.hinzufuegen.plugin_picker.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "f8"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 20
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 20
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "hinweis": "Overlay ohne Titel: schließt live mit Escape an FL (Block 5, 2026-10-31)",
+      "windows": {
+        "klasse": "TPlugListForm",
+        "weg": "f8"
+      },
+      "dauer_s": 14.58
+    },
+    {
+      "geoeffnet_von": "menue.hinzufuegen.weitere_plugins",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:04:11",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Select generator plugin“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2820318 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Select generator plugin",
+      "groesse": [
+        500.0,
+        1016.0
+      ],
+      "rahmen": [
+        710.0,
+        8.0,
+        500.0,
+        1016.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.hinzufuegen.weitere_plugins.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPluginListForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 12.64
+    },
+    {
+      "geoeffnet_von": "menue.optionen.allgemeine_einstellungen",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:04:24",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.343,
+      "titel": "Einstellungen - System / Verschiedenes",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.allgemeine_einstellungen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.38
+    },
+    {
+      "geoeffnet_von": "menue.optionen.allgemeine_projekt_einstellungen",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:04:35",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.344,
+      "titel": "Einstellungen - Aktuelles Projekt",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.allgemeine_projekt_einstellungen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.39
+    },
+    {
+      "geoeffnet_von": "menue.optionen.audio_einstellungen",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:04:47",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.344,
+      "titel": "Einstellungen - Audiogeräte / Mixer",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.audio_einstellungen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.016,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.34
+    },
+    {
+      "geoeffnet_von": "menue.optionen.datei_einstellungen",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:04:59",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.359,
+      "titel": "Einstellungen - Dateien & Ordner",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.datei_einstellungen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.34
+    },
+    {
+      "geoeffnet_von": "menue.optionen.debugging_log",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:05:11",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.359,
+      "titel": "Einstellungen - Debugging-Log",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.debugging_log.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.41
+    },
+    {
+      "geoeffnet_von": "menue.optionen.theme_einstellungen",
+      "route": "menubar",
+      "art": "fenster",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:05:22",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "erschienen_s": 0.343,
+      "titel": "Einstellungen - Optik und Haptik",
+      "groesse": [
+        668.0,
+        900.0
+      ],
+      "rahmen": [
+        626.0,
+        66.0,
+        668.0,
+        900.0
+      ],
+      "modal": false,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.optionen.theme_einstellungen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape_vorne",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 13.27
+    },
+    {
+      "geoeffnet_von": "menue.pattern.erstes_leeres_finden",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:14:41",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 919966 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.359,
+      "titel": "Pattern 3 Name",
+      "groesse": [
+        251.0,
+        51.0
+      ],
+      "rahmen": [
+        1388.0,
+        7.0,
+        251.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.erstes_leeres_finden.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 59
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 59
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.91
+    },
+    {
+      "geoeffnet_von": "menue.pattern.farbe_aendern",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:05:36",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Farbauswahl“ (Fenstertitel aus FL, nur Daten), fl_fenster id 1706108 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Farbauswahl",
+      "groesse": [
+        349.0,
+        538.0
+      ],
+      "rahmen": [
+        1565.0,
+        68.0,
+        349.0,
+        538.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.farbe_aendern.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPaletteEditorForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.69
+    },
+    {
+      "geoeffnet_von": "menue.pattern.gruppenauswahl",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:08:38",
+      "status": "nicht_pruefbar",
+      "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: fehler",
+      "ausfuehren": {
+        "status": "fehler",
+        "hinweis": "Menüpunkt „Gruppenauswahl... (G)“ ist im offenen Menü nicht eindeutig zu erkennen; ich klicke nichts. (0 von 1 Schritten ausgeführt)"
+      },
+      "erschienen_s": null,
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "dauer_s": 13.42
+    },
+    {
+      "geoeffnet_von": "menue.pattern.naechstes_leeres_finden",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:14:53",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 1182110 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.469,
+      "titel": "Pattern 3 Name",
+      "groesse": [
+        251.0,
+        51.0
+      ],
+      "rahmen": [
+        1388.0,
+        25.0,
+        251.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.naechstes_leeres_finden.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 59
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 59
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 12.22
+    },
+    {
+      "geoeffnet_von": "menue.pattern.taktart_festlegen",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:06:05",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Taktart ändern“ (Fenstertitel aus FL, nur Daten), fl_fenster id 198982 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.359,
+      "titel": "Taktart ändern",
+      "groesse": [
+        156.0,
+        143.0
+      ],
+      "rahmen": [
+        882.0,
+        444.0,
+        156.0,
+        143.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.taktart_festlegen.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPRTimeSigForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 12.69
+    },
+    {
+      "geoeffnet_von": "menue.pattern.transponieren",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:02:24",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Halbtöne“ (Fenstertitel aus FL, nur Daten), fl_fenster id 7669868 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.343,
+      "titel": "Halbtöne",
+      "groesse": [
+        202.0,
+        51.0
+      ],
+      "rahmen": [
+        1436.0,
+        185.0,
+        202.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.transponieren.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 8.88
+    },
+    {
+      "geoeffnet_von": "menue.pattern.umbenennen_und_farbe",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:06:18",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Pattern 1 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 657762 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Pattern 1 Name",
+      "groesse": [
+        251.0,
+        51.0
+      ],
+      "rahmen": [
+        1388.0,
+        89.0,
+        251.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.pattern.umbenennen_und_farbe.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.64
+    },
+    {
+      "geoeffnet_von": "menue.tools.chord_progression_tool",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:06:30",
+      "status": "blockiert",
+      "grund": "WM_CLOSE schloss „Piano roll – Akkordfolge erzeugen“ (TPRChordToolForm) nicht; Fenster „Piano roll – Akkordfolge erzeugen“ (Fenstertitel aus FL, nur Daten), 714 x 612, modal True; AX-Text: keiner (FL zeichnet den Dialog selbst)",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Piano roll – Akkordfolge erzeugen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 330054 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.36,
+      "titel": "Piano roll – Akkordfolge erzeugen",
+      "groesse": [
+        714.0,
+        612.0
+      ],
+      "rahmen": [
+        603.0,
+        210.0,
+        714.0,
+        612.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.chord_progression_tool.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": null,
+      "abbau_ausstehend": "Abbau des Zustands nicht gelaufen: Fenster offen",
+      "windows": {
+        "klasse": "TPRChordToolForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 14.27
+    },
+    {
+      "geoeffnet_von": "menue.tools.remix_a_song",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:08:52",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Remix“ (Fenstertitel aus FL, nur Daten), fl_fenster id 985414 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Remix",
+      "groesse": [
+        303.0,
+        290.0
+      ],
+      "rahmen": [
+        808.0,
+        371.0,
+        303.0,
+        290.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.remix_a_song.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 94,
+          "pos": 94
+        },
+        "nachher": {
+          "anzahl": 94,
+          "pos": 94
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TDemucsForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 11.81
+    },
+    {
+      "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.globale_verbindung_ueberschreiben",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:09:04",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 592228 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.359,
+      "titel": "Globale Linkeinstellungen",
+      "groesse": [
+        270.0,
+        307.0
+      ],
+      "rahmen": [
+        825.0,
+        362.0,
+        270.0,
+        307.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.vorletzte_bearbeitung.globale_verbindung_ueberschreiben.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 95,
+          "pos": 95
+        },
+        "nachher": {
+          "anzahl": 95,
+          "pos": 95
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm_Generic",
+        "weg": "wm_close"
+      },
+      "dauer_s": 16.88
+    },
+    {
+      "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.mit_controller_verlinken",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:09:21",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Fernsteuerungs-Einstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 657768 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.36,
+      "titel": "Fernsteuerungs-Einstellungen",
+      "groesse": [
+        270.0,
+        373.0
+      ],
+      "rahmen": [
+        825.0,
+        329.0,
+        270.0,
+        373.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.vorletzte_bearbeitung.mit_controller_verlinken.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 0
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 0
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 15.83
+    },
+    {
+      "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.voruebergehenden_link_ueberschreiben",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:09:37",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 7211314 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.343,
+      "titel": "Globale Linkeinstellungen",
+      "groesse": [
+        270.0,
+        307.0
+      ],
+      "rahmen": [
+        825.0,
+        362.0,
+        270.0,
+        307.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.vorletzte_bearbeitung.voruebergehenden_link_ueberschreiben.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 5
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 5
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm_Generic",
+        "weg": "wm_close"
+      },
+      "dauer_s": 15.81
+    },
+    {
+      "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.globale_verbindung_ueberschreiben",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:09:53",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 1182024 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Globale Linkeinstellungen",
+      "groesse": [
+        270.0,
+        307.0
+      ],
+      "rahmen": [
+        825.0,
+        362.0,
+        270.0,
+        307.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.zuletzt_bearbeitet.globale_verbindung_ueberschreiben.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.015,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 9
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 9
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm_Generic",
+        "weg": "wm_close"
+      },
+      "dauer_s": 14.67
+    },
+    {
+      "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.mit_controller_verlinken",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:10:08",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Fernsteuerungs-Einstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 6228256 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.343,
+      "titel": "Fernsteuerungs-Einstellungen",
+      "groesse": [
+        270.0,
+        373.0
+      ],
+      "rahmen": [
+        825.0,
+        329.0,
+        270.0,
+        373.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.zuletzt_bearbeitet.mit_controller_verlinken.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 13
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 13
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 14.76
+    },
+    {
+      "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.voruebergehenden_link_ueberschreiben",
+      "route": "menubar",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:10:23",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 5834962 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.359,
+      "titel": "Globale Linkeinstellungen",
+      "groesse": [
+        270.0,
+        307.0
+      ],
+      "rahmen": [
+        825.0,
+        362.0,
+        270.0,
+        307.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/menue.tools.zuletzt_bearbeitet.voruebergehenden_link_ueberschreiben.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 17
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 17
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TMIDIInputForm_Generic",
+        "weg": "wm_close"
+      },
+      "dauer_s": 14.59
+    },
+    {
+      "geoeffnet_von": "taste.channel_rack_group_selected_channels",
+      "route": "keys",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:11:07",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Filtergruppenname“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2427212 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.36,
+      "titel": "Filtergruppenname",
+      "groesse": [
+        202.0,
+        51.0
+      ],
+      "rahmen": [
+        1281.0,
+        1.0,
+        202.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/taste.channel_rack_group_selected_channels.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.015,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 20
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 20
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 9.08
+    },
+    {
+      "geoeffnet_von": "taste.playlist_add_time_marker",
+      "route": "keys",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:11:16",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Markername“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2558284 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.343,
+      "titel": "Markername",
+      "groesse": [
+        202.0,
+        51.0
+      ],
+      "rahmen": [
+        1281.0,
+        1.0,
+        202.0,
+        51.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/taste.playlist_add_time_marker.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 20
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 20
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TNameEditForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 10.2
+    },
+    {
+      "geoeffnet_von": "taste.playlist_set_a_time_signature",
+      "route": "keys",
+      "art": "dialog",
+      "quelle": "gemessen 2026-11-22",
+      "zeit": "2026-11-22T23:11:27",
+      "status": "gemessen",
+      "grund": "",
+      "ausfuehren": {
+        "status": "ok",
+        "hinweis": "Dialog „Taktart ändern“ (Fenstertitel aus FL, nur Daten), fl_fenster id 2754892 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+      },
+      "erschienen_s": 0.344,
+      "titel": "Taktart ändern",
+      "groesse": [
+        156.0,
+        143.0
+      ],
+      "rahmen": [
+        882.0,
+        444.0,
+        156.0,
+        143.0
+      ],
+      "modal": true,
+      "hauptfenster": false,
+      "im_fokus": true,
+      "ebene": 0,
+      "auf_bildschirm": true,
+      "ax_sichtbar": true,
+      "ax_elemente": [],
+      "abdruck": {
+        "bild": "gemessen/taste.playlist_set_a_time_signature.png",
+        "aktiv": true
+      },
+      "versucht": [
+        "wm_close"
+      ],
+      "geschlossen_mit": "escape",
+      "ping_s": 0.0,
+      "verlauf": {
+        "vorher": {
+          "anzahl": 100,
+          "pos": 20
+        },
+        "nachher": {
+          "anzahl": 100,
+          "pos": 20
+        }
+      },
+      "fingerabdruck_gleich": true,
+      "ohne_auswahl": true,
+      "windows": {
+        "klasse": "TPRTimeSigForm",
+        "weg": "wm_close"
+      },
+      "dauer_s": 9.97
+    }
+  ]
+}

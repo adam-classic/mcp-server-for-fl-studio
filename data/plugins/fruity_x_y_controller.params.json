@@ -1,0 +1,49 @@
+{
+ "plugin": "Fruity X-Y controller",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 10,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "X Pegel"
+  },
+  {
+   "i": 1,
+   "name": "X Min"
+  },
+  {
+   "i": 2,
+   "name": "X Maximal"
+  },
+  {
+   "i": 3,
+   "name": "X Spannung"
+  },
+  {
+   "i": 4,
+   "name": "Y Pegel"
+  },
+  {
+   "i": 5,
+   "name": "Y Min"
+  },
+  {
+   "i": 6,
+   "name": "Y Maximal"
+  },
+  {
+   "i": 7,
+   "name": "Y Spannung"
+  },
+  {
+   "i": 8,
+   "name": "Rate"
+  },
+  {
+   "i": 9,
+   "name": "Beschleunigung"
+  }
+ ]
+}

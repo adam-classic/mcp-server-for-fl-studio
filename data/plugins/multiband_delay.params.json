@@ -1,0 +1,1593 @@
+{
+ "plugin": "Multiband Delay",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 396,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Bank 1 - DELAY - band 1"
+  },
+  {
+   "i": 1,
+   "name": "Bank 1 - DELAY - band 2"
+  },
+  {
+   "i": 2,
+   "name": "Bank 1 - DELAY - band 3"
+  },
+  {
+   "i": 3,
+   "name": "Bank 1 - DELAY - band 4"
+  },
+  {
+   "i": 4,
+   "name": "Bank 1 - DELAY - band 5"
+  },
+  {
+   "i": 5,
+   "name": "Bank 1 - DELAY - band 6"
+  },
+  {
+   "i": 6,
+   "name": "Bank 1 - DELAY - band 7"
+  },
+  {
+   "i": 7,
+   "name": "Bank 1 - DELAY - band 8"
+  },
+  {
+   "i": 8,
+   "name": "Bank 1 - DELAY - band 9"
+  },
+  {
+   "i": 9,
+   "name": "Bank 1 - DELAY - band 10"
+  },
+  {
+   "i": 10,
+   "name": "Bank 1 - DELAY - band 11"
+  },
+  {
+   "i": 11,
+   "name": "Bank 1 - DELAY - band 12"
+  },
+  {
+   "i": 12,
+   "name": "Bank 1 - DELAY - band 13"
+  },
+  {
+   "i": 13,
+   "name": "Bank 1 - DELAY - band 14"
+  },
+  {
+   "i": 14,
+   "name": "Bank 1 - DELAY - band 15"
+  },
+  {
+   "i": 15,
+   "name": "Bank 1 - DELAY - band 16"
+  },
+  {
+   "i": 16,
+   "name": "Bank 1 - VOL - band 1"
+  },
+  {
+   "i": 17,
+   "name": "Bank 1 - VOL - band 2"
+  },
+  {
+   "i": 18,
+   "name": "Bank 1 - VOL - band 3"
+  },
+  {
+   "i": 19,
+   "name": "Bank 1 - VOL - band 4"
+  },
+  {
+   "i": 20,
+   "name": "Bank 1 - VOL - band 5"
+  },
+  {
+   "i": 21,
+   "name": "Bank 1 - VOL - band 6"
+  },
+  {
+   "i": 22,
+   "name": "Bank 1 - VOL - band 7"
+  },
+  {
+   "i": 23,
+   "name": "Bank 1 - VOL - band 8"
+  },
+  {
+   "i": 24,
+   "name": "Bank 1 - VOL - band 9"
+  },
+  {
+   "i": 25,
+   "name": "Bank 1 - VOL - band 10"
+  },
+  {
+   "i": 26,
+   "name": "Bank 1 - VOL - band 11"
+  },
+  {
+   "i": 27,
+   "name": "Bank 1 - VOL - band 12"
+  },
+  {
+   "i": 28,
+   "name": "Bank 1 - VOL - band 13"
+  },
+  {
+   "i": 29,
+   "name": "Bank 1 - VOL - band 14"
+  },
+  {
+   "i": 30,
+   "name": "Bank 1 - VOL - band 15"
+  },
+  {
+   "i": 31,
+   "name": "Bank 1 - VOL - band 16"
+  },
+  {
+   "i": 32,
+   "name": "Bank 1 - PAN - band 1"
+  },
+  {
+   "i": 33,
+   "name": "Bank 1 - PAN - band 2"
+  },
+  {
+   "i": 34,
+   "name": "Bank 1 - PAN - band 3"
+  },
+  {
+   "i": 35,
+   "name": "Bank 1 - PAN - band 4"
+  },
+  {
+   "i": 36,
+   "name": "Bank 1 - PAN - band 5"
+  },
+  {
+   "i": 37,
+   "name": "Bank 1 - PAN - band 6"
+  },
+  {
+   "i": 38,
+   "name": "Bank 1 - PAN - band 7"
+  },
+  {
+   "i": 39,
+   "name": "Bank 1 - PAN - band 8"
+  },
+  {
+   "i": 40,
+   "name": "Bank 1 - PAN - band 9"
+  },
+  {
+   "i": 41,
+   "name": "Bank 1 - PAN - band 10"
+  },
+  {
+   "i": 42,
+   "name": "Bank 1 - PAN - band 11"
+  },
+  {
+   "i": 43,
+   "name": "Bank 1 - PAN - band 12"
+  },
+  {
+   "i": 44,
+   "name": "Bank 1 - PAN - band 13"
+  },
+  {
+   "i": 45,
+   "name": "Bank 1 - PAN - band 14"
+  },
+  {
+   "i": 46,
+   "name": "Bank 1 - PAN - band 15"
+  },
+  {
+   "i": 47,
+   "name": "Bank 1 - PAN - band 16"
+  },
+  {
+   "i": 48,
+   "name": "Bank 2 - DELAY - band 1"
+  },
+  {
+   "i": 49,
+   "name": "Bank 2 - DELAY - band 2"
+  },
+  {
+   "i": 50,
+   "name": "Bank 2 - DELAY - band 3"
+  },
+  {
+   "i": 51,
+   "name": "Bank 2 - DELAY - band 4"
+  },
+  {
+   "i": 52,
+   "name": "Bank 2 - DELAY - band 5"
+  },
+  {
+   "i": 53,
+   "name": "Bank 2 - DELAY - band 6"
+  },
+  {
+   "i": 54,
+   "name": "Bank 2 - DELAY - band 7"
+  },
+  {
+   "i": 55,
+   "name": "Bank 2 - DELAY - band 8"
+  },
+  {
+   "i": 56,
+   "name": "Bank 2 - DELAY - band 9"
+  },
+  {
+   "i": 57,
+   "name": "Bank 2 - DELAY - band 10"
+  },
+  {
+   "i": 58,
+   "name": "Bank 2 - DELAY - band 11"
+  },
+  {
+   "i": 59,
+   "name": "Bank 2 - DELAY - band 12"
+  },
+  {
+   "i": 60,
+   "name": "Bank 2 - DELAY - band 13"
+  },
+  {
+   "i": 61,
+   "name": "Bank 2 - DELAY - band 14"
+  },
+  {
+   "i": 62,
+   "name": "Bank 2 - DELAY - band 15"
+  },
+  {
+   "i": 63,
+   "name": "Bank 2 - DELAY - band 16"
+  },
+  {
+   "i": 64,
+   "name": "Bank 2 - VOL - band 1"
+  },
+  {
+   "i": 65,
+   "name": "Bank 2 - VOL - band 2"
+  },
+  {
+   "i": 66,
+   "name": "Bank 2 - VOL - band 3"
+  },
+  {
+   "i": 67,
+   "name": "Bank 2 - VOL - band 4"
+  },
+  {
+   "i": 68,
+   "name": "Bank 2 - VOL - band 5"
+  },
+  {
+   "i": 69,
+   "name": "Bank 2 - VOL - band 6"
+  },
+  {
+   "i": 70,
+   "name": "Bank 2 - VOL - band 7"
+  },
+  {
+   "i": 71,
+   "name": "Bank 2 - VOL - band 8"
+  },
+  {
+   "i": 72,
+   "name": "Bank 2 - VOL - band 9"
+  },
+  {
+   "i": 73,
+   "name": "Bank 2 - VOL - band 10"
+  },
+  {
+   "i": 74,
+   "name": "Bank 2 - VOL - band 11"
+  },
+  {
+   "i": 75,
+   "name": "Bank 2 - VOL - band 12"
+  },
+  {
+   "i": 76,
+   "name": "Bank 2 - VOL - band 13"
+  },
+  {
+   "i": 77,
+   "name": "Bank 2 - VOL - band 14"
+  },
+  {
+   "i": 78,
+   "name": "Bank 2 - VOL - band 15"
+  },
+  {
+   "i": 79,
+   "name": "Bank 2 - VOL - band 16"
+  },
+  {
+   "i": 80,
+   "name": "Bank 2 - PAN - band 1"
+  },
+  {
+   "i": 81,
+   "name": "Bank 2 - PAN - band 2"
+  },
+  {
+   "i": 82,
+   "name": "Bank 2 - PAN - band 3"
+  },
+  {
+   "i": 83,
+   "name": "Bank 2 - PAN - band 4"
+  },
+  {
+   "i": 84,
+   "name": "Bank 2 - PAN - band 5"
+  },
+  {
+   "i": 85,
+   "name": "Bank 2 - PAN - band 6"
+  },
+  {
+   "i": 86,
+   "name": "Bank 2 - PAN - band 7"
+  },
+  {
+   "i": 87,
+   "name": "Bank 2 - PAN - band 8"
+  },
+  {
+   "i": 88,
+   "name": "Bank 2 - PAN - band 9"
+  },
+  {
+   "i": 89,
+   "name": "Bank 2 - PAN - band 10"
+  },
+  {
+   "i": 90,
+   "name": "Bank 2 - PAN - band 11"
+  },
+  {
+   "i": 91,
+   "name": "Bank 2 - PAN - band 12"
+  },
+  {
+   "i": 92,
+   "name": "Bank 2 - PAN - band 13"
+  },
+  {
+   "i": 93,
+   "name": "Bank 2 - PAN - band 14"
+  },
+  {
+   "i": 94,
+   "name": "Bank 2 - PAN - band 15"
+  },
+  {
+   "i": 95,
+   "name": "Bank 2 - PAN - band 16"
+  },
+  {
+   "i": 96,
+   "name": "Bank 3 - DELAY - band 1"
+  },
+  {
+   "i": 97,
+   "name": "Bank 3 - DELAY - band 2"
+  },
+  {
+   "i": 98,
+   "name": "Bank 3 - DELAY - band 3"
+  },
+  {
+   "i": 99,
+   "name": "Bank 3 - DELAY - band 4"
+  },
+  {
+   "i": 100,
+   "name": "Bank 3 - DELAY - band 5"
+  },
+  {
+   "i": 101,
+   "name": "Bank 3 - DELAY - band 6"
+  },
+  {
+   "i": 102,
+   "name": "Bank 3 - DELAY - band 7"
+  },
+  {
+   "i": 103,
+   "name": "Bank 3 - DELAY - band 8"
+  },
+  {
+   "i": 104,
+   "name": "Bank 3 - DELAY - band 9"
+  },
+  {
+   "i": 105,
+   "name": "Bank 3 - DELAY - band 10"
+  },
+  {
+   "i": 106,
+   "name": "Bank 3 - DELAY - band 11"
+  },
+  {
+   "i": 107,
+   "name": "Bank 3 - DELAY - band 12"
+  },
+  {
+   "i": 108,
+   "name": "Bank 3 - DELAY - band 13"
+  },
+  {
+   "i": 109,
+   "name": "Bank 3 - DELAY - band 14"
+  },
+  {
+   "i": 110,
+   "name": "Bank 3 - DELAY - band 15"
+  },
+  {
+   "i": 111,
+   "name": "Bank 3 - DELAY - band 16"
+  },
+  {
+   "i": 112,
+   "name": "Bank 3 - VOL - band 1"
+  },
+  {
+   "i": 113,
+   "name": "Bank 3 - VOL - band 2"
+  },
+  {
+   "i": 114,
+   "name": "Bank 3 - VOL - band 3"
+  },
+  {
+   "i": 115,
+   "name": "Bank 3 - VOL - band 4"
+  },
+  {
+   "i": 116,
+   "name": "Bank 3 - VOL - band 5"
+  },
+  {
+   "i": 117,
+   "name": "Bank 3 - VOL - band 6"
+  },
+  {
+   "i": 118,
+   "name": "Bank 3 - VOL - band 7"
+  },
+  {
+   "i": 119,
+   "name": "Bank 3 - VOL - band 8"
+  },
+  {
+   "i": 120,
+   "name": "Bank 3 - VOL - band 9"
+  },
+  {
+   "i": 121,
+   "name": "Bank 3 - VOL - band 10"
+  },
+  {
+   "i": 122,
+   "name": "Bank 3 - VOL - band 11"
+  },
+  {
+   "i": 123,
+   "name": "Bank 3 - VOL - band 12"
+  },
+  {
+   "i": 124,
+   "name": "Bank 3 - VOL - band 13"
+  },
+  {
+   "i": 125,
+   "name": "Bank 3 - VOL - band 14"
+  },
+  {
+   "i": 126,
+   "name": "Bank 3 - VOL - band 15"
+  },
+  {
+   "i": 127,
+   "name": "Bank 3 - VOL - band 16"
+  },
+  {
+   "i": 128,
+   "name": "Bank 3 - PAN - band 1"
+  },
+  {
+   "i": 129,
+   "name": "Bank 3 - PAN - band 2"
+  },
+  {
+   "i": 130,
+   "name": "Bank 3 - PAN - band 3"
+  },
+  {
+   "i": 131,
+   "name": "Bank 3 - PAN - band 4"
+  },
+  {
+   "i": 132,
+   "name": "Bank 3 - PAN - band 5"
+  },
+  {
+   "i": 133,
+   "name": "Bank 3 - PAN - band 6"
+  },
+  {
+   "i": 134,
+   "name": "Bank 3 - PAN - band 7"
+  },
+  {
+   "i": 135,
+   "name": "Bank 3 - PAN - band 8"
+  },
+  {
+   "i": 136,
+   "name": "Bank 3 - PAN - band 9"
+  },
+  {
+   "i": 137,
+   "name": "Bank 3 - PAN - band 10"
+  },
+  {
+   "i": 138,
+   "name": "Bank 3 - PAN - band 11"
+  },
+  {
+   "i": 139,
+   "name": "Bank 3 - PAN - band 12"
+  },
+  {
+   "i": 140,
+   "name": "Bank 3 - PAN - band 13"
+  },
+  {
+   "i": 141,
+   "name": "Bank 3 - PAN - band 14"
+  },
+  {
+   "i": 142,
+   "name": "Bank 3 - PAN - band 15"
+  },
+  {
+   "i": 143,
+   "name": "Bank 3 - PAN - band 16"
+  },
+  {
+   "i": 144,
+   "name": "Bank 4 - DELAY - band 1"
+  },
+  {
+   "i": 145,
+   "name": "Bank 4 - DELAY - band 2"
+  },
+  {
+   "i": 146,
+   "name": "Bank 4 - DELAY - band 3"
+  },
+  {
+   "i": 147,
+   "name": "Bank 4 - DELAY - band 4"
+  },
+  {
+   "i": 148,
+   "name": "Bank 4 - DELAY - band 5"
+  },
+  {
+   "i": 149,
+   "name": "Bank 4 - DELAY - band 6"
+  },
+  {
+   "i": 150,
+   "name": "Bank 4 - DELAY - band 7"
+  },
+  {
+   "i": 151,
+   "name": "Bank 4 - DELAY - band 8"
+  },
+  {
+   "i": 152,
+   "name": "Bank 4 - DELAY - band 9"
+  },
+  {
+   "i": 153,
+   "name": "Bank 4 - DELAY - band 10"
+  },
+  {
+   "i": 154,
+   "name": "Bank 4 - DELAY - band 11"
+  },
+  {
+   "i": 155,
+   "name": "Bank 4 - DELAY - band 12"
+  },
+  {
+   "i": 156,
+   "name": "Bank 4 - DELAY - band 13"
+  },
+  {
+   "i": 157,
+   "name": "Bank 4 - DELAY - band 14"
+  },
+  {
+   "i": 158,
+   "name": "Bank 4 - DELAY - band 15"
+  },
+  {
+   "i": 159,
+   "name": "Bank 4 - DELAY - band 16"
+  },
+  {
+   "i": 160,
+   "name": "Bank 4 - VOL - band 1"
+  },
+  {
+   "i": 161,
+   "name": "Bank 4 - VOL - band 2"
+  },
+  {
+   "i": 162,
+   "name": "Bank 4 - VOL - band 3"
+  },
+  {
+   "i": 163,
+   "name": "Bank 4 - VOL - band 4"
+  },
+  {
+   "i": 164,
+   "name": "Bank 4 - VOL - band 5"
+  },
+  {
+   "i": 165,
+   "name": "Bank 4 - VOL - band 6"
+  },
+  {
+   "i": 166,
+   "name": "Bank 4 - VOL - band 7"
+  },
+  {
+   "i": 167,
+   "name": "Bank 4 - VOL - band 8"
+  },
+  {
+   "i": 168,
+   "name": "Bank 4 - VOL - band 9"
+  },
+  {
+   "i": 169,
+   "name": "Bank 4 - VOL - band 10"
+  },
+  {
+   "i": 170,
+   "name": "Bank 4 - VOL - band 11"
+  },
+  {
+   "i": 171,
+   "name": "Bank 4 - VOL - band 12"
+  },
+  {
+   "i": 172,
+   "name": "Bank 4 - VOL - band 13"
+  },
+  {
+   "i": 173,
+   "name": "Bank 4 - VOL - band 14"
+  },
+  {
+   "i": 174,
+   "name": "Bank 4 - VOL - band 15"
+  },
+  {
+   "i": 175,
+   "name": "Bank 4 - VOL - band 16"
+  },
+  {
+   "i": 176,
+   "name": "Bank 4 - PAN - band 1"
+  },
+  {
+   "i": 177,
+   "name": "Bank 4 - PAN - band 2"
+  },
+  {
+   "i": 178,
+   "name": "Bank 4 - PAN - band 3"
+  },
+  {
+   "i": 179,
+   "name": "Bank 4 - PAN - band 4"
+  },
+  {
+   "i": 180,
+   "name": "Bank 4 - PAN - band 5"
+  },
+  {
+   "i": 181,
+   "name": "Bank 4 - PAN - band 6"
+  },
+  {
+   "i": 182,
+   "name": "Bank 4 - PAN - band 7"
+  },
+  {
+   "i": 183,
+   "name": "Bank 4 - PAN - band 8"
+  },
+  {
+   "i": 184,
+   "name": "Bank 4 - PAN - band 9"
+  },
+  {
+   "i": 185,
+   "name": "Bank 4 - PAN - band 10"
+  },
+  {
+   "i": 186,
+   "name": "Bank 4 - PAN - band 11"
+  },
+  {
+   "i": 187,
+   "name": "Bank 4 - PAN - band 12"
+  },
+  {
+   "i": 188,
+   "name": "Bank 4 - PAN - band 13"
+  },
+  {
+   "i": 189,
+   "name": "Bank 4 - PAN - band 14"
+  },
+  {
+   "i": 190,
+   "name": "Bank 4 - PAN - band 15"
+  },
+  {
+   "i": 191,
+   "name": "Bank 4 - PAN - band 16"
+  },
+  {
+   "i": 192,
+   "name": "Bank 5 - DELAY - band 1"
+  },
+  {
+   "i": 193,
+   "name": "Bank 5 - DELAY - band 2"
+  },
+  {
+   "i": 194,
+   "name": "Bank 5 - DELAY - band 3"
+  },
+  {
+   "i": 195,
+   "name": "Bank 5 - DELAY - band 4"
+  },
+  {
+   "i": 196,
+   "name": "Bank 5 - DELAY - band 5"
+  },
+  {
+   "i": 197,
+   "name": "Bank 5 - DELAY - band 6"
+  },
+  {
+   "i": 198,
+   "name": "Bank 5 - DELAY - band 7"
+  },
+  {
+   "i": 199,
+   "name": "Bank 5 - DELAY - band 8"
+  },
+  {
+   "i": 200,
+   "name": "Bank 5 - DELAY - band 9"
+  },
+  {
+   "i": 201,
+   "name": "Bank 5 - DELAY - band 10"
+  },
+  {
+   "i": 202,
+   "name": "Bank 5 - DELAY - band 11"
+  },
+  {
+   "i": 203,
+   "name": "Bank 5 - DELAY - band 12"
+  },
+  {
+   "i": 204,
+   "name": "Bank 5 - DELAY - band 13"
+  },
+  {
+   "i": 205,
+   "name": "Bank 5 - DELAY - band 14"
+  },
+  {
+   "i": 206,
+   "name": "Bank 5 - DELAY - band 15"
+  },
+  {
+   "i": 207,
+   "name": "Bank 5 - DELAY - band 16"
+  },
+  {
+   "i": 208,
+   "name": "Bank 5 - VOL - band 1"
+  },
+  {
+   "i": 209,
+   "name": "Bank 5 - VOL - band 2"
+  },
+  {
+   "i": 210,
+   "name": "Bank 5 - VOL - band 3"
+  },
+  {
+   "i": 211,
+   "name": "Bank 5 - VOL - band 4"
+  },
+  {
+   "i": 212,
+   "name": "Bank 5 - VOL - band 5"
+  },
+  {
+   "i": 213,
+   "name": "Bank 5 - VOL - band 6"
+  },
+  {
+   "i": 214,
+   "name": "Bank 5 - VOL - band 7"
+  },
+  {
+   "i": 215,
+   "name": "Bank 5 - VOL - band 8"
+  },
+  {
+   "i": 216,
+   "name": "Bank 5 - VOL - band 9"
+  },
+  {
+   "i": 217,
+   "name": "Bank 5 - VOL - band 10"
+  },
+  {
+   "i": 218,
+   "name": "Bank 5 - VOL - band 11"
+  },
+  {
+   "i": 219,
+   "name": "Bank 5 - VOL - band 12"
+  },
+  {
+   "i": 220,
+   "name": "Bank 5 - VOL - band 13"
+  },
+  {
+   "i": 221,
+   "name": "Bank 5 - VOL - band 14"
+  },
+  {
+   "i": 222,
+   "name": "Bank 5 - VOL - band 15"
+  },
+  {
+   "i": 223,
+   "name": "Bank 5 - VOL - band 16"
+  },
+  {
+   "i": 224,
+   "name": "Bank 5 - PAN - band 1"
+  },
+  {
+   "i": 225,
+   "name": "Bank 5 - PAN - band 2"
+  },
+  {
+   "i": 226,
+   "name": "Bank 5 - PAN - band 3"
+  },
+  {
+   "i": 227,
+   "name": "Bank 5 - PAN - band 4"
+  },
+  {
+   "i": 228,
+   "name": "Bank 5 - PAN - band 5"
+  },
+  {
+   "i": 229,
+   "name": "Bank 5 - PAN - band 6"
+  },
+  {
+   "i": 230,
+   "name": "Bank 5 - PAN - band 7"
+  },
+  {
+   "i": 231,
+   "name": "Bank 5 - PAN - band 8"
+  },
+  {
+   "i": 232,
+   "name": "Bank 5 - PAN - band 9"
+  },
+  {
+   "i": 233,
+   "name": "Bank 5 - PAN - band 10"
+  },
+  {
+   "i": 234,
+   "name": "Bank 5 - PAN - band 11"
+  },
+  {
+   "i": 235,
+   "name": "Bank 5 - PAN - band 12"
+  },
+  {
+   "i": 236,
+   "name": "Bank 5 - PAN - band 13"
+  },
+  {
+   "i": 237,
+   "name": "Bank 5 - PAN - band 14"
+  },
+  {
+   "i": 238,
+   "name": "Bank 5 - PAN - band 15"
+  },
+  {
+   "i": 239,
+   "name": "Bank 5 - PAN - band 16"
+  },
+  {
+   "i": 240,
+   "name": "Bank 6 - DELAY - band 1"
+  },
+  {
+   "i": 241,
+   "name": "Bank 6 - DELAY - band 2"
+  },
+  {
+   "i": 242,
+   "name": "Bank 6 - DELAY - band 3"
+  },
+  {
+   "i": 243,
+   "name": "Bank 6 - DELAY - band 4"
+  },
+  {
+   "i": 244,
+   "name": "Bank 6 - DELAY - band 5"
+  },
+  {
+   "i": 245,
+   "name": "Bank 6 - DELAY - band 6"
+  },
+  {
+   "i": 246,
+   "name": "Bank 6 - DELAY - band 7"
+  },
+  {
+   "i": 247,
+   "name": "Bank 6 - DELAY - band 8"
+  },
+  {
+   "i": 248,
+   "name": "Bank 6 - DELAY - band 9"
+  },
+  {
+   "i": 249,
+   "name": "Bank 6 - DELAY - band 10"
+  },
+  {
+   "i": 250,
+   "name": "Bank 6 - DELAY - band 11"
+  },
+  {
+   "i": 251,
+   "name": "Bank 6 - DELAY - band 12"
+  },
+  {
+   "i": 252,
+   "name": "Bank 6 - DELAY - band 13"
+  },
+  {
+   "i": 253,
+   "name": "Bank 6 - DELAY - band 14"
+  },
+  {
+   "i": 254,
+   "name": "Bank 6 - DELAY - band 15"
+  },
+  {
+   "i": 255,
+   "name": "Bank 6 - DELAY - band 16"
+  },
+  {
+   "i": 256,
+   "name": "Bank 6 - VOL - band 1"
+  },
+  {
+   "i": 257,
+   "name": "Bank 6 - VOL - band 2"
+  },
+  {
+   "i": 258,
+   "name": "Bank 6 - VOL - band 3"
+  },
+  {
+   "i": 259,
+   "name": "Bank 6 - VOL - band 4"
+  },
+  {
+   "i": 260,
+   "name": "Bank 6 - VOL - band 5"
+  },
+  {
+   "i": 261,
+   "name": "Bank 6 - VOL - band 6"
+  },
+  {
+   "i": 262,
+   "name": "Bank 6 - VOL - band 7"
+  },
+  {
+   "i": 263,
+   "name": "Bank 6 - VOL - band 8"
+  },
+  {
+   "i": 264,
+   "name": "Bank 6 - VOL - band 9"
+  },
+  {
+   "i": 265,
+   "name": "Bank 6 - VOL - band 10"
+  },
+  {
+   "i": 266,
+   "name": "Bank 6 - VOL - band 11"
+  },
+  {
+   "i": 267,
+   "name": "Bank 6 - VOL - band 12"
+  },
+  {
+   "i": 268,
+   "name": "Bank 6 - VOL - band 13"
+  },
+  {
+   "i": 269,
+   "name": "Bank 6 - VOL - band 14"
+  },
+  {
+   "i": 270,
+   "name": "Bank 6 - VOL - band 15"
+  },
+  {
+   "i": 271,
+   "name": "Bank 6 - VOL - band 16"
+  },
+  {
+   "i": 272,
+   "name": "Bank 6 - PAN - band 1"
+  },
+  {
+   "i": 273,
+   "name": "Bank 6 - PAN - band 2"
+  },
+  {
+   "i": 274,
+   "name": "Bank 6 - PAN - band 3"
+  },
+  {
+   "i": 275,
+   "name": "Bank 6 - PAN - band 4"
+  },
+  {
+   "i": 276,
+   "name": "Bank 6 - PAN - band 5"
+  },
+  {
+   "i": 277,
+   "name": "Bank 6 - PAN - band 6"
+  },
+  {
+   "i": 278,
+   "name": "Bank 6 - PAN - band 7"
+  },
+  {
+   "i": 279,
+   "name": "Bank 6 - PAN - band 8"
+  },
+  {
+   "i": 280,
+   "name": "Bank 6 - PAN - band 9"
+  },
+  {
+   "i": 281,
+   "name": "Bank 6 - PAN - band 10"
+  },
+  {
+   "i": 282,
+   "name": "Bank 6 - PAN - band 11"
+  },
+  {
+   "i": 283,
+   "name": "Bank 6 - PAN - band 12"
+  },
+  {
+   "i": 284,
+   "name": "Bank 6 - PAN - band 13"
+  },
+  {
+   "i": 285,
+   "name": "Bank 6 - PAN - band 14"
+  },
+  {
+   "i": 286,
+   "name": "Bank 6 - PAN - band 15"
+  },
+  {
+   "i": 287,
+   "name": "Bank 6 - PAN - band 16"
+  },
+  {
+   "i": 288,
+   "name": "Bank 7 - DELAY - band 1"
+  },
+  {
+   "i": 289,
+   "name": "Bank 7 - DELAY - band 2"
+  },
+  {
+   "i": 290,
+   "name": "Bank 7 - DELAY - band 3"
+  },
+  {
+   "i": 291,
+   "name": "Bank 7 - DELAY - band 4"
+  },
+  {
+   "i": 292,
+   "name": "Bank 7 - DELAY - band 5"
+  },
+  {
+   "i": 293,
+   "name": "Bank 7 - DELAY - band 6"
+  },
+  {
+   "i": 294,
+   "name": "Bank 7 - DELAY - band 7"
+  },
+  {
+   "i": 295,
+   "name": "Bank 7 - DELAY - band 8"
+  },
+  {
+   "i": 296,
+   "name": "Bank 7 - DELAY - band 9"
+  },
+  {
+   "i": 297,
+   "name": "Bank 7 - DELAY - band 10"
+  },
+  {
+   "i": 298,
+   "name": "Bank 7 - DELAY - band 11"
+  },
+  {
+   "i": 299,
+   "name": "Bank 7 - DELAY - band 12"
+  },
+  {
+   "i": 300,
+   "name": "Bank 7 - DELAY - band 13"
+  },
+  {
+   "i": 301,
+   "name": "Bank 7 - DELAY - band 14"
+  },
+  {
+   "i": 302,
+   "name": "Bank 7 - DELAY - band 15"
+  },
+  {
+   "i": 303,
+   "name": "Bank 7 - DELAY - band 16"
+  },
+  {
+   "i": 304,
+   "name": "Bank 7 - VOL - band 1"
+  },
+  {
+   "i": 305,
+   "name": "Bank 7 - VOL - band 2"
+  },
+  {
+   "i": 306,
+   "name": "Bank 7 - VOL - band 3"
+  },
+  {
+   "i": 307,
+   "name": "Bank 7 - VOL - band 4"
+  },
+  {
+   "i": 308,
+   "name": "Bank 7 - VOL - band 5"
+  },
+  {
+   "i": 309,
+   "name": "Bank 7 - VOL - band 6"
+  },
+  {
+   "i": 310,
+   "name": "Bank 7 - VOL - band 7"
+  },
+  {
+   "i": 311,
+   "name": "Bank 7 - VOL - band 8"
+  },
+  {
+   "i": 312,
+   "name": "Bank 7 - VOL - band 9"
+  },
+  {
+   "i": 313,
+   "name": "Bank 7 - VOL - band 10"
+  },
+  {
+   "i": 314,
+   "name": "Bank 7 - VOL - band 11"
+  },
+  {
+   "i": 315,
+   "name": "Bank 7 - VOL - band 12"
+  },
+  {
+   "i": 316,
+   "name": "Bank 7 - VOL - band 13"
+  },
+  {
+   "i": 317,
+   "name": "Bank 7 - VOL - band 14"
+  },
+  {
+   "i": 318,
+   "name": "Bank 7 - VOL - band 15"
+  },
+  {
+   "i": 319,
+   "name": "Bank 7 - VOL - band 16"
+  },
+  {
+   "i": 320,
+   "name": "Bank 7 - PAN - band 1"
+  },
+  {
+   "i": 321,
+   "name": "Bank 7 - PAN - band 2"
+  },
+  {
+   "i": 322,
+   "name": "Bank 7 - PAN - band 3"
+  },
+  {
+   "i": 323,
+   "name": "Bank 7 - PAN - band 4"
+  },
+  {
+   "i": 324,
+   "name": "Bank 7 - PAN - band 5"
+  },
+  {
+   "i": 325,
+   "name": "Bank 7 - PAN - band 6"
+  },
+  {
+   "i": 326,
+   "name": "Bank 7 - PAN - band 7"
+  },
+  {
+   "i": 327,
+   "name": "Bank 7 - PAN - band 8"
+  },
+  {
+   "i": 328,
+   "name": "Bank 7 - PAN - band 9"
+  },
+  {
+   "i": 329,
+   "name": "Bank 7 - PAN - band 10"
+  },
+  {
+   "i": 330,
+   "name": "Bank 7 - PAN - band 11"
+  },
+  {
+   "i": 331,
+   "name": "Bank 7 - PAN - band 12"
+  },
+  {
+   "i": 332,
+   "name": "Bank 7 - PAN - band 13"
+  },
+  {
+   "i": 333,
+   "name": "Bank 7 - PAN - band 14"
+  },
+  {
+   "i": 334,
+   "name": "Bank 7 - PAN - band 15"
+  },
+  {
+   "i": 335,
+   "name": "Bank 7 - PAN - band 16"
+  },
+  {
+   "i": 336,
+   "name": "Bank 8 - DELAY - band 1"
+  },
+  {
+   "i": 337,
+   "name": "Bank 8 - DELAY - band 2"
+  },
+  {
+   "i": 338,
+   "name": "Bank 8 - DELAY - band 3"
+  },
+  {
+   "i": 339,
+   "name": "Bank 8 - DELAY - band 4"
+  },
+  {
+   "i": 340,
+   "name": "Bank 8 - DELAY - band 5"
+  },
+  {
+   "i": 341,
+   "name": "Bank 8 - DELAY - band 6"
+  },
+  {
+   "i": 342,
+   "name": "Bank 8 - DELAY - band 7"
+  },
+  {
+   "i": 343,
+   "name": "Bank 8 - DELAY - band 8"
+  },
+  {
+   "i": 344,
+   "name": "Bank 8 - DELAY - band 9"
+  },
+  {
+   "i": 345,
+   "name": "Bank 8 - DELAY - band 10"
+  },
+  {
+   "i": 346,
+   "name": "Bank 8 - DELAY - band 11"
+  },
+  {
+   "i": 347,
+   "name": "Bank 8 - DELAY - band 12"
+  },
+  {
+   "i": 348,
+   "name": "Bank 8 - DELAY - band 13"
+  },
+  {
+   "i": 349,
+   "name": "Bank 8 - DELAY - band 14"
+  },
+  {
+   "i": 350,
+   "name": "Bank 8 - DELAY - band 15"
+  },
+  {
+   "i": 351,
+   "name": "Bank 8 - DELAY - band 16"
+  },
+  {
+   "i": 352,
+   "name": "Bank 8 - VOL - band 1"
+  },
+  {
+   "i": 353,
+   "name": "Bank 8 - VOL - band 2"
+  },
+  {
+   "i": 354,
+   "name": "Bank 8 - VOL - band 3"
+  },
+  {
+   "i": 355,
+   "name": "Bank 8 - VOL - band 4"
+  },
+  {
+   "i": 356,
+   "name": "Bank 8 - VOL - band 5"
+  },
+  {
+   "i": 357,
+   "name": "Bank 8 - VOL - band 6"
+  },
+  {
+   "i": 358,
+   "name": "Bank 8 - VOL - band 7"
+  },
+  {
+   "i": 359,
+   "name": "Bank 8 - VOL - band 8"
+  },
+  {
+   "i": 360,
+   "name": "Bank 8 - VOL - band 9"
+  },
+  {
+   "i": 361,
+   "name": "Bank 8 - VOL - band 10"
+  },
+  {
+   "i": 362,
+   "name": "Bank 8 - VOL - band 11"
+  },
+  {
+   "i": 363,
+   "name": "Bank 8 - VOL - band 12"
+  },
+  {
+   "i": 364,
+   "name": "Bank 8 - VOL - band 13"
+  },
+  {
+   "i": 365,
+   "name": "Bank 8 - VOL - band 14"
+  },
+  {
+   "i": 366,
+   "name": "Bank 8 - VOL - band 15"
+  },
+  {
+   "i": 367,
+   "name": "Bank 8 - VOL - band 16"
+  },
+  {
+   "i": 368,
+   "name": "Bank 8 - PAN - band 1"
+  },
+  {
+   "i": 369,
+   "name": "Bank 8 - PAN - band 2"
+  },
+  {
+   "i": 370,
+   "name": "Bank 8 - PAN - band 3"
+  },
+  {
+   "i": 371,
+   "name": "Bank 8 - PAN - band 4"
+  },
+  {
+   "i": 372,
+   "name": "Bank 8 - PAN - band 5"
+  },
+  {
+   "i": 373,
+   "name": "Bank 8 - PAN - band 6"
+  },
+  {
+   "i": 374,
+   "name": "Bank 8 - PAN - band 7"
+  },
+  {
+   "i": 375,
+   "name": "Bank 8 - PAN - band 8"
+  },
+  {
+   "i": 376,
+   "name": "Bank 8 - PAN - band 9"
+  },
+  {
+   "i": 377,
+   "name": "Bank 8 - PAN - band 10"
+  },
+  {
+   "i": 378,
+   "name": "Bank 8 - PAN - band 11"
+  },
+  {
+   "i": 379,
+   "name": "Bank 8 - PAN - band 12"
+  },
+  {
+   "i": 380,
+   "name": "Bank 8 - PAN - band 13"
+  },
+  {
+   "i": 381,
+   "name": "Bank 8 - PAN - band 14"
+  },
+  {
+   "i": 382,
+   "name": "Bank 8 - PAN - band 15"
+  },
+  {
+   "i": 383,
+   "name": "Bank 8 - PAN - band 16"
+  },
+  {
+   "i": 384,
+   "name": "Delay Skala"
+  },
+  {
+   "i": 385,
+   "name": "Delay x 0.1"
+  },
+  {
+   "i": 386,
+   "name": "Delay Feedback"
+  },
+  {
+   "i": 387,
+   "name": "Glättungs Zeit"
+  },
+  {
+   "i": 388,
+   "name": "Filter-Modus"
+  },
+  {
+   "i": 389,
+   "name": "Tonhöhe behalten"
+  },
+  {
+   "i": 390,
+   "name": "Zwischen Banken Morphen"
+  },
+  {
+   "i": 391,
+   "name": "Wet/Dry mix"
+  },
+  {
+   "i": 392,
+   "name": "Harmonische Skala"
+  },
+  {
+   "i": 393,
+   "name": "Gewichtung"
+  },
+  {
+   "i": 394,
+   "name": "Hochpassfrequenz"
+  },
+  {
+   "i": 395,
+   "name": "Wet-Sättigungstyp"
+  }
+ ]
+}

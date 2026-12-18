@@ -1,0 +1,182 @@
+{
+ "fenster": "Piano Roll",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Raster 6 Punkte über die Werkzeugleiste) Werkzeugleiste (L10 pr_kopf, 17.11.): map_window über Ursprung + (0, 0), 700 × 18, Schritt 5; 11 Hilfselemente (Werkzeuge, Loop-Modus, Pattern wiedergeben mit live „nie“; Tools-Menü und Am Raster ausrichten liegen im Ankerbild und bleiben draußen); eine Farbwahl für Noten zeigt die Leiste nicht. L10 (17.11., nach Kette 15): Element fang aus pr_kopf (Kandidat „Am Raster ausrichten“, Fläche 306 bis 326 × 82 bis 102 im Bild, Ursprung 266, 82), Ankerbild seitdem nur der Schraubenschlüssel (20 × 24, seit 15.12. 20 × 22 ohne den Farbstreifen der Farbgruppe darunter: mit anderer Farbe passte es nie; seit 16.12. 18 × 22 ohne die zwei leeren Spalten links, versatz -22: Dort hinein ragt der Hover-Rahmen des Menüpfeils, wenn das Fenster auf einem halben Punkt beginnt; der Magnet wechselt seine Farbe mit dem Fang); nur der Öffner, die Popup-Karte popups/pianoroll_fang folgt aus l10_pr_menues. L10 Kette 18 (pr_ecke): Feld links oben über der Klaviatur, Hinweis „Farbgruppe / MIDI-Kanal 1“ (Fläche 266 bis 341 × 105 bis 145 im Bild, Ursprung 266, 82): Hilfselement farbgruppe ohne Katalog-Eintrag, bis l10_pr_menues --farbe zeigt, was der Klick öffnet.",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widPianoRoll",
+  "anker": {
+   "bild": "pianoroll.anker.png",
+   "versatz": [
+    -22,
+    0
+   ]
+  }
+ },
+ "elemente": {
+  "menue": {
+   "x": 10,
+   "y": 9,
+   "bezug": "oben_links",
+   "hinweis": "Piano Roll-Optionen",
+   "art": "klick",
+   "oeffnet_popup": true
+  },
+  "target_channel": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Piano Roll: Menü Zielkanal öffnen",
+   "name_en": "Piano Roll: open target channel menu",
+   "beschreibung": "Öffnet das Menü des Zielkanals (Feld mit dem Kanalnamen oben in der Piano Roll). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Zielkanal",
+   "x": 455,
+   "y": 9
+  },
+  "chord_stamp": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Piano Roll: Menü Stempel (Akkorde und Skalen) öffnen",
+   "name_en": "Piano Roll: open chord stamp menu",
+   "beschreibung": "Öffnet das Menü des Stempels mit Akkorden und Skalen (Knopf „Stempeln“ in der Werkzeugleiste der Piano Roll). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Stamp",
+   "x": 95,
+   "y": 9
+  },
+  "snap_to_scale": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "name_de": "Piano Roll: An Skala ausrichten ein/aus",
+   "name_en": "Piano Roll: toggle snap to scale",
+   "beschreibung": "Schaltet „An Skala ausrichten“ der Piano Roll um (Knopf in der Werkzeugleiste; ändert keine Noten). Noch einmal klicken stellt zurück.",
+   "pruefung": {
+    "art": "pixel",
+    "rahmen": [
+     -8,
+     -8,
+     16,
+     16
+    ]
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "An Skala ausrichten",
+   "x": 71,
+   "y": 9
+  },
+  "loop_modus": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Loop-Modus",
+   "x": 115.0,
+   "y": 10.0
+  },
+  "werkzeug_stift": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Stift",
+   "x": 145.0,
+   "y": 10.0
+  },
+  "werkzeug_pinsel": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Pinsel",
+   "x": 167.5,
+   "y": 10.0
+  },
+  "werkzeug_drum": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Im Drum-Sequenzer-Modus zeichnen",
+   "x": 190.0,
+   "y": 10.0
+  },
+  "werkzeug_loeschen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Löschen",
+   "x": 210.0,
+   "y": 10.0
+  },
+  "werkzeug_stumm": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Stummschalten",
+   "x": 230.0,
+   "y": 10.0
+  },
+  "werkzeug_slice": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Slice",
+   "x": 250.0,
+   "y": 10.0
+  },
+  "werkzeug_auswahl": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Auswählen",
+   "x": 272.5,
+   "y": 10.0
+  },
+  "werkzeug_zoom": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Zoomen",
+   "x": 295.0,
+   "y": 10.0
+  },
+  "werkzeug_wiedergabe": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Wiedergabe",
+   "x": 315.0,
+   "y": 10.0
+  },
+  "pattern_wiedergeben": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Pattern wiedergeben / pausieren",
+   "x": 347.5,
+   "y": 10.0,
+   "live": "nie"
+  },
+  "fang": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Piano Roll: Menü Fang (Magnet) öffnen",
+   "name_en": "Piano Roll: open snap menu",
+   "beschreibung": "Öffnet das Menü des Fangs der Piano Roll (Magnet in der Werkzeugleiste, Hinweis „Am Raster ausrichten“). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Am Raster ausrichten",
+   "x": 50,
+   "y": 10
+  },
+  "farbgruppe": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "hinweis": "Farbgruppe",
+   "x": 34,
+   "y": 45
+  }
+ },
+ "raster": {}
+}

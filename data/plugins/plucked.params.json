@@ -1,0 +1,29 @@
+{
+ "plugin": "PLUCKED!",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 5,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Decay"
+  },
+  {
+   "i": 1,
+   "name": "Farbe"
+  },
+  {
+   "i": 2,
+   "name": "Decay normalisieren"
+  },
+  {
+   "i": 3,
+   "name": "Kurzer Release"
+  },
+  {
+   "i": 4,
+   "name": "Verbreitern (Stereo)"
+  }
+ ]
+}

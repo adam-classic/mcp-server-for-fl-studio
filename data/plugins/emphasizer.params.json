@@ -1,0 +1,33 @@
+{
+ "plugin": "Emphasizer",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Eingangslautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Emphasis"
+  },
+  {
+   "i": 2,
+   "name": "Clipping"
+  },
+  {
+   "i": 3,
+   "name": "Anpassung des Pegels"
+  },
+  {
+   "i": 4,
+   "name": "Bypass"
+  },
+  {
+   "i": 5,
+   "name": "Ausgangs Lautstärke"
+  }
+ ]
+}

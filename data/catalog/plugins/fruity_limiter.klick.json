@@ -1,0 +1,243 @@
+{
+ "quelle": "Erzeugt von tools/build_click_catalog.py aus der Klick-Karte data/clickmaps/plugins/fruity_limiter.json. Nicht von Hand ändern: Karte ändern und neu erzeugen.",
+ "plugin": "Fruity Limiter",
+ "eintraege": [
+  {
+   "id": "plugin.fruity_limiter.klick.plugin_optionen",
+   "name_de": "Fruity Limiter: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Limiter: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Limiter",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_limiter",
+    "element": "plugin_optionen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "plugin.fruity_limiter.klick.preset_auswaehlen",
+   "name_de": "Fruity Limiter: Preset-Liste öffnen",
+   "name_en": "Fruity Limiter: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben rechts im Editor). Wählt selbst nichts; die Liste ist danach offen. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Limiter",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_limiter",
+    "element": "preset_auswaehlen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "plugin.fruity_limiter.klick.reiter_comp",
+   "name_de": "Fruity Limiter: Reiter COMP zeigen",
+   "name_en": "Fruity Limiter: show COMP tab",
+   "beschreibung": "Zeigt im Editor die Regler des Kompressors (Reiter COMP). Nur Anzeige: der Kompressor arbeitet laut Handbuch immer, der Reiter wählt nur, welche Regler zu sehen sind; dort sitzt die Wahl des Sidechain-Eingangs. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Limiter",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_limiter",
+    "element": "reiter_comp",
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -60,
+      -9,
+      100,
+      18
+     ]
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "plugin.fruity_limiter.klick.sidechain_erster_eingang",
+   "name_de": "Fruity Limiter: Sidechain-Eingang auf die erste Quelle stellen",
+   "name_en": "Fruity Limiter: set sidechain input to the first source",
+   "beschreibung": "Stellt im Reiter COMP das Feld SIDECHAIN (Sidechain input) per Rechtsklick auf die erste Mixer-Spur, die als Sidechain in diese Spur sendet (im Menü die Zeile unter „(none)“). Erst nach dem Reiter COMP; nur sinnvoll, wenn genau eine Spur als Sidechain hineinsendet. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Limiter",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_limiter",
+    "element": "sidechain_erster_eingang",
+    "pruefung": {
+     "art": "hinweis",
+     "soll": "Sidechain input:",
+     "nicht": "Sidechain input: (none)"
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": true,
+    "folge": [
+     {
+      "karte": "popups/limiter_sidechain",
+      "element": "erster_eingang"
+     }
+    ],
+    "nicht_zurueck": "FL führt diese Änderung nicht im Verlauf, und es gibt keinen Rückweg über API oder Menü; sie bleibt stehen, bis sie in FL von Hand zurückgestellt wird",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true,
+   "ohne_verlauf_art": "Inhalt",
+   "hinweis": "Nicht zurückzunehmen: FL führt diese Änderung nicht im Verlauf, und es gibt keinen Rückweg über API oder Menü; sie bleibt stehen, bis sie in FL von Hand zurückgestellt wird."
+  },
+  {
+   "id": "plugin.fruity_limiter.klick.sidechain_menue",
+   "name_de": "Fruity Limiter: Menü des Sidechain-Eingangs öffnen",
+   "name_en": "Fruity Limiter: open sidechain input menu",
+   "beschreibung": "Öffnet per Rechtsklick das Menü des Felds SIDECHAIN (Reiter COMP): „(none)“ und die Mixer-Spuren, die als Sidechain in diese Spur senden. Das Menü ist danach offen; schließen mit fl_fenster. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Limiter",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_limiter",
+    "element": "sidechain_menue",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  }
+ ]
+}

@@ -1,0 +1,842 @@
+{
+ "quelle": "Handbuch-Seiten mixer.htm, mixer_plugin.htm, mixer_mixermenu.htm, mixer_trackprops.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu.",
+ "elemente": [
+  {
+   "name": "Mixer menu",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "menue"
+  },
+  {
+   "name": "Multi-touch control",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "multi_touch_control"
+  },
+  {
+   "name": "Meter-wave view",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "keys:taste.mixer_toggle_peak_meter_wave_view"
+  },
+  {
+   "name": "Extra Mixer Track properties",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "extra_mixer_track_properties"
+  },
+  {
+   "name": "Track inspector & FX panel",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "track_inspector_fx_panel"
+  },
+  {
+   "name": "Add insert mixer track/s",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "add_insert_mixer_track_s"
+  },
+  {
+   "name": "Add one",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "add_one",
+   "karte": "popups/mixer_spur_hinzufuegen"
+  },
+  {
+   "name": "Add multiple...",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "add_multiple",
+   "karte": "popups/mixer_spur_hinzufuegen"
+  },
+  {
+   "name": "Add from state",
+   "handbuch": "mixer.htm#Mixer icons",
+   "weg": "clicks",
+   "element": "add_from_state",
+   "karte": "popups/mixer_spur_hinzufuegen"
+  },
+  {
+   "name": "Track labels",
+   "handbuch": "mixer.htm#Master Mixer Track",
+   "weg": "api:mixer.setTrackName"
+  },
+  {
+   "name": "Mixer layout menu",
+   "handbuch": "mixer.htm#Master Mixer Track",
+   "weg": "clicks",
+   "element": "mixer_layout_menu"
+  },
+  {
+   "name": "Invert phase",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.revTrackPolarity"
+  },
+  {
+   "name": "Swap channels",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.swapTrackChannels"
+  },
+  {
+   "name": "Mixer Track FX master switch",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.enableTrackSlots"
+  },
+  {
+   "name": "Track delay",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "track_delay"
+  },
+  {
+   "name": "Track recording arm switch",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.armTrack"
+  },
+  {
+   "name": "Send / Sidechain switch",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.setRouteTo"
+  },
+  {
+   "name": "Send Level Knob",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.setRouteToLevel"
+  },
+  {
+   "name": "Mute Switch",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.muteTrack"
+  },
+  {
+   "name": "Unmute All",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "unmute_all"
+  },
+  {
+   "name": "Solo/Unsolo",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.soloTrack"
+  },
+  {
+   "name": "Lock/Unlock State",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "lock_unlock_state"
+  },
+  {
+   "name": "Panning",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.setTrackPan"
+  },
+  {
+   "name": "Level Faders",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.setTrackVolume"
+  },
+  {
+   "name": "Stereo Separation",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "api:mixer.setTrackStereoSep"
+  },
+  {
+   "name": "External audio INPUT",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "external_audio_input"
+  },
+  {
+   "name": "Recording pickup options",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "recording_pickup_options"
+  },
+  {
+   "name": "External audio OUTPUT",
+   "handbuch": "mixer.htm#Mixer Track control icons",
+   "weg": "clicks",
+   "element": "external_audio_output"
+  },
+  {
+   "name": "Mute/Disable LED",
+   "handbuch": "mixer.htm#Effects slots",
+   "weg": "api:mixer.setPluginMuteState"
+  },
+  {
+   "name": "Effect slot menu",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "slot_pfeil"
+  },
+  {
+   "name": "Replace",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "ersetzen",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "entfernen",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Patcherize",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "patcherize",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Patcherize all",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "patcherize_all",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Browse presets",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "browse_presets",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Save presets as",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "save_presets_as",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Add to plugin database (flag as favorite)",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "add_to_plugin_database_flag_as_favorite",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Display preset name in preset selector",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "display_preset_name_in_preset_selector",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Store in spare state",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "store_in_spare_state",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Flip with spare state",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "flip_with_spare_state",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Browse parameters",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "browse_parameters",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Allow threaded processing",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "allow_threaded_processing",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Smart disable",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "smart_disable",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Move up/down",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "move_up_down",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "View editor",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "api:mixer.focusEditor"
+  },
+  {
+   "name": "Rename, color and icon...",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "rename_color_and_icon",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Random color",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "random_color",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "Help",
+   "handbuch": "mixer.htm#Effect slot menu",
+   "weg": "clicks",
+   "element": "help",
+   "karte": "popups/mixer_slot"
+  },
+  {
+   "name": "The Parametric Equalizer",
+   "handbuch": "mixer.htm#Mixer Track Properties",
+   "weg": "api:mixer.setEqGain"
+  },
+  {
+   "name": "Mixer Track Scroll Bar",
+   "handbuch": "mixer.htm#Mixer Track Properties",
+   "weg": "clicks",
+   "element": "mixer_track_scroll_bar"
+  },
+  {
+   "name": "AutoMap",
+   "handbuch": "mixer.htm#INPUT / OUTPUT Menu Right-Click Options",
+   "weg": "clicks",
+   "element": "automap",
+   "karte": "popups/mixer_ein_ausgang"
+  },
+  {
+   "name": "Reset mapping",
+   "handbuch": "mixer.htm#INPUT / OUTPUT Menu Right-Click Options",
+   "weg": "clicks",
+   "element": "reset_mapping",
+   "karte": "popups/mixer_ein_ausgang"
+  },
+  {
+   "name": "Sidechain only to this track",
+   "handbuch": "mixer.htm#Icons explained",
+   "weg": "clicks",
+   "element": "sidechain_only_to_this_track",
+   "karte": "popups/mixer_send"
+  },
+  {
+   "name": "Effect name (Label)",
+   "handbuch": "mixer_plugin.htm#Effect slot menu",
+   "weg": "api:mixer.focusEditor"
+  },
+  {
+   "name": "Effect mix level",
+   "handbuch": "mixer_plugin.htm#Effect slot menu",
+   "weg": "api:mixer.setPluginMixLevel"
+  },
+  {
+   "name": "Render armed tracks to wave file(s)",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "keys:taste.mixer_render_armed_tracks_to_wav"
+  },
+  {
+   "name": "Render selected tracks to wave file(s)",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "render_selected_tracks_to_wave_file_s",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Auto-unarm",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "auto_unarm",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Auto-create audio clips",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "auto_create_audio_clips",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Latency compensation",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "latency_compensation",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Auto-name playlist tracks",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "auto_name_playlist_tracks",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Group loop recorded takes",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "group_loop_recorded_takes",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "16Bit int, 24Bit int or 32Bit float",
+   "handbuch": "mixer_mixermenu.htm#Disk recording",
+   "weg": "clicks",
+   "element": "16bit_int_24bit_int_or_32bit_float",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Reset manual latency on all tracks",
+   "handbuch": "mixer_mixermenu.htm#Plugin delay compensation (PDC)",
+   "weg": "clicks",
+   "element": "reset_manual_latency_on_all_tracks",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Automatic",
+   "handbuch": "mixer_mixermenu.htm#Plugin delay compensation (PDC)",
+   "weg": "clicks",
+   "element": "automatic",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Compensate automations",
+   "handbuch": "mixer_mixermenu.htm#Plugin delay compensation (PDC)",
+   "weg": "clicks",
+   "element": "compensate_automations",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "View Waveforms",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "keys:taste.mixer_toggle_peak_meter_wave_view"
+  },
+  {
+   "name": "Names at top",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "names_at_top",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Routing cables",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "routing_cables",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Compact plugin list",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "compact_plugin_list",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Track inspector on left side",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "track_inspector_on_left_side",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Colorful mixer",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "colorful_mixer",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Alternative mixer highlighting",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "alternative_mixer_highlighting",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Lines between tracks",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "lines_between_tracks",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Always show external input levels",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "always_show_external_input_levels",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Detached",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "clicks",
+   "element": "detached",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Remove all Edison instances",
+   "handbuch": "mixer_mixermenu.htm#View",
+   "weg": "menubar:menue.tools.entferne_alle_edison_instanzen"
+  },
+  {
+   "name": "Assign to new audio track(s)",
+   "handbuch": "mixer_mixermenu.htm#Mixer Track (applies to selected track)",
+   "weg": "clicks",
+   "element": "assign_to_new_audio_track_s",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Unassign from audio track(s)",
+   "handbuch": "mixer_mixermenu.htm#Mixer Track (applies to selected track)",
+   "weg": "clicks",
+   "element": "unassign_from_audio_track_s",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Open mixer track state",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "clicks",
+   "element": "open_mixer_track_state",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Save mixer track state",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "save_mixer_track_state",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Browse states",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "clicks",
+   "element": "browse_states",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Open audio editor",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "clicks",
+   "element": "open_audio_editor",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Open audio editor and record",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "clicks",
+   "element": "open_audio_editor_and_record",
+   "karte": "popups/mixer_menue",
+   "live": "nie"
+  },
+  {
+   "name": "Reset selected track(s) to default",
+   "handbuch": "mixer_mixermenu.htm#File",
+   "weg": "clicks",
+   "element": "reset_selected_track_s_to_default",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Route selected channels to this track",
+   "handbuch": "mixer_mixermenu.htm#Channel routing",
+   "weg": "keys:taste.mixer_link_selected_channels_to_selected_mixer_track"
+  },
+  {
+   "name": "Route selected channels starting from this track",
+   "handbuch": "mixer_mixermenu.htm#Channel routing",
+   "weg": "keys:taste.mixer_link_selected_channels_starting_from_selected_mixer_track"
+  },
+  {
+   "name": "Route selected to this track",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "route_selected_to_this_track",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Route selected to this track only",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "route_selected_to_this_track_only",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Sidechain selected to this track",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "sidechain_selected_to_this_track",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Sidechain selected to this track only",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "sidechain_selected_to_this_track_only",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Route this track to selected",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "route_this_track_to_selected",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Route this track to selected only",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "route_this_track_to_selected_only",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Sidechain this track to selected",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "sidechain_this_track_to_selected",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Sidechain this track to selected only",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "sidechain_this_track_to_selected_only",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Channels and playlist tracks routed to this track",
+   "handbuch": "mixer_mixermenu.htm#Track routing",
+   "weg": "clicks",
+   "element": "channels_and_playlist_tracks_routed_to_this",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Reset selected track(s) routing",
+   "handbuch": "mixer_mixermenu.htm#Group",
+   "weg": "clicks",
+   "element": "reset_selected_track_s_routing",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Solo",
+   "handbuch": "mixer_mixermenu.htm#Group",
+   "weg": "api:mixer.soloTrack"
+  },
+  {
+   "name": "Alt Solo",
+   "handbuch": "mixer_mixermenu.htm#Group",
+   "weg": "keys:taste.mixer_alt_solo_activate_current_track_and_all_tracks_routed_to_from_it"
+  },
+  {
+   "name": "Group Separator",
+   "handbuch": "mixer_mixermenu.htm#Group",
+   "weg": "clicks",
+   "element": "group_separator",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Auto color group",
+   "handbuch": "mixer_mixermenu.htm#Group",
+   "weg": "clicks",
+   "element": "auto_color_group",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Dock to",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "dock_to",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Move left",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "keys:taste.mixer_move_selected_mixer_track_s_left"
+  },
+  {
+   "name": "Move right",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "keys:taste.mixer_move_selected_mixer_track_s_right"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Insert",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "insert",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Trim unused tracks",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "trim_unused_tracks",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Unlinked tracks only",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "unlinked_tracks_only",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Unlinked and non-empty tracks",
+   "handbuch": "mixer_mixermenu.htm#Layout",
+   "weg": "clicks",
+   "element": "unlinked_and_non_empty_tracks",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Allow threaded processing",
+   "handbuch": "mixer_mixermenu.htm#CPU",
+   "weg": "clicks",
+   "element": "allow_threaded_processing",
+   "karte": "popups/mixer_menue"
+  },
+  {
+   "name": "Manual Plugin Delay Compensation",
+   "handbuch": "mixer_trackprops.htm#Panel Controls",
+   "weg": "clicks",
+   "element": "manual_plugin_delay_compensation"
+  },
+  {
+   "name": "Audio INPUT delay compensation",
+   "handbuch": "mixer_trackprops.htm#Panel Controls",
+   "weg": "clicks",
+   "element": "audio_input_delay_compensation"
+  },
+  {
+   "name": "External input only (EXT)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "external_input_only_ext",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "External and mixer input (MIX)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "external_and_mixer_input_mix",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Post effects (FX)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "post_effects_fx",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Post EQ (EQ)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "post_eq_eq",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Post level and panning (LVL)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "post_level_and_panning_lvl",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Post track (POST)",
+   "handbuch": "mixer_trackprops.htm#Recording Pickup Location",
+   "weg": "clicks",
+   "element": "post_track_post",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Off",
+   "handbuch": "mixer_trackprops.htm#Monitor external input",
+   "weg": "clicks",
+   "element": "off",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "When armed",
+   "handbuch": "mixer_trackprops.htm#Monitor external input",
+   "weg": "clicks",
+   "element": "when_armed",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "On",
+   "handbuch": "mixer_trackprops.htm#Monitor external input",
+   "weg": "clicks",
+   "element": "on",
+   "karte": "popups/mixer_aufnahme_abgriff"
+  },
+  {
+   "name": "Reset",
+   "handbuch": "mixer_trackprops.htm#Delay Track/Generator",
+   "weg": "clicks",
+   "element": "reset",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Set in ms (milliseconds)",
+   "handbuch": "mixer_trackprops.htm#Delay Track/Generator",
+   "weg": "clicks",
+   "element": "set_in_ms_milliseconds",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Set in samples",
+   "handbuch": "mixer_trackprops.htm#Delay Track/Generator",
+   "weg": "clicks",
+   "element": "set_in_samples",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Set in beats",
+   "handbuch": "mixer_trackprops.htm#Delay Track/Generator",
+   "weg": "clicks",
+   "element": "set_in_beats",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Set from",
+   "handbuch": "mixer_trackprops.htm#Delay Track/Generator",
+   "weg": "clicks",
+   "element": "set_from",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Never",
+   "handbuch": "mixer_trackprops.htm#Bypass track latency compensation",
+   "weg": "clicks",
+   "element": "never",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "Always",
+   "handbuch": "mixer_trackprops.htm#Bypass track latency compensation",
+   "weg": "clicks",
+   "element": "always",
+   "karte": "popups/mixer_spur_verzoegerung"
+  },
+  {
+   "name": "When recording or not playing",
+   "handbuch": "mixer_trackprops.htm#Bypass track latency compensation",
+   "weg": "clicks",
+   "element": "when_recording_or_not_playing",
+   "karte": "popups/mixer_spur_verzoegerung"
+  }
+ ]
+}

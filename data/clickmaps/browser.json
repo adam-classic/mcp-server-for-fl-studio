@@ -1,0 +1,49 @@
+{
+ "fenster": "Browser",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Raster 6 Punkte über Kopfzeile und Reiter; die Reiter-Hinweise springen zwischen „Browser“ und „Browser: …“)",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widBrowser",
+  "anker": {
+   "bild": "browser.anker.png",
+   "versatz": [
+    -14,
+    -680
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "menue": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Browser: Menü Browser-Optionen öffnen",
+   "name_en": "Browser: open browser options menu",
+   "beschreibung": "Öffnet das Menü der Browser-Optionen (Pfeil oben links im Browser). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Browser-Optionen",
+   "x": 11,
+   "y": 13
+  },
+  "collapse_structure": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Struktur einklappen / Zum eingefrorenen Status zurücksetzen",
+   "x": 23,
+   "y": 13
+  },
+  "refresh_content": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Struktur neu einlesen",
+   "x": 41,
+   "y": 13
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "plugin": "Fruity PanOMatic",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Panning"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 2,
+   "name": "LFO-Form"
+  },
+  {
+   "i": 3,
+   "name": "LFO-Ziel"
+  },
+  {
+   "i": 4,
+   "name": "LFO Modulationstiefe"
+  },
+  {
+   "i": 5,
+   "name": "LFO-Rate"
+  }
+ ]
+}

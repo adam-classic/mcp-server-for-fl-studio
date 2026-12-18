@@ -1,0 +1,94 @@
+{
+ "quelle": "Erzeugt von tools/build_click_catalog.py aus der Klick-Karte data/clickmaps/plugins/fruity_drumsynth_live.json. Nicht von Hand ändern: Karte ändern und neu erzeugen.",
+ "plugin": "Fruity DrumSynth Live",
+ "eintraege": [
+  {
+   "id": "plugin.fruity_drumsynth_live.klick.plugin_optionen",
+   "name_de": "Fruity DrumSynth Live: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity DrumSynth Live: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity DrumSynth Live",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_drumsynth_live",
+    "element": "plugin_optionen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity DrumSynth Live"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "plugin.fruity_drumsynth_live.klick.preset_auswaehlen",
+   "name_de": "Fruity DrumSynth Live: Preset-Liste öffnen",
+   "name_en": "Fruity DrumSynth Live: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben im Editor). Wählt selbst nichts; die Liste ist danach offen. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity DrumSynth Live",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_drumsynth_live",
+    "element": "preset_auswaehlen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity DrumSynth Live"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  }
+ ]
+}

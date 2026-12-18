@@ -1,0 +1,45 @@
+{
+  "name": "automation_clip",
+  "beschreibung": "Automation-Clip für einen Regler anlegen: den Regler auf seinen aktuellen Wert setzen (antippen, der Wert ändert sich nicht) und dann „Hinzufügen › Automation für zuletzt bearbeiteten Parameter“ auslösen. aktion ist die Katalog-Kennung, die den Regler setzt (aus fl_suchen), ziel ihre Parameter ohne den Wert.",
+  "suchwoerter": [
+    "automation",
+    "automation clip",
+    "automatisieren",
+    "automationsclip",
+    "automationskurve",
+    "hüllkurve"
+  ],
+  "stand": "live",
+  "angaben": {
+    "aktion": {
+      "typ": "str",
+      "pflicht": true,
+      "text": "Katalog-Kennung, die den Regler setzt (z. B. mixer.setTrackVolume)"
+    },
+    "ziel": {
+      "typ": "dict",
+      "pflicht": true,
+      "text": "Parameter dieser Kennung ohne den Wert (z. B. {\"index\": 3})"
+    }
+  },
+  "ermitteln": {
+    "antippen": {
+      "mit": "antippen",
+      "aktion": "{{aktion}}",
+      "ziel": "{{ziel}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "{{aktion}}",
+      "params": "{{antippen}}"
+    },
+    {
+      "action": "menue.hinzufuegen.automation_fuer_zuletzt_bearbeiteten_parameter",
+      "params": {}
+    }
+  ],
+  "startwerte": {},
+  "meldung": "Der Automation-Clip für den Regler ({{aktion}}) ist angelegt; der Regler steht unverändert auf seinem Wert. FL zeigt im Channel Rack danach nur noch die Automation-Clips (Filter oben links im Channel Rack, auch nach einem Rückgängig); auf „Alle“ gestellt, siehst du wieder alle Kanäle.",
+  "messung": "Live 17.11. (data/abnahme/rezepte/messung_m3.json): Ein Setzen über die API zählt für FL als zuletzt bearbeitet, auch auf den gleichen Wert und im selben Satz direkt vor dem Menüpunkt (Mixer-Lautstärke, Kanal-Pegel, Plugin-Regler; 9 von 9 Fällen). Der neue Kanal heißt wie der Regler, z. B. „Insert 6 - Lautstärke“. Antippen geht nur, wo Leser und Setzer dieselbe Skala haben: live belegt für Mixer-Lautstärke, Mixer-Panorama und Plugin-Regler (data/abnahme/rezepte/automation_clip.json); der Kanal-Pegel nicht (andere Skala)."
+}

@@ -1,0 +1,459 @@
+{
+ "quelle": "Von Hand (Prüfrunde Alltagssprache, 2026-11-13): Suchwörter und Hinweise, die FL selbst nicht zeigt. Der Abschnitt „Audio logger“ im Tools-Menü hat in der Menüleiste keinen Namen; Quelle ist das Handbuch (Menu Bar, Tools).",
+ "eintraege": [],
+ "anreicherung": {
+  "menue.tools.aktiviert": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.1_minute": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.2_minutes": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.5_minutes": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.10_minutes": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.pre_effects": {
+   "stichworte": [
+    "Audio",
+    "Logger",
+    "vor den Effekten",
+    "Pre FX",
+    "Aufnahmestelle",
+    "Recording position"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.einstellungen.post_effects_pre_fader": {
+   "stichworte": [
+    "Audio",
+    "Logger",
+    "nach den Effekten",
+    "Post FX",
+    "vor dem Fader",
+    "Aufnahmestelle",
+    "Recording position"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.tools.dump_to_audio_editor": {
+   "stichworte": [
+    "Audio",
+    "Logger"
+   ],
+   "hinweis": "Gehört zum Audio-Logger (Handbuch: Tools › Audio logger), FLs Mitschnitt der letzten Minuten vom Master."
+  },
+  "menue.hilfe.was_ist_neu": {
+   "hinweis": "Öffnet die Liste der Änderungen dieser FL-Version, nicht das Handbuch; das Handbuch öffnet fpt.f1 (Hilfe-Index)."
+  },
+  "ui.delete": {
+   "hinweis": "Löscht, was im vorderen FL-Fenster markiert ist, z. B. markierte Noten in der Piano Roll. Das Fenster vorher nach vorn holen. Nur nach dem Ja des Nutzers. Live geprüft am 19.11.: löscht genau die markierte Note, fl_rueckgaengig holt sie zurück."
+  },
+  "menue.hilfe.fl_studio_tutorials": {
+   "hinweis": "Öffnet laut Handbuch eine Internetseite (YouTube-Kanal von Image-Line) im Web-Browser, also außerhalb von FL. Die zwei Tutorials in FL sind eigene Menüpunkte. Live noch nicht geprüft."
+  },
+  "menue.tools.zuletzt_bearbeitet.events_bearbeiten": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.events_in_neuem_fenster_bearbeiten": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.events_in_piano_roll_beabeiten": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.als_startwert_fuer_den_song_festlegen": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.startwert_loeschen": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.automation_clip_erstellen": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.automations_clip_bearbeiten": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.mit_controller_verlinken": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.globale_verbindung_ueberschreiben": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.wert_kopieren": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.wert_einfuegen": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.wert_eingeben": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.einstellen": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.zuletzt_bearbeitet.voruebergehenden_link_ueberschreiben": {
+   "stichworte": [
+    "Regler"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.events_bearbeiten": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.events_in_neuem_fenster_bearbeiten": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.events_in_piano_roll_beabeiten": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.als_startwert_fuer_den_song_festlegen": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.startwert_loeschen": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.automation_clip_erstellen": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.automations_clip_bearbeiten": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.mit_controller_verlinken": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.globale_verbindung_ueberschreiben": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.wert_kopieren": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.wert_einfuegen": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.wert_eingeben": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.einstellen": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "menue.tools.vorletzte_bearbeitung.voruebergehenden_link_ueberschreiben": {
+   "stichworte": [
+    "Regler",
+    "vorletzter",
+    "davor",
+    "vorher"
+   ]
+  },
+  "wissen.open_recent_files_0_9": {
+   "stichworte": [
+    "letzte Projekte",
+    "zuletzt geöffnet",
+    "zuletzt verwendete Dateien"
+   ]
+  },
+  "menue.hilfe.ueber": {
+   "stichworte": [
+    "About",
+    "Info",
+    "Version",
+    "Über FL Studio"
+   ]
+  },
+  "menue.pattern.in_playlist_auswaehlen": {
+   "stichworte": [
+    "markieren",
+    "Clips",
+    "Stellen",
+    "Vorkommen"
+   ]
+  },
+  "taste.playlist_select_all_clips_by_source": {
+   "hinweis": "Laut Handbuch (The Playlist, Select): wählt alle Clips der Quelle, die im Picker der Playlist gewählt ist. Das ist nicht unbedingt das aktive Pattern. Für alle Stellen des aktiven Patterns: Pattern › In Playlist auswählen."
+  },
+  "menue.ansicht.project_picker": {
+   "hinweis": "Laut Handbuch zeigt der Picker Patterns und Kanäle des offenen Projekts, keine zuletzt geöffneten Projekte."
+  },
+  "menue.optionen.gruppen_aktivieren": {
+   "stichworte": [
+    "einschalten",
+    "anschalten",
+    "anmachen",
+    "ausschalten",
+    "ausmachen"
+   ]
+  },
+  "menue.ansicht.verwendete_effekte": {
+   "stichworte": [
+    "benutzt",
+    "benutzte",
+    "genutzt"
+   ]
+  },
+  "menue.tools.browser_finden": {
+   "stichworte": [
+    "Suchfeld",
+    "suchen",
+    "durchsuchen",
+    "Suche"
+   ]
+  },
+  "menue.tools.aufnahme_abbrechen": {
+   "stichworte": [
+    "brich",
+    "verwerfen",
+    "Abbruch"
+   ]
+  },
+  "menue.hinzufuegen.plugin_liste_aktualisieren_schneller_scan": {
+   "stichworte": [
+    "scannen",
+    "neue Plugins suchen",
+    "einlesen",
+    "rescan"
+   ],
+   "hinweis": "Laut Handbuch: sucht neu installierte Plugins (schneller Scan). Der volle Scan läuft nur im Plugin Manager (Plugins verwalten, dort „Find plugins“)."
+  },
+  "menue.hinzufuegen.plugins_verwalten": {
+   "hinweis": "Öffnet nur den Plugin Manager, scannt nicht von selbst. Der schnelle Scan nach neuen Plugins ist Hinzufügen › Plugin-Liste aktualisieren (schneller Scan)."
+  },
+  "taste.playlist_mute_selection": {
+   "stichworte": [
+    "markierte Clips",
+    "ausgewählte Clips",
+    "muten",
+    "selected"
+   ],
+   "hinweis": "Laut Handbuch (The Playlist, Select): schaltet die markierten Clips stumm, nicht die ganze Spur."
+  },
+  "taste.piano_roll_mute_selection": {
+   "stichworte": [
+    "markierte Noten",
+    "ausgewählte Noten",
+    "muten",
+    "selected"
+   ]
+  },
+  "playlist.muteTrack": {
+   "hinweis": "Schaltet die ganze Spur stumm, nicht einzelne markierte Clips (dafür: Playlist: Auswahl stummschalten)."
+  },
+  "taste.playlist_horizontal_zoom_show_all": {
+   "stichworte": [
+    "alles zeigen",
+    "ganzen Song sehen",
+    "Übersicht",
+    "ganzes Projekt"
+   ],
+   "hinweis": "Zoomt waagerecht so weit heraus, dass der ganze Song in die Playlist passt."
+  },
+  "taste.piano_roll_horizontal_zoom_show_all": {
+   "stichworte": [
+    "alles zeigen",
+    "alle Noten sehen",
+    "Übersicht"
+   ]
+  },
+  "mixer.setPluginMixLevel": {
+   "stichworte": [
+    "Effekt",
+    "Slot",
+    "Mix-Regler",
+    "Anteil",
+    "Dry",
+    "Wet",
+    "reinmischen"
+   ]
+  },
+  "mixer.setTrackVolume": {
+   "stichworte": [
+    "Fader"
+   ]
+  },
+  "menue.optionen.allgemeine_projekt_einstellungen": {
+   "stichworte": [
+    "Taktart",
+    "Time signature",
+    "Projekteinstellungen",
+    "Project settings"
+   ],
+   "hinweis": "Laut Handbuch (Project Settings, Time settings): hier stehen die Taktart des ganzen Projekts und die Auflösung (PPQ)."
+  },
+  "ui.previewBrowserMenuItem": {
+   "stichworte": [
+    "anspielen",
+    "vorhören",
+    "Vorschau",
+    "probehören"
+   ],
+   "hinweis": "Spielt das markierte Element im Browser vor (laut Handbuch bis zu 5 Sekunden, außer „Full sample preview“ ist an)."
+  },
+  "ui.navigateBrowser": {
+   "hinweis": "Laut Handbuch (MIDI Scripting): shiftHeld 1 klappt einen Ordner auf bzw. öffnet ihn, es spielt nichts vor. Vorhören ist ui.previewBrowserMenuItem (eigener Schritt danach)."
+  },
+  "ui.navigateBrowserMenu": {
+   "hinweis": "Laut Handbuch (MIDI Scripting): shiftHeld 1 klappt einen Ordner auf bzw. öffnet ihn, es spielt nichts vor. Vorhören ist ui.previewBrowserMenuItem (eigener Schritt danach)."
+  },
+  "menue.pattern.nach_oben": {
+   "stichworte": [
+    "Pattern",
+    "verschieben",
+    "Liste",
+    "hoch"
+   ]
+  },
+  "menue.pattern.nach_unten": {
+   "stichworte": [
+    "Pattern",
+    "verschieben",
+    "Liste",
+    "runter"
+   ]
+  },
+  "menue.ansicht.werkzeugleiste.single_line": {
+   "stichworte": [
+    "einzeilig",
+    "eine Zeile"
+   ]
+  },
+  "menue.ansicht.werkzeugleiste.single_line_centered": {
+   "stichworte": [
+    "einzeilig",
+    "eine Zeile",
+    "zentriert",
+    "mittig"
+   ]
+  },
+  "menue.hinzufuegen.plugin_datenbank_durchsuchen": {
+   "stichworte": [
+    "Plugins",
+    "Browser"
+   ]
+  },
+  "menue.hinzufuegen.alle_installierten_plugins_durchsuchen": {
+   "stichworte": [
+    "Plugins",
+    "Browser",
+    "installiert"
+   ]
+  },
+  "taste.browser_step_through_items_with_preview_down": {
+   "hinweis": "Lädt das Element, auf das der Schritt im Browser springt, in den gewählten Kanal (live 19.11.: der leere Sampler hieß danach wie das Sample, FLs Verlauf „Kanal Sample laden“); es spielt nicht nur zur Vorschau. fl_rueckgaengig holt das alte Sample zurück."
+  },
+  "taste.browser_step_through_items_with_preview_up": {
+   "hinweis": "Lädt das Element, auf das der Schritt im Browser springt, in den gewählten Kanal (live 19.11.: der leere Sampler hieß danach wie das Sample, FLs Verlauf „Kanal Sample laden“); es spielt nicht nur zur Vorschau. fl_rueckgaengig holt das alte Sample zurück."
+  }
+ }
+}

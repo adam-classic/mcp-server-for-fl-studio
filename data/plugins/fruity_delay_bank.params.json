@@ -1,0 +1,533 @@
+{
+ "plugin": "Fruity delay bank",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 131,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Dry"
+  },
+  {
+   "i": 1,
+   "name": "Wet"
+  },
+  {
+   "i": 2,
+   "name": "Eingang"
+  },
+  {
+   "i": 3,
+   "name": "Feedback"
+  },
+  {
+   "i": 4,
+   "name": "Delay 1 - Eingangs Panning"
+  },
+  {
+   "i": 5,
+   "name": "Delay 1 - Eingangs Lautstärke"
+  },
+  {
+   "i": 6,
+   "name": "Delay 1 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 7,
+   "name": "Delay 1 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 8,
+   "name": "Delay 1 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 9,
+   "name": "Delay 1 - Feedback Pan"
+  },
+  {
+   "i": 10,
+   "name": "Delay 1 - Feedback Lautstärke"
+  },
+  {
+   "i": 11,
+   "name": "Delay 1 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 12,
+   "name": "Delay 1 - Zeit"
+  },
+  {
+   "i": 13,
+   "name": "Delay 1 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 14,
+   "name": "Delay 1 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 15,
+   "name": "Delay 1 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 16,
+   "name": "Delay 1 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 17,
+   "name": "Delay 1 - Output Pan"
+  },
+  {
+   "i": 18,
+   "name": "Delay 1 - Ausgangslautstärke"
+  },
+  {
+   "i": 19,
+   "name": "Delay 1 - Zum nächsten Delay"
+  },
+  {
+   "i": 20,
+   "name": "Delay 2 - Eingangs Panning"
+  },
+  {
+   "i": 21,
+   "name": "Delay 2 - Eingangs Lautstärke"
+  },
+  {
+   "i": 22,
+   "name": "Delay 2 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 23,
+   "name": "Delay 2 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 24,
+   "name": "Delay 2 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 25,
+   "name": "Delay 2 - Feedback Pan"
+  },
+  {
+   "i": 26,
+   "name": "Delay 2 - Feedback Lautstärke"
+  },
+  {
+   "i": 27,
+   "name": "Delay 2 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 28,
+   "name": "Delay 2 - Zeit"
+  },
+  {
+   "i": 29,
+   "name": "Delay 2 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 30,
+   "name": "Delay 2 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 31,
+   "name": "Delay 2 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 32,
+   "name": "Delay 2 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 33,
+   "name": "Delay 2 - Output Pan"
+  },
+  {
+   "i": 34,
+   "name": "Delay 2 - Ausgangslautstärke"
+  },
+  {
+   "i": 35,
+   "name": "Delay 2 - Zum nächsten Delay"
+  },
+  {
+   "i": 36,
+   "name": "Delay 3 - Eingangs Panning"
+  },
+  {
+   "i": 37,
+   "name": "Delay 3 - Eingangs Lautstärke"
+  },
+  {
+   "i": 38,
+   "name": "Delay 3 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 39,
+   "name": "Delay 3 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 40,
+   "name": "Delay 3 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 41,
+   "name": "Delay 3 - Feedback Pan"
+  },
+  {
+   "i": 42,
+   "name": "Delay 3 - Feedback Lautstärke"
+  },
+  {
+   "i": 43,
+   "name": "Delay 3 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 44,
+   "name": "Delay 3 - Zeit"
+  },
+  {
+   "i": 45,
+   "name": "Delay 3 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 46,
+   "name": "Delay 3 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 47,
+   "name": "Delay 3 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 48,
+   "name": "Delay 3 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 49,
+   "name": "Delay 3 - Output Pan"
+  },
+  {
+   "i": 50,
+   "name": "Delay 3 - Ausgangslautstärke"
+  },
+  {
+   "i": 51,
+   "name": "Delay 3 - Zum nächsten Delay"
+  },
+  {
+   "i": 52,
+   "name": "Delay 4 - Eingangs Panning"
+  },
+  {
+   "i": 53,
+   "name": "Delay 4 - Eingangs Lautstärke"
+  },
+  {
+   "i": 54,
+   "name": "Delay 4 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 55,
+   "name": "Delay 4 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 56,
+   "name": "Delay 4 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 57,
+   "name": "Delay 4 - Feedback Pan"
+  },
+  {
+   "i": 58,
+   "name": "Delay 4 - Feedback Lautstärke"
+  },
+  {
+   "i": 59,
+   "name": "Delay 4 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 60,
+   "name": "Delay 4 - Zeit"
+  },
+  {
+   "i": 61,
+   "name": "Delay 4 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 62,
+   "name": "Delay 4 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 63,
+   "name": "Delay 4 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 64,
+   "name": "Delay 4 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 65,
+   "name": "Delay 4 - Output Pan"
+  },
+  {
+   "i": 66,
+   "name": "Delay 4 - Ausgangslautstärke"
+  },
+  {
+   "i": 67,
+   "name": "Delay 4 - Zum nächsten Delay"
+  },
+  {
+   "i": 68,
+   "name": "Delay 5 - Eingangs Panning"
+  },
+  {
+   "i": 69,
+   "name": "Delay 5 - Eingangs Lautstärke"
+  },
+  {
+   "i": 70,
+   "name": "Delay 5 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 71,
+   "name": "Delay 5 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 72,
+   "name": "Delay 5 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 73,
+   "name": "Delay 5 - Feedback Pan"
+  },
+  {
+   "i": 74,
+   "name": "Delay 5 - Feedback Lautstärke"
+  },
+  {
+   "i": 75,
+   "name": "Delay 5 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 76,
+   "name": "Delay 5 - Zeit"
+  },
+  {
+   "i": 77,
+   "name": "Delay 5 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 78,
+   "name": "Delay 5 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 79,
+   "name": "Delay 5 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 80,
+   "name": "Delay 5 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 81,
+   "name": "Delay 5 - Output Pan"
+  },
+  {
+   "i": 82,
+   "name": "Delay 5 - Ausgangslautstärke"
+  },
+  {
+   "i": 83,
+   "name": "Delay 5 - Zum nächsten Delay"
+  },
+  {
+   "i": 84,
+   "name": "Delay 6 - Eingangs Panning"
+  },
+  {
+   "i": 85,
+   "name": "Delay 6 - Eingangs Lautstärke"
+  },
+  {
+   "i": 86,
+   "name": "Delay 6 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 87,
+   "name": "Delay 6 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 88,
+   "name": "Delay 6 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 89,
+   "name": "Delay 6 - Feedback Pan"
+  },
+  {
+   "i": 90,
+   "name": "Delay 6 - Feedback Lautstärke"
+  },
+  {
+   "i": 91,
+   "name": "Delay 6 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 92,
+   "name": "Delay 6 - Zeit"
+  },
+  {
+   "i": 93,
+   "name": "Delay 6 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 94,
+   "name": "Delay 6 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 95,
+   "name": "Delay 6 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 96,
+   "name": "Delay 6 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 97,
+   "name": "Delay 6 - Output Pan"
+  },
+  {
+   "i": 98,
+   "name": "Delay 6 - Ausgangslautstärke"
+  },
+  {
+   "i": 99,
+   "name": "Delay 6 - Zum nächsten Delay"
+  },
+  {
+   "i": 100,
+   "name": "Delay 7 - Eingangs Panning"
+  },
+  {
+   "i": 101,
+   "name": "Delay 7 - Eingangs Lautstärke"
+  },
+  {
+   "i": 102,
+   "name": "Delay 7 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 103,
+   "name": "Delay 7 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 104,
+   "name": "Delay 7 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 105,
+   "name": "Delay 7 - Feedback Pan"
+  },
+  {
+   "i": 106,
+   "name": "Delay 7 - Feedback Lautstärke"
+  },
+  {
+   "i": 107,
+   "name": "Delay 7 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 108,
+   "name": "Delay 7 - Zeit"
+  },
+  {
+   "i": 109,
+   "name": "Delay 7 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 110,
+   "name": "Delay 7 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 111,
+   "name": "Delay 7 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 112,
+   "name": "Delay 7 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 113,
+   "name": "Delay 7 - Output Pan"
+  },
+  {
+   "i": 114,
+   "name": "Delay 7 - Ausgangslautstärke"
+  },
+  {
+   "i": 115,
+   "name": "Delay 7 - Zum nächsten Delay"
+  },
+  {
+   "i": 116,
+   "name": "Delay 8 - Eingangs Panning"
+  },
+  {
+   "i": 117,
+   "name": "Delay 8 - Eingangs Lautstärke"
+  },
+  {
+   "i": 118,
+   "name": "Delay 8 - Input Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 119,
+   "name": "Delay 8 - Eingangs Filterresonanz / Bandbreite"
+  },
+  {
+   "i": 120,
+   "name": "Delay 8 - Eingangs Filterlautstärke"
+  },
+  {
+   "i": 121,
+   "name": "Delay 8 - Feedback Pan"
+  },
+  {
+   "i": 122,
+   "name": "Delay 8 - Feedback Lautstärke"
+  },
+  {
+   "i": 123,
+   "name": "Delay 8 - Feedback Stereo-Seperation"
+  },
+  {
+   "i": 124,
+   "name": "Delay 8 - Zeit"
+  },
+  {
+   "i": 125,
+   "name": "Delay 8 - Zeitliches Stereo-Offset"
+  },
+  {
+   "i": 126,
+   "name": "Delay 8 - Feedback Filter Cutoff Frequenz"
+  },
+  {
+   "i": 127,
+   "name": "Delay 8 - Feedback Filter Resonanz / Bandbreite"
+  },
+  {
+   "i": 128,
+   "name": "Delay 8 - Feedback Filter Lautstärke"
+  },
+  {
+   "i": 129,
+   "name": "Delay 8 - Output Pan"
+  },
+  {
+   "i": 130,
+   "name": "Delay 8 - Ausgangslautstärke"
+  }
+ ]
+}

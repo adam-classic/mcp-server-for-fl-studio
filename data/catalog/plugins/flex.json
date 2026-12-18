@@ -1,0 +1,3578 @@
+{
+ "quelle": "Erzeugt von tools/import_api_catalog.py --plugins aus data/plugins/flex.params.json. Nicht von Hand ändern: das Plugin mit tools/plugin_params_lesen.py neu lesen und neu erzeugen.",
+ "plugin": "FLEX",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "eintraege": [
+  {
+   "id": "plugin.flex.param.0",
+   "name_de": "FLEX: Lautstärken-Hüllkurve Attack",
+   "name_en": "FLEX: Lautstärken-Hüllkurve Attack",
+   "beschreibung": "Stellt den Regler „Lautstärken-Hüllkurve Attack“ (Parameter 0) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.1",
+   "name_de": "FLEX: Lautstärken-Hüllkurve Hold",
+   "name_en": "FLEX: Lautstärken-Hüllkurve Hold",
+   "beschreibung": "Stellt den Regler „Lautstärken-Hüllkurve Hold“ (Parameter 1) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 1
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.2",
+   "name_de": "FLEX: Lautstärken-Hüllkurve Decay",
+   "name_en": "FLEX: Lautstärken-Hüllkurve Decay",
+   "beschreibung": "Stellt den Regler „Lautstärken-Hüllkurve Decay“ (Parameter 2) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 2
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.3",
+   "name_de": "FLEX: Lautstärke Hüllkurven Sustain",
+   "name_en": "FLEX: Lautstärke Hüllkurven Sustain",
+   "beschreibung": "Stellt den Regler „Lautstärke Hüllkurven Sustain“ (Parameter 3) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 3
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.4",
+   "name_de": "FLEX: Lautstärke Hüllkurven Release",
+   "name_en": "FLEX: Lautstärke Hüllkurven Release",
+   "beschreibung": "Stellt den Regler „Lautstärke Hüllkurven Release“ (Parameter 4) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 4
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.5",
+   "name_de": "FLEX: Filter Hüllkurven Attack",
+   "name_en": "FLEX: Filter Hüllkurven Attack",
+   "beschreibung": "Stellt den Regler „Filter Hüllkurven Attack“ (Parameter 5) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 5
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.6",
+   "name_de": "FLEX: Filter Hüllkurven Halten",
+   "name_en": "FLEX: Filter Hüllkurven Halten",
+   "beschreibung": "Stellt den Regler „Filter Hüllkurven Halten“ (Parameter 6) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 6
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.7",
+   "name_de": "FLEX: Filter Hüllkurven Decay",
+   "name_en": "FLEX: Filter Hüllkurven Decay",
+   "beschreibung": "Stellt den Regler „Filter Hüllkurven Decay“ (Parameter 7) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 7
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.8",
+   "name_de": "FLEX: Filter Hüllkurven Sustain",
+   "name_en": "FLEX: Filter Hüllkurven Sustain",
+   "beschreibung": "Stellt den Regler „Filter Hüllkurven Sustain“ (Parameter 8) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 8
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.9",
+   "name_de": "FLEX: Filter Hüllkurven Release",
+   "name_en": "FLEX: Filter Hüllkurven Release",
+   "beschreibung": "Stellt den Regler „Filter Hüllkurven Release“ (Parameter 9) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 9
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.10",
+   "name_de": "FLEX: Filter",
+   "name_en": "FLEX: Filter",
+   "beschreibung": "Stellt den Regler „Filter“ (Parameter 10) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 10
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.11",
+   "name_de": "FLEX: Vibrato",
+   "name_en": "FLEX: Vibrato",
+   "beschreibung": "Stellt den Regler „Vibrato“ (Parameter 11) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 11
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.12",
+   "name_de": "FLEX: Unison",
+   "name_en": "FLEX: Unison",
+   "beschreibung": "Stellt den Regler „Unison“ (Parameter 12) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 12
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.13",
+   "name_de": "FLEX: Character",
+   "name_en": "FLEX: Character",
+   "beschreibung": "Stellt den Regler „Character“ (Parameter 13) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 13
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.14",
+   "name_de": "FLEX: Reverb",
+   "name_en": "FLEX: Reverb",
+   "beschreibung": "Stellt den Regler „Reverb“ (Parameter 14) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 14
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.15",
+   "name_de": "FLEX: Delay (Parameter 15)",
+   "name_en": "FLEX: Delay (Parameter 15)",
+   "beschreibung": "Stellt den Regler „Delay“ (Parameter 15) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 15
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.16",
+   "name_de": "FLEX: Makro 6",
+   "name_en": "FLEX: Makro 6",
+   "beschreibung": "Stellt den Regler „Makro 6“ (Parameter 16) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 16
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.17",
+   "name_de": "FLEX: Makro 7",
+   "name_en": "FLEX: Makro 7",
+   "beschreibung": "Stellt den Regler „Makro 7“ (Parameter 17) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 17
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.18",
+   "name_de": "FLEX: Filter Cutoff",
+   "name_en": "FLEX: Filter Cutoff",
+   "beschreibung": "Stellt den Regler „Filter Cutoff“ (Parameter 18) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 18
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.19",
+   "name_de": "FLEX: Master Hüllkuventiefe",
+   "name_en": "FLEX: Master Hüllkuventiefe",
+   "beschreibung": "Stellt den Regler „Master Hüllkuventiefe“ (Parameter 19) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 19
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.20",
+   "name_de": "FLEX: Filter-Resonanz",
+   "name_en": "FLEX: Filter-Resonanz",
+   "beschreibung": "Stellt den Regler „Filter-Resonanz“ (Parameter 20) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 20
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.21",
+   "name_de": "FLEX: Post filter cutoff",
+   "name_en": "FLEX: Post filter cutoff",
+   "beschreibung": "Stellt den Regler „Post filter cutoff“ (Parameter 21) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 21
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.22",
+   "name_de": "FLEX: Post filter resonance",
+   "name_en": "FLEX: Post filter resonance",
+   "beschreibung": "Stellt den Regler „Post filter resonance“ (Parameter 22) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 22
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.25",
+   "name_de": "FLEX: Delay Mix",
+   "name_en": "FLEX: Delay Mix",
+   "beschreibung": "Stellt den Regler „Delay Mix“ (Parameter 25) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 25
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.26",
+   "name_de": "FLEX: Delay-Zeit",
+   "name_en": "FLEX: Delay-Zeit",
+   "beschreibung": "Stellt den Regler „Delay-Zeit“ (Parameter 26) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 26
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.27",
+   "name_de": "FLEX: Delay Feedback",
+   "name_en": "FLEX: Delay Feedback",
+   "beschreibung": "Stellt den Regler „Delay Feedback“ (Parameter 27) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 27
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.28",
+   "name_de": "FLEX: Delay Mod",
+   "name_en": "FLEX: Delay Mod",
+   "beschreibung": "Stellt den Regler „Delay Mod“ (Parameter 28) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 28
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.29",
+   "name_de": "FLEX: Delayfarbe",
+   "name_en": "FLEX: Delayfarbe",
+   "beschreibung": "Stellt den Regler „Delayfarbe“ (Parameter 29) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 29
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.30",
+   "name_de": "FLEX: Hall Mix",
+   "name_en": "FLEX: Hall Mix",
+   "beschreibung": "Stellt den Regler „Hall Mix“ (Parameter 30) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 30
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.31",
+   "name_de": "FLEX: Hall Decay",
+   "name_en": "FLEX: Hall Decay",
+   "beschreibung": "Stellt den Regler „Hall Decay“ (Parameter 31) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 31
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.32",
+   "name_de": "FLEX: Hallgröße",
+   "name_en": "FLEX: Hallgröße",
+   "beschreibung": "Stellt den Regler „Hallgröße“ (Parameter 32) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 32
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.33",
+   "name_de": "FLEX: Hall Mod",
+   "name_en": "FLEX: Hall Mod",
+   "beschreibung": "Stellt den Regler „Hall Mod“ (Parameter 33) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 33
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.34",
+   "name_de": "FLEX: Hallfarbe",
+   "name_en": "FLEX: Hallfarbe",
+   "beschreibung": "Stellt den Regler „Hallfarbe“ (Parameter 34) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 34
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.35",
+   "name_de": "FLEX: Limiter Pre-Lautstärke",
+   "name_en": "FLEX: Limiter Pre-Lautstärke",
+   "beschreibung": "Stellt den Regler „Limiter Pre-Lautstärke“ (Parameter 35) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 35
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.36",
+   "name_de": "FLEX: Ausgangslautstärke",
+   "name_en": "FLEX: Ausgangslautstärke",
+   "beschreibung": "Stellt den Regler „Ausgangslautstärke“ (Parameter 36) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 36
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.37",
+   "name_de": "FLEX: Delay (Parameter 37)",
+   "name_en": "FLEX: Delay (Parameter 37)",
+   "beschreibung": "Stellt den Regler „Delay“ (Parameter 37) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 37
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.38",
+   "name_de": "FLEX: Hall",
+   "name_en": "FLEX: Hall",
+   "beschreibung": "Stellt den Regler „Hall“ (Parameter 38) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 38
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.39",
+   "name_de": "FLEX: Tonhöhe",
+   "name_en": "FLEX: Tonhöhe",
+   "beschreibung": "Stellt den Regler „Tonhöhe“ (Parameter 39) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 39
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.40",
+   "name_de": "FLEX: Post-Filter",
+   "name_en": "FLEX: Post-Filter",
+   "beschreibung": "Stellt den Regler „Post-Filter“ (Parameter 40) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 40
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.41",
+   "name_de": "FLEX: Limiter",
+   "name_en": "FLEX: Limiter",
+   "beschreibung": "Stellt den Regler „Limiter“ (Parameter 41) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 41
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.42",
+   "name_de": "FLEX: LMH Mix",
+   "name_en": "FLEX: LMH Mix",
+   "beschreibung": "Stellt den Regler „LMH Mix“ (Parameter 42) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 42
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.flex.param.44",
+   "name_de": "FLEX: Hall Modulations-Geschwindigkeit",
+   "name_en": "FLEX: Hall Modulations-Geschwindigkeit",
+   "beschreibung": "Stellt den Regler „Hall Modulations-Geschwindigkeit“ (Parameter 44) des Plugins „FLEX“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "FLEX"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 44
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "zweck": "Klartext zum Windows-Kürzel, wenn der Nutzer es selbst drücken will und die nackte Taste nicht reicht (fl_mcp.windows.kuerzel.quelle gibt ihn als windows_hinweis mit). Nur live unter Windows Geprüftes, Quelle Image-Line.",
+ "eintraege": {
+  "taste.piano_roll_quick_quantize": {
+   "hinweis": "Unter Windows Strg+Q (nicht Strg+Alt+Q): Image-Lines Kürzel-Seite schreibt „Ctrl/Cmd+Opt+Q“, das Opt gilt nur am Mac; die Seite „Piano roll menu“ schreibt „Ctrl/Opt+Cmd+Q“. FL zeigt im Piano-Roll-Menü „Tools › Schnell quantisieren  Ctrl+Q“. Ohne Auswahl quantisiert es alle Noten.",
+   "beleg": "data/windows/abnahme/kuerzel/pr_zerstoerend_20261129_150524.json (3 von 3 über die id), _150241 (Strg+Q direkt), _145621 (Strg+Alt+Q ohne Wirkung)"
+  },
+  "taste.playlist_consolidate_selected_clips_starting_from_first_clip": {
+   "hinweis": "Erst die Clips in der Playlist markieren (z. B. Strg+A), dann Strg+Alt+C. FL öffnet das Fenster „Rendern auf …“; mit Start (oder Eingabe) entsteht ein Audio-Clip ab dem ersten Clip, die Quell-Clips werden stummgeschaltet. Gleicher Befehl im Playlist-Menü: Tools › Playlist-Auswahl konsolidieren.",
+   "beleg": "data/windows/abnahme/kuerzel/pl_rest_20261129_145214.json (3 von 3)"
+  },
+  "taste.playlist_consolidate_selected_clips_from_start_of_playlist": {
+   "hinweis": "Erst die Clips in der Playlist markieren (z. B. Strg+A), dann Strg+Alt+Umschalt+C. FL öffnet das Fenster „Rendern auf …“; mit Start (oder Eingabe) entsteht ein Audio-Clip ab Takt 1 (Song-Anfang), gut für Stems. Gleicher Befehl im Playlist-Menü: Tools › Playlist-Auswahl konsolidieren.",
+   "beleg": "data/windows/abnahme/kuerzel/pl_rest_20261129_145214.json (3 von 3)"
+  },
+  "wissen.fast_forward": {
+   "hinweis": "0 auf dem Ziffernblock gedrückt halten, während das Lied läuft: so lange spult FL etwa viermal so schnell vor. Einmal kurz drücken bei stehendem Lied tut nichts.",
+   "beleg": "data/windows/abnahme/kuerzel/vorspulen_20261129_145558.json (3 von 3), wissen_transport_20261129_111844.json (kurz gedrückt ohne Wirkung)"
+  },
+  "taste.piano_roll_keyboard_view_mode_toggle": {
+   "hinweis": "Image-Line nennt M für „Klaviatur-Ansicht umschalten“, in FL 2026 unter Windows zeigt M aber keine sichtbare Wirkung (von Hand und über den MCP geprüft). Die Ansicht der Klaviatur stellst du im Piano-Roll-Menü (Pfeil oben links) › Ansicht › Keyboard options um: Klassisch, Modern, Flach, Dunkel oder Liste.",
+   "beleg": "data/windows/abnahme/kuerzel/offen.json (Praxistest mit dem Nutzer 29.11.), Bilder praxis_keyboard_view_mode_toggle_*.png"
+  },
+  "taste.piano_roll_turn_off_selected_chord": {
+   "hinweis": "Wirkt nur, wenn ein Akkord-Stempel aktiv ist (Piano-Roll-Menü › Stempeln, z. B. Major; das runde Stempel-Symbol oben ist dann lila). Umschalt (Shift ⇧)+N schaltet ihn aus, danach setzt ein Klick wieder einzelne Noten.",
+   "beleg": "data/windows/abnahme/kuerzel/offen.json (Praxistest mit dem Nutzer 29.11.)"
+  },
+  "taste.playlist_zoom_on_performance_clips": {
+   "hinweis": "6 in der Playlist, nur im Performance-Modus (Strg+P) und wenn es Performance-Clips gibt; sonst ist der Menüpunkt grau. Achtung: Image-Lines Kürzel-Seite nennt 6 „Zoom auf Performance-Clips“ und Shift+6 „Performance-Zone einpassen“, FLs eigenes Menü (Zoom › Auf Performance-Clips zoomen) zeigt Shift+6. Unter Windows nicht live geprüft.",
+   "beleg": "data/windows/abnahme/kuerzel/handlauf_20261129_174200.json"
+  },
+  "taste.playlist_fit_performance_zone": {
+   "hinweis": "Umschalt (Shift ⇧)+6 in der Playlist, nur im Performance-Modus (Strg+P) und wenn es Performance-Clips gibt; sonst ist der Menüpunkt grau. Achtung: Image-Lines Kürzel-Seite nennt 6 „Zoom auf Performance-Clips“ und Shift+6 „Performance-Zone einpassen“, FLs eigenes Menü (Zoom › Auf Performance-Clips zoomen) zeigt Shift+6. Unter Windows nicht live geprüft.",
+   "beleg": "data/windows/abnahme/kuerzel/handlauf_20261129_174200.json"
+  },
+  "taste.playlist_switch_stretch_mode": {
+   "hinweis": "Umschalt (Shift ⇧)+M in der Playlist schaltet den Stretch-Modus (Symbol ↔ in der Playlist-Leiste leuchtet): Ziehst du dann einen Audio-Clip am Rand, wird er gestreckt statt gekürzt. Noch einmal drücken schaltet ihn aus.",
+   "beleg": "data/windows/abnahme/kuerzel/handlauf_20261129_174200.json"
+  }
+ }
+}

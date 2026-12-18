@@ -1,0 +1,50 @@
+{
+ "quelle": "Erzeugt von tools/build_click_catalog.py aus der Klick-Karte data/clickmaps/plugins/fruity_squeeze.json. Nicht von Hand ändern: Karte ändern und neu erzeugen.",
+ "plugin": "Fruity Squeeze",
+ "eintraege": [
+  {
+   "id": "plugin.fruity_squeeze.klick.plugin_optionen",
+   "name_de": "Fruity Squeeze: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Squeeze: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Squeeze",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_squeeze",
+    "element": "plugin_optionen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Squeeze"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "effekt_einfuegen",
+  "beschreibung": "Effekt-Plugin per Name in eine Mixer-Spur einfügen (erster freier Platz). Der Effekt bleibt auf seinen Standardwerten; den Effekt-Anteil (mix) nur angeben, wenn der Nutzer ihn nennt.",
+  "suchwoerter": [
+    "effekt",
+    "effekt einfügen",
+    "effekt hinzufügen",
+    "einfügen",
+    "drauf",
+    "draufpacken",
+    "insert effekt",
+    "plugin einfügen"
+  ],
+  "stand": "live",
+  "angaben": {
+    "spur": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer der Mixer-Spur",
+      "min": 0
+    },
+    "plugin": {
+      "typ": "str",
+      "pflicht": true,
+      "text": "Name des Effekts"
+    },
+    "mix": {
+      "typ": "float",
+      "pflicht": false,
+      "text": "Effekt-Anteil von 0 bis 1, nur wenn genannt",
+      "min": 0,
+      "max": 1
+    }
+  },
+  "ermitteln": {
+    "slot": {
+      "mit": "freier_slot",
+      "spur": "{{spur}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "plugin.effekt_hinzufuegen",
+      "params": {
+        "plugin": "{{plugin}}",
+        "spur": "{{spur}}"
+      },
+      "erwartet": {
+        "slot": "{{slot}}"
+      }
+    },
+    {
+      "action": "mixer.setPluginMixLevel",
+      "wenn": "mix",
+      "params": {
+        "index": "{{spur}}",
+        "plugIndex": "{{slot}}",
+        "value": "{{mix}}"
+      }
+    }
+  ],
+  "startwerte": {},
+  "meldung": "Der Effekt liegt auf Mixer-Spur {{spur}} in Slot {{slot}} (exakter Name im Ergebnis). Werte habe ich nur gesetzt, wenn du sie genannt hast."
+}

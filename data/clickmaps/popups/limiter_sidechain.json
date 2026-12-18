@@ -1,0 +1,10 @@
+{
+ "fenster": "Fruity Limiter: Menü des Sidechain-Eingangs",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Phase 6, Fruity Limiter auf Mixer-Spur 5 Slot 0 mit einer Sidechain-Route von Spur 6 (Popup 75 × 46: Zeile „(nichts)“, darunter „Insert 6“). Gesucht wird die feste Zeile „(nichts)“; geklickt wird eine Zeile tiefer, auf die erste Quelle (deren Name wechselt).",
+ "erkennung": {"art": "os_popup"},
+ "elemente": {
+  "erster_eingang": {"suchen": true, "art": "klick", "hinweis": null,
+   "bild": {"rahmen": [-25, -29, 52, 14], "datei": "limiter_sidechain.erster_eingang.png"}}
+ }
+}

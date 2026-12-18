@@ -1,0 +1,25 @@
+{
+ "fenster": "Menü der Kanaloptionen (Channel Rack)",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Popup des Pfeils oben links im Channel Rack) Ohne Eintrag: Die Untermenüs dieses Menüs (Ausrichtung Kanalname, Breite Kanal-Schaltfläche) gehen bei x 959 auf, unter Wispr Flows Fenster (Punkt 21).",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "namensausrichtung": {
+   "suchen": true,
+   "art": "zeigen",
+   "hinweis": null,
+   "oeffnet_popup": true,
+   "bild": {
+    "rahmen": [
+     -84,
+     -8,
+     160,
+     15
+    ],
+    "datei": "channel_rack_menue.namensausrichtung.png"
+   }
+  }
+ }
+}

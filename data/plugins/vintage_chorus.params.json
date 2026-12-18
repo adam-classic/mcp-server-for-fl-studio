@@ -1,0 +1,77 @@
+{
+ "plugin": "Vintage Chorus",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 17,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Modus"
+  },
+  {
+   "i": 1,
+   "name": "Link Chorus I+II"
+  },
+  {
+   "i": 2,
+   "name": "Rate"
+  },
+  {
+   "i": 3,
+   "name": "LFO-Typ"
+  },
+  {
+   "i": 4,
+   "name": "LR Phase"
+  },
+  {
+   "i": 5,
+   "name": "Zeit 1"
+  },
+  {
+   "i": 6,
+   "name": "Zeit 2"
+  },
+  {
+   "i": 7,
+   "name": "Mix"
+  },
+  {
+   "i": 8,
+   "name": "Mono Input"
+  },
+  {
+   "i": 9,
+   "name": "Wet invertieren"
+  },
+  {
+   "i": 10,
+   "name": "Feedback"
+  },
+  {
+   "i": 11,
+   "name": "Hochpass"
+  },
+  {
+   "i": 12,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 13,
+   "name": "Rauschen"
+  },
+  {
+   "i": 14,
+   "name": "Noise-Gate"
+  },
+  {
+   "i": 15,
+   "name": "Tempo-Synchronisation"
+  },
+  {
+   "i": 16,
+   "name": "Start phase"
+  }
+ ]
+}

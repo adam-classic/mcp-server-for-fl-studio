@@ -1,0 +1,943 @@
+{
+ "quelle": "Erzeugt von tools/import_api_catalog.py --plugins aus data/plugins/hyper_chorus.params.json. Nicht von Hand ändern: das Plugin mit tools/plugin_params_lesen.py neu lesen und neu erzeugen.",
+ "plugin": "Hyper Chorus",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "eintraege": [
+  {
+   "id": "plugin.hyper_chorus.param.0",
+   "name_de": "Hyper Chorus: Delay",
+   "name_en": "Hyper Chorus: Delay",
+   "beschreibung": "Stellt den Regler „Delay“ (Parameter 0) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.1",
+   "name_de": "Hyper Chorus: Feedback",
+   "name_en": "Hyper Chorus: Feedback",
+   "beschreibung": "Stellt den Regler „Feedback“ (Parameter 1) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 1
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.2",
+   "name_de": "Hyper Chorus: Modulationsrate",
+   "name_en": "Hyper Chorus: Modulationsrate",
+   "beschreibung": "Stellt den Regler „Modulationsrate“ (Parameter 2) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 2
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.3",
+   "name_de": "Hyper Chorus: Modulationstiefe",
+   "name_en": "Hyper Chorus: Modulationstiefe",
+   "beschreibung": "Stellt den Regler „Modulationstiefe“ (Parameter 3) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 3
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.4",
+   "name_de": "Hyper Chorus: Bewegungstiefe",
+   "name_en": "Hyper Chorus: Bewegungstiefe",
+   "beschreibung": "Stellt den Regler „Bewegungstiefe“ (Parameter 4) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 4
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.5",
+   "name_de": "Hyper Chorus: Bewegungsgeschwindigkeit",
+   "name_en": "Hyper Chorus: Bewegungsgeschwindigkeit",
+   "beschreibung": "Stellt den Regler „Bewegungsgeschwindigkeit“ (Parameter 5) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 5
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.6",
+   "name_de": "Hyper Chorus: Delay lines",
+   "name_en": "Hyper Chorus: Delay lines",
+   "beschreibung": "Stellt den Regler „Delay lines“ (Parameter 6) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 6
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.7",
+   "name_de": "Hyper Chorus: Tiefpass",
+   "name_en": "Hyper Chorus: Tiefpass",
+   "beschreibung": "Stellt den Regler „Tiefpass“ (Parameter 7) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 7
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.8",
+   "name_de": "Hyper Chorus: Hochpass",
+   "name_en": "Hyper Chorus: Hochpass",
+   "beschreibung": "Stellt den Regler „Hochpass“ (Parameter 8) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 8
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.9",
+   "name_de": "Hyper Chorus: Mix",
+   "name_en": "Hyper Chorus: Mix",
+   "beschreibung": "Stellt den Regler „Mix“ (Parameter 9) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 9
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.hyper_chorus.param.10",
+   "name_de": "Hyper Chorus: LFO-Phasendifferenz",
+   "name_en": "Hyper Chorus: LFO-Phasendifferenz",
+   "beschreibung": "Stellt den Regler „LFO-Phasendifferenz“ (Parameter 10) des Plugins „Hyper Chorus“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Hyper Chorus"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 10
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  }
+ ]
+}

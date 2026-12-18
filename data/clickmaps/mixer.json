@@ -1,0 +1,143 @@
+{
+ "fenster": "Mixer",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Raster 6 Punkte über die Werkzeugleiste; Slots rechts von Wispr Flow verdeckt) Ersatz-Anker (L9, 17.11. 00:03): Wort „Mixer -“ im Kopf der rechten Leiste mit dem Symbol darunter (1083, 226, 44 × 46), nur fokussiert (unfokussiert liegt dort meist das Channel Rack darüber), Versatz zum Ursprung (588, 222). Effekt-Slots (L10, 17.11., nach Wispr Flow): map_window über das Slot-Feld der aktiven Spur 5 mit Fruity Limiter in Slot 1 (Fensterbild 1086 bis 1302, 280 bis 484, Schritt 6): Slot-Pfeil bei x 1095, Slot 1 Mitte y 289, Slot 10 Mitte 475, Abstand 20,44; Hinweistext „FX-Slot n Optionen“ (leere Slots über die ganze Zeile). Ersatz-Anker neu vermessen 22.11.2026 00:05 (FL 26.1.7, Fensterlage des Nutzers, Mixer fokussiert und damit ganz vorne): Kopf „Mixer - Master“ bei (1196, 263), Hauptanker bei (340, 281) mit Ecke (228, 259); Versatz -495 → -968 (der alte stammte aus einem schmaleren Mixer-Fenster und zeigte 473 Punkte daneben, T18-Befund „breiter Mixer“). Slot-Pfeil seit 28.11.2026 vor jedem Klick gemessen (clicks.MIXER_SLOT, am Kopf der rechten Leiste): Das feste Raster (Pfeil 507 Punkte vom Ursprung) stammte aus dem schmalen Mixer und traf beim breiten „Insert 10“.",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widMixer",
+  "anker": {
+   "bild": "mixer.anker.png",
+   "versatz": [
+    -112,
+    -22
+   ]
+  },
+  "anker_ersatz": [
+   {
+    "bild": "mixer.anker_kopf.png",
+    "versatz": [
+     -968,
+     -4
+    ]
+   }
+  ]
+ },
+ "raster": {},
+ "elemente": {
+  "menue": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Mixer: Menü Mixer-Optionen öffnen",
+   "name_en": "Mixer: open mixer options menu",
+   "beschreibung": "Öffnet das Menü der Mixer-Optionen (Pfeil oben links im Mixer). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Mixer Optionen",
+   "x": 11,
+   "y": 13
+  },
+  "mixer_layout_menu": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Mixer: Menü Mixer-Layout öffnen",
+   "name_en": "Mixer: open mixer layout menu",
+   "beschreibung": "Öffnet das Menü des Mixer-Layouts (Feld „Breit“). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Mixer Layout",
+   "x": 173,
+   "y": 13
+  },
+  "multi_touch_control": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "name_de": "Mixer: Multitouch-Steuerung ein/aus",
+   "name_en": "Mixer: toggle multi-touch control",
+   "beschreibung": "Schaltet die Multitouch-Steuerung des Mixers um (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "pruefung": {
+    "art": "pixel",
+    "rahmen": [
+     -8,
+     -8,
+     16,
+     16
+    ]
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Multitouch-Steuerung",
+   "x": 29,
+   "y": 13
+  },
+  "extra_mixer_track_properties": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "name_de": "Mixer: zusätzliche Pegel- und Stereo-Eigenschaften ein/aus",
+   "name_en": "Mixer: toggle extra mixer track properties",
+   "beschreibung": "Blendet die zusätzlichen Pegel- und Stereo-Eigenschaften der Mixer-Spuren ein oder aus (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "pruefung": {
+    "art": "pixel",
+    "rahmen": [
+     -8,
+     -8,
+     16,
+     16
+    ]
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden",
+   "x": 77,
+   "y": 13
+  },
+  "track_inspector_fx_panel": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "name_de": "Mixer: Spur-Inspektor ein/aus",
+   "name_en": "Mixer: toggle track inspector and FX panel",
+   "beschreibung": "Blendet den Spur-Inspektor mit den Effekt-Slots ein oder aus (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "pruefung": {
+    "art": "pixel",
+    "rahmen": [
+     -8,
+     -8,
+     16,
+     16
+    ]
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Spur-Inspektor ein- / ausblenden",
+   "x": 101,
+   "y": 13
+  },
+  "wellenformen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Wellenformen anzeigen",
+   "x": 53,
+   "y": 13
+  },
+  "neue_spur": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+   "x": 119,
+   "y": 13
+  },
+  "slot_pfeil": {
+   "messen": "mixer_slot",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "hinweis": "FX-Slot"
+  }
+ }
+}

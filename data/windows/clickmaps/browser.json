@@ -1,0 +1,50 @@
+{
+ "fenster": "Browser",
+ "fl_version": "26.1.7",
+ "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %; Elemente aus der Mac-Karte; Anker neu: Kopfleiste oben (2, 84, 40 x 20), Ursprung (0, 81). Mac: 2026-11-16; 2026-12-05 (E-Befund 3, Checkliste 55, FL 26.2): Hauptanker neu ohne Knopf darin, 46 x 18 bei Ursprung + (50, 4) (windows/anker_neu.py)",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widBrowser",
+  "anker": {
+   "bild": "browser.anker_frei.png",
+   "versatz": [
+    -50,
+    -4
+   ],
+   "bild_unfokussiert": "browser.anker_frei_unfokussiert.png"
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "menue": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Browser: Menü Browser-Optionen öffnen",
+   "name_en": "Browser: open browser options menu",
+   "beschreibung": "Öffnet das Menü der Browser-Optionen (Pfeil oben links im Browser). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Browser-Optionen",
+   "x": 11,
+   "y": 13
+  },
+  "collapse_structure": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Struktur einklappen / Zum eingefrorenen Status zurücksetzen",
+   "x": 23,
+   "y": 13
+  },
+  "refresh_content": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Struktur neu einlesen",
+   "x": 41,
+   "y": 13
+  }
+ }
+}

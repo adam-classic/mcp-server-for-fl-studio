@@ -1,0 +1,57 @@
+{
+ "plugin": "Fruity Vocoder",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 12,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "tart-Skala"
+  },
+  {
+   "i": 1,
+   "name": "nd-Skala"
+  },
+  {
+   "i": 2,
+   "name": "Frequenz-Skala"
+  },
+  {
+   "i": 3,
+   "name": "Modulator Frequenzen invertieren"
+  },
+  {
+   "i": 4,
+   "name": "Formante"
+  },
+  {
+   "i": 5,
+   "name": "Bandbreite"
+  },
+  {
+   "i": 6,
+   "name": "Attack"
+  },
+  {
+   "i": 7,
+   "name": "Release"
+  },
+  {
+   "i": 8,
+   "name": "Modulator halten"
+  },
+  {
+   "i": 9,
+   "name": "Modulator-Pegel"
+  },
+  {
+   "i": 10,
+   "name": "Carrier-Pegel"
+  },
+  {
+   "i": 11,
+   "name": "Wet-Pegel"
+  }
+ ]
+}

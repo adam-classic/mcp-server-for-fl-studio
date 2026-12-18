@@ -1,0 +1,45 @@
+{
+ "plugin": "Fruity Phaser",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 9,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Sweep-Frequenz"
+  },
+  {
+   "i": 1,
+   "name": "Minimale Tiefe"
+  },
+  {
+   "i": 2,
+   "name": "Maximale Tiefe"
+  },
+  {
+   "i": 3,
+   "name": "Frequenz Bereich"
+  },
+  {
+   "i": 4,
+   "name": "Stereo"
+  },
+  {
+   "i": 5,
+   "name": "Anzahl der Stufen"
+  },
+  {
+   "i": 6,
+   "name": "Feedback"
+  },
+  {
+   "i": 7,
+   "name": "Dry - Wet"
+  },
+  {
+   "i": 8,
+   "name": "Ausgangs Lautstärke"
+  }
+ ]
+}

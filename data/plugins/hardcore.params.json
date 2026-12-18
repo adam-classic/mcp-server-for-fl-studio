@@ -1,0 +1,689 @@
+{
+ "plugin": "Hardcore",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 179,
+ "ohne_namen": 9,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Master IN Lvl"
+  },
+  {
+   "i": 1,
+   "name": "Master OUT Lvl"
+  },
+  {
+   "i": 2,
+   "name": "EQ Enable"
+  },
+  {
+   "i": 3,
+   "name": "EQ Band 1"
+  },
+  {
+   "i": 4,
+   "name": "EQ Band 2"
+  },
+  {
+   "i": 5,
+   "name": "EQ Band 3"
+  },
+  {
+   "i": 6,
+   "name": "EQ Band 4"
+  },
+  {
+   "i": 7,
+   "name": "EQ Band 5"
+  },
+  {
+   "i": 8,
+   "name": "EQ Band 6"
+  },
+  {
+   "i": 9,
+   "name": "EQ Band 7"
+  },
+  {
+   "i": 10,
+   "name": "EQ Band 8"
+  },
+  {
+   "i": 13,
+   "name": "Box1 - Param 1"
+  },
+  {
+   "i": 14,
+   "name": "Box1 - Param 2"
+  },
+  {
+   "i": 15,
+   "name": "Box1 - Param 3"
+  },
+  {
+   "i": 16,
+   "name": "Box1 - Param 4"
+  },
+  {
+   "i": 17,
+   "name": "Box1 - Param 5"
+  },
+  {
+   "i": 18,
+   "name": "Box2 - Param 1"
+  },
+  {
+   "i": 19,
+   "name": "Box2 - Param 2"
+  },
+  {
+   "i": 20,
+   "name": "Box2 - Param 3"
+  },
+  {
+   "i": 21,
+   "name": "Box2 - Param 4"
+  },
+  {
+   "i": 22,
+   "name": "Box2 - Param 5"
+  },
+  {
+   "i": 23,
+   "name": "Box3 - Param 1"
+  },
+  {
+   "i": 24,
+   "name": "Box3 - Param 2"
+  },
+  {
+   "i": 25,
+   "name": "Box3 - Param 3"
+  },
+  {
+   "i": 26,
+   "name": "Box3 - Param 4"
+  },
+  {
+   "i": 27,
+   "name": "Box3 - Param 5"
+  },
+  {
+   "i": 28,
+   "name": "Box4 - Param 1"
+  },
+  {
+   "i": 29,
+   "name": "Box4 - Param 2"
+  },
+  {
+   "i": 30,
+   "name": "Box4 - Param 3"
+  },
+  {
+   "i": 31,
+   "name": "Box4 - Param 4"
+  },
+  {
+   "i": 32,
+   "name": "Box4 - Param 5"
+  },
+  {
+   "i": 33,
+   "name": "Box5 - Param 1"
+  },
+  {
+   "i": 34,
+   "name": "Box5 - Param 2"
+  },
+  {
+   "i": 35,
+   "name": "Box5 - Param 3"
+  },
+  {
+   "i": 36,
+   "name": "Box5 - Param 4"
+  },
+  {
+   "i": 37,
+   "name": "Box5 - Param 5"
+  },
+  {
+   "i": 39,
+   "name": "Box 1 Enable"
+  },
+  {
+   "i": 40,
+   "name": "Box 2 Enable"
+  },
+  {
+   "i": 41,
+   "name": "Box 3 Enable"
+  },
+  {
+   "i": 42,
+   "name": "Box 4 Enable"
+  },
+  {
+   "i": 43,
+   "name": "Box 5 Enable"
+  },
+  {
+   "i": 50,
+   "name": "MIDI CC 0"
+  },
+  {
+   "i": 51,
+   "name": "MIDI CC 1"
+  },
+  {
+   "i": 52,
+   "name": "MIDI CC 2"
+  },
+  {
+   "i": 53,
+   "name": "MIDI CC 3"
+  },
+  {
+   "i": 54,
+   "name": "MIDI CC 4"
+  },
+  {
+   "i": 55,
+   "name": "MIDI CC 5"
+  },
+  {
+   "i": 56,
+   "name": "MIDI CC 6"
+  },
+  {
+   "i": 57,
+   "name": "MIDI CC 7"
+  },
+  {
+   "i": 58,
+   "name": "MIDI CC 8"
+  },
+  {
+   "i": 59,
+   "name": "MIDI CC 9"
+  },
+  {
+   "i": 60,
+   "name": "MIDI CC 10"
+  },
+  {
+   "i": 61,
+   "name": "MIDI CC 11"
+  },
+  {
+   "i": 62,
+   "name": "MIDI CC 12"
+  },
+  {
+   "i": 63,
+   "name": "MIDI CC 13"
+  },
+  {
+   "i": 64,
+   "name": "MIDI CC 14"
+  },
+  {
+   "i": 65,
+   "name": "MIDI CC 15"
+  },
+  {
+   "i": 66,
+   "name": "MIDI CC 16"
+  },
+  {
+   "i": 67,
+   "name": "MIDI CC 17"
+  },
+  {
+   "i": 68,
+   "name": "MIDI CC 18"
+  },
+  {
+   "i": 69,
+   "name": "MIDI CC 19"
+  },
+  {
+   "i": 70,
+   "name": "MIDI CC 20"
+  },
+  {
+   "i": 71,
+   "name": "MIDI CC 21"
+  },
+  {
+   "i": 72,
+   "name": "MIDI CC 22"
+  },
+  {
+   "i": 73,
+   "name": "MIDI CC 23"
+  },
+  {
+   "i": 74,
+   "name": "MIDI CC 24"
+  },
+  {
+   "i": 75,
+   "name": "MIDI CC 25"
+  },
+  {
+   "i": 76,
+   "name": "MIDI CC 26"
+  },
+  {
+   "i": 77,
+   "name": "MIDI CC 27"
+  },
+  {
+   "i": 78,
+   "name": "MIDI CC 28"
+  },
+  {
+   "i": 79,
+   "name": "MIDI CC 29"
+  },
+  {
+   "i": 80,
+   "name": "MIDI CC 30"
+  },
+  {
+   "i": 81,
+   "name": "MIDI CC 31"
+  },
+  {
+   "i": 82,
+   "name": "MIDI CC 32"
+  },
+  {
+   "i": 83,
+   "name": "MIDI CC 33"
+  },
+  {
+   "i": 84,
+   "name": "MIDI CC 34"
+  },
+  {
+   "i": 85,
+   "name": "MIDI CC 35"
+  },
+  {
+   "i": 86,
+   "name": "MIDI CC 36"
+  },
+  {
+   "i": 87,
+   "name": "MIDI CC 37"
+  },
+  {
+   "i": 88,
+   "name": "MIDI CC 38"
+  },
+  {
+   "i": 89,
+   "name": "MIDI CC 39"
+  },
+  {
+   "i": 90,
+   "name": "MIDI CC 40"
+  },
+  {
+   "i": 91,
+   "name": "MIDI CC 41"
+  },
+  {
+   "i": 92,
+   "name": "MIDI CC 42"
+  },
+  {
+   "i": 93,
+   "name": "MIDI CC 43"
+  },
+  {
+   "i": 94,
+   "name": "MIDI CC 44"
+  },
+  {
+   "i": 95,
+   "name": "MIDI CC 45"
+  },
+  {
+   "i": 96,
+   "name": "MIDI CC 46"
+  },
+  {
+   "i": 97,
+   "name": "MIDI CC 47"
+  },
+  {
+   "i": 98,
+   "name": "MIDI CC 48"
+  },
+  {
+   "i": 99,
+   "name": "MIDI CC 49"
+  },
+  {
+   "i": 100,
+   "name": "MIDI CC 50"
+  },
+  {
+   "i": 101,
+   "name": "MIDI CC 51"
+  },
+  {
+   "i": 102,
+   "name": "MIDI CC 52"
+  },
+  {
+   "i": 103,
+   "name": "MIDI CC 53"
+  },
+  {
+   "i": 104,
+   "name": "MIDI CC 54"
+  },
+  {
+   "i": 105,
+   "name": "MIDI CC 55"
+  },
+  {
+   "i": 106,
+   "name": "MIDI CC 56"
+  },
+  {
+   "i": 107,
+   "name": "MIDI CC 57"
+  },
+  {
+   "i": 108,
+   "name": "MIDI CC 58"
+  },
+  {
+   "i": 109,
+   "name": "MIDI CC 59"
+  },
+  {
+   "i": 110,
+   "name": "MIDI CC 60"
+  },
+  {
+   "i": 111,
+   "name": "MIDI CC 61"
+  },
+  {
+   "i": 112,
+   "name": "MIDI CC 62"
+  },
+  {
+   "i": 113,
+   "name": "MIDI CC 63"
+  },
+  {
+   "i": 114,
+   "name": "MIDI CC 64"
+  },
+  {
+   "i": 115,
+   "name": "MIDI CC 65"
+  },
+  {
+   "i": 116,
+   "name": "MIDI CC 66"
+  },
+  {
+   "i": 117,
+   "name": "MIDI CC 67"
+  },
+  {
+   "i": 118,
+   "name": "MIDI CC 68"
+  },
+  {
+   "i": 119,
+   "name": "MIDI CC 69"
+  },
+  {
+   "i": 120,
+   "name": "MIDI CC 70"
+  },
+  {
+   "i": 121,
+   "name": "MIDI CC 71"
+  },
+  {
+   "i": 122,
+   "name": "MIDI CC 72"
+  },
+  {
+   "i": 123,
+   "name": "MIDI CC 73"
+  },
+  {
+   "i": 124,
+   "name": "MIDI CC 74"
+  },
+  {
+   "i": 125,
+   "name": "MIDI CC 75"
+  },
+  {
+   "i": 126,
+   "name": "MIDI CC 76"
+  },
+  {
+   "i": 127,
+   "name": "MIDI CC 77"
+  },
+  {
+   "i": 128,
+   "name": "MIDI CC 78"
+  },
+  {
+   "i": 129,
+   "name": "MIDI CC 79"
+  },
+  {
+   "i": 130,
+   "name": "MIDI CC 80"
+  },
+  {
+   "i": 131,
+   "name": "MIDI CC 81"
+  },
+  {
+   "i": 132,
+   "name": "MIDI CC 82"
+  },
+  {
+   "i": 133,
+   "name": "MIDI CC 83"
+  },
+  {
+   "i": 134,
+   "name": "MIDI CC 84"
+  },
+  {
+   "i": 135,
+   "name": "MIDI CC 85"
+  },
+  {
+   "i": 136,
+   "name": "MIDI CC 86"
+  },
+  {
+   "i": 137,
+   "name": "MIDI CC 87"
+  },
+  {
+   "i": 138,
+   "name": "MIDI CC 88"
+  },
+  {
+   "i": 139,
+   "name": "MIDI CC 89"
+  },
+  {
+   "i": 140,
+   "name": "MIDI CC 90"
+  },
+  {
+   "i": 141,
+   "name": "MIDI CC 91"
+  },
+  {
+   "i": 142,
+   "name": "MIDI CC 92"
+  },
+  {
+   "i": 143,
+   "name": "MIDI CC 93"
+  },
+  {
+   "i": 144,
+   "name": "MIDI CC 94"
+  },
+  {
+   "i": 145,
+   "name": "MIDI CC 95"
+  },
+  {
+   "i": 146,
+   "name": "MIDI CC 96"
+  },
+  {
+   "i": 147,
+   "name": "MIDI CC 97"
+  },
+  {
+   "i": 148,
+   "name": "MIDI CC 98"
+  },
+  {
+   "i": 149,
+   "name": "MIDI CC 99"
+  },
+  {
+   "i": 150,
+   "name": "MIDI CC 100"
+  },
+  {
+   "i": 151,
+   "name": "MIDI CC 101"
+  },
+  {
+   "i": 152,
+   "name": "MIDI CC 102"
+  },
+  {
+   "i": 153,
+   "name": "MIDI CC 103"
+  },
+  {
+   "i": 154,
+   "name": "MIDI CC 104"
+  },
+  {
+   "i": 155,
+   "name": "MIDI CC 105"
+  },
+  {
+   "i": 156,
+   "name": "MIDI CC 106"
+  },
+  {
+   "i": 157,
+   "name": "MIDI CC 107"
+  },
+  {
+   "i": 158,
+   "name": "MIDI CC 108"
+  },
+  {
+   "i": 159,
+   "name": "MIDI CC 109"
+  },
+  {
+   "i": 160,
+   "name": "MIDI CC 110"
+  },
+  {
+   "i": 161,
+   "name": "MIDI CC 111"
+  },
+  {
+   "i": 162,
+   "name": "MIDI CC 112"
+  },
+  {
+   "i": 163,
+   "name": "MIDI CC 113"
+  },
+  {
+   "i": 164,
+   "name": "MIDI CC 114"
+  },
+  {
+   "i": 165,
+   "name": "MIDI CC 115"
+  },
+  {
+   "i": 166,
+   "name": "MIDI CC 116"
+  },
+  {
+   "i": 167,
+   "name": "MIDI CC 117"
+  },
+  {
+   "i": 168,
+   "name": "MIDI CC 118"
+  },
+  {
+   "i": 169,
+   "name": "MIDI CC 119"
+  },
+  {
+   "i": 170,
+   "name": "MIDI CC 120"
+  },
+  {
+   "i": 171,
+   "name": "MIDI CC 121"
+  },
+  {
+   "i": 172,
+   "name": "MIDI CC 122"
+  },
+  {
+   "i": 173,
+   "name": "MIDI CC 123"
+  },
+  {
+   "i": 174,
+   "name": "MIDI CC 124"
+  },
+  {
+   "i": 175,
+   "name": "MIDI CC 125"
+  },
+  {
+   "i": 176,
+   "name": "MIDI CC 126"
+  },
+  {
+   "i": 177,
+   "name": "MIDI CC 127"
+  },
+  {
+   "i": 178,
+   "name": "Chn. Aftertouch"
+  }
+ ]
+}

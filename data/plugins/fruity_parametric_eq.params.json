@@ -1,0 +1,125 @@
+{
+ "plugin": "Fruity parametric EQ",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 29,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Band 1 Lautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Band 2 Lautstärke"
+  },
+  {
+   "i": 2,
+   "name": "Band 3 Lautstärke"
+  },
+  {
+   "i": 3,
+   "name": "Band 4 Lautstärke"
+  },
+  {
+   "i": 4,
+   "name": "Band 5 Lautstärke"
+  },
+  {
+   "i": 5,
+   "name": "Band 6 Lautstärke"
+  },
+  {
+   "i": 6,
+   "name": "Band 7 Lautstärke"
+  },
+  {
+   "i": 7,
+   "name": "Band 1 Frequenz"
+  },
+  {
+   "i": 8,
+   "name": "Band 2 Frequenz"
+  },
+  {
+   "i": 9,
+   "name": "Band 3 Frequenz"
+  },
+  {
+   "i": 10,
+   "name": "Band 4 Frequenz"
+  },
+  {
+   "i": 11,
+   "name": "Band 5 Frequenz"
+  },
+  {
+   "i": 12,
+   "name": "Band 6 Frequenz"
+  },
+  {
+   "i": 13,
+   "name": "Band 7 Frequenz"
+  },
+  {
+   "i": 14,
+   "name": "Band 1 Breite"
+  },
+  {
+   "i": 15,
+   "name": "Band 2 Breite"
+  },
+  {
+   "i": 16,
+   "name": "Band 3 Breite"
+  },
+  {
+   "i": 17,
+   "name": "Band 4 Breite"
+  },
+  {
+   "i": 18,
+   "name": "Band 5 Breite"
+  },
+  {
+   "i": 19,
+   "name": "Band 6 Breite"
+  },
+  {
+   "i": 20,
+   "name": "Band 7 Breite"
+  },
+  {
+   "i": 21,
+   "name": "Band 1 Typ"
+  },
+  {
+   "i": 22,
+   "name": "Band 2 Typ"
+  },
+  {
+   "i": 23,
+   "name": "Band 3 Typ"
+  },
+  {
+   "i": 24,
+   "name": "Band 4 Typ"
+  },
+  {
+   "i": 25,
+   "name": "Band 5 Typ"
+  },
+  {
+   "i": 26,
+   "name": "Band 6 Typ"
+  },
+  {
+   "i": 27,
+   "name": "Band 7 Typ"
+  },
+  {
+   "i": 28,
+   "name": "Haupt-Lautstärke"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__computer-use__.*|mcp__remote-devices__computer.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "timeout": 10,
+            "args": ["run", "--frozen", "--no-sync", "--directory", "${CLAUDE_PLUGIN_ROOT}", "python", "tools/luecke_melden.py"]
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__(plugin_fl-studio-mcp_)?fl-studio__fl_(ausfuehren|rueckgaengig|rezept|fenster|kalibrieren|noten)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "timeout": 10,
+            "args": ["run", "--frozen", "--no-sync", "--directory", "${CLAUDE_PLUGIN_ROOT}", "python", "tools/ja_knopf.py"]
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__computer-use__.*|mcp__remote-devices__computer.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "timeout": 10,
+            "async": true,
+            "args": ["run", "--frozen", "--no-sync", "--directory", "${CLAUDE_PLUGIN_ROOT}", "python", "tools/luecke_melden.py"]
+          }
+        ]
+      }
+    ]
+  }
+}

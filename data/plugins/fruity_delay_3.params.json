@@ -1,0 +1,113 @@
+{
+ "plugin": "Fruity Delay 3",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 26,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Wet Eingabe"
+  },
+  {
+   "i": 1,
+   "name": "Delay-Typ"
+  },
+  {
+   "i": 2,
+   "name": "Tempo-Synchronisation"
+  },
+  {
+   "i": 3,
+   "name": "Tonhöhe behalten"
+  },
+  {
+   "i": 4,
+   "name": "Zeit"
+  },
+  {
+   "i": 5,
+   "name": "Delay time R/L offset"
+  },
+  {
+   "i": 6,
+   "name": "Zeitglättung"
+  },
+  {
+   "i": 7,
+   "name": "Stereoverbreitung"
+  },
+  {
+   "i": 8,
+   "name": "Modulationsrate"
+  },
+  {
+   "i": 9,
+   "name": "Modulationszeit"
+  },
+  {
+   "i": 10,
+   "name": "Modulationscutoff"
+  },
+  {
+   "i": 11,
+   "name": "Diffusions-Pegel"
+  },
+  {
+   "i": 12,
+   "name": "Diffusionsausbreitung"
+  },
+  {
+   "i": 13,
+   "name": "Verzerrungs-Typ"
+  },
+  {
+   "i": 14,
+   "name": "Feedback-Pegel"
+  },
+  {
+   "i": 15,
+   "name": "Filter-Modus"
+  },
+  {
+   "i": 16,
+   "name": "Feedback Cutoff"
+  },
+  {
+   "i": 17,
+   "name": "Feedback-Resonanz"
+  },
+  {
+   "i": 18,
+   "name": "Verzerrung"
+  },
+  {
+   "i": 19,
+   "name": "Verzerrung"
+  },
+  {
+   "i": 20,
+   "name": "Verzerrung"
+  },
+  {
+   "i": 21,
+   "name": "Sampleraten-Reduktion"
+  },
+  {
+   "i": 22,
+   "name": "Bit-Reduktion"
+  },
+  {
+   "i": 23,
+   "name": "Wet Ausgabe"
+  },
+  {
+   "i": 24,
+   "name": "Ausgabeton"
+  },
+  {
+   "i": 25,
+   "name": "Dry Ausgang\r\n"
+  }
+ ]
+}

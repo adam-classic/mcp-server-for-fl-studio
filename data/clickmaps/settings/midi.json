@@ -1,0 +1,291 @@
+{
+ "fenster": "Einstellungen: MIDI-Seite",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; L10 l10_karten midi_seite (B1: F10, map_window über das ganze Fenster 668 × 850, Schritt 14, nur Hover, nichts geklickt, nichts geändert). Nur Hilfselemente ohne Katalog-Einträge; jede Einstellung trägt nie_klicken (Regel des Generators für die MIDI-Seite, B1: nichts ändern), auch Reiter und Schließen (die MIDI-Karte ist reine Ansichtskarte; geschlossen wird über die Fenster-Route).",
+ "erkennung": {
+  "art": "os_titel",
+  "caption_beginnt": "Einstellungen - MIDI"
+ },
+ "elemente": {
+  "schliessen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Schließen",
+   "x": 651.0,
+   "y": 7.0,
+   "nie_klicken": true
+  },
+  "reiter_midi_ein_ausgangsgeraete": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Ein- / Ausgangsgeräte",
+   "x": 21.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_audiogeraete_mixer": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Audiogeräte / Mixer",
+   "x": 77.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_system_verschiedenes": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "System / Verschiedenes",
+   "x": 147.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_dateien_ordner": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Dateien & Ordner",
+   "x": 217.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_optik_und_haptik": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Optik und Haptik",
+   "x": 287.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_aktuelles_projekt": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Aktuelles Projekt",
+   "x": 371.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_projekt_informationen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Projekt-Informationen",
+   "x": 427.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_debugging_log": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Debugging-Log",
+   "x": 497.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_account_information": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Account information",
+   "x": 567.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "reiter_ueber_fl_studio": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Über FL Studio",
+   "x": 623.0,
+   "y": 49.0,
+   "nie_klicken": true
+  },
+  "installierte_midi_ausgabegeraete": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Installierte MIDI-Ausgabegeräte",
+   "x": 329.0,
+   "y": 175.0,
+   "nie_klicken": true
+  },
+  "abschliessen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Abschließen",
+   "x": 357.0,
+   "y": 217.0,
+   "nie_klicken": true
+  },
+  "master_synchronisation_an_dieses_geraet": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Master-Synchronisation an dieses Gerät ausgeben",
+   "x": 105.0,
+   "y": 259.0,
+   "nie_klicken": true
+  },
+  "sende_alle_note_off_befehle_beim_initial": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Sende alle Note-Off befehle beim Initialisieren und nach dem",
+   "x": 231.0,
+   "y": 259.0,
+   "nie_klicken": true
+  },
+  "auf_port_nummer_zugreifen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Auf Port-Nummer zugreifen",
+   "x": 609.0,
+   "y": 259.0,
+   "nie_klicken": true
+  },
+  "midi_master_clock_sync_offset_millisekun": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Master-Clock-Sync-Offset (Millisekunden)",
+   "x": 245.0,
+   "y": 301.0,
+   "nie_klicken": true
+  },
+  "installierte_midi_geraete": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Installierte MIDI-Geräte",
+   "x": 329.0,
+   "y": 441.0,
+   "nie_klicken": true
+  },
+  "eingaben_von_diesem_geraet_zulassen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Eingaben von diesem Gerät zulassen",
+   "x": 105.0,
+   "y": 525.0,
+   "nie_klicken": true
+  },
+  "angeschlossener_controller_typ": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Angeschlossener Controller-Typ",
+   "x": 343.0,
+   "y": 525.0,
+   "nie_klicken": true
+  },
+  "sktipt_information": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Sktipt information",
+   "x": 497.0,
+   "y": 525.0,
+   "nie_klicken": true
+  },
+  "eingabe_feedback_port_nummer": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Eingabe / Feedback Port-Nummer",
+   "x": 609.0,
+   "y": 525.0,
+   "nie_klicken": true
+  },
+  "verknuepfungsziel_fuer_note_on_anschlags": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Verknüpfungsziel für Note-On-Anschlagsstärke (Velocity)",
+   "x": 91.0,
+   "y": 567.0,
+   "nie_klicken": true
+  },
+  "mapping_kurve_beabeiten": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Mapping-Kurve beabeiten",
+   "x": 147.0,
+   "y": 567.0,
+   "nie_klicken": true
+  },
+  "midi_kanal_fuer_die_omni_generator_vorho": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Kanal für die Omni-Generator-Vorhören",
+   "x": 609.0,
+   "y": 567.0,
+   "nie_klicken": true
+  },
+  "verknuepfungsziel_fuer_release_anschlags": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Verknüpfungsziel für Release-Anschlagsstärke",
+   "x": 91.0,
+   "y": 595.0,
+   "nie_klicken": true
+  },
+  "mapping_kurve_beabeiten_2": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Mapping-Kurve beabeiten",
+   "x": 147.0,
+   "y": 595.0,
+   "nie_klicken": true
+  },
+  "midi_kanal_fuer_das_ansprechen_von_song": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Kanal für das ansprechen von Song-Markern",
+   "x": 609.0,
+   "y": 595.0,
+   "nie_klicken": true
+  },
+  "interne_parameter_aendern_sich_erst_wenn": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Interne Parameter ändern sich erst, wenn der Controller-Eing",
+   "x": 175.0,
+   "y": 623.0,
+   "nie_klicken": true
+  },
+  "midi_kanal_fuer_den_playlist_live_modus": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Kanal für den Playlist Live-Modus",
+   "x": 609.0,
+   "y": 623.0,
+   "nie_klicken": true
+  },
+  "steuerung_durch_erkannte_image_line_remo": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Steuerung durch erkannte Image-Line-Remote-Controller zulass",
+   "x": 175.0,
+   "y": 637.0,
+   "nie_klicken": true
+  },
+  "midi_kanal_fuer_das_stummschalten_von_ge": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Kanal für das Stummschalten von Generatoren",
+   "x": 609.0,
+   "y": 651.0,
+   "nie_klicken": true
+  },
+  "deaktivieren_um_sustain_wert_an_plugins": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Deaktivieren, um Sustain-Wert an Plugins auszugeben",
+   "x": 175.0,
+   "y": 665.0,
+   "nie_klicken": true
+  },
+  "modus_fuer_generator_stummschaltung": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Modus für Generator-Stummschaltung",
+   "x": 525.0,
+   "y": 679.0,
+   "nie_klicken": true
+  },
+  "midi_externe_clock_sync_offset_milliseku": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "MIDI-Externe-Clock-Sync-Offset (Millisekunden)",
+   "x": 609.0,
+   "y": 735.0,
+   "nie_klicken": true
+  }
+ }
+}

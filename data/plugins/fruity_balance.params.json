@@ -1,0 +1,17 @@
+{
+ "plugin": "Fruity Balance",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 2,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Balance"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärke"
+  }
+ ]
+}

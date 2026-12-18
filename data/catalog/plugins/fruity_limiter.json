@@ -1,0 +1,1538 @@
+{
+ "quelle": "Erzeugt von tools/import_api_catalog.py --plugins aus data/plugins/fruity_limiter.params.json. Nicht von Hand ändern: das Plugin mit tools/plugin_params_lesen.py neu lesen und neu erzeugen.",
+ "plugin": "Fruity Limiter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "eintraege": [
+  {
+   "id": "plugin.fruity_limiter.param.0",
+   "name_de": "Fruity Limiter: Lautstärke",
+   "name_en": "Fruity Limiter: Lautstärke",
+   "beschreibung": "Stellt den Regler „Lautstärke“ (Parameter 0) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.1",
+   "name_de": "Fruity Limiter: Soft-Saturations Schwellenwert",
+   "name_en": "Fruity Limiter: Soft-Saturations Schwellenwert",
+   "beschreibung": "Stellt den Regler „Soft-Saturations Schwellenwert“ (Parameter 1) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 1
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.2",
+   "name_de": "Fruity Limiter: Limiter Obergrenze",
+   "name_en": "Fruity Limiter: Limiter Obergrenze",
+   "beschreibung": "Stellt den Regler „Limiter Obergrenze“ (Parameter 2) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 2
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.3",
+   "name_de": "Fruity Limiter: Limiter Attack-Zeit",
+   "name_en": "Fruity Limiter: Limiter Attack-Zeit",
+   "beschreibung": "Stellt den Regler „Limiter Attack-Zeit“ (Parameter 3) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 3
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.4",
+   "name_de": "Fruity Limiter: Limiter Attack-Kurve",
+   "name_en": "Fruity Limiter: Limiter Attack-Kurve",
+   "beschreibung": "Stellt den Regler „Limiter Attack-Kurve“ (Parameter 4) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 4
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.5",
+   "name_de": "Fruity Limiter: Limiter Release-zeit",
+   "name_en": "Fruity Limiter: Limiter Release-zeit",
+   "beschreibung": "Stellt den Regler „Limiter Release-zeit“ (Parameter 5) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 5
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.6",
+   "name_de": "Fruity Limiter: Limiter Release-Kurve",
+   "name_en": "Fruity Limiter: Limiter Release-Kurve",
+   "beschreibung": "Stellt den Regler „Limiter Release-Kurve“ (Parameter 6) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 6
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.7",
+   "name_de": "Fruity Limiter: Limiter Peak-Zeitfenster",
+   "name_en": "Fruity Limiter: Limiter Peak-Zeitfenster",
+   "beschreibung": "Stellt den Regler „Limiter Peak-Zeitfenster“ (Parameter 7) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 7
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.8",
+   "name_de": "Fruity Limiter: Kompressor Schwellenwert",
+   "name_en": "Fruity Limiter: Kompressor Schwellenwert",
+   "beschreibung": "Stellt den Regler „Kompressor Schwellenwert“ (Parameter 8) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 8
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.9",
+   "name_de": "Fruity Limiter: Kompressor-Verhältnis",
+   "name_en": "Fruity Limiter: Kompressor-Verhältnis",
+   "beschreibung": "Stellt den Regler „Kompressor-Verhältnis“ (Parameter 9) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 9
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.10",
+   "name_de": "Fruity Limiter: Kompressor-Knie",
+   "name_en": "Fruity Limiter: Kompressor-Knie",
+   "beschreibung": "Stellt den Regler „Kompressor-Knie“ (Parameter 10) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 10
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.11",
+   "name_de": "Fruity Limiter: Kompressor Attack-Zeit",
+   "name_en": "Fruity Limiter: Kompressor Attack-Zeit",
+   "beschreibung": "Stellt den Regler „Kompressor Attack-Zeit“ (Parameter 11) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 11
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.12",
+   "name_de": "Fruity Limiter: Kompressor Release-Zeit",
+   "name_en": "Fruity Limiter: Kompressor Release-Zeit",
+   "beschreibung": "Stellt den Regler „Kompressor Release-Zeit“ (Parameter 12) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 12
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.13",
+   "name_de": "Fruity Limiter: Kompressor-Kurve",
+   "name_en": "Fruity Limiter: Kompressor-Kurve",
+   "beschreibung": "Stellt den Regler „Kompressor-Kurve“ (Parameter 13) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 13
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.14",
+   "name_de": "Fruity Limiter: Kompressor RMS-Zeitfenster",
+   "name_en": "Fruity Limiter: Kompressor RMS-Zeitfenster",
+   "beschreibung": "Stellt den Regler „Kompressor RMS-Zeitfenster“ (Parameter 14) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 14
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.15",
+   "name_de": "Fruity Limiter: Rausch-Lautstärke",
+   "name_en": "Fruity Limiter: Rausch-Lautstärke",
+   "beschreibung": "Stellt den Regler „Rausch-Lautstärke“ (Parameter 15) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 15
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.16",
+   "name_de": "Fruity Limiter: Rausch-Schwellenwert",
+   "name_en": "Fruity Limiter: Rausch-Schwellenwert",
+   "beschreibung": "Stellt den Regler „Rausch-Schwellenwert“ (Parameter 16) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 16
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.fruity_limiter.param.17",
+   "name_de": "Fruity Limiter: Rausch Release-Zeit",
+   "name_en": "Fruity Limiter: Rausch Release-Zeit",
+   "beschreibung": "Stellt den Regler „Rausch Release-Zeit“ (Parameter 17) des Plugins „Fruity Limiter“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Fruity Limiter"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 17
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  }
+ ]
+}

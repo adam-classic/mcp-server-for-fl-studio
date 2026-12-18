@@ -1,0 +1,49 @@
+{
+ "plugin": "Emphasis",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 10,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Bypass"
+  },
+  {
+   "i": 1,
+   "name": "Delta"
+  },
+  {
+   "i": 2,
+   "name": "Hüllkurven-Ordnung"
+  },
+  {
+   "i": 3,
+   "name": "True peak erkennung "
+  },
+  {
+   "i": 4,
+   "name": "Kanal-Modus"
+  },
+  {
+   "i": 5,
+   "name": "Emphasis-Modus"
+  },
+  {
+   "i": 6,
+   "name": "Eingangslautstärke"
+  },
+  {
+   "i": 7,
+   "name": "Verlinkung"
+  },
+  {
+   "i": 8,
+   "name": "Emphasis-Stärke"
+  },
+  {
+   "i": 9,
+   "name": "Ausgangsobergrenze"
+  }
+ ]
+}

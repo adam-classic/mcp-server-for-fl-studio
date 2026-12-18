@@ -1,0 +1,40 @@
+{
+ "fenster": "Mixer: Menü eines belegten Effekt-Slots",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; L10 l10_karten slot_popup (Fruity Limiter in Slot 1 von Spur 5, Popup 311 × 559): „Ersetzen ›“ (Untermenü der Plugins) und „Löschen... (E)“ als gesuchte Elemente (Bild der Zeile)",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "ersetzen": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -32,
+     -7,
+     64,
+     14
+    ],
+    "datei": "mixer_slot.ersetzen.png"
+   },
+   "oeffnet_popup": true
+  },
+  "loeschen": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -40,
+     -7,
+     80,
+     14
+    ],
+    "datei": "mixer_slot.loeschen.png"
+   },
+   "destruktiv": true
+  }
+ }
+}

@@ -1,0 +1,3549 @@
+{
+ "quelle": "Task 16 Etappe 1: Fortschritt je Plugin (tests/abnahme/etappe1.py); Liste aus names.einlesen, nie von Hand gepflegt",
+ "begonnen": "2026-11-16 16:09:32",
+ "liste": {
+  "effekt": [
+   "Control Surface",
+   "Fruity Formula Controller",
+   "Fruity Peak Controller",
+   "Fruity X-Y Controller",
+   "Fruity X-Y-Z Controller",
+   "Fruity Convolver",
+   "Fruity Delay 2",
+   "Fruity Delay 3",
+   "Fruity Delay Bank",
+   "Fruity Reeverb 2",
+   "LuxeVerb",
+   "Multiband Delay",
+   "Distructor",
+   "Fruity Blood Overdrive",
+   "Fruity Fast Dist",
+   "Fruity Soft Clipper",
+   "Fruity Squeeze",
+   "Fruity WaveShaper",
+   "Hardcore",
+   "Emphasis",
+   "Emphasizer",
+   "Fruity Compressor",
+   "Fruity Limiter",
+   "Fruity Multiband Compressor",
+   "Maximus",
+   "Soundgoodizer",
+   "Transient Processor",
+   "EQUO",
+   "Frequency Splitter",
+   "Fruity Filter",
+   "Fruity Love Philter",
+   "Fruity Parametric EQ",
+   "Fruity Parametric EQ 2",
+   "Fruity Chorus",
+   "Fruity Flanger",
+   "Fruity Flangus",
+   "Fruity Phaser",
+   "Hyper Chorus",
+   "Vintage Chorus",
+   "Vintage Phaser",
+   "Fruity Balance",
+   "Fruity PanOMatic",
+   "Fruity Send",
+   "Fruity Stereo Enhancer",
+   "Fruity Stereo Shaper",
+   "Spreader",
+   "Edison",
+   "Effector",
+   "FL Studio Mobile Rack FX",
+   "Frequency Shifter",
+   "Fruity Scratcher",
+   "Fruity Vocoder",
+   "Gross Beat",
+   "Low Lifter",
+   "Newtime",
+   "Newtone",
+   "Pitch Shifter",
+   "Pitcher",
+   "Transporter",
+   "Vocodex",
+   "Transmitter",
+   "Patcher",
+   "VFX Color Mapper",
+   "VFX Envelope",
+   "VFX Key Mapper",
+   "VFX Keyboard Splitter",
+   "VFX Level Scaler",
+   "VFX Script",
+   "VFX Sequencer",
+   "Fruity Big Clock",
+   "Fruity dB Meter",
+   "Fruity HTML NoteBook",
+   "Fruity NoteBook",
+   "Fruity NoteBook 2",
+   "Fruity Spectroman",
+   "Tuner",
+   "Wave Candy",
+   "ZGameEditor Visualizer",
+   "Splice Sounds Listener"
+  ],
+  "generator": [
+   "Fruity Envelope Controller",
+   "Fruity Keyboard Controller",
+   "BassDrum",
+   "Drumaxx",
+   "Drumpad",
+   "FPC",
+   "Fruit Kick",
+   "Fruity DrumSynth Live",
+   "Fruity Slicer",
+   "Fruity Slicer 2",
+   "Ogun",
+   "Slicex",
+   "MIDI Out",
+   "Audio Clip",
+   "Automation Clip",
+   "BooBass",
+   "FL Keys",
+   "FL Studio Mobile",
+   "FL Studio Mobile Rack",
+   "Fruity Voltage Controller",
+   "Layer",
+   "SoundFont Player",
+   "Patcher",
+   "VFX Color Mapper",
+   "VFX Envelope",
+   "VFX Key Mapper",
+   "VFX Keyboard Splitter",
+   "VFX Level Scaler",
+   "VFX Script",
+   "VFX Sequencer",
+   "DirectWave",
+   "Fruity Granulizer",
+   "Sampler",
+   "Wave Traveller",
+   "3x Osc",
+   "FLEX",
+   "Fruity DX10",
+   "GMS",
+   "Harmless",
+   "Kepler",
+   "Kepler Exo",
+   "MiniSynth",
+   "PoiZone",
+   "Sawer",
+   "SimSynth",
+   "Sytrus",
+   "Toxic Biohazard",
+   "Transistor Bass",
+   "Autogun",
+   "BeepMap",
+   "Harmor",
+   "Morphine",
+   "Plucked!",
+   "Sakura",
+   "Fruity Dance",
+   "Fruity Video Player",
+   "Dubler Midi Capture",
+   "Splice Sounds"
+  ]
+ },
+ "stuecke": {
+  "Fruity Limiter": {
+   "art": "effekt",
+   "status": "vorher_fertig"
+  },
+  "Fruity Compressor": {
+   "art": "effekt",
+   "status": "vorher_fertig"
+  },
+  "Fruity Chorus": {
+   "art": "effekt",
+   "status": "vorher_fertig"
+  },
+  "Fruity Delay 3": {
+   "art": "effekt",
+   "status": "vorher_fertig"
+  },
+  "Control Surface": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:09:32",
+   "zeiten": {
+    "laden_s": 1.82,
+    "params_s": 62.97,
+    "gesamt_s": 72.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Control Surface",
+   "params_rc": 0,
+   "anzahl": 2048,
+   "ohne_namen": 2048,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Formula Controller": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:42:46",
+   "zeiten": {
+    "laden_s": 1.03,
+    "params_s": 0.1,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity formula controller",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Peak Controller": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:42:54",
+   "zeiten": {
+    "laden_s": 0.57,
+    "params_s": 0.09,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity peak controller",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 10,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity X-Y Controller": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:02",
+   "zeiten": {
+    "laden_s": 0.59,
+    "params_s": 0.11,
+    "gesamt_s": 8.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity X-Y controller",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 10,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity X-Y-Z Controller": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:11:23",
+   "zeiten": {
+    "laden_s": 1.53,
+    "params_s": 0.07,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity X-Y-Z Controller",
+   "params_rc": 0,
+   "anzahl": 11,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Convolver": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:11:50",
+   "zeiten": {
+    "laden_s": 1.4,
+    "params_s": 0.08
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Convolver",
+   "params_rc": 0,
+   "anzahl": 4,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen"
+   ],
+   "status": "fertig",
+   "grund": "Abbau erst im zweiten Anlauf (Editor hatte den Fokus, Abbau.etappe1_convolver.nachtrag); Parameter vorher gelesen"
+  },
+  "Fruity Delay 2": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:11",
+   "zeiten": {
+    "laden_s": 0.7,
+    "params_s": 0.07,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity delay 2",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 8,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Delay Bank": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:18",
+   "zeiten": {
+    "laden_s": 0.53,
+    "params_s": 1.95,
+    "gesamt_s": 10.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity delay bank",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 131,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Reeverb 2": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:13:10",
+   "zeiten": {
+    "laden_s": 1.76,
+    "params_s": 0.08,
+    "gesamt_s": 9.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Reeverb 2",
+   "params_rc": 0,
+   "anzahl": 15,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "LuxeVerb": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:13:20",
+   "zeiten": {
+    "laden_s": 1.47,
+    "params_s": 0.11,
+    "gesamt_s": 8.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "LuxeVerb",
+   "params_rc": 0,
+   "anzahl": 49,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Multiband Delay": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:13:28",
+   "zeiten": {
+    "laden_s": 1.21,
+    "params_s": 10.56,
+    "gesamt_s": 19.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Multiband Delay",
+   "params_rc": 0,
+   "anzahl": 396,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Distructor": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:13:48",
+   "zeiten": {
+    "laden_s": 1.11,
+    "params_s": 5.17,
+    "gesamt_s": 14.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Distructor",
+   "params_rc": 0,
+   "anzahl": 196,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Blood Overdrive": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:02",
+   "zeiten": {
+    "laden_s": 1.51,
+    "params_s": 0.08,
+    "gesamt_s": 9.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Blood Overdrive",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Fast Dist": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:12",
+   "zeiten": {
+    "laden_s": 1.15,
+    "params_s": 0.09,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Fast Dist",
+   "params_rc": 0,
+   "anzahl": 5,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Soft Clipper": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:29",
+   "zeiten": {
+    "laden_s": 0.77,
+    "params_s": 0.07,
+    "gesamt_s": 8.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity soft clipper",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 2,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Squeeze": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:29",
+   "zeiten": {
+    "laden_s": 1.06,
+    "params_s": 0.16,
+    "gesamt_s": 8.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Squeeze",
+   "params_rc": 0,
+   "anzahl": 12,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity WaveShaper": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:38",
+   "zeiten": {
+    "laden_s": 1.33,
+    "params_s": 0.09,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity WaveShaper",
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Hardcore": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:46",
+   "zeiten": {
+    "laden_s": 1.29,
+    "params_s": 2.72,
+    "gesamt_s": 12.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Hardcore",
+   "params_rc": 0,
+   "anzahl": 179,
+   "ohne_namen": 9,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Emphasis": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:14:58",
+   "zeiten": {
+    "laden_s": 1.44,
+    "params_s": 0.07,
+    "gesamt_s": 8.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Emphasis",
+   "params_rc": 0,
+   "anzahl": 10,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Emphasizer": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:07",
+   "zeiten": {
+    "laden_s": 1.16,
+    "params_s": 0.07,
+    "gesamt_s": 8.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Emphasizer",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Multiband Compressor": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:16",
+   "zeiten": {
+    "laden_s": 1.28,
+    "params_s": 0.07,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Multiband Compressor",
+   "params_rc": 0,
+   "anzahl": 28,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Maximus": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:25",
+   "zeiten": {
+    "laden_s": 1.27,
+    "params_s": 0.13,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Maximus",
+   "params_rc": 0,
+   "anzahl": 59,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Soundgoodizer": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:33",
+   "zeiten": {
+    "laden_s": 1.21,
+    "params_s": 0.05,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Soundgoodizer",
+   "params_rc": 0,
+   "anzahl": 0,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Transient Processor": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:42",
+   "zeiten": {
+    "laden_s": 1.22,
+    "params_s": 0.13,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Transient Processor",
+   "params_rc": 0,
+   "anzahl": 9,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "EQUO": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:15:51",
+   "zeiten": {
+    "laden_s": 0.51,
+    "params_s": 25.9,
+    "gesamt_s": 34.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "EQUO",
+   "params_rc": 0,
+   "anzahl": 842,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Frequency Splitter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:16:25",
+   "zeiten": {
+    "laden_s": 1.53,
+    "params_s": 0.08,
+    "gesamt_s": 8.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Frequency Splitter",
+   "params_rc": 0,
+   "anzahl": 14,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Filter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:16:34",
+   "zeiten": {
+    "laden_s": 1.17,
+    "params_s": 0.09,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Filter",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Love Philter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:16:43",
+   "zeiten": {
+    "laden_s": 1.38,
+    "params_s": 8.62,
+    "gesamt_s": 18.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Love Philter",
+   "params_rc": 0,
+   "anzahl": 359,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Parametric EQ": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:37",
+   "zeiten": {
+    "laden_s": 0.48,
+    "params_s": 0.09,
+    "gesamt_s": 8.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity parametric EQ",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 29,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Parametric EQ 2": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:45",
+   "zeiten": {
+    "laden_s": 0.94,
+    "params_s": 0.15,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity parametric EQ 2",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 36,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Flanger": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:19",
+   "zeiten": {
+    "laden_s": 0.52,
+    "params_s": 0.09,
+    "gesamt_s": 8.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Flanger",
+   "params_rc": 0,
+   "anzahl": 12,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Flangus": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:27",
+   "zeiten": {
+    "laden_s": 0.65,
+    "params_s": 0.12,
+    "gesamt_s": 8.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Flangus",
+   "params_rc": 0,
+   "anzahl": 8,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Phaser": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:35",
+   "zeiten": {
+    "laden_s": 0.55,
+    "params_s": 0.09,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Phaser",
+   "params_rc": 0,
+   "anzahl": 9,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Hyper Chorus": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:43",
+   "zeiten": {
+    "laden_s": 0.56,
+    "params_s": 0.09,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Hyper Chorus",
+   "params_rc": 0,
+   "anzahl": 11,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Vintage Chorus": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:51",
+   "zeiten": {
+    "laden_s": 0.54,
+    "params_s": 0.08,
+    "gesamt_s": 7.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Vintage Chorus",
+   "params_rc": 0,
+   "anzahl": 17,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Vintage Phaser": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:17:59",
+   "zeiten": {
+    "laden_s": 0.68,
+    "params_s": 0.11,
+    "gesamt_s": 8.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Vintage Phaser",
+   "params_rc": 0,
+   "anzahl": 36,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Balance": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:07",
+   "zeiten": {
+    "laden_s": 1.43,
+    "params_s": 0.07,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Balance",
+   "params_rc": 0,
+   "anzahl": 2,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity PanOMatic": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:16",
+   "zeiten": {
+    "laden_s": 1.13,
+    "params_s": 0.08,
+    "gesamt_s": 8.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity PanOMatic",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Send": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:43:54",
+   "zeiten": {
+    "laden_s": 0.88,
+    "params_s": 0.08,
+    "gesamt_s": 8.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity send",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Stereo Enhancer": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:33",
+   "zeiten": {
+    "laden_s": 1.06,
+    "params_s": 0.07,
+    "gesamt_s": 8.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Stereo Enhancer",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Stereo Shaper": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:41",
+   "zeiten": {
+    "laden_s": 1.03,
+    "params_s": 0.07,
+    "gesamt_s": 8.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Stereo Shaper",
+   "params_rc": 0,
+   "anzahl": 6,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Spreader": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:49",
+   "zeiten": {
+    "laden_s": 1.1,
+    "params_s": 0.08,
+    "gesamt_s": 8.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Spreader",
+   "params_rc": 0,
+   "anzahl": 5,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Edison": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:18:58",
+   "zeiten": {
+    "laden_s": 0.67,
+    "params_s": 0.07,
+    "gesamt_s": 8.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Edison",
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Effector": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:19:06",
+   "zeiten": {
+    "laden_s": 1.22,
+    "params_s": 0.06,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Effector",
+   "params_rc": 0,
+   "anzahl": 12,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "FL Studio Mobile Rack FX": {
+   "art": "effekt",
+   "status": "fertig",
+   "grund": "verklemmt FL beim Laden (16.11. 16:19: Hauptfaden im Plugin in std::thread::join, MIDI-Eingangsfaden in FLEngine; Beleg fl_haenger_2026-11-16_1630_sample.txt, Task16.etappe1.stopp). FL musste neu gestartet werden. Im Termin fragen, ob der Nutzer das Plugin je braucht.",
+   "zeiten": {},
+   "frueher": {
+    "status": "nicht_laden",
+    "nicht_laden": null,
+    "grund": "verklemmt FL beim Laden (16.11. 16:19: Hauptfaden im Plugin in std::thread::join, MIDI-Eingangsfaden in FLEngine; Beleg fl_haenger_2026-11-16_1630_sample.txt, Task16.etappe1.stopp). FL musste neu gestartet werden. Im Termin fragen, ob der Nutzer das Plugin je braucht."
+   },
+   "l10": "17.11.: Hänger-Ursache war das Rückgängig des Plugin-Einfügens über die Brücke (general.undoUp), nicht das Plugin. Seit 8379fdb geht Plugin-Rückgängig über das Menü; im Etappe-1-Weg (l10_haenger V3/V4) geladen, Regler gelesen, sauber abgebaut. Belege data/abnahme/l10_haenger.json, Brief Befund 4."
+  },
+  "Frequency Shifter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:33:56",
+   "zeiten": {
+    "laden_s": 0.78,
+    "params_s": 0.07,
+    "gesamt_s": 7.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Frequency Shifter",
+   "params_rc": 0,
+   "anzahl": 10,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Scratcher": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:34:03",
+   "zeiten": {
+    "laden_s": 2.37,
+    "params_s": 0.05,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Scratcher",
+   "params_rc": 0,
+   "anzahl": 14,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Vocoder": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:34:12",
+   "zeiten": {
+    "laden_s": 0.96,
+    "params_s": 0.12,
+    "gesamt_s": 7.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Vocoder",
+   "params_rc": 0,
+   "anzahl": 12,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Gross Beat": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:34:19",
+   "zeiten": {
+    "laden_s": 0.57,
+    "params_s": 0.08,
+    "gesamt_s": 7.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Gross Beat",
+   "params_rc": 0,
+   "anzahl": 9,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Low Lifter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:34:26",
+   "zeiten": {
+    "laden_s": 1.43,
+    "params_s": 0.07,
+    "gesamt_s": 8.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Low Lifter",
+   "params_rc": 0,
+   "anzahl": 15,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Newtime": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:35:32",
+   "zeiten": {
+    "laden_s": 0.73,
+    "params_s": 0.13,
+    "gesamt_s": 9.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 3948,
+     "titel": "",
+     "rahmen": [
+      377.0,
+      374.0,
+      657.0,
+      347.0
+     ]
+    },
+    {
+     "id": 3949,
+     "titel": "Newtime (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      671.0,
+      470.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Fenster 3948 hat keinen Titel; das fasse ich nicht an.",
+    "nicht geschlossen: Fenster „Newtime (Insert 5)“ (Fenstertitel aus FL, nur Daten) ist kein modaler Dialog (AX modal: False); mit der Fenster-Route fasse ich nur Dialoge an."
+   ],
+   "fenster_danach": [
+    {
+     "id": 3948,
+     "titel": "",
+     "rahmen": [
+      377.0,
+      374.0,
+      657.0,
+      347.0
+     ]
+    },
+    {
+     "id": 3949,
+     "titel": "Newtime (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      671.0,
+      470.0
+     ]
+    }
+   ],
+   "editor_losgeloest": true,
+   "slot": 0,
+   "name_gelesen": "Newtime",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Newtone": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:35:41",
+   "zeiten": {
+    "laden_s": 0.69,
+    "params_s": 0.1,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 3952,
+     "titel": "",
+     "rahmen": [
+      377.0,
+      374.0,
+      657.0,
+      347.0
+     ]
+    },
+    {
+     "id": 3953,
+     "titel": "Newtone TESTVERSION (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      671.0,
+      470.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Fenster 3952 hat keinen Titel; das fasse ich nicht an.",
+    "nicht geschlossen: Fenster „Newtone TESTVERSION (Insert 5)“ (Fenstertitel aus FL, nur Daten) ist kein modaler Dialog (AX modal: False); mit der Fenster-Route fasse ich nur Dialoge an."
+   ],
+   "fenster_danach": [
+    {
+     "id": 3952,
+     "titel": "",
+     "rahmen": [
+      377.0,
+      374.0,
+      657.0,
+      347.0
+     ]
+    },
+    {
+     "id": 3953,
+     "titel": "Newtone TESTVERSION (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      671.0,
+      470.0
+     ]
+    }
+   ],
+   "editor_losgeloest": true,
+   "slot": 0,
+   "name_gelesen": "Newtone",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Pitch Shifter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 16:35:50",
+   "zeiten": {
+    "laden_s": 1.4,
+    "params_s": 0.08,
+    "gesamt_s": 9.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 3956,
+     "titel": "Pitch Shifter TESTVERSION (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      757.0,
+      311.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Fenster „Pitch Shifter TESTVERSION (Insert 5)“ (Fenstertitel aus FL, nur Daten) ist kein modaler Dialog (AX modal: False); mit der Fenster-Route fasse ich nur Dialoge an."
+   ],
+   "fenster_danach": [
+    {
+     "id": 3956,
+     "titel": "Pitch Shifter TESTVERSION (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      757.0,
+      311.0
+     ]
+    }
+   ],
+   "editor_losgeloest": true,
+   "slot": 0,
+   "name_gelesen": "Pitch Shifter",
+   "params_rc": 0,
+   "anzahl": 13,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Pitcher": {
+   "art": "effekt",
+   "status": "fertig",
+   "grund": "verklemmt FL nach dem Laden beim Fokuswechsel bzw. Abbau (16.11. 16:36 Hänger 2, 19:32 Hänger 3 im Versuch H1; Hauptfaden in FLEngine pthread_cond_wait, MIDI-Eingangsfaden in FLEngine; Belege fl_haenger_2026-11-16_1642_sample.txt, fl_haenger_2026-11-16_H1abbau_sample.txt, messung_phase45.json Haenger.H1). Autosave war nicht die Ursache. Nie wieder laden; im Termin fragen, ob der Nutzer Pitcher braucht.",
+   "zeiten": {},
+   "frueher": {
+    "status": "nicht_laden",
+    "nicht_laden": null,
+    "grund": "verklemmt FL nach dem Laden beim Fokuswechsel bzw. Abbau (16.11. 16:36 Hänger 2, 19:32 Hänger 3 im Versuch H1; Hauptfaden in FLEngine pthread_cond_wait, MIDI-Eingangsfaden in FLEngine; Belege fl_haenger_2026-11-16_1642_sample.txt, fl_haenger_2026-11-16_H1abbau_sample.txt, messung_phase45.json Haenger.H1). Autosave war nicht die Ursache. Nie wieder laden; im Termin fragen, ob der Nutzer Pitcher braucht."
+   },
+   "l10": "17.11.: Hänger-Ursache war das Rückgängig des Plugin-Einfügens über die Brücke (general.undoUp), nicht das Plugin. Seit 8379fdb geht Plugin-Rückgängig über das Menü; im Etappe-1-Weg (l10_haenger V3/V4) geladen, Regler gelesen, sauber abgebaut. Belege data/abnahme/l10_haenger.json, Brief Befund 4."
+  },
+  "Transporter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:44:02",
+   "zeiten": {
+    "laden_s": 1.91,
+    "params_s": 0.09,
+    "gesamt_s": 9.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Transporter",
+   "params_rc": 0,
+   "anzahl": 22,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Vocodex": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:44:12",
+   "zeiten": {
+    "laden_s": 0.89,
+    "params_s": 0.1,
+    "gesamt_s": 8.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Vocodex",
+   "params_rc": 0,
+   "anzahl": 20,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Transmitter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 19:44:20",
+   "zeiten": {
+    "laden_s": 1.96
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "unfertig",
+    "hinweis": "„Transmitter“ ist ausgelöst, aber ob es fertig eingefügt ist, kann ich nicht nachsehen. In FL ist ein Dialog oder Menü offen (modales Fenster „Warnung“ (AXModal True, AXMain False, AXSubrole AXUnknown)). Solange es offen ist, geht nichts über die Verbindung an FL (ein Aufruf in einen offenen Dialog "
+   },
+   "fenster": [
+    {
+     "id": 4213,
+     "titel": "Warnung",
+     "rahmen": [
+      454.0,
+      280.0,
+      532.0,
+      340.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Dialog „Warnung“ (Fenstertitel aus FL, nur Daten) ist kein geprüft bekannter Dialog; ich schließe ihn nicht von mir aus (Escape kann dort eine Auswahl sein). Erst ansehen."
+   ],
+   "fenster_danach": [
+    {
+     "id": 4213,
+     "titel": "Warnung",
+     "rahmen": [
+      454.0,
+      280.0,
+      532.0,
+      340.0
+     ]
+    }
+   ],
+   "status": "nicht_laden",
+   "grund": "Testversion in Producer Edition: Laden öffnete am 16.11. 19:44 FLs Kauf-Hinweis „Warnung“ (99 EUR, Haken „In den Warenkorb legen“), nicht bedient; Beleg Task16.etappe1.kaufdialog. Nicht laden; am Ende nachbauen, sobald verfügbar."
+  },
+  "Drumaxx": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Harmor": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Kepler Exo": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Morphine": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Ogun": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "PoiZone": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Sakura": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Sawer": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Toxic Biohazard": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Harmless": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Testversion in der Producer Edition des Nutzers (nur All Plugins bzw. Signature): Laden öffnet FLs Kauf-Hinweis und hält den Durchgang an. Nicht laden; am Ende nachbauen, sobald verfügbar (docs/bewusst-nicht-eingebaut.md). Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "DirectWave": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "In Producer Edition nur DirectWave Player, die volle Fassung ist Testversion; Laden riskiert den Kauf-Hinweis. Nicht laden; am Ende nachbauen. Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Fruity Video Player": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Laut Vergleichsseite erst ab Signature, also vermutlich Testversion in Producer Edition. Nicht laden; am Ende klären. Quelle image-line.com/fl-studio/compare-editions (Stand 2026), Recherche 16.11.",
+   "zeiten": {}
+  },
+  "Splice Sounds": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Drittanbieter mit eigenem Konto oder Lizenz; Konto, Geld und Internet bleiben draußen (Plan Task 16, Regeln des Fließbands). Nicht laden; mit dem Nutzer klären.",
+   "zeiten": {}
+  },
+  "Splice Sounds Listener": {
+   "art": "effekt",
+   "status": "nicht_laden",
+   "grund": "Drittanbieter mit eigenem Konto oder Lizenz; Konto, Geld und Internet bleiben draußen (Plan Task 16, Regeln des Fließbands). Nicht laden; mit dem Nutzer klären.",
+   "zeiten": {}
+  },
+  "Dubler Midi Capture": {
+   "art": "generator",
+   "status": "nicht_laden",
+   "grund": "Drittanbieter mit eigenem Konto oder Lizenz; Konto, Geld und Internet bleiben draußen (Plan Task 16, Regeln des Fließbands). Nicht laden; mit dem Nutzer klären.",
+   "zeiten": {}
+  },
+  "Patcher": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:30:59",
+   "zeiten": {
+    "laden_s": 2.34,
+    "params_s": 132.49,
+    "gesamt_s": 142.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "params_rc": 0,
+   "anzahl": 4096,
+   "ohne_namen": 4096,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "VFX Color Mapper": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:33:22",
+   "zeiten": {
+    "laden_s": 2.3,
+    "gesamt_s": 12.8
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Color Mapper“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)",
+   "laedt": "Patcher"
+  },
+  "VFX Envelope": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:33:35",
+   "zeiten": {
+    "laden_s": 0.83,
+    "gesamt_s": 11.2
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Envelope“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)",
+   "laedt": "Patcher"
+  },
+  "VFX Key Mapper": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:34:33",
+   "zeiten": {
+    "laden_s": 0.71,
+    "gesamt_s": 11.1
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Key Mapper“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "laedt": "Patcher",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)"
+  },
+  "VFX Keyboard Splitter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:34:44",
+   "zeiten": {
+    "laden_s": 2.1,
+    "gesamt_s": 12.9
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Keyboard Splitter“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "laedt": "Patcher",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)"
+  },
+  "VFX Level Scaler": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:34:57",
+   "zeiten": {
+    "laden_s": 1.18,
+    "gesamt_s": 12.0
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Level Scaler“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "laedt": "Patcher",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)"
+  },
+  "VFX Script": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:35:09",
+   "zeiten": {
+    "laden_s": 1.34,
+    "gesamt_s": 11.9
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Script“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "laedt": "Patcher",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)"
+  },
+  "VFX Sequencer": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:35:21",
+   "zeiten": {
+    "laden_s": 1.78,
+    "gesamt_s": 12.6
+   },
+   "laden": {
+    "status": "fehler",
+    "ausgang": "gelaufen",
+    "hinweis": "Eingefügt wurde „Patcher“ statt „VFX Sequencer“. (1 von 1 Schritten ausgeführt)"
+   },
+   "slot": 0,
+   "name_gelesen": "Patcher",
+   "abbau": [
+    "Undo Patcher: Einstellungen geändert",
+    "Undo Slot 1: Einstellungen geändert",
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "laedt_anderes",
+   "laedt": "Patcher",
+   "grund": "der Menüpunkt setzt „Patcher“ ein (Vorlage)"
+  },
+  "Fruity Big Clock": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:35:34",
+   "zeiten": {
+    "laden_s": 0.55,
+    "params_s": 0.06,
+    "gesamt_s": 7.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Big Clock",
+   "params_rc": 0,
+   "anzahl": 0,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity dB Meter": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:35:41",
+   "zeiten": {
+    "laden_s": 1.27,
+    "params_s": 0.04,
+    "gesamt_s": 8.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity dB meter",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 0,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity HTML NoteBook": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:35:50",
+   "zeiten": {
+    "laden_s": 2.1,
+    "params_s": 0.11,
+    "gesamt_s": 10.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity HTML NoteBook",
+   "params_rc": 0,
+   "anzahl": 0,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity NoteBook": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:36:00",
+   "zeiten": {
+    "laden_s": 1.66,
+    "params_s": 0.06,
+    "gesamt_s": 9.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity NoteBook",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity NoteBook 2": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:36:10",
+   "zeiten": {
+    "laden_s": 1.17,
+    "params_s": 0.1,
+    "gesamt_s": 9.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity NoteBook 2",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Spectroman": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:36:19",
+   "zeiten": {
+    "laden_s": 0.6,
+    "params_s": 0.08,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Fruity Spectroman",
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Tuner": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:36:27",
+   "zeiten": {
+    "laden_s": 1.58,
+    "params_s": 0.09,
+    "gesamt_s": 9.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "slot": 0,
+   "name_gelesen": "Tuner",
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Wave Candy": {
+   "art": "effekt",
+   "beginn": "2026-11-16 23:36:36",
+   "zeiten": {
+    "laden_s": 0.64,
+    "params_s": 0.1,
+    "gesamt_s": 10.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4307,
+     "titel": "",
+     "rahmen": [
+      300.0,
+      100.0,
+      301.0,
+      167.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Fenster 4307 hat keinen Titel; das fasse ich nicht an."
+   ],
+   "fenster_danach": [
+    {
+     "id": 4307,
+     "titel": "",
+     "rahmen": [
+      300.0,
+      100.0,
+      301.0,
+      167.0
+     ]
+    }
+   ],
+   "editor_losgeloest": true,
+   "slot": 0,
+   "name_gelesen": "Wave Candy",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "ZGameEditor Visualizer": {
+   "art": "effekt",
+   "zeiten": {},
+   "status": "fertig",
+   "grund": "verklemmt FL beim Laden (16.11. 23:39:44, Hänger 4, Fenster „Vorschau“ offen; sample FLEngine+0x633a20 wie Hänger 2 und 3; Belege fl_haenger_2026-11-16_2339_sample.txt, Task16.etappe1.stopp_20261116_233944). Nie wieder automatisch laden, nur mit dem Nutzer.",
+   "beleg": "Task16.etappe1.stopp_20261116_233944",
+   "frueher": {
+    "status": "nicht_laden",
+    "nicht_laden": null,
+    "grund": "verklemmt FL beim Laden (16.11. 23:39:44, Hänger 4, Fenster „Vorschau“ offen; sample FLEngine+0x633a20 wie Hänger 2 und 3; Belege fl_haenger_2026-11-16_2339_sample.txt, Task16.etappe1.stopp_20261116_233944). Nie wieder automatisch laden, nur mit dem Nutzer."
+   },
+   "l10": "17.11.: Hänger-Ursache war das Rückgängig des Plugin-Einfügens über die Brücke (general.undoUp), nicht das Plugin. Seit 8379fdb geht Plugin-Rückgängig über das Menü; im Etappe-1-Weg (l10_haenger V3/V4) geladen, Regler gelesen, sauber abgebaut. Belege data/abnahme/l10_haenger.json, Brief Befund 4."
+  },
+  "Fruity Envelope Controller": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:43:06",
+   "zeiten": {
+    "laden_s": 2.44,
+    "params_s": 0.17,
+    "gesamt_s": 10.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity Envelope Controller",
+   "params_rc": 0,
+   "anzahl": 90,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Keyboard Controller": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:43:16",
+   "zeiten": {
+    "laden_s": 1.07,
+    "params_s": 0.06,
+    "gesamt_s": 8.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity Keyboard Controller",
+   "params_rc": 0,
+   "anzahl": 2,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "BassDrum": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:43:25",
+   "zeiten": {
+    "laden_s": 0.61,
+    "params_s": 0.08,
+    "gesamt_s": 7.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Bassdrum",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 23,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Drumpad": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:43:33",
+   "zeiten": {
+    "laden_s": 0.66,
+    "params_s": 0.14,
+    "gesamt_s": 8.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Drumpad",
+   "params_rc": 0,
+   "anzahl": 38,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "FPC": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:43:41",
+   "zeiten": {
+    "laden_s": 1.75,
+    "params_s": 19.72,
+    "gesamt_s": 29.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FPC",
+   "params_rc": 0,
+   "anzahl": 768,
+   "ohne_namen": 256,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruit Kick": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:44:10",
+   "zeiten": {
+    "laden_s": 0.66,
+    "params_s": 1.61,
+    "gesamt_s": 10.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruit kick",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 99,
+   "ohne_namen": 10,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity DrumSynth Live": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:44:20",
+   "zeiten": {
+    "laden_s": 1.68,
+    "params_s": 138.3,
+    "gesamt_s": 148.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity DrumSynth Live",
+   "params_rc": 0,
+   "anzahl": 4560,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Slicer": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:46:48",
+   "zeiten": {
+    "laden_s": 1.85,
+    "params_s": 0.23,
+    "gesamt_s": 10.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity Slicer",
+   "params_rc": 0,
+   "anzahl": 96,
+   "ohne_namen": 13,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Slicer 2": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:46:58",
+   "zeiten": {
+    "laden_s": 1.48,
+    "params_s": 29.59,
+    "gesamt_s": 39.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity Slicer 2",
+   "params_rc": 0,
+   "anzahl": 1040,
+   "ohne_namen": 11,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Slicex": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:47:37",
+   "zeiten": {
+    "laden_s": 1.56,
+    "params_s": 8.38,
+    "gesamt_s": 17.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Slicex",
+   "params_rc": 0,
+   "anzahl": 352,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "MIDI Out": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:47:55",
+   "zeiten": {
+    "laden_s": 0.66,
+    "params_s": 0.8,
+    "gesamt_s": 9.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "MIDI Out",
+   "params_rc": 0,
+   "anzahl": 73,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Audio Clip": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:48:05",
+   "zeiten": {
+    "laden_s": 1.18,
+    "gesamt_s": 9.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FEHLER RuntimeError: Plugin not valid",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "nicht_laden",
+   "grund": "kein Plugin: FL meldet „Plugin not valid“ (16.11. Nachtlauf), Kanal-Art statt Plugin; gehört nicht in den Plugin-Durchgang.",
+   "fehlversuche": 1
+  },
+  "Automation Clip": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:48:13",
+   "zeiten": {
+    "laden_s": 1.12,
+    "gesamt_s": 8.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FEHLER RuntimeError: Plugin not valid",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "nicht_laden",
+   "grund": "kein Plugin: FL meldet „Plugin not valid“ (16.11. Nachtlauf), Kanal-Art statt Plugin; gehört nicht in den Plugin-Durchgang.",
+   "fehlversuche": 1
+  },
+  "BooBass": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:48:22",
+   "zeiten": {
+    "laden_s": 0.57,
+    "params_s": 0.08,
+    "gesamt_s": 7.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "BooBass",
+   "params_rc": 0,
+   "anzahl": 3,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "FL Keys": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:48:30",
+   "zeiten": {
+    "laden_s": 0.53,
+    "params_s": 0.07,
+    "gesamt_s": 7.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FL Keys",
+   "params_rc": 0,
+   "anzahl": 15,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "FL Studio Mobile": {
+   "art": "generator",
+   "zeiten": {},
+   "status": "fertig",
+   "grund": "verklemmt FL beim Laden (16.11. 23:49:08, Hänger 5; sample std::thread::join wie bei FL Studio Mobile Rack FX; Belege fl_haenger_2026-11-16_2349_sample.txt, Task16.etappe1.stopp_20261116_234908). Nie wieder automatisch laden, nur mit dem Nutzer.",
+   "beleg": "Task16.etappe1.stopp_20261116_234908",
+   "frueher": {
+    "status": "nicht_laden",
+    "nicht_laden": null,
+    "grund": "verklemmt FL beim Laden (16.11. 23:49:08, Hänger 5; sample std::thread::join wie bei FL Studio Mobile Rack FX; Belege fl_haenger_2026-11-16_2349_sample.txt, Task16.etappe1.stopp_20261116_234908). Nie wieder automatisch laden, nur mit dem Nutzer."
+   },
+   "l10": "17.11.: Hänger-Ursache war das Rückgängig des Plugin-Einfügens über die Brücke (general.undoUp), nicht das Plugin. Seit 8379fdb geht Plugin-Rückgängig über das Menü; im Etappe-1-Weg (l10_haenger V3/V4) geladen, Regler gelesen, sauber abgebaut. Belege data/abnahme/l10_haenger.json, Brief Befund 4."
+  },
+  "FL Studio Mobile Rack": {
+   "art": "generator",
+   "zeiten": {},
+   "status": "nicht_laden",
+   "grund": "vorsorglich nicht geladen (16.11. 23:52): aus derselben Familie verklemmten „FL Studio Mobile Rack FX“ (Hänger 1) und „FL Studio Mobile“ (Hänger 5, std::thread::join) FL beim Laden. Mit dem Nutzer im Praxistest prüfen."
+  },
+  "Fruity Voltage Controller": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:51:21",
+   "zeiten": {
+    "laden_s": 2.05,
+    "params_s": 0.12,
+    "gesamt_s": 9.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity Voltage Controller",
+   "params_rc": 0,
+   "anzahl": 16,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Layer": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:51:31",
+   "zeiten": {
+    "laden_s": 1.04,
+    "gesamt_s": 8.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FEHLER RuntimeError: Plugin not valid",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fehler",
+   "grund": "Laden ok, Name gelesen 'FEHLER RuntimeError: Plugin not valid', params_rc None",
+   "fehlversuche": 1
+  },
+  "SoundFont Player": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:51:39",
+   "zeiten": {
+    "laden_s": 1.13,
+    "params_s": 0.06,
+    "gesamt_s": 8.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "SoundFont Player",
+   "params_rc": 0,
+   "anzahl": 13,
+   "ohne_namen": 2,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Granulizer": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:51:47",
+   "zeiten": {
+    "laden_s": 0.57,
+    "params_s": 0.26,
+    "gesamt_s": 8.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity granulizer",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 103,
+   "ohne_namen": 8,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Sampler": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:51:56",
+   "zeiten": {
+    "laden_s": 0.64,
+    "gesamt_s": 7.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FEHLER RuntimeError: Plugin not valid",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fehler",
+   "grund": "Laden ok, Name gelesen 'FEHLER RuntimeError: Plugin not valid', params_rc None",
+   "fehlversuche": 1
+  },
+  "Wave Traveller": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:04",
+   "zeiten": {
+    "laden_s": 0.57,
+    "params_s": 0.1,
+    "gesamt_s": 7.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Wave Traveller",
+   "params_rc": 0,
+   "anzahl": 0,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "3x Osc": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:11",
+   "zeiten": {
+    "laden_s": 0.55,
+    "params_s": 0.73,
+    "gesamt_s": 9.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "3x Osc",
+   "params_rc": 0,
+   "anzahl": 114,
+   "ohne_namen": 10,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "FLEX": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:21",
+   "zeiten": {
+    "laden_s": 5.07,
+    "params_s": 0.11,
+    "gesamt_s": 12.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "FLEX",
+   "params_rc": 0,
+   "anzahl": 45,
+   "ohne_namen": 3,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity DX10": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:33",
+   "zeiten": {
+    "laden_s": 0.55,
+    "params_s": 0.46,
+    "gesamt_s": 9.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Fruity DX10",
+   "params_rc": 0,
+   "anzahl": 114,
+   "ohne_namen": 9,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "GMS": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:42",
+   "zeiten": {
+    "laden_s": 1.41,
+    "params_s": 4.01,
+    "gesamt_s": 13.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "GMS",
+   "params_rc": 0,
+   "anzahl": 205,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Kepler": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:52:56",
+   "zeiten": {
+    "laden_s": 0.79,
+    "params_s": 0.1,
+    "gesamt_s": 8.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Kepler",
+   "params_rc": 0,
+   "anzahl": 36,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "MiniSynth": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:53:04",
+   "zeiten": {
+    "laden_s": 0.64,
+    "params_s": 3.82,
+    "gesamt_s": 12.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "MiniSynth",
+   "params_rc": 0,
+   "anzahl": 172,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "SimSynth": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:53:16",
+   "zeiten": {
+    "laden_s": 0.7,
+    "gesamt_s": 7.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "SimSynth Live",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fehler",
+   "grund": "Laden ok, Name gelesen 'SimSynth Live', params_rc None",
+   "fehlversuche": 1
+  },
+  "Sytrus": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:53:24",
+   "zeiten": {
+    "laden_s": 1.43,
+    "params_s": 15.04,
+    "gesamt_s": 24.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Sytrus",
+   "params_rc": 0,
+   "anzahl": 597,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Transistor Bass": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:53:49",
+   "zeiten": {
+    "laden_s": 0.8,
+    "params_s": 0.11,
+    "gesamt_s": 8.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Transistor Bass",
+   "params_rc": 0,
+   "anzahl": 42,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Autogun": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:53:57",
+   "zeiten": {
+    "laden_s": 1.79,
+    "params_s": 0.1,
+    "gesamt_s": 9.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "Autogun",
+   "params_rc": 0,
+   "anzahl": 1,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "BeepMap": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:54:06",
+   "zeiten": {
+    "laden_s": 1.22,
+    "params_s": 0.22,
+    "gesamt_s": 8.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "BeepMap",
+   "params_rc": 0,
+   "anzahl": 106,
+   "ohne_namen": 16,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Plucked!": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:54:15",
+   "zeiten": {
+    "laden_s": 0.56,
+    "params_s": 0.08,
+    "gesamt_s": 7.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "kanal": 1,
+   "name_gelesen": "PLUCKED!",
+   "name_abweichend": true,
+   "params_rc": 0,
+   "anzahl": 5,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  },
+  "Fruity Dance": {
+   "art": "generator",
+   "beginn": "2026-11-16 23:54:23",
+   "zeiten": {
+    "laden_s": 1.34,
+    "params_s": 0.07,
+    "gesamt_s": 10.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4416,
+     "titel": "",
+     "rahmen": [
+      151.0,
+      122.0,
+      110.0,
+      171.0
+     ]
+    }
+   ],
+   "geschlossen": [
+    "nicht geschlossen: Fenster 4416 hat keinen Titel; das fasse ich nicht an."
+   ],
+   "fenster_danach": [
+    {
+     "id": 4416,
+     "titel": "",
+     "rahmen": [
+      151.0,
+      122.0,
+      110.0,
+      171.0
+     ]
+    }
+   ],
+   "editor_losgeloest": true,
+   "kanal": 1,
+   "name_gelesen": "Fruity Dance",
+   "params_rc": 0,
+   "anzahl": 7,
+   "ohne_namen": 0,
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 1"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true,
+    "layout_raster": 0
+   },
+   "status": "fertig"
+  }
+ },
+ "stand": "2026-11-16 23:54:34"
+}

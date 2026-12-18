@@ -1,0 +1,2057 @@
+{
+ "plugin": "FPC",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 768,
+ "ohne_namen": 256,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Pad 1 Lautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Pad 2 Lautstärke"
+  },
+  {
+   "i": 2,
+   "name": "Pad 3 Lautstärke"
+  },
+  {
+   "i": 3,
+   "name": "Pad 4 Lautstärke"
+  },
+  {
+   "i": 4,
+   "name": "Pad 5 Lautstärke"
+  },
+  {
+   "i": 5,
+   "name": "Pad 6 Lautstärke"
+  },
+  {
+   "i": 6,
+   "name": "Pad 7 Lautstärke"
+  },
+  {
+   "i": 7,
+   "name": "Pad 8 Lautstärke"
+  },
+  {
+   "i": 8,
+   "name": "Pad 9 Lautstärke"
+  },
+  {
+   "i": 9,
+   "name": "Pad 10 Lautstärke"
+  },
+  {
+   "i": 10,
+   "name": "Pad 11 Lautstärke"
+  },
+  {
+   "i": 11,
+   "name": "Pad 12 Lautstärke"
+  },
+  {
+   "i": 12,
+   "name": "Pad 13 Lautstärke"
+  },
+  {
+   "i": 13,
+   "name": "Pad 14 Lautstärke"
+  },
+  {
+   "i": 14,
+   "name": "Pad 15 Lautstärke"
+  },
+  {
+   "i": 15,
+   "name": "Pad 16 Lautstärke"
+  },
+  {
+   "i": 16,
+   "name": "Pad 1 Panning"
+  },
+  {
+   "i": 17,
+   "name": "Pad 2 Panning"
+  },
+  {
+   "i": 18,
+   "name": "Pad 3 Panning"
+  },
+  {
+   "i": 19,
+   "name": "Pad 4 Panning"
+  },
+  {
+   "i": 20,
+   "name": "Pad 5 Panning"
+  },
+  {
+   "i": 21,
+   "name": "Pad 6 Panning"
+  },
+  {
+   "i": 22,
+   "name": "Pad 7 Panning"
+  },
+  {
+   "i": 23,
+   "name": "Pad 8 Panning"
+  },
+  {
+   "i": 24,
+   "name": "Pad 9 Panning"
+  },
+  {
+   "i": 25,
+   "name": "Pad 10 Panning"
+  },
+  {
+   "i": 26,
+   "name": "Pad 11 Panning"
+  },
+  {
+   "i": 27,
+   "name": "Pad 12 Panning"
+  },
+  {
+   "i": 28,
+   "name": "Pad 13 Panning"
+  },
+  {
+   "i": 29,
+   "name": "Pad 14 Panning"
+  },
+  {
+   "i": 30,
+   "name": "Pad 15 Panning"
+  },
+  {
+   "i": 31,
+   "name": "Pad 16 Panning"
+  },
+  {
+   "i": 32,
+   "name": "Pad 1 Stummschalten"
+  },
+  {
+   "i": 33,
+   "name": "Pad 2 Stummschalten"
+  },
+  {
+   "i": 34,
+   "name": "Pad 3 Stummschalten"
+  },
+  {
+   "i": 35,
+   "name": "Pad 4 Stummschalten"
+  },
+  {
+   "i": 36,
+   "name": "Pad 5 Stummschalten"
+  },
+  {
+   "i": 37,
+   "name": "Pad 6 Stummschalten"
+  },
+  {
+   "i": 38,
+   "name": "Pad 7 Stummschalten"
+  },
+  {
+   "i": 39,
+   "name": "Pad 8 Stummschalten"
+  },
+  {
+   "i": 40,
+   "name": "Pad 9 Stummschalten"
+  },
+  {
+   "i": 41,
+   "name": "Pad 10 Stummschalten"
+  },
+  {
+   "i": 42,
+   "name": "Pad 11 Stummschalten"
+  },
+  {
+   "i": 43,
+   "name": "Pad 12 Stummschalten"
+  },
+  {
+   "i": 44,
+   "name": "Pad 13 Stummschalten"
+  },
+  {
+   "i": 45,
+   "name": "Pad 14 Stummschalten"
+  },
+  {
+   "i": 46,
+   "name": "Pad 15 Stummschalten"
+  },
+  {
+   "i": 47,
+   "name": "Pad 16 Stummschalten"
+  },
+  {
+   "i": 48,
+   "name": "Pad 1 Solo"
+  },
+  {
+   "i": 49,
+   "name": "Pad 2 Solo"
+  },
+  {
+   "i": 50,
+   "name": "Pad 3 Solo"
+  },
+  {
+   "i": 51,
+   "name": "Pad 4 Solo"
+  },
+  {
+   "i": 52,
+   "name": "Pad 5 Solo"
+  },
+  {
+   "i": 53,
+   "name": "Pad 6 Solo"
+  },
+  {
+   "i": 54,
+   "name": "Pad 7 Solo"
+  },
+  {
+   "i": 55,
+   "name": "Pad 8 Solo"
+  },
+  {
+   "i": 56,
+   "name": "Pad 9 Solo"
+  },
+  {
+   "i": 57,
+   "name": "Pad 10 Solo"
+  },
+  {
+   "i": 58,
+   "name": "Pad 11 Solo"
+  },
+  {
+   "i": 59,
+   "name": "Pad 12 Solo"
+  },
+  {
+   "i": 60,
+   "name": "Pad 13 Solo"
+  },
+  {
+   "i": 61,
+   "name": "Pad 14 Solo"
+  },
+  {
+   "i": 62,
+   "name": "Pad 15 Solo"
+  },
+  {
+   "i": 63,
+   "name": "Pad 16 Solo"
+  },
+  {
+   "i": 64,
+   "name": "Pad 17 Lautstärke"
+  },
+  {
+   "i": 65,
+   "name": "Pad 18 Lautstärke"
+  },
+  {
+   "i": 66,
+   "name": "Pad 19 Lautstärke"
+  },
+  {
+   "i": 67,
+   "name": "Pad 20 Lautstärke"
+  },
+  {
+   "i": 68,
+   "name": "Pad 21 Lautstärke"
+  },
+  {
+   "i": 69,
+   "name": "Pad 22 Lautstärke"
+  },
+  {
+   "i": 70,
+   "name": "Pad 23 Lautstärke"
+  },
+  {
+   "i": 71,
+   "name": "Pad 24 Lautstärke"
+  },
+  {
+   "i": 72,
+   "name": "Pad 25 Lautstärke"
+  },
+  {
+   "i": 73,
+   "name": "Pad 26 Lautstärke"
+  },
+  {
+   "i": 74,
+   "name": "Pad 27 Lautstärke"
+  },
+  {
+   "i": 75,
+   "name": "Pad 28 Lautstärke"
+  },
+  {
+   "i": 76,
+   "name": "Pad 29 Lautstärke"
+  },
+  {
+   "i": 77,
+   "name": "Pad 30 Lautstärke"
+  },
+  {
+   "i": 78,
+   "name": "Pad 31 Lautstärke"
+  },
+  {
+   "i": 79,
+   "name": "Pad 32 Lautstärke"
+  },
+  {
+   "i": 80,
+   "name": "Pad 17 Panning"
+  },
+  {
+   "i": 81,
+   "name": "Pad 18 Panning"
+  },
+  {
+   "i": 82,
+   "name": "Pad 19 Panning"
+  },
+  {
+   "i": 83,
+   "name": "Pad 20 Panning"
+  },
+  {
+   "i": 84,
+   "name": "Pad 21 Panning"
+  },
+  {
+   "i": 85,
+   "name": "Pad 22 Panning"
+  },
+  {
+   "i": 86,
+   "name": "Pad 23 Panning"
+  },
+  {
+   "i": 87,
+   "name": "Pad 24 Panning"
+  },
+  {
+   "i": 88,
+   "name": "Pad 25 Panning"
+  },
+  {
+   "i": 89,
+   "name": "Pad 26 Panning"
+  },
+  {
+   "i": 90,
+   "name": "Pad 27 Panning"
+  },
+  {
+   "i": 91,
+   "name": "Pad 28 Panning"
+  },
+  {
+   "i": 92,
+   "name": "Pad 29 Panning"
+  },
+  {
+   "i": 93,
+   "name": "Pad 30 Panning"
+  },
+  {
+   "i": 94,
+   "name": "Pad 31 Panning"
+  },
+  {
+   "i": 95,
+   "name": "Pad 32 Panning"
+  },
+  {
+   "i": 96,
+   "name": "Pad 17 Stummschalten"
+  },
+  {
+   "i": 97,
+   "name": "Pad 18 Stummschalten"
+  },
+  {
+   "i": 98,
+   "name": "Pad 19 Stummschalten"
+  },
+  {
+   "i": 99,
+   "name": "Pad 20 Stummschalten"
+  },
+  {
+   "i": 100,
+   "name": "Pad 21 Stummschalten"
+  },
+  {
+   "i": 101,
+   "name": "Pad 22 Stummschalten"
+  },
+  {
+   "i": 102,
+   "name": "Pad 23 Stummschalten"
+  },
+  {
+   "i": 103,
+   "name": "Pad 24 Stummschalten"
+  },
+  {
+   "i": 104,
+   "name": "Pad 25 Stummschalten"
+  },
+  {
+   "i": 105,
+   "name": "Pad 26 Stummschalten"
+  },
+  {
+   "i": 106,
+   "name": "Pad 27 Stummschalten"
+  },
+  {
+   "i": 107,
+   "name": "Pad 28 Stummschalten"
+  },
+  {
+   "i": 108,
+   "name": "Pad 29 Stummschalten"
+  },
+  {
+   "i": 109,
+   "name": "Pad 30 Stummschalten"
+  },
+  {
+   "i": 110,
+   "name": "Pad 31 Stummschalten"
+  },
+  {
+   "i": 111,
+   "name": "Pad 32 Stummschalten"
+  },
+  {
+   "i": 112,
+   "name": "Pad 17 Solo"
+  },
+  {
+   "i": 113,
+   "name": "Pad 18 Solo"
+  },
+  {
+   "i": 114,
+   "name": "Pad 19 Solo"
+  },
+  {
+   "i": 115,
+   "name": "Pad 20 Solo"
+  },
+  {
+   "i": 116,
+   "name": "Pad 21 Solo"
+  },
+  {
+   "i": 117,
+   "name": "Pad 22 Solo"
+  },
+  {
+   "i": 118,
+   "name": "Pad 23 Solo"
+  },
+  {
+   "i": 119,
+   "name": "Pad 24 Solo"
+  },
+  {
+   "i": 120,
+   "name": "Pad 25 Solo"
+  },
+  {
+   "i": 121,
+   "name": "Pad 26 Solo"
+  },
+  {
+   "i": 122,
+   "name": "Pad 27 Solo"
+  },
+  {
+   "i": 123,
+   "name": "Pad 28 Solo"
+  },
+  {
+   "i": 124,
+   "name": "Pad 29 Solo"
+  },
+  {
+   "i": 125,
+   "name": "Pad 30 Solo"
+  },
+  {
+   "i": 126,
+   "name": "Pad 31 Solo"
+  },
+  {
+   "i": 127,
+   "name": "Pad 32 Solo"
+  },
+  {
+   "i": 256,
+   "name": "Pad 1 Stimmen"
+  },
+  {
+   "i": 257,
+   "name": "Pad 2 Stimmen"
+  },
+  {
+   "i": 258,
+   "name": "Pad 3 Stimmen"
+  },
+  {
+   "i": 259,
+   "name": "Pad 4 Stimmen"
+  },
+  {
+   "i": 260,
+   "name": "Pad 5 Stimmen"
+  },
+  {
+   "i": 261,
+   "name": "Pad 6 Stimmen"
+  },
+  {
+   "i": 262,
+   "name": "Pad 7 Stimmen"
+  },
+  {
+   "i": 263,
+   "name": "Pad 8 Stimmen"
+  },
+  {
+   "i": 264,
+   "name": "Pad 9 Stimmen"
+  },
+  {
+   "i": 265,
+   "name": "Pad 10 Stimmen"
+  },
+  {
+   "i": 266,
+   "name": "Pad 11 Stimmen"
+  },
+  {
+   "i": 267,
+   "name": "Pad 12 Stimmen"
+  },
+  {
+   "i": 268,
+   "name": "Pad 13 Stimmen"
+  },
+  {
+   "i": 269,
+   "name": "Pad 14 Stimmen"
+  },
+  {
+   "i": 270,
+   "name": "Pad 15 Stimmen"
+  },
+  {
+   "i": 271,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 272,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 273,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 274,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 275,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 276,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 277,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 278,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 279,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 280,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 281,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 282,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 283,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 284,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 285,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 286,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 287,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 288,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 289,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 290,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 291,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 292,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 293,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 294,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 295,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 296,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 297,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 298,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 299,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 300,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 301,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 302,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 303,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 304,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 305,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 306,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 307,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 308,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 309,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 310,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 311,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 312,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 313,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 314,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 315,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 316,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 317,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 318,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 319,
+   "name": "Pad 16 Stimmen"
+  },
+  {
+   "i": 320,
+   "name": "Pad 17 Stimmen"
+  },
+  {
+   "i": 321,
+   "name": "Pad 18 Stimmen"
+  },
+  {
+   "i": 322,
+   "name": "Pad 19 Stimmen"
+  },
+  {
+   "i": 323,
+   "name": "Pad 20 Stimmen"
+  },
+  {
+   "i": 324,
+   "name": "Pad 21 Stimmen"
+  },
+  {
+   "i": 325,
+   "name": "Pad 22 Stimmen"
+  },
+  {
+   "i": 326,
+   "name": "Pad 23 Stimmen"
+  },
+  {
+   "i": 327,
+   "name": "Pad 24 Stimmen"
+  },
+  {
+   "i": 328,
+   "name": "Pad 25 Stimmen"
+  },
+  {
+   "i": 329,
+   "name": "Pad 26 Stimmen"
+  },
+  {
+   "i": 330,
+   "name": "Pad 27 Stimmen"
+  },
+  {
+   "i": 331,
+   "name": "Pad 28 Stimmen"
+  },
+  {
+   "i": 332,
+   "name": "Pad 29 Stimmen"
+  },
+  {
+   "i": 333,
+   "name": "Pad 30 Stimmen"
+  },
+  {
+   "i": 334,
+   "name": "Pad 31 Stimmen"
+  },
+  {
+   "i": 335,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 336,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 337,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 338,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 339,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 340,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 341,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 342,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 343,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 344,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 345,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 346,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 347,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 348,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 349,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 350,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 351,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 352,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 353,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 354,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 355,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 356,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 357,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 358,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 359,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 360,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 361,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 362,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 363,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 364,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 365,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 366,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 367,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 368,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 369,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 370,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 371,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 372,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 373,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 374,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 375,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 376,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 377,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 378,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 379,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 380,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 381,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 382,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 383,
+   "name": "Pad 32 Stimmen"
+  },
+  {
+   "i": 512,
+   "name": "Pad 1 Lautstärke Attack"
+  },
+  {
+   "i": 513,
+   "name": "Pad 1 Lautstärke Decay"
+  },
+  {
+   "i": 514,
+   "name": "Pad 1 Lautstärke Sustain"
+  },
+  {
+   "i": 515,
+   "name": "Pad 1 Lautstärke Release"
+  },
+  {
+   "i": 516,
+   "name": "Pad 1 Panning Attack"
+  },
+  {
+   "i": 517,
+   "name": "Pad 1 Panning Decay"
+  },
+  {
+   "i": 518,
+   "name": "Pad 1 Panning Sustain"
+  },
+  {
+   "i": 519,
+   "name": "Pad 1 Panning Release"
+  },
+  {
+   "i": 520,
+   "name": "Pad 2 Lautstärke Attack"
+  },
+  {
+   "i": 521,
+   "name": "Pad 2 Lautstärke Decay"
+  },
+  {
+   "i": 522,
+   "name": "Pad 2 Lautstärke Sustain"
+  },
+  {
+   "i": 523,
+   "name": "Pad 2 Lautstärke Release"
+  },
+  {
+   "i": 524,
+   "name": "Pad 2 Panning Attack"
+  },
+  {
+   "i": 525,
+   "name": "Pad 2 Panning Decay"
+  },
+  {
+   "i": 526,
+   "name": "Pad 2 Panning Sustain"
+  },
+  {
+   "i": 527,
+   "name": "Pad 2 Panning Release"
+  },
+  {
+   "i": 528,
+   "name": "Pad 3 Lautstärke Attack"
+  },
+  {
+   "i": 529,
+   "name": "Pad 3 Lautstärke Decay"
+  },
+  {
+   "i": 530,
+   "name": "Pad 3 Lautstärke Sustain"
+  },
+  {
+   "i": 531,
+   "name": "Pad 3 Lautstärke Release"
+  },
+  {
+   "i": 532,
+   "name": "Pad 3 Panning Attack"
+  },
+  {
+   "i": 533,
+   "name": "Pad 3 Panning Decay"
+  },
+  {
+   "i": 534,
+   "name": "Pad 3 Panning Sustain"
+  },
+  {
+   "i": 535,
+   "name": "Pad 3 Panning Release"
+  },
+  {
+   "i": 536,
+   "name": "Pad 4 Lautstärke Attack"
+  },
+  {
+   "i": 537,
+   "name": "Pad 4 Lautstärke Decay"
+  },
+  {
+   "i": 538,
+   "name": "Pad 4 Lautstärke Sustain"
+  },
+  {
+   "i": 539,
+   "name": "Pad 4 Lautstärke Release"
+  },
+  {
+   "i": 540,
+   "name": "Pad 4 Panning Attack"
+  },
+  {
+   "i": 541,
+   "name": "Pad 4 Panning Decay"
+  },
+  {
+   "i": 542,
+   "name": "Pad 4 Panning Sustain"
+  },
+  {
+   "i": 543,
+   "name": "Pad 4 Panning Release"
+  },
+  {
+   "i": 544,
+   "name": "Pad 5 Lautstärke Attack"
+  },
+  {
+   "i": 545,
+   "name": "Pad 5 Lautstärke Decay"
+  },
+  {
+   "i": 546,
+   "name": "Pad 5 Lautstärke Sustain"
+  },
+  {
+   "i": 547,
+   "name": "Pad 5 Lautstärke Release"
+  },
+  {
+   "i": 548,
+   "name": "Pad 5 Panning Attack"
+  },
+  {
+   "i": 549,
+   "name": "Pad 5 Panning Decay"
+  },
+  {
+   "i": 550,
+   "name": "Pad 5 Panning Sustain"
+  },
+  {
+   "i": 551,
+   "name": "Pad 5 Panning Release"
+  },
+  {
+   "i": 552,
+   "name": "Pad 6 Lautstärke Attack"
+  },
+  {
+   "i": 553,
+   "name": "Pad 6 Lautstärke Decay"
+  },
+  {
+   "i": 554,
+   "name": "Pad 6 Lautstärke Sustain"
+  },
+  {
+   "i": 555,
+   "name": "Pad 6 Lautstärke Release"
+  },
+  {
+   "i": 556,
+   "name": "Pad 6 Panning Attack"
+  },
+  {
+   "i": 557,
+   "name": "Pad 6 Panning Decay"
+  },
+  {
+   "i": 558,
+   "name": "Pad 6 Panning Sustain"
+  },
+  {
+   "i": 559,
+   "name": "Pad 6 Panning Release"
+  },
+  {
+   "i": 560,
+   "name": "Pad 7 Lautstärke Attack"
+  },
+  {
+   "i": 561,
+   "name": "Pad 7 Lautstärke Decay"
+  },
+  {
+   "i": 562,
+   "name": "Pad 7 Lautstärke Sustain"
+  },
+  {
+   "i": 563,
+   "name": "Pad 7 Lautstärke Release"
+  },
+  {
+   "i": 564,
+   "name": "Pad 7 Panning Attack"
+  },
+  {
+   "i": 565,
+   "name": "Pad 7 Panning Decay"
+  },
+  {
+   "i": 566,
+   "name": "Pad 7 Panning Sustain"
+  },
+  {
+   "i": 567,
+   "name": "Pad 7 Panning Release"
+  },
+  {
+   "i": 568,
+   "name": "Pad 8 Lautstärke Attack"
+  },
+  {
+   "i": 569,
+   "name": "Pad 8 Lautstärke Decay"
+  },
+  {
+   "i": 570,
+   "name": "Pad 8 Lautstärke Sustain"
+  },
+  {
+   "i": 571,
+   "name": "Pad 8 Lautstärke Release"
+  },
+  {
+   "i": 572,
+   "name": "Pad 8 Panning Attack"
+  },
+  {
+   "i": 573,
+   "name": "Pad 8 Panning Decay"
+  },
+  {
+   "i": 574,
+   "name": "Pad 8 Panning Sustain"
+  },
+  {
+   "i": 575,
+   "name": "Pad 8 Panning Release"
+  },
+  {
+   "i": 576,
+   "name": "Pad 9 Lautstärke Attack"
+  },
+  {
+   "i": 577,
+   "name": "Pad 9 Lautstärke Decay"
+  },
+  {
+   "i": 578,
+   "name": "Pad 9 Lautstärke Sustain"
+  },
+  {
+   "i": 579,
+   "name": "Pad 9 Lautstärke Release"
+  },
+  {
+   "i": 580,
+   "name": "Pad 9 Panning Attack"
+  },
+  {
+   "i": 581,
+   "name": "Pad 9 Panning Decay"
+  },
+  {
+   "i": 582,
+   "name": "Pad 9 Panning Sustain"
+  },
+  {
+   "i": 583,
+   "name": "Pad 9 Panning Release"
+  },
+  {
+   "i": 584,
+   "name": "Pad 10 Lautstärke Attack"
+  },
+  {
+   "i": 585,
+   "name": "Pad 10 Lautstärke Decay"
+  },
+  {
+   "i": 586,
+   "name": "Pad 10 Lautstärke Sustain"
+  },
+  {
+   "i": 587,
+   "name": "Pad 10 Lautstärke Release"
+  },
+  {
+   "i": 588,
+   "name": "Pad 10 Panning Attack"
+  },
+  {
+   "i": 589,
+   "name": "Pad 10 Panning Decay"
+  },
+  {
+   "i": 590,
+   "name": "Pad 10 Panning Sustain"
+  },
+  {
+   "i": 591,
+   "name": "Pad 10 Panning Release"
+  },
+  {
+   "i": 592,
+   "name": "Pad 11 Lautstärke Attack"
+  },
+  {
+   "i": 593,
+   "name": "Pad 11 Lautstärke Decay"
+  },
+  {
+   "i": 594,
+   "name": "Pad 11 Lautstärke Sustain"
+  },
+  {
+   "i": 595,
+   "name": "Pad 11 Lautstärke Release"
+  },
+  {
+   "i": 596,
+   "name": "Pad 11 Panning Attack"
+  },
+  {
+   "i": 597,
+   "name": "Pad 11 Panning Decay"
+  },
+  {
+   "i": 598,
+   "name": "Pad 11 Panning Sustain"
+  },
+  {
+   "i": 599,
+   "name": "Pad 11 Panning Release"
+  },
+  {
+   "i": 600,
+   "name": "Pad 12 Lautstärke Attack"
+  },
+  {
+   "i": 601,
+   "name": "Pad 12 Lautstärke Decay"
+  },
+  {
+   "i": 602,
+   "name": "Pad 12 Lautstärke Sustain"
+  },
+  {
+   "i": 603,
+   "name": "Pad 12 Lautstärke Release"
+  },
+  {
+   "i": 604,
+   "name": "Pad 12 Panning Attack"
+  },
+  {
+   "i": 605,
+   "name": "Pad 12 Panning Decay"
+  },
+  {
+   "i": 606,
+   "name": "Pad 12 Panning Sustain"
+  },
+  {
+   "i": 607,
+   "name": "Pad 12 Panning Release"
+  },
+  {
+   "i": 608,
+   "name": "Pad 13 Lautstärke Attack"
+  },
+  {
+   "i": 609,
+   "name": "Pad 13 Lautstärke Decay"
+  },
+  {
+   "i": 610,
+   "name": "Pad 13 Lautstärke Sustain"
+  },
+  {
+   "i": 611,
+   "name": "Pad 13 Lautstärke Release"
+  },
+  {
+   "i": 612,
+   "name": "Pad 13 Panning Attack"
+  },
+  {
+   "i": 613,
+   "name": "Pad 13 Panning Decay"
+  },
+  {
+   "i": 614,
+   "name": "Pad 13 Panning Sustain"
+  },
+  {
+   "i": 615,
+   "name": "Pad 13 Panning Release"
+  },
+  {
+   "i": 616,
+   "name": "Pad 14 Lautstärke Attack"
+  },
+  {
+   "i": 617,
+   "name": "Pad 14 Lautstärke Decay"
+  },
+  {
+   "i": 618,
+   "name": "Pad 14 Lautstärke Sustain"
+  },
+  {
+   "i": 619,
+   "name": "Pad 14 Lautstärke Release"
+  },
+  {
+   "i": 620,
+   "name": "Pad 14 Panning Attack"
+  },
+  {
+   "i": 621,
+   "name": "Pad 14 Panning Decay"
+  },
+  {
+   "i": 622,
+   "name": "Pad 14 Panning Sustain"
+  },
+  {
+   "i": 623,
+   "name": "Pad 14 Panning Release"
+  },
+  {
+   "i": 624,
+   "name": "Pad 15 Lautstärke Attack"
+  },
+  {
+   "i": 625,
+   "name": "Pad 15 Lautstärke Decay"
+  },
+  {
+   "i": 626,
+   "name": "Pad 15 Lautstärke Sustain"
+  },
+  {
+   "i": 627,
+   "name": "Pad 15 Lautstärke Release"
+  },
+  {
+   "i": 628,
+   "name": "Pad 15 Panning Attack"
+  },
+  {
+   "i": 629,
+   "name": "Pad 15 Panning Decay"
+  },
+  {
+   "i": 630,
+   "name": "Pad 15 Panning Sustain"
+  },
+  {
+   "i": 631,
+   "name": "Pad 15 Panning Release"
+  },
+  {
+   "i": 632,
+   "name": "Pad 16 Lautstärke Attack"
+  },
+  {
+   "i": 633,
+   "name": "Pad 16 Lautstärke Decay"
+  },
+  {
+   "i": 634,
+   "name": "Pad 16 Lautstärke Sustain"
+  },
+  {
+   "i": 635,
+   "name": "Pad 16 Lautstärke Release"
+  },
+  {
+   "i": 636,
+   "name": "Pad 16 Panning Attack"
+  },
+  {
+   "i": 637,
+   "name": "Pad 16 Panning Decay"
+  },
+  {
+   "i": 638,
+   "name": "Pad 16 Panning Sustain"
+  },
+  {
+   "i": 639,
+   "name": "Pad 16 Panning Release"
+  },
+  {
+   "i": 640,
+   "name": "Pad 17 Lautstärke Attack"
+  },
+  {
+   "i": 641,
+   "name": "Pad 17 Lautstärke Decay"
+  },
+  {
+   "i": 642,
+   "name": "Pad 17 Lautstärke Sustain"
+  },
+  {
+   "i": 643,
+   "name": "Pad 17 Lautstärke Release"
+  },
+  {
+   "i": 644,
+   "name": "Pad 17 Panning Attack"
+  },
+  {
+   "i": 645,
+   "name": "Pad 17 Panning Decay"
+  },
+  {
+   "i": 646,
+   "name": "Pad 17 Panning Sustain"
+  },
+  {
+   "i": 647,
+   "name": "Pad 17 Panning Release"
+  },
+  {
+   "i": 648,
+   "name": "Pad 18 Lautstärke Attack"
+  },
+  {
+   "i": 649,
+   "name": "Pad 18 Lautstärke Decay"
+  },
+  {
+   "i": 650,
+   "name": "Pad 18 Lautstärke Sustain"
+  },
+  {
+   "i": 651,
+   "name": "Pad 18 Lautstärke Release"
+  },
+  {
+   "i": 652,
+   "name": "Pad 18 Panning Attack"
+  },
+  {
+   "i": 653,
+   "name": "Pad 18 Panning Decay"
+  },
+  {
+   "i": 654,
+   "name": "Pad 18 Panning Sustain"
+  },
+  {
+   "i": 655,
+   "name": "Pad 18 Panning Release"
+  },
+  {
+   "i": 656,
+   "name": "Pad 19 Lautstärke Attack"
+  },
+  {
+   "i": 657,
+   "name": "Pad 19 Lautstärke Decay"
+  },
+  {
+   "i": 658,
+   "name": "Pad 19 Lautstärke Sustain"
+  },
+  {
+   "i": 659,
+   "name": "Pad 19 Lautstärke Release"
+  },
+  {
+   "i": 660,
+   "name": "Pad 19 Panning Attack"
+  },
+  {
+   "i": 661,
+   "name": "Pad 19 Panning Decay"
+  },
+  {
+   "i": 662,
+   "name": "Pad 19 Panning Sustain"
+  },
+  {
+   "i": 663,
+   "name": "Pad 19 Panning Release"
+  },
+  {
+   "i": 664,
+   "name": "Pad 20 Lautstärke Attack"
+  },
+  {
+   "i": 665,
+   "name": "Pad 20 Lautstärke Decay"
+  },
+  {
+   "i": 666,
+   "name": "Pad 20 Lautstärke Sustain"
+  },
+  {
+   "i": 667,
+   "name": "Pad 20 Lautstärke Release"
+  },
+  {
+   "i": 668,
+   "name": "Pad 20 Panning Attack"
+  },
+  {
+   "i": 669,
+   "name": "Pad 20 Panning Decay"
+  },
+  {
+   "i": 670,
+   "name": "Pad 20 Panning Sustain"
+  },
+  {
+   "i": 671,
+   "name": "Pad 20 Panning Release"
+  },
+  {
+   "i": 672,
+   "name": "Pad 21 Lautstärke Attack"
+  },
+  {
+   "i": 673,
+   "name": "Pad 21 Lautstärke Decay"
+  },
+  {
+   "i": 674,
+   "name": "Pad 21 Lautstärke Sustain"
+  },
+  {
+   "i": 675,
+   "name": "Pad 21 Lautstärke Release"
+  },
+  {
+   "i": 676,
+   "name": "Pad 21 Panning Attack"
+  },
+  {
+   "i": 677,
+   "name": "Pad 21 Panning Decay"
+  },
+  {
+   "i": 678,
+   "name": "Pad 21 Panning Sustain"
+  },
+  {
+   "i": 679,
+   "name": "Pad 21 Panning Release"
+  },
+  {
+   "i": 680,
+   "name": "Pad 22 Lautstärke Attack"
+  },
+  {
+   "i": 681,
+   "name": "Pad 22 Lautstärke Decay"
+  },
+  {
+   "i": 682,
+   "name": "Pad 22 Lautstärke Sustain"
+  },
+  {
+   "i": 683,
+   "name": "Pad 22 Lautstärke Release"
+  },
+  {
+   "i": 684,
+   "name": "Pad 22 Panning Attack"
+  },
+  {
+   "i": 685,
+   "name": "Pad 22 Panning Decay"
+  },
+  {
+   "i": 686,
+   "name": "Pad 22 Panning Sustain"
+  },
+  {
+   "i": 687,
+   "name": "Pad 22 Panning Release"
+  },
+  {
+   "i": 688,
+   "name": "Pad 23 Lautstärke Attack"
+  },
+  {
+   "i": 689,
+   "name": "Pad 23 Lautstärke Decay"
+  },
+  {
+   "i": 690,
+   "name": "Pad 23 Lautstärke Sustain"
+  },
+  {
+   "i": 691,
+   "name": "Pad 23 Lautstärke Release"
+  },
+  {
+   "i": 692,
+   "name": "Pad 23 Panning Attack"
+  },
+  {
+   "i": 693,
+   "name": "Pad 23 Panning Decay"
+  },
+  {
+   "i": 694,
+   "name": "Pad 23 Panning Sustain"
+  },
+  {
+   "i": 695,
+   "name": "Pad 23 Panning Release"
+  },
+  {
+   "i": 696,
+   "name": "Pad 24 Lautstärke Attack"
+  },
+  {
+   "i": 697,
+   "name": "Pad 24 Lautstärke Decay"
+  },
+  {
+   "i": 698,
+   "name": "Pad 24 Lautstärke Sustain"
+  },
+  {
+   "i": 699,
+   "name": "Pad 24 Lautstärke Release"
+  },
+  {
+   "i": 700,
+   "name": "Pad 24 Panning Attack"
+  },
+  {
+   "i": 701,
+   "name": "Pad 24 Panning Decay"
+  },
+  {
+   "i": 702,
+   "name": "Pad 24 Panning Sustain"
+  },
+  {
+   "i": 703,
+   "name": "Pad 24 Panning Release"
+  },
+  {
+   "i": 704,
+   "name": "Pad 25 Lautstärke Attack"
+  },
+  {
+   "i": 705,
+   "name": "Pad 25 Lautstärke Decay"
+  },
+  {
+   "i": 706,
+   "name": "Pad 25 Lautstärke Sustain"
+  },
+  {
+   "i": 707,
+   "name": "Pad 25 Lautstärke Release"
+  },
+  {
+   "i": 708,
+   "name": "Pad 25 Panning Attack"
+  },
+  {
+   "i": 709,
+   "name": "Pad 25 Panning Decay"
+  },
+  {
+   "i": 710,
+   "name": "Pad 25 Panning Sustain"
+  },
+  {
+   "i": 711,
+   "name": "Pad 25 Panning Release"
+  },
+  {
+   "i": 712,
+   "name": "Pad 26 Lautstärke Attack"
+  },
+  {
+   "i": 713,
+   "name": "Pad 26 Lautstärke Decay"
+  },
+  {
+   "i": 714,
+   "name": "Pad 26 Lautstärke Sustain"
+  },
+  {
+   "i": 715,
+   "name": "Pad 26 Lautstärke Release"
+  },
+  {
+   "i": 716,
+   "name": "Pad 26 Panning Attack"
+  },
+  {
+   "i": 717,
+   "name": "Pad 26 Panning Decay"
+  },
+  {
+   "i": 718,
+   "name": "Pad 26 Panning Sustain"
+  },
+  {
+   "i": 719,
+   "name": "Pad 26 Panning Release"
+  },
+  {
+   "i": 720,
+   "name": "Pad 27 Lautstärke Attack"
+  },
+  {
+   "i": 721,
+   "name": "Pad 27 Lautstärke Decay"
+  },
+  {
+   "i": 722,
+   "name": "Pad 27 Lautstärke Sustain"
+  },
+  {
+   "i": 723,
+   "name": "Pad 27 Lautstärke Release"
+  },
+  {
+   "i": 724,
+   "name": "Pad 27 Panning Attack"
+  },
+  {
+   "i": 725,
+   "name": "Pad 27 Panning Decay"
+  },
+  {
+   "i": 726,
+   "name": "Pad 27 Panning Sustain"
+  },
+  {
+   "i": 727,
+   "name": "Pad 27 Panning Release"
+  },
+  {
+   "i": 728,
+   "name": "Pad 28 Lautstärke Attack"
+  },
+  {
+   "i": 729,
+   "name": "Pad 28 Lautstärke Decay"
+  },
+  {
+   "i": 730,
+   "name": "Pad 28 Lautstärke Sustain"
+  },
+  {
+   "i": 731,
+   "name": "Pad 28 Lautstärke Release"
+  },
+  {
+   "i": 732,
+   "name": "Pad 28 Panning Attack"
+  },
+  {
+   "i": 733,
+   "name": "Pad 28 Panning Decay"
+  },
+  {
+   "i": 734,
+   "name": "Pad 28 Panning Sustain"
+  },
+  {
+   "i": 735,
+   "name": "Pad 28 Panning Release"
+  },
+  {
+   "i": 736,
+   "name": "Pad 29 Lautstärke Attack"
+  },
+  {
+   "i": 737,
+   "name": "Pad 29 Lautstärke Decay"
+  },
+  {
+   "i": 738,
+   "name": "Pad 29 Lautstärke Sustain"
+  },
+  {
+   "i": 739,
+   "name": "Pad 29 Lautstärke Release"
+  },
+  {
+   "i": 740,
+   "name": "Pad 29 Panning Attack"
+  },
+  {
+   "i": 741,
+   "name": "Pad 29 Panning Decay"
+  },
+  {
+   "i": 742,
+   "name": "Pad 29 Panning Sustain"
+  },
+  {
+   "i": 743,
+   "name": "Pad 29 Panning Release"
+  },
+  {
+   "i": 744,
+   "name": "Pad 30 Lautstärke Attack"
+  },
+  {
+   "i": 745,
+   "name": "Pad 30 Lautstärke Decay"
+  },
+  {
+   "i": 746,
+   "name": "Pad 30 Lautstärke Sustain"
+  },
+  {
+   "i": 747,
+   "name": "Pad 30 Lautstärke Release"
+  },
+  {
+   "i": 748,
+   "name": "Pad 30 Panning Attack"
+  },
+  {
+   "i": 749,
+   "name": "Pad 30 Panning Decay"
+  },
+  {
+   "i": 750,
+   "name": "Pad 30 Panning Sustain"
+  },
+  {
+   "i": 751,
+   "name": "Pad 30 Panning Release"
+  },
+  {
+   "i": 752,
+   "name": "Pad 31 Lautstärke Attack"
+  },
+  {
+   "i": 753,
+   "name": "Pad 31 Lautstärke Decay"
+  },
+  {
+   "i": 754,
+   "name": "Pad 31 Lautstärke Sustain"
+  },
+  {
+   "i": 755,
+   "name": "Pad 31 Lautstärke Release"
+  },
+  {
+   "i": 756,
+   "name": "Pad 31 Panning Attack"
+  },
+  {
+   "i": 757,
+   "name": "Pad 31 Panning Decay"
+  },
+  {
+   "i": 758,
+   "name": "Pad 31 Panning Sustain"
+  },
+  {
+   "i": 759,
+   "name": "Pad 31 Panning Release"
+  },
+  {
+   "i": 760,
+   "name": "Pad 32 Lautstärke Attack"
+  },
+  {
+   "i": 761,
+   "name": "Pad 32 Lautstärke Decay"
+  },
+  {
+   "i": 762,
+   "name": "Pad 32 Lautstärke Sustain"
+  },
+  {
+   "i": 763,
+   "name": "Pad 32 Lautstärke Release"
+  },
+  {
+   "i": 764,
+   "name": "Pad 32 Panning Attack"
+  },
+  {
+   "i": 765,
+   "name": "Pad 32 Panning Decay"
+  },
+  {
+   "i": 766,
+   "name": "Pad 32 Panning Sustain"
+  },
+  {
+   "i": 767,
+   "name": "Pad 32 Panning Release"
+  }
+ ]
+}

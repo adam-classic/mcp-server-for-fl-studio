@@ -1,0 +1,69 @@
+{
+ "plugin": "Fruity Reeverb 2",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 15,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Low cut"
+  },
+  {
+   "i": 1,
+   "name": "High cut"
+  },
+  {
+   "i": 2,
+   "name": "Pre-Delay"
+  },
+  {
+   "i": 3,
+   "name": "Raumgröße"
+  },
+  {
+   "i": 4,
+   "name": "Diffusion"
+  },
+  {
+   "i": 5,
+   "name": "Decay-Zeit"
+  },
+  {
+   "i": 6,
+   "name": "Höhen dämpfen"
+  },
+  {
+   "i": 7,
+   "name": "Bass-Multiplikator"
+  },
+  {
+   "i": 8,
+   "name": "Crossover"
+  },
+  {
+   "i": 9,
+   "name": "Stereo-Separation"
+  },
+  {
+   "i": 10,
+   "name": "Dry Pegel"
+  },
+  {
+   "i": 11,
+   "name": "Frühe Reflexionspegel"
+  },
+  {
+   "i": 12,
+   "name": "Wet-Pegel"
+  },
+  {
+   "i": 13,
+   "name": "Modulations-Geschwindigkeit"
+  },
+  {
+   "i": 14,
+   "name": "Modulations-Tiefe"
+  }
+ ]
+}

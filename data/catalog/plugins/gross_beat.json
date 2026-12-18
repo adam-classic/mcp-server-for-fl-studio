@@ -1,0 +1,773 @@
+{
+ "quelle": "Erzeugt von tools/import_api_catalog.py --plugins aus data/plugins/gross_beat.params.json. Nicht von Hand ändern: das Plugin mit tools/plugin_params_lesen.py neu lesen und neu erzeugen.",
+ "plugin": "Gross Beat",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "eintraege": [
+  {
+   "id": "plugin.gross_beat.param.0",
+   "name_de": "Gross Beat: Zeit slot",
+   "name_en": "Gross Beat: Zeit slot",
+   "beschreibung": "Stellt den Regler „Zeit slot“ (Parameter 0) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.1",
+   "name_de": "Gross Beat: Lautstärke slot",
+   "name_en": "Gross Beat: Lautstärke slot",
+   "beschreibung": "Stellt den Regler „Lautstärke slot“ (Parameter 1) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 1
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.2",
+   "name_de": "Gross Beat: Zeit-Mix",
+   "name_en": "Gross Beat: Zeit-Mix",
+   "beschreibung": "Stellt den Regler „Zeit-Mix“ (Parameter 2) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 2
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.3",
+   "name_de": "Gross Beat: Lautstärke Mix",
+   "name_en": "Gross Beat: Lautstärke Mix",
+   "beschreibung": "Stellt den Regler „Lautstärke Mix“ (Parameter 3) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 3
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.4",
+   "name_de": "Gross Beat: Lautstärken Glättung Attack",
+   "name_en": "Gross Beat: Lautstärken Glättung Attack",
+   "beschreibung": "Stellt den Regler „Lautstärken Glättung Attack“ (Parameter 4) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 4
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.5",
+   "name_de": "Gross Beat: Lautstärken Glättung Release",
+   "name_en": "Gross Beat: Lautstärken Glättung Release",
+   "beschreibung": "Stellt den Regler „Lautstärken Glättung Release“ (Parameter 5) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 5
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.6",
+   "name_de": "Gross Beat: Lautstärken Hüllkurvenspannung",
+   "name_en": "Gross Beat: Lautstärken Hüllkurvenspannung",
+   "beschreibung": "Stellt den Regler „Lautstärken Hüllkurvenspannung“ (Parameter 6) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 6
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.7",
+   "name_de": "Gross Beat: Halte Verzögerung (Takt Wiederholung)",
+   "name_en": "Gross Beat: Halte Verzögerung (Takt Wiederholung)",
+   "beschreibung": "Stellt den Regler „Halte Verzögerung (Takt Wiederholung)“ (Parameter 7) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 7
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  },
+  {
+   "id": "plugin.gross_beat.param.8",
+   "name_de": "Gross Beat: Zeit-Offset (scratchen)",
+   "name_en": "Gross Beat: Zeit-Offset (scratchen)",
+   "beschreibung": "Stellt den Regler „Zeit-Offset (scratchen)“ (Parameter 8) des Plugins „Gross Beat“ über plugins.setParamValue. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nichts gestellt.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "api",
+   "ziel": {
+    "fn": "plugins.setParamValue",
+    "plugin": "Gross Beat"
+   },
+   "params": [
+    {
+     "name": "value",
+     "typ": "float",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "paramIndex",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "fest": true,
+     "optional": true,
+     "default": 8
+    },
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    },
+    {
+     "name": "pickupMode",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    },
+    {
+     "name": "useGlobalIndex",
+     "typ": "bool",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": false
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "gegenschritt_ueber": {
+    "getter": "plugins.getParamValue",
+    "params": {
+     "paramIndex": "paramIndex",
+     "index": "index",
+     "slotIndex": "slotIndex",
+     "useGlobalIndex": "useGlobalIndex"
+    },
+    "wert": "value",
+    "vergleich": "toleranz",
+    "toleranz": 0.00390625
+   }
+  }
+ ]
+}

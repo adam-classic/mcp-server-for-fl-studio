@@ -1,0 +1,166 @@
+{
+ "ersetzen": {
+  "taste.piano_roll_quick_quantize": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste Strg+Q (Image-Line: Piano roll: Quick Quantize); gemessen 3 von 3 (data/windows/abnahme/kuerzel/pr_zerstoerend_20261129_150241.json). Am Mac: cmd+opt+q",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+q",
+     "fenster": "pianoroll"
+    }
+   },
+   "vorher": {
+    "hinweis": "",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+opt+q",
+     "fenster": "pianoroll"
+    }
+   }
+  },
+  "wissen.next_bar_song_mode": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste * (Ziffernblock) (Image-Line: Next bar (Song mode)); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_transport_20261129_111844.json). Am Mac: Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "keys",
+    "ziel": {
+     "combo": "nummal",
+     "fenster": null
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "wissen",
+    "ziel": {
+     "fenster": null,
+     "kuerzel": "* (NumPad)"
+    }
+   }
+  },
+  "wissen.next_pattern": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste + (Ziffernblock) (Image-Line: Next pattern); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_transport_20261129_032953.json). Am Mac: Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "keys",
+    "ziel": {
+     "combo": "numplus",
+     "fenster": null
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "wissen",
+    "ziel": {
+     "fenster": null,
+     "kuerzel": "+"
+    }
+   }
+  },
+  "wissen.piano_roll_cut_selection": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste Strg+X (Image-Line: Piano roll: Cut selection); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_pr_20261129_033950.json). Am Mac: Grund: dieselbe Taste ist das Menü-Kürzel von „Bearbeiten (E) › Ausschneiden (T)“; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+x",
+     "fenster": "pianoroll"
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: dieselbe Taste ist das Menü-Kürzel von „Bearbeiten (E) › Ausschneiden (T)“; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "wissen",
+    "ziel": {
+     "fenster": "pianoroll",
+     "kuerzel": "cmd+x"
+    }
+   }
+  },
+  "wissen.piano_roll_duplicate_selection_to_right": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste Strg+B (Image-Line: Piano roll: Duplicate selection to right); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_pr_20261129_033950.json). Am Mac: Grund: dieselbe Taste ist das Menü-Kürzel von „Optionen (O) › Overdub-Aufnahme“; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+b",
+     "fenster": "pianoroll"
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: dieselbe Taste ist das Menü-Kürzel von „Optionen (O) › Overdub-Aufnahme“; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "wissen",
+    "ziel": {
+     "fenster": "pianoroll",
+     "kuerzel": "cmd+b"
+    }
+   }
+  },
+  "wissen.piano_roll_insert_space_equal_to_selection": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste Strg+Einfg (Image-Line: Piano roll: Insert space equal to selection); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_pr_20261129_033950.json). Am Mac: Grund: Einfg (Mac fn+Return) gibt es im Tastenformat nicht.",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+einfg",
+     "fenster": "pianoroll"
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: Einfg (Mac fn+Return) gibt es im Tastenformat nicht.",
+    "route": "wissen",
+    "ziel": {
+     "fenster": "pianoroll",
+     "kuerzel": "Cmd+Fn+Return"
+    }
+   }
+  },
+  "wissen.piano_roll_select_all": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste Strg+A (Image-Line: Piano roll: Select All); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_pr_20261129_033950.json). Am Mac: Grund: dieselbe Taste ist das Menü-Kürzel von „Datei (F) › “; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "keys",
+    "ziel": {
+     "combo": "cmd+a",
+     "fenster": "pianoroll"
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: dieselbe Taste ist das Menü-Kürzel von „Datei (F) › “; macOS gibt sie zuerst ans Menü, im Fenster käme also womöglich der Menübefehl an.",
+    "route": "wissen",
+    "ziel": {
+     "fenster": "pianoroll",
+     "kuerzel": "cmd+a"
+    }
+   }
+  },
+  "wissen.previous_bar_song_mode": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste / (Ziffernblock) (Image-Line: Previous bar (Song mode)); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_transport_20261129_111844.json). Am Mac: Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "keys",
+    "ziel": {
+     "combo": "numgeteilt",
+     "fenster": null
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "wissen",
+    "ziel": {
+     "fenster": null,
+     "kuerzel": "/ (NumPad)"
+    }
+   }
+  },
+  "wissen.previous_pattern": {
+   "nachher": {
+    "hinweis": "Unter Windows als Taste - (Ziffernblock) (Image-Line: Previous pattern); gemessen 3 von 3 (data/windows/abnahme/kuerzel/wissen_transport_20261129_032953.json). Am Mac: Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "keys",
+    "ziel": {
+     "combo": "numminus",
+     "fenster": null
+    }
+   },
+   "vorher": {
+    "hinweis": "Grund: Ziffernblock (das Tastenformat kennt ihn nicht).",
+    "route": "wissen",
+    "ziel": {
+     "fenster": null,
+     "kuerzel": "-"
+    }
+   }
+  }
+ }
+}

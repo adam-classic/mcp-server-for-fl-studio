@@ -1,0 +1,50 @@
+{
+ "quelle": "Erzeugt von tools/build_click_catalog.py aus der Klick-Karte data/clickmaps/plugins/fruity_voltage_controller.json. Nicht von Hand ändern: Karte ändern und neu erzeugen.",
+ "plugin": "Fruity Voltage Controller",
+ "eintraege": [
+  {
+   "id": "plugin.fruity_voltage_controller.klick.plugin_optionen",
+   "name_de": "Fruity Voltage Controller: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Voltage Controller: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster. index: die Mixer-Spur (slotIndex 0 bis 9) oder der Kanal (slotIndex -1), auf dem das Plugin sitzt; sitzt dort ein anderes, wird nicht geklickt.",
+   "ort": "Fruity Voltage Controller",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "plugins/fruity_voltage_controller",
+    "element": "plugin_optionen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false,
+    "plugin": "Fruity Voltage Controller"
+   },
+   "params": [
+    {
+     "name": "index",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "kanal_oder_spur"
+    },
+    {
+     "name": "slotIndex",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot",
+     "optional": true,
+     "default": -1
+    }
+   ],
+   "destruktiv": false,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  }
+ ]
+}

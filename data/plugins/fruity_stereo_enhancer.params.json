@@ -1,0 +1,33 @@
+{
+ "plugin": "Fruity Stereo Enhancer",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Panning"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 2,
+   "name": "Stereo-Separation"
+  },
+  {
+   "i": 3,
+   "name": "Phase-Offset"
+  },
+  {
+   "i": 4,
+   "name": "Phasen Effekt-Position"
+  },
+  {
+   "i": 5,
+   "name": "Phasen invertieren"
+  }
+ ]
+}

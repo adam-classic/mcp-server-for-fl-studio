@@ -1,0 +1,12 @@
+{
+  "name": "fl-studio-mcp",
+  "owner": {"name": "Adam Classic"},
+  "description": "MCP Server for FL Studio (Beta): see, control and explain FL Studio (not affiliated with Image-Line or Anthropic).",
+  "plugins": [
+    {
+      "name": "fl-studio-mcp",
+      "source": "./",
+      "description": "Beta (test version, save your project first): See, control and explain FL Studio on macOS and Windows."
+    }
+  ]
+}

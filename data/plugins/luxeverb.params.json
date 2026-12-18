@@ -1,0 +1,205 @@
+{
+ "plugin": "LuxeVerb",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 49,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Wet Eingangslautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Input High Cut"
+  },
+  {
+   "i": 2,
+   "name": "Input Low Cut"
+  },
+  {
+   "i": 3,
+   "name": "Reverb umschalten"
+  },
+  {
+   "i": 4,
+   "name": "Hall Decay"
+  },
+  {
+   "i": 5,
+   "name": "Reverb pre-delay"
+  },
+  {
+   "i": 6,
+   "name": "Reverb pre-Delay synchronisiert"
+  },
+  {
+   "i": 7,
+   "name": "Reverb-Brillanz"
+  },
+  {
+   "i": 8,
+   "name": "Reverb Charakter"
+  },
+  {
+   "i": 9,
+   "name": "Hallgröße"
+  },
+  {
+   "i": 10,
+   "name": "Reverb Mod Frequenz"
+  },
+  {
+   "i": 11,
+   "name": "Reverb Modtiefe"
+  },
+  {
+   "i": 12,
+   "name": "Hall Diffusion"
+  },
+  {
+   "i": 13,
+   "name": "Reverb Einfriermodus"
+  },
+  {
+   "i": 14,
+   "name": "Reverb hohe Qualität"
+  },
+  {
+   "i": 15,
+   "name": "Feedback umschalten"
+  },
+  {
+   "i": 16,
+   "name": "Feedback Tonhöhenänderung"
+  },
+  {
+   "i": 17,
+   "name": "Feedback Delay"
+  },
+  {
+   "i": 18,
+   "name": "Feedback-Delay synchronisiert"
+  },
+  {
+   "i": 19,
+   "name": "Feedback Lautstärke"
+  },
+  {
+   "i": 20,
+   "name": "Feedback high cut"
+  },
+  {
+   "i": 21,
+   "name": "Feedback low cut"
+  },
+  {
+   "i": 22,
+   "name": "Feedback Reverb Mix"
+  },
+  {
+   "i": 23,
+   "name": "Envelope Skalierung"
+  },
+  {
+   "i": 24,
+   "name": "Envelope Schwellenwert"
+  },
+  {
+   "i": 25,
+   "name": "Envelope Attack"
+  },
+  {
+   "i": 26,
+   "name": "Envelope Decay"
+  },
+  {
+   "i": 27,
+   "name": "Envelope Offset"
+  },
+  {
+   "i": 28,
+   "name": "Envelope-Modus"
+  },
+  {
+   "i": 29,
+   "name": "Envelope-Sidechain"
+  },
+  {
+   "i": 30,
+   "name": "Envelope Low Cut"
+  },
+  {
+   "i": 31,
+   "name": "Hüllkurvenglättung"
+  },
+  {
+   "i": 32,
+   "name": "Ausgangslautstärke Dry"
+  },
+  {
+   "i": 33,
+   "name": "Output Wet Pegel"
+  },
+  {
+   "i": 34,
+   "name": "Output Peak Frequenz"
+  },
+  {
+   "i": 35,
+   "name": "Peak Ausgangslautstärke"
+  },
+  {
+   "i": 36,
+   "name": "Ausgangs-Peak Q"
+  },
+  {
+   "i": 37,
+   "name": "Stereobreite ausgeben"
+  },
+  {
+   "i": 38,
+   "name": "Limiter"
+  },
+  {
+   "i": 39,
+   "name": "Pitch type"
+  },
+  {
+   "i": 40,
+   "name": "Feedforward unpitched"
+  },
+  {
+   "i": 41,
+   "name": "Feedforward pitch 1"
+  },
+  {
+   "i": 42,
+   "name": "Feedforward pitch 2"
+  },
+  {
+   "i": 43,
+   "name": "Feedforward amp 1"
+  },
+  {
+   "i": 44,
+   "name": "Feedforward amp 2"
+  },
+  {
+   "i": 45,
+   "name": "Feedforward delay 1"
+  },
+  {
+   "i": 46,
+   "name": "Feedforward delay 1 synced"
+  },
+  {
+   "i": 47,
+   "name": "Feedforward delay 2"
+  },
+  {
+   "i": 48,
+   "name": "Feedforward delay 2 synced"
+  }
+ ]
+}

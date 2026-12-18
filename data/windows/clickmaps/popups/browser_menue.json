@@ -1,0 +1,25 @@
+{
+ "fenster": "Menü der Browser-Optionen",
+ "fl_version": "26.1.7",
+ "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %; Popup 313 x 563, Lage aus der Mac-Karte, Bilder unter Windows neu (windows/popup_karten.py). Mac: 2026-11-16",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "tabs_anzeige": {
+   "suchen": true,
+   "art": "zeigen",
+   "hinweis": null,
+   "oeffnet_popup": true,
+   "bild": {
+    "rahmen": [
+     -106,
+     -7,
+     200,
+     15
+    ],
+    "datei": "browser_menue.tabs_anzeige.png"
+   }
+  }
+ }
+}

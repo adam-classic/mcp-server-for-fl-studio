@@ -1,0 +1,3129 @@
+{
+ "quelle": {
+  "midi_py": "FL Studio midi.py"
+ },
+ "eintraege": [
+  {
+   "id": "REC_Chan_AC_First",
+   "name_de": "Ereignis: Kanal Automation-Clip erster",
+   "name_en": "Event: Chan AC First",
+   "beschreibung": "FL-Ereignis REC_Chan_AC_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_AC_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Arp_Chord",
+   "name_de": "Ereignis: Kanal Arpeggiator Akkord",
+   "name_en": "Event: Chan Arp Chord",
+   "beschreibung": "FL-Ereignis REC_Chan_Arp_Chord (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Arp_Chord",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Arp_First",
+   "name_de": "Ereignis: Kanal Arpeggiator erster",
+   "name_en": "Event: Chan Arp First",
+   "beschreibung": "FL-Ereignis REC_Chan_Arp_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Arp_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Arp_Gate",
+   "name_de": "Ereignis: Kanal Arpeggiator Gate",
+   "name_en": "Event: Chan Arp Gate",
+   "beschreibung": "FL-Ereignis REC_Chan_Arp_Gate (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Arp_Gate",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Arp_Repeat",
+   "name_de": "Ereignis: Kanal Arpeggiator Wiederholung",
+   "name_en": "Event: Chan Arp Repeat",
+   "beschreibung": "FL-Ereignis REC_Chan_Arp_Repeat (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Arp_Repeat",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Arp_Time",
+   "name_de": "Ereignis: Kanal Arpeggiator Zeit",
+   "name_en": "Event: Chan Arp Time",
+   "beschreibung": "FL-Ereignis REC_Chan_Arp_Time (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Arp_Time",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Clip",
+   "name_de": "Ereignis: Kanal Clip",
+   "name_en": "Event: Chan Clip",
+   "beschreibung": "FL-Ereignis REC_Chan_Clip (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Clip",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Crossfade",
+   "name_de": "Ereignis: Kanal Crossfade",
+   "name_en": "Event: Chan Crossfade",
+   "beschreibung": "FL-Ereignis REC_Chan_Crossfade (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Crossfade",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Delay_First",
+   "name_de": "Ereignis: Kanal Delay erster",
+   "name_en": "Event: Chan Delay First",
+   "beschreibung": "FL-Ereignis REC_Chan_Delay_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Delay_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Delay_Time",
+   "name_de": "Ereignis: Kanal Delay Zeit",
+   "name_en": "Event: Chan Delay Time",
+   "beschreibung": "FL-Ereignis REC_Chan_Delay_Time (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Delay_Time",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Env_First",
+   "name_de": "Ereignis: Kanal Umhüllende/Hüllkurve erster",
+   "name_en": "Event: Chan Env First",
+   "beschreibung": "FL-Ereignis REC_Chan_Env_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Env_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Env_Hole",
+   "name_de": "Ereignis: Kanal Umhüllende/Hüllkurve Lücke",
+   "name_en": "Event: Chan Env Hole",
+   "beschreibung": "FL-Ereignis REC_Chan_Env_Hole (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Env_Hole",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Env_LFOA",
+   "name_de": "Ereignis: Kanal Umhüllende/Hüllkurve LFO-Amplitude",
+   "name_en": "Event: Chan Env LFOA",
+   "beschreibung": "FL-Ereignis REC_Chan_Env_LFOA (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Env_LFOA",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Env_LFO_First",
+   "name_de": "Ereignis: Kanal Umhüllende/Hüllkurve LFO erster",
+   "name_en": "Event: Chan Env LFO First",
+   "beschreibung": "FL-Ereignis REC_Chan_Env_LFO_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Env_LFO_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Env_MA",
+   "name_de": "Ereignis: Kanal Umhüllende/Hüllkurve Modulation",
+   "name_en": "Event: Chan Env MA",
+   "beschreibung": "FL-Ereignis REC_Chan_Env_MA (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Env_MA",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_FCut",
+   "name_de": "Ereignis: Kanal Filter-Cutoff",
+   "name_en": "Event: Chan FCut",
+   "beschreibung": "FL-Ereignis REC_Chan_FCut (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_FCut",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_FRes",
+   "name_de": "Ereignis: Kanal Filter-Resonanz",
+   "name_en": "Event: Chan FRes",
+   "beschreibung": "FL-Ereignis REC_Chan_FRes (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_FRes",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_FType",
+   "name_de": "Ereignis: Kanal Filter-Typ",
+   "name_en": "Event: Chan FType",
+   "beschreibung": "FL-Ereignis REC_Chan_FType (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_FType",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_FXTrack",
+   "name_de": "Ereignis: Kanal Effekt Spur",
+   "name_en": "Event: Chan FX Track",
+   "beschreibung": "FL-Ereignis REC_Chan_FXTrack (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_FXTrack",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_GateTime",
+   "name_de": "Ereignis: Kanal Gate Zeit",
+   "name_en": "Event: Chan Gate Time",
+   "beschreibung": "FL-Ereignis REC_Chan_GateTime (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_GateTime",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Misc",
+   "name_de": "Ereignis: Kanal Verschiedenes",
+   "name_en": "Event: Chan Misc",
+   "beschreibung": "FL-Ereignis REC_Chan_Misc (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Misc",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Mute",
+   "name_de": "Ereignis: Kanal stummschalten",
+   "name_en": "Event: Chan Mute",
+   "beschreibung": "FL-Ereignis REC_Chan_Mute (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Mute",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_NoteOff",
+   "name_de": "Ereignis: Kanal Note aus",
+   "name_en": "Event: Chan Note Off",
+   "beschreibung": "FL-Ereignis REC_Chan_NoteOff (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_NoteOff",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_NoteOn",
+   "name_de": "Ereignis: Kanal Note an",
+   "name_en": "Event: Chan Note On",
+   "beschreibung": "FL-Ereignis REC_Chan_NoteOn (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_NoteOn",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_NoteSlide",
+   "name_de": "Ereignis: Kanal Note Slide",
+   "name_en": "Event: Chan Note Slide",
+   "beschreibung": "FL-Ereignis REC_Chan_NoteSlide (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_NoteSlide",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_NoteSlideOfs",
+   "name_de": "Ereignis: Kanal Note Slide Versatz",
+   "name_en": "Event: Chan Note Slide Ofs",
+   "beschreibung": "FL-Ereignis REC_Chan_NoteSlideOfs (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_NoteSlideOfs",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_OfsFCut",
+   "name_de": "Ereignis: Kanal Versatz Filter-Cutoff",
+   "name_en": "Event: Chan Ofs FCut",
+   "beschreibung": "FL-Ereignis REC_Chan_OfsFCut (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_OfsFCut",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_OfsFRes",
+   "name_de": "Ereignis: Kanal Versatz Filter-Resonanz",
+   "name_en": "Event: Chan Ofs FRes",
+   "beschreibung": "FL-Ereignis REC_Chan_OfsFRes (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_OfsFRes",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_OfsPan",
+   "name_de": "Ereignis: Kanal Versatz Panorama/Panning",
+   "name_en": "Event: Chan Ofs Pan",
+   "beschreibung": "FL-Ereignis REC_Chan_OfsPan (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_OfsPan",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_OfsPitch",
+   "name_de": "Ereignis: Kanal Versatz Tonhöhe",
+   "name_en": "Event: Chan Ofs Pitch",
+   "beschreibung": "FL-Ereignis REC_Chan_OfsPitch (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_OfsPitch",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_OfsVol",
+   "name_de": "Ereignis: Kanal Versatz Lautstärke",
+   "name_en": "Event: Chan Ofs Vol",
+   "beschreibung": "FL-Ereignis REC_Chan_OfsVol (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_OfsVol",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Pan",
+   "name_de": "Ereignis: Kanal Panorama/Panning",
+   "name_en": "Event: Chan Pan",
+   "beschreibung": "FL-Ereignis REC_Chan_Pan (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Pan",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Pitch",
+   "name_de": "Ereignis: Kanal Tonhöhe",
+   "name_en": "Event: Chan Pitch",
+   "beschreibung": "FL-Ereignis REC_Chan_Pitch (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Pitch",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Plugin_First",
+   "name_de": "Ereignis: Kanal Plugin erster",
+   "name_en": "Event: Chan Plugin First",
+   "beschreibung": "FL-Ereignis REC_Chan_Plugin_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Plugin_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_PortaTime",
+   "name_de": "Ereignis: Kanal Portamento Zeit",
+   "name_en": "Event: Chan Porta Time",
+   "beschreibung": "FL-Ereignis REC_Chan_PortaTime (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_PortaTime",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_SmpOfs",
+   "name_de": "Ereignis: Kanal Sample Versatz",
+   "name_en": "Event: Chan Smp Ofs",
+   "beschreibung": "FL-Ereignis REC_Chan_SmpOfs (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_SmpOfs",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_StretchTime",
+   "name_de": "Ereignis: Kanal Stretch Zeit",
+   "name_en": "Event: Chan Stretch Time",
+   "beschreibung": "FL-Ereignis REC_Chan_StretchTime (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_StretchTime",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_SwingMix",
+   "name_de": "Ereignis: Kanal Swing Mix",
+   "name_en": "Event: Chan Swing Mix",
+   "beschreibung": "FL-Ereignis REC_Chan_SwingMix (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_SwingMix",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_TS404_Env_First",
+   "name_de": "Ereignis: Kanal TS404 Umhüllende/Hüllkurve erster",
+   "name_en": "Event: Chan TS404 Env First",
+   "beschreibung": "FL-Ereignis REC_Chan_TS404_Env_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_TS404_Env_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_TS404_FCut",
+   "name_de": "Ereignis: Kanal TS404 Filter-Cutoff",
+   "name_en": "Event: Chan TS404 FCut",
+   "beschreibung": "FL-Ereignis REC_Chan_TS404_FCut (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_TS404_FCut",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_TS404_FRes",
+   "name_de": "Ereignis: Kanal TS404 Filter-Resonanz",
+   "name_en": "Event: Chan TS404 FRes",
+   "beschreibung": "FL-Ereignis REC_Chan_TS404_FRes (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_TS404_FRes",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_TS404_First",
+   "name_de": "Ereignis: Kanal TS404 erster",
+   "name_en": "Event: Chan TS404 First",
+   "beschreibung": "FL-Ereignis REC_Chan_TS404_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_TS404_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_TimeOfs",
+   "name_de": "Ereignis: Kanal Zeit Versatz",
+   "name_en": "Event: Chan Time Ofs",
+   "beschreibung": "FL-Ereignis REC_Chan_TimeOfs (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_TimeOfs",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Track_First",
+   "name_de": "Ereignis: Kanal Spur erster",
+   "name_en": "Event: Chan Track First",
+   "beschreibung": "FL-Ereignis REC_Chan_Track_First (kanal), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Track_First",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Chan_Vol",
+   "name_de": "Ereignis: Kanal Lautstärke",
+   "name_en": "Event: Chan Vol",
+   "beschreibung": "FL-Ereignis REC_Chan_Vol (kanal), gesetzt über processRECEvent.",
+   "ort": "Kanäle",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Chan_Vol",
+    "art": "kanal"
+   },
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_MainFCut",
+   "name_de": "Ereignis: Haupt Filter-Cutoff",
+   "name_en": "Event: Main FCut",
+   "beschreibung": "FL-Ereignis REC_MainFCut (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_MainFCut",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_MainFRes",
+   "name_de": "Ereignis: Haupt Filter-Resonanz",
+   "name_en": "Event: Main FRes",
+   "beschreibung": "FL-Ereignis REC_MainFRes (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_MainFRes",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_MainPitch",
+   "name_de": "Ereignis: Haupt Tonhöhe",
+   "name_en": "Event: Main Pitch",
+   "beschreibung": "FL-Ereignis REC_MainPitch (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_MainPitch",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_MainShuffle",
+   "name_de": "Ereignis: Haupt Shuffle",
+   "name_en": "Event: Main Shuffle",
+   "beschreibung": "FL-Ereignis REC_MainShuffle (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_MainShuffle",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_MainVol",
+   "name_de": "Ereignis: Haupt Lautstärke",
+   "name_en": "Event: Main Vol",
+   "beschreibung": "FL-Ereignis REC_MainVol (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_MainVol",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_EQ_Freq",
+   "name_de": "Ereignis: Mixer EQ/Equalizer Frequenz",
+   "name_en": "Event: Mixer EQ Freq",
+   "beschreibung": "FL-Ereignis REC_Mixer_EQ_Freq (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_EQ_Freq",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_EQ_Gain",
+   "name_de": "Ereignis: Mixer EQ/Equalizer Pegel",
+   "name_en": "Event: Mixer EQ Gain",
+   "beschreibung": "FL-Ereignis REC_Mixer_EQ_Gain (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_EQ_Gain",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_EQ_Q",
+   "name_de": "Ereignis: Mixer EQ/Equalizer Güte",
+   "name_en": "Event: Mixer EQ Q",
+   "beschreibung": "FL-Ereignis REC_Mixer_EQ_Q (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_EQ_Q",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_EQ_Type",
+   "name_de": "Ereignis: Mixer EQ/Equalizer Typ",
+   "name_en": "Event: Mixer EQ Type",
+   "beschreibung": "FL-Ereignis REC_Mixer_EQ_Type (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_EQ_Type",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_Pan",
+   "name_de": "Ereignis: Mixer Panorama/Panning",
+   "name_en": "Event: Mixer Pan",
+   "beschreibung": "FL-Ereignis REC_Mixer_Pan (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_Pan",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_SS",
+   "name_de": "Ereignis: Mixer Stereo-Trennung",
+   "name_en": "Event: Mixer SS",
+   "beschreibung": "FL-Ereignis REC_Mixer_SS (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_SS",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_Send_First",
+   "name_de": "Ereignis: Mixer Send erster",
+   "name_en": "Event: Mixer Send First",
+   "beschreibung": "FL-Ereignis REC_Mixer_Send_First (mixer), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_Send_First",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Mixer_Vol",
+   "name_de": "Ereignis: Mixer Lautstärke",
+   "name_en": "Event: Mixer Vol",
+   "beschreibung": "FL-Ereignis REC_Mixer_Vol (mixer), gesetzt über processRECEvent.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Mixer_Vol",
+    "art": "mixer"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_PLTrack_First",
+   "name_de": "Ereignis: Playlist Spur erster",
+   "name_en": "Event: PL Track First",
+   "beschreibung": "FL-Ereignis REC_PLTrack_First (global), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_PLTrack_First",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Pat_Clip",
+   "name_de": "Ereignis: Pattern Clip",
+   "name_en": "Event: Pat Clip",
+   "beschreibung": "FL-Ereignis REC_Pat_Clip (global), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Pat_Clip",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Plug_MixLevel",
+   "name_de": "Ereignis: Plugin Mix Pegel",
+   "name_en": "Event: Plug Mix Level",
+   "beschreibung": "FL-Ereignis REC_Plug_MixLevel (plugin), gesetzt über processRECEvent.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Plug_MixLevel",
+    "art": "plugin"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Plug_Mute",
+   "name_de": "Ereignis: Plugin stummschalten",
+   "name_en": "Event: Plug Mute",
+   "beschreibung": "FL-Ereignis REC_Plug_Mute (plugin), gesetzt über processRECEvent.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Plug_Mute",
+    "art": "plugin"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Plug_Plugin_First",
+   "name_de": "Ereignis: Plugin Plugin erster",
+   "name_en": "Event: Plug Plugin First",
+   "beschreibung": "FL-Ereignis REC_Plug_Plugin_First (plugin), gesetzt über processRECEvent. Familienbasis: `offset` wird addiert.",
+   "ort": "Plugins",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Plug_Plugin_First",
+    "art": "plugin"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "slot"
+    },
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "offset",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": 0
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_SongLength",
+   "name_de": "Ereignis: Song Länge",
+   "name_en": "Event: Song Length",
+   "beschreibung": "FL-Ereignis REC_SongLength (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_SongLength",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_SongPosition",
+   "name_de": "Ereignis: Song Position",
+   "name_en": "Event: Song Position",
+   "beschreibung": "FL-Ereignis REC_SongPosition (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_SongPosition",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_StartStop",
+   "name_de": "Ereignis: Start Stopp",
+   "name_en": "Event: Start Stop",
+   "beschreibung": "FL-Ereignis REC_StartStop (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_StartStop",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_TS404Delay_Feed",
+   "name_de": "Ereignis: TS404 Delay Feedback",
+   "name_en": "Event: TS404 Delay Feed",
+   "beschreibung": "FL-Ereignis REC_TS404Delay_Feed (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_TS404Delay_Feed",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_TS404Delay_Pan",
+   "name_de": "Ereignis: TS404 Delay Panorama/Panning",
+   "name_en": "Event: TS404 Delay Pan",
+   "beschreibung": "FL-Ereignis REC_TS404Delay_Pan (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_TS404Delay_Pan",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_TS404Delay_Time",
+   "name_de": "Ereignis: TS404 Delay Zeit",
+   "name_en": "Event: TS404 Delay Time",
+   "beschreibung": "FL-Ereignis REC_TS404Delay_Time (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_TS404Delay_Time",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_TS404Delay_Vol",
+   "name_de": "Ereignis: TS404 Delay Lautstärke",
+   "name_en": "Event: TS404 Delay Vol",
+   "beschreibung": "FL-Ereignis REC_TS404Delay_Vol (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_TS404Delay_Vol",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "REC_Tempo",
+   "name_de": "Ereignis: Tempo",
+   "name_en": "Event: Tempo",
+   "beschreibung": "FL-Ereignis REC_Tempo (global), gesetzt über processRECEvent.",
+   "ort": "Allgemein",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "rec",
+   "ziel": {
+    "konst": "REC_Tempo",
+    "art": "global"
+   },
+   "params": [
+    {
+     "name": "wert",
+     "typ": "int",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  }
+ ],
+ "ausgelassen": [
+  {
+   "konst": "REC_AnyInternalCtrl",
+   "wert": 10240,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_Chan_AC_Last",
+   "wert": 1791,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Arp_Last",
+   "wert": 1023,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Delay_Last",
+   "wert": 767,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Env_Last",
+   "wert": 6143,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Env_PLast",
+   "wert": 4112,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_First",
+   "wert": 0,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Chan_Last",
+   "wert": 268435455,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_NoteMask",
+   "wert": 4294967280,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_Chan_NoteSlideMask",
+   "wert": 8,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_Chan_NoteSlideTo",
+   "wert": 16392,
+   "grund": "Alias von REC_Chan_NoteSlide (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Chan_Note_First",
+   "wert": 16384,
+   "grund": "Alias von REC_Chan_NoteOn (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Chan_Note_Last",
+   "wert": 16416,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Note_Num",
+   "wert": 32,
+   "grund": "Maske, Grenzwert bzw. Basiswert, kein Ereignis"
+  },
+  {
+   "konst": "REC_Chan_PianoRoll",
+   "wert": 16384,
+   "grund": "Alias von REC_Chan_NoteOn (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Chan_Plugin_Last",
+   "wert": 65535,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_TS404_Env_Last",
+   "wert": 291,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_TS404_Last",
+   "wert": 511,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_TS404_Valid_First",
+   "wert": 259,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Chan_TS404_Valid_Last",
+   "wert": 293,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Track_Last",
+   "wert": 1535,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Chan_Track_PLast",
+   "wert": 1282,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Control",
+   "wert": 973,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_Controller",
+   "wert": 981,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_EnvRange",
+   "wert": 256,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_FromInternalCtrl",
+   "wert": 2081,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_FromMIDI",
+   "wert": 32,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_FromMixThread",
+   "wert": 1,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_GetValue",
+   "wert": 2,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_GlobalChan",
+   "wert": 4095,
+   "grund": "Maske, Grenzwert bzw. Basiswert, kein Ereignis"
+  },
+  {
+   "konst": "REC_GlobalPlug",
+   "wert": 255,
+   "grund": "Maske, Grenzwert bzw. Basiswert, kein Ereignis"
+  },
+  {
+   "konst": "REC_GlobalPlugTrack",
+   "wert": 127,
+   "grund": "Maske, Grenzwert bzw. Basiswert, kein Ereignis"
+  },
+  {
+   "konst": "REC_Global_First",
+   "wert": 1073741824,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Global_Last",
+   "wert": 1073807360,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Init",
+   "wert": 512,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_InitStore",
+   "wert": 576,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_InternalCtrl",
+   "wert": 2048,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_InvalidID",
+   "wert": 2147483647,
+   "grund": "Platzhalter/Sonderwert, kein ansteuerbares Ereignis"
+  },
+  {
+   "konst": "REC_ItemMask",
+   "wert": 65535,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_ItemRange",
+   "wert": 65536,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_LastTweakedFirst",
+   "wert": -32,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_LastTweakedLast",
+   "wert": -31,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_MIDIController",
+   "wert": 1013,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_MaxChan",
+   "wert": 4096,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_MaxPat",
+   "wert": 4096,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_MixerMask",
+   "wert": 4194303,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_Mixer_EQ_First",
+   "wert": 1879056336,
+   "grund": "Alias von REC_Mixer_EQ_Gain (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Mixer_EQ_Last",
+   "wert": 1879056359,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Mixer_First",
+   "wert": 1879056192,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Mixer_Last",
+   "wert": 1879058239,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Mixer_Send_Last",
+   "wert": 1879056895,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_NoLastTweaked",
+   "wert": 16384,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_NoLink",
+   "wert": 1024,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_NoSaveUndo",
+   "wert": 32768,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_None",
+   "wert": 2147483647,
+   "grund": "Platzhalter/Sonderwert, kein ansteuerbares Ereignis"
+  },
+  {
+   "konst": "REC_PLClip_First",
+   "wert": 0,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_PLClip_Last",
+   "wert": 1610612735,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_PLTrack_Last",
+   "wert": 1879048191,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Pat_Block",
+   "wert": 1610612736,
+   "grund": "Alias von REC_PLTrack_First (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Pat_First",
+   "wert": 1342177280,
+   "grund": "Alias von REC_Pat_Clip-Familie (Bereichsanfang der Playlist) (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Pat_Last",
+   "wert": 1610612735,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Playlist",
+   "wert": 1342177280,
+   "grund": "Alias von REC_Pat_Clip-Familie (Bereichsanfang der Playlist) (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Playlist_First",
+   "wert": 1342177280,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Playlist_Last",
+   "wert": 1879048191,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Playlist_Old",
+   "wert": 1342177280,
+   "grund": "Alias von REC_Pat_Clip-Familie (Bereichsanfang der Playlist) (gleicher Wert)"
+  },
+  {
+   "konst": "REC_PlugCallback",
+   "wert": 960,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_PlugReserved",
+   "wert": 4096,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_Plug_First",
+   "wert": 1879048192,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Plug_General_First",
+   "wert": 1879056128,
+   "grund": "Alias von REC_Plug_Mute (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Plug_General_Last",
+   "wert": 1879056191,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Plug_Last",
+   "wert": 4026531839,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_Plug_Plugin_Last",
+   "wert": 1879113727,
+   "grund": "Bereichsende (Marker)"
+  },
+  {
+   "konst": "REC_PluginBase",
+   "wert": 32768,
+   "grund": "Maske, Grenzwert bzw. Basiswert, kein Ereignis"
+  },
+  {
+   "konst": "REC_PluginRange",
+   "wert": 32768,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_Proj_First",
+   "wert": -257,
+   "grund": "Bereichsanfang (Marker); die Mitglieder stehen einzeln im Katalog"
+  },
+  {
+   "konst": "REC_Reserved",
+   "wert": 2147483648,
+   "grund": "Platzhalter/Sonderwert, kein ansteuerbares Ereignis"
+  },
+  {
+   "konst": "REC_SetAll",
+   "wert": 977,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_SetChanged",
+   "wert": 128,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_SetTouched",
+   "wert": 256,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_ShowHint",
+   "wert": 4,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_Smoothed",
+   "wert": 8192,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_SomeGeneric",
+   "wert": 2147483646,
+   "grund": "Platzhalter/Sonderwert, kein ansteuerbares Ereignis"
+  },
+  {
+   "konst": "REC_Special",
+   "wert": -1,
+   "grund": "Alias von REC_StartStop (gleicher Wert)"
+  },
+  {
+   "konst": "REC_Store",
+   "wert": 64,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_TS404Delay_First",
+   "wert": 1073742080,
+   "grund": "Alias von REC_TS404Delay_Feed (gleicher Wert)"
+  },
+  {
+   "konst": "REC_TrackRange",
+   "wert": 16,
+   "grund": "Bereichsgröße bzw. Bitmaske, kein Ereignis"
+  },
+  {
+   "konst": "REC_UpdateControl",
+   "wert": 16,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_UpdatePlugLabel",
+   "wert": 8,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_UpdateValue",
+   "wert": 1,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_Visual",
+   "wert": 26,
+   "grund": "Verarbeitungs-Flag (Parameter `flags` von processRECEvent), kein Ereignis"
+  },
+  {
+   "konst": "REC_WrapperAfterTouch",
+   "wert": 268406912,
+   "grund": "Standard-Zuordnung des Plugin-Wrappers (Modrad/Aftertouch), kein processRECEvent-Ziel"
+  },
+  {
+   "konst": "REC_WrapperModWheel",
+   "wert": 268406785,
+   "grund": "Standard-Zuordnung des Plugin-Wrappers (Modrad/Aftertouch), kein processRECEvent-Ziel"
+  }
+ ]
+}

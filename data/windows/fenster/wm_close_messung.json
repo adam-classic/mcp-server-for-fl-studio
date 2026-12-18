@@ -1,0 +1,188 @@
+{
+  "gemessen": "2026-11-20, Windows 11, FL 26.1.7 (5653), Projektkopie „Claude Test“, Skripte im Protokoll (progress-windows.md)",
+  "frage": "Nimmt FL WM_CLOSE (PostMessage) als „Abbrechen“? (Plan W7.1/L5, offene Frage)",
+  "ergebnis": "ja für TNameEditForm und TMIDIForm: zu nach 0,05 s, Zustand und Verlauf gleich; ebenso FLs Menüfenster TQuickPopupMenuWindow (dreimal zu nach 0,05 s, keine Auswahl, Häkchen gleich, Menüs danach normal). Der Plugin-Picker ist nicht gemessen.; der Plugin-Picker (TPlugListForm) NICHT: nach WM_CLOSE blieb FLs Hauptfenster gesperrt.",
+  "messungen": {
+    "Pattern 1 Name (Pattern › Umbenennen und Farbe)": {
+      "pattern": 1,
+      "vorher": {
+        "name": "Pattern 1",
+        "farbe": -14737636,
+        "anzahl": 0,
+        "verlauf": [
+          35,
+          87
+        ]
+      },
+      "neu": [
+        {
+          "hwnd": 4851434,
+          "klasse": "TNameEditForm",
+          "titel": "Pattern 1 Name",
+          "besitzer": 5507104,
+          "rahmen": [
+            1388.0,
+            89.0,
+            251.0,
+            51.0
+          ]
+        }
+      ],
+      "post_ok": true,
+      "weg_nach_s": 0.05,
+      "offen_danach": [],
+      "nachher": {
+        "name": "Pattern 1",
+        "farbe": -14737636,
+        "anzahl": 0,
+        "verlauf": [
+          35,
+          87
+        ]
+      },
+      "gleich": true
+    },
+    "Halbtöne (Pattern › Transponieren)": {
+      "pattern": 1,
+      "vorher": {
+        "name": "Pattern 1",
+        "farbe": -14737636,
+        "anzahl": 0,
+        "verlauf": [
+          35,
+          87
+        ]
+      },
+      "neu": [
+        {
+          "hwnd": 8521770,
+          "klasse": "TNameEditForm",
+          "titel": "Halbtöne",
+          "besitzer": 5507104,
+          "rahmen": [
+            1436.0,
+            185.0,
+            202.0,
+            51.0
+          ]
+        }
+      ],
+      "post_ok": true,
+      "weg_nach_s": 0.05,
+      "offen_danach": [],
+      "nachher": {
+        "name": "Pattern 1",
+        "farbe": -14737636,
+        "anzahl": 0,
+        "verlauf": [
+          35,
+          87
+        ]
+      },
+      "gleich": true
+    },
+    "Einstellungen - Projekt-Informationen (fpt.f11)": {
+      "verlauf_vorher": [
+        35,
+        87
+      ],
+      "satz": {
+        "status": "ok",
+        "hinweis": ""
+      },
+      "neu": [
+        {
+          "hwnd": 1902660,
+          "klasse": "TMIDIForm",
+          "titel": "Einstellungen - Projekt-Informationen",
+          "besitzer": 5507104,
+          "rahmen": [
+            626.0,
+            66.0,
+            668.0,
+            900.0
+          ]
+        }
+      ],
+      "post_ok": true,
+      "weg_nach_s": 0.05,
+      "offen_danach": [],
+      "verlauf_nachher": [
+        97,
+        49
+      ]
+    },
+    "Optionen-Menü (TQuickPopupMenuWindow), dreimal": {
+      "vorher": {
+        "Loop-Aufnahme": true,
+        "Metronom": false,
+        "Gruppen aktivieren (E)": true,
+        "MIDI-Ausgabe aktivieren": true
+      },
+      "messungen": [
+        {
+          "offen": [
+            [
+              6031328,
+              [
+                1659.0,
+                36.0,
+                224.0,
+                556.0
+              ]
+            ]
+          ],
+          "post": true,
+          "weg_nach_s": 0.05,
+          "danach_offen": 0
+        },
+        {
+          "offen": [
+            [
+              173541120,
+              [
+                1659.0,
+                36.0,
+                224.0,
+                556.0
+              ]
+            ]
+          ],
+          "post": true,
+          "weg_nach_s": 0.05,
+          "danach_offen": 0
+        },
+        {
+          "offen": [
+            [
+              6227936,
+              [
+                1659.0,
+                36.0,
+                224.0,
+                556.0
+              ]
+            ]
+          ],
+          "post": true,
+          "weg_nach_s": 0.05,
+          "danach_offen": 0
+        }
+      ],
+      "nachher": {
+        "Loop-Aufnahme": true,
+        "Metronom": false,
+        "Gruppen aktivieren (E)": true,
+        "MIDI-Ausgabe aktivieren": true
+      },
+      "gleich": true
+    },
+    "Plugin Picker (TPlugListForm, Hinzufügen › Plugin Picker), NICHT sicher": {
+      "geoeffnet": "Menü Hinzufügen › Plugin Picker; Fenster TPlugListForm „PlugList“, 1920 x 1032 wie das Projektfenster",
+      "wm_close": "zu nach 0,05 s, kein Kanal dazu (1 -> 1), Verlauf gleich (18/83)",
+      "aber": "FLs Hauptfenster blieb danach gesperrt (IsWindowEnabled 0): Klicks hätten FL nicht erreicht, die Menü-Route verweigerte (kein Fenster im Fokus), der Vordergrund ging an eine andere App. Von Hand zurück: EnableWindow(Hauptfenster) und FL nach vorne, danach Menüs normal.",
+      "folge": "Der Picker bekommt unter Windows kein WM_CLOSE (fenster.POPUP_WM_CLOSE ohne TPlugListForm); ein Weg zum Schließen ohne Escape ist weiter offen."
+    }
+  },
+  "nebenbefund": "transport.record öffnet unter Windows keinen Dialog „Aufnahme“ (am Mac modal): es schaltet die Aufnahme direkt scharf (isRecording 0 -> 1, keine Wiedergabe), ein zweites transport.record schaltet zurück (1 -> 0)."
+}

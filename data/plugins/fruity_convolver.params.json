@@ -1,0 +1,25 @@
+{
+ "plugin": "Fruity Convolver",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 4,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Dry Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Wet-Pegel"
+  },
+  {
+   "i": 2,
+   "name": "Eingangs Stereo-Separation"
+  },
+  {
+   "i": 3,
+   "name": "Wet Stereo-Separation"
+  }
+ ]
+}

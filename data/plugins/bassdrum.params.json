@@ -1,0 +1,101 @@
+{
+ "plugin": "Bassdrum",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 23,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Output level"
+  },
+  {
+   "i": 1,
+   "name": "Sampling ratio"
+  },
+  {
+   "i": 2,
+   "name": "Duration"
+  },
+  {
+   "i": 3,
+   "name": "Sub bass"
+  },
+  {
+   "i": 4,
+   "name": "Drive"
+  },
+  {
+   "i": 5,
+   "name": "Attack"
+  },
+  {
+   "i": 6,
+   "name": "Base"
+  },
+  {
+   "i": 7,
+   "name": "Peak"
+  },
+  {
+   "i": 8,
+   "name": "Slide time"
+  },
+  {
+   "i": 9,
+   "name": "Variation base"
+  },
+  {
+   "i": 10,
+   "name": "Variation peak"
+  },
+  {
+   "i": 11,
+   "name": "Variation slide"
+  },
+  {
+   "i": 12,
+   "name": "Variation phase"
+  },
+  {
+   "i": 13,
+   "name": "Click cut"
+  },
+  {
+   "i": 14,
+   "name": "Click frequency"
+  },
+  {
+   "i": 15,
+   "name": "Click amount"
+  },
+  {
+   "i": 16,
+   "name": "Noise A"
+  },
+  {
+   "i": 17,
+   "name": "Noise D"
+  },
+  {
+   "i": 18,
+   "name": "Noise S"
+  },
+  {
+   "i": 19,
+   "name": "Noise start"
+  },
+  {
+   "i": 20,
+   "name": "Noise pitch"
+  },
+  {
+   "i": 21,
+   "name": "Noise mix"
+  },
+  {
+   "i": 22,
+   "name": "Noise filter"
+  }
+ ]
+}

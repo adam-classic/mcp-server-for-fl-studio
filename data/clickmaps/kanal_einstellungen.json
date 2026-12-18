@@ -1,0 +1,25 @@
+{
+ "fenster": "Kanal-Einstellungen",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; L9 Teil 2 (Baurunde 9, B2): befestigte Kanal-Einstellungen von Kanal 0 (Sampler), Anker auf den drei Reiter-Symbolen; der rechte Teil liegt unter Wispr Flow, die Mitte oben unter zwei unsichtbaren System-Dialogen",
+ "erkennung": {
+  "art": "os_kanal",
+  "anker": {
+   "bild": "kanal_einstellungen.anker.png",
+   "versatz": [
+    -8,
+    -32
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "declicking_methode": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Declicking-Methode",
+   "x": 190,
+   "y": 206
+  }
+ }
+}

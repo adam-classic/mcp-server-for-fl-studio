@@ -1,0 +1,52 @@
+{
+ "fenster": "Untermenü Symbole und Text auf Tabs anzeigen (Browser)",
+ "fl_version": "26.2",
+ "gemessen": "2026-12-05, Windows 11, FL 26.2, Bildschirm 1920 x 1080 bei 100 %; Popup 101 x 61; Bilder und Lage unter Windows über die Texterkennung neu (windows/popup_einmessen.py, Checkliste 56). Mac: 2026-11-16",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "automatisch": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.automatisch.png"
+   }
+  },
+  "nur_symbole": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.nur_symbole.png"
+   }
+  },
+  "nur_text": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.nur_text.png"
+   }
+  }
+ }
+}

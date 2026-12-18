@@ -1,0 +1,45 @@
+{
+ "plugin": "Transient Processor",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 9,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Attack"
+  },
+  {
+   "i": 1,
+   "name": "Verzerren"
+  },
+  {
+   "i": 2,
+   "name": "Release"
+  },
+  {
+   "i": 3,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 4,
+   "name": "Attack-Form"
+  },
+  {
+   "i": 5,
+   "name": "Release-Form"
+  },
+  {
+   "i": 6,
+   "name": "Frequenz aufteilen"
+  },
+  {
+   "i": 7,
+   "name": "Split Balance"
+  },
+  {
+   "i": 8,
+   "name": "Effekt"
+  }
+ ]
+}

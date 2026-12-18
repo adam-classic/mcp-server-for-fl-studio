@@ -1,0 +1,74 @@
+{
+  "name": "bus",
+  "beschreibung": "Mehrere Mixer-Spuren auf einen Bus (Gruppenspur) legen: eine freie Spur suchen, benennen und jede genannte Spur nur noch dorthin senden. Der Bus selbst geht weiter an den Master. Sidechain-Sends der Spuren (Pegel 0) bleiben stehen.",
+  "suchwoerter": [
+    "bus",
+    "gruppe",
+    "gruppenspur",
+    "gruppieren",
+    "zusammenfassen",
+    "subgruppe",
+    "summe",
+    "sammelspur"
+  ],
+  "stand": "live",
+  "angaben": {
+    "spuren": {
+      "typ": "liste_int",
+      "pflicht": true,
+      "text": "Nummern der Mixer-Spuren, die auf den Bus sollen",
+      "min": 1
+    },
+    "name": {
+      "typ": "str",
+      "pflicht": true,
+      "text": "Name des Busses"
+    }
+  },
+  "ermitteln": {
+    "bus": {
+      "mit": "freie_spur",
+      "ausser": "{{spuren}}"
+    },
+    "fremde": {
+      "mit": "fremde_routen",
+      "spuren": "{{spuren}}",
+      "ziel": "{{bus}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "mixer.setTrackName",
+      "params": {
+        "index": "{{bus}}",
+        "name": "{{name}}"
+      }
+    },
+    {
+      "action": "mixer.setRouteTo",
+      "fuer_jede": "spuren",
+      "als": "s",
+      "params": {
+        "index": "{{s}}",
+        "destIndex": "{{bus}}",
+        "value": true
+      }
+    },
+    {
+      "action": "mixer.setRouteTo",
+      "fuer_jede": "fremde",
+      "als": "r",
+      "params": {
+        "index": "{{r.von}}",
+        "destIndex": "{{r.nach}}",
+        "value": false
+      }
+    },
+    {
+      "action": "mixer.afterRoutingChanged",
+      "params": {}
+    }
+  ],
+  "startwerte": {},
+  "meldung": "Der Bus „{{name}}“ liegt auf Mixer-Spur {{bus}}; die Spuren {{spuren}} senden nur noch dorthin, der Bus geht an den Master. Welche alten Sends dafür ausgingen, steht in ermittelt.fremde; Sidechain-Sends sind geblieben."
+}

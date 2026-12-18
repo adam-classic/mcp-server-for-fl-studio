@@ -1,0 +1,8 @@
+# Zeilenenden (Phase 8 unter Windows, Schritt A, 30.11.2026): Der Windows-Teil hatte 245 Dateien mit CRLF, der Rest
+# des Repos ist LF. Diese Regeln halten den Windows-Teil auf LF, auch wenn unter Windows ein Werkzeug CRLF schreibt
+# (Git wandelt beim Commit um). text=auto: Bilder und andere Binärdateien bleiben unberührt.
+src/fl_mcp/windows/** text=auto eol=lf
+windows/** text=auto eol=lf
+tests/windows/** text=auto eol=lf
+tests/trocken/** text=auto eol=lf
+data/windows/** text=auto eol=lf

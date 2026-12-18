@@ -1,0 +1,57 @@
+{
+ "fenster": "Fruity Delay 3",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 16 Etappe 0, befestigter Editor auf Mixer-Spur 5, Slot 0 (Preset-Feld rechts von Wispr Flow verdeckt, nicht kartiert)",
+ "erkennung": {
+  "art": "os_plugin",
+  "anker": {
+   "bild": "fruity_delay_3.anker.png",
+   "versatz": [
+    -94,
+    -26
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "plugin_optionen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Delay 3: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Delay 3: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Plugin-Optionen",
+   "x": 9,
+   "y": 11
+  },
+  "detaillierte_einstellungen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Detailierte Einstellungen",
+   "x": 28,
+   "y": 11
+  },
+  "preset_auswaehlen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Delay 3: Preset-Liste öffnen",
+   "name_en": "Fruity Delay 3: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben im Editor). Wählt selbst nichts; die Liste ist danach offen.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Preset auswählen",
+   "x": 643,
+   "y": 7
+  }
+ }
+}

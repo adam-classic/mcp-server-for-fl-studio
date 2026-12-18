@@ -1,0 +1,29 @@
+{
+ "plugin": "Fruity Fast Dist",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 5,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Pre amp"
+  },
+  {
+   "i": 1,
+   "name": "Schwellenwert"
+  },
+  {
+   "i": 2,
+   "name": "Verzerrungs-Typ"
+  },
+  {
+   "i": 3,
+   "name": "Mix-Pegel"
+  },
+  {
+   "i": 4,
+   "name": "Post-Lautstärke"
+  }
+ ]
+}

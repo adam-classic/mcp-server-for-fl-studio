@@ -1,0 +1,829 @@
+{
+ "plugin": "GMS",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 205,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "FX 1"
+  },
+  {
+   "i": 1,
+   "name": "FX 2"
+  },
+  {
+   "i": 2,
+   "name": "FX 3"
+  },
+  {
+   "i": 3,
+   "name": "FX 4"
+  },
+  {
+   "i": 4,
+   "name": "FX 5"
+  },
+  {
+   "i": 5,
+   "name": "FX 6"
+  },
+  {
+   "i": 6,
+   "name": "FX 7"
+  },
+  {
+   "i": 7,
+   "name": "FX 8"
+  },
+  {
+   "i": 8,
+   "name": "FX 9"
+  },
+  {
+   "i": 9,
+   "name": "FX 10"
+  },
+  {
+   "i": 10,
+   "name": "FX Activate"
+  },
+  {
+   "i": 11,
+   "name": "FX Glue"
+  },
+  {
+   "i": 12,
+   "name": "FX LFO Rate"
+  },
+  {
+   "i": 13,
+   "name": "FX LFO Amount"
+  },
+  {
+   "i": 14,
+   "name": "FX LFO Shape Switch"
+  },
+  {
+   "i": 15,
+   "name": "FX LFO Shape"
+  },
+  {
+   "i": 16,
+   "name": "FX LFO Sync Switch"
+  },
+  {
+   "i": 17,
+   "name": "FX LFO Sync"
+  },
+  {
+   "i": 18,
+   "name": "FX Param X"
+  },
+  {
+   "i": 19,
+   "name": "FX Param Y"
+  },
+  {
+   "i": 20,
+   "name": "CHN: Mix Level"
+  },
+  {
+   "i": 21,
+   "name": "CHN: Panning"
+  },
+  {
+   "i": 22,
+   "name": "CHN: Pitch"
+  },
+  {
+   "i": 23,
+   "name": "CHN: Note Length"
+  },
+  {
+   "i": 24,
+   "name": "CHN: Amp Attack"
+  },
+  {
+   "i": 25,
+   "name": "CHN: Amp Decay"
+  },
+  {
+   "i": 26,
+   "name": "CHN: Amp Sustain"
+  },
+  {
+   "i": 27,
+   "name": "CHN: Amp Release"
+  },
+  {
+   "i": 28,
+   "name": "CHN: Amp Level"
+  },
+  {
+   "i": 29,
+   "name": "CHN: Shuffle Enable"
+  },
+  {
+   "i": 30,
+   "name": "CHN: Slide Time"
+  },
+  {
+   "i": 31,
+   "name": "CHN: Slide Enable"
+  },
+  {
+   "i": 32,
+   "name": "Filter Cutoff"
+  },
+  {
+   "i": 33,
+   "name": "Filter Resonance"
+  },
+  {
+   "i": 34,
+   "name": "Filter KBD Tracking"
+  },
+  {
+   "i": 35,
+   "name": "Filter Type Switch"
+  },
+  {
+   "i": 36,
+   "name": "Filter Type"
+  },
+  {
+   "i": 37,
+   "name": "Envelope Number"
+  },
+  {
+   "i": 38,
+   "name": "Envelope Destination Switch"
+  },
+  {
+   "i": 39,
+   "name": "Envelope Destination"
+  },
+  {
+   "i": 40,
+   "name": "Envelope Attack"
+  },
+  {
+   "i": 41,
+   "name": "Envelope Decay"
+  },
+  {
+   "i": 42,
+   "name": "Envelope Amount"
+  },
+  {
+   "i": 43,
+   "name": "Envelope Invert"
+  },
+  {
+   "i": 44,
+   "name": "LFO Number"
+  },
+  {
+   "i": 45,
+   "name": "LFO Rate"
+  },
+  {
+   "i": 46,
+   "name": "LFO Amount"
+  },
+  {
+   "i": 47,
+   "name": "LFO Retrig"
+  },
+  {
+   "i": 48,
+   "name": "LFO Invert"
+  },
+  {
+   "i": 49,
+   "name": "LFO Sync Switch"
+  },
+  {
+   "i": 50,
+   "name": "LFO Sync"
+  },
+  {
+   "i": 51,
+   "name": "LFO Destination Switch"
+  },
+  {
+   "i": 52,
+   "name": "LFO Destination"
+  },
+  {
+   "i": 53,
+   "name": "LFO Shape Switch"
+  },
+  {
+   "i": 54,
+   "name": "LFO Shape"
+  },
+  {
+   "i": 55,
+   "name": "SYNTH: Mono Voice"
+  },
+  {
+   "i": 56,
+   "name": "SYNTH: Unison Voices"
+  },
+  {
+   "i": 57,
+   "name": "SYNTH: Unison Detune"
+  },
+  {
+   "i": 58,
+   "name": "SYNTH: Unison Stereo"
+  },
+  {
+   "i": 59,
+   "name": "SYNTH: Octave"
+  },
+  {
+   "i": 60,
+   "name": "SYNTH: Noise Mix"
+  },
+  {
+   "i": 61,
+   "name": "SYNTH: Unison Phase"
+  },
+  {
+   "i": 62,
+   "name": "SYNTH: Unison Phase Retrig"
+  },
+  {
+   "i": 63,
+   "name": "SYNTH: Mix Oscllator 2"
+  },
+  {
+   "i": 64,
+   "name": "SYNTH: Mix Oscillator 3"
+  },
+  {
+   "i": 65,
+   "name": "SYNTH: Modulation"
+  },
+  {
+   "i": 66,
+   "name": "SYNTH: Mod Kind"
+  },
+  {
+   "i": 67,
+   "name": "SYNTH: Phase Offset Osc 2"
+  },
+  {
+   "i": 68,
+   "name": "SYNTH: Phase Retrig Osc 2"
+  },
+  {
+   "i": 69,
+   "name": "SYNTH: Osc 2 Invert"
+  },
+  {
+   "i": 70,
+   "name": "SYNTH: Osc 1 Pitch"
+  },
+  {
+   "i": 71,
+   "name": "SYNTH: Osc 1 Detune"
+  },
+  {
+   "i": 72,
+   "name": "SYNTH: Osc 2 Pitch"
+  },
+  {
+   "i": 73,
+   "name": "SYNTH: Osc 2 Detune"
+  },
+  {
+   "i": 74,
+   "name": "SYNTH: Osc 3 Pitch"
+  },
+  {
+   "i": 75,
+   "name": "SYNTH: Osc 3 Detune"
+  },
+  {
+   "i": 76,
+   "name": "MIDI CC 0"
+  },
+  {
+   "i": 77,
+   "name": "MIDI CC 1"
+  },
+  {
+   "i": 78,
+   "name": "MIDI CC 2"
+  },
+  {
+   "i": 79,
+   "name": "MIDI CC 3"
+  },
+  {
+   "i": 80,
+   "name": "MIDI CC 4"
+  },
+  {
+   "i": 81,
+   "name": "MIDI CC 5"
+  },
+  {
+   "i": 82,
+   "name": "MIDI CC 6"
+  },
+  {
+   "i": 83,
+   "name": "MIDI CC 7"
+  },
+  {
+   "i": 84,
+   "name": "MIDI CC 8"
+  },
+  {
+   "i": 85,
+   "name": "MIDI CC 9"
+  },
+  {
+   "i": 86,
+   "name": "MIDI CC 10"
+  },
+  {
+   "i": 87,
+   "name": "MIDI CC 11"
+  },
+  {
+   "i": 88,
+   "name": "MIDI CC 12"
+  },
+  {
+   "i": 89,
+   "name": "MIDI CC 13"
+  },
+  {
+   "i": 90,
+   "name": "MIDI CC 14"
+  },
+  {
+   "i": 91,
+   "name": "MIDI CC 15"
+  },
+  {
+   "i": 92,
+   "name": "MIDI CC 16"
+  },
+  {
+   "i": 93,
+   "name": "MIDI CC 17"
+  },
+  {
+   "i": 94,
+   "name": "MIDI CC 18"
+  },
+  {
+   "i": 95,
+   "name": "MIDI CC 19"
+  },
+  {
+   "i": 96,
+   "name": "MIDI CC 20"
+  },
+  {
+   "i": 97,
+   "name": "MIDI CC 21"
+  },
+  {
+   "i": 98,
+   "name": "MIDI CC 22"
+  },
+  {
+   "i": 99,
+   "name": "MIDI CC 23"
+  },
+  {
+   "i": 100,
+   "name": "MIDI CC 24"
+  },
+  {
+   "i": 101,
+   "name": "MIDI CC 25"
+  },
+  {
+   "i": 102,
+   "name": "MIDI CC 26"
+  },
+  {
+   "i": 103,
+   "name": "MIDI CC 27"
+  },
+  {
+   "i": 104,
+   "name": "MIDI CC 28"
+  },
+  {
+   "i": 105,
+   "name": "MIDI CC 29"
+  },
+  {
+   "i": 106,
+   "name": "MIDI CC 30"
+  },
+  {
+   "i": 107,
+   "name": "MIDI CC 31"
+  },
+  {
+   "i": 108,
+   "name": "MIDI CC 32"
+  },
+  {
+   "i": 109,
+   "name": "MIDI CC 33"
+  },
+  {
+   "i": 110,
+   "name": "MIDI CC 34"
+  },
+  {
+   "i": 111,
+   "name": "MIDI CC 35"
+  },
+  {
+   "i": 112,
+   "name": "MIDI CC 36"
+  },
+  {
+   "i": 113,
+   "name": "MIDI CC 37"
+  },
+  {
+   "i": 114,
+   "name": "MIDI CC 38"
+  },
+  {
+   "i": 115,
+   "name": "MIDI CC 39"
+  },
+  {
+   "i": 116,
+   "name": "MIDI CC 40"
+  },
+  {
+   "i": 117,
+   "name": "MIDI CC 41"
+  },
+  {
+   "i": 118,
+   "name": "MIDI CC 42"
+  },
+  {
+   "i": 119,
+   "name": "MIDI CC 43"
+  },
+  {
+   "i": 120,
+   "name": "MIDI CC 44"
+  },
+  {
+   "i": 121,
+   "name": "MIDI CC 45"
+  },
+  {
+   "i": 122,
+   "name": "MIDI CC 46"
+  },
+  {
+   "i": 123,
+   "name": "MIDI CC 47"
+  },
+  {
+   "i": 124,
+   "name": "MIDI CC 48"
+  },
+  {
+   "i": 125,
+   "name": "MIDI CC 49"
+  },
+  {
+   "i": 126,
+   "name": "MIDI CC 50"
+  },
+  {
+   "i": 127,
+   "name": "MIDI CC 51"
+  },
+  {
+   "i": 128,
+   "name": "MIDI CC 52"
+  },
+  {
+   "i": 129,
+   "name": "MIDI CC 53"
+  },
+  {
+   "i": 130,
+   "name": "MIDI CC 54"
+  },
+  {
+   "i": 131,
+   "name": "MIDI CC 55"
+  },
+  {
+   "i": 132,
+   "name": "MIDI CC 56"
+  },
+  {
+   "i": 133,
+   "name": "MIDI CC 57"
+  },
+  {
+   "i": 134,
+   "name": "MIDI CC 58"
+  },
+  {
+   "i": 135,
+   "name": "MIDI CC 59"
+  },
+  {
+   "i": 136,
+   "name": "MIDI CC 60"
+  },
+  {
+   "i": 137,
+   "name": "MIDI CC 61"
+  },
+  {
+   "i": 138,
+   "name": "MIDI CC 62"
+  },
+  {
+   "i": 139,
+   "name": "MIDI CC 63"
+  },
+  {
+   "i": 140,
+   "name": "MIDI CC 64"
+  },
+  {
+   "i": 141,
+   "name": "MIDI CC 65"
+  },
+  {
+   "i": 142,
+   "name": "MIDI CC 66"
+  },
+  {
+   "i": 143,
+   "name": "MIDI CC 67"
+  },
+  {
+   "i": 144,
+   "name": "MIDI CC 68"
+  },
+  {
+   "i": 145,
+   "name": "MIDI CC 69"
+  },
+  {
+   "i": 146,
+   "name": "MIDI CC 70"
+  },
+  {
+   "i": 147,
+   "name": "MIDI CC 71"
+  },
+  {
+   "i": 148,
+   "name": "MIDI CC 72"
+  },
+  {
+   "i": 149,
+   "name": "MIDI CC 73"
+  },
+  {
+   "i": 150,
+   "name": "MIDI CC 74"
+  },
+  {
+   "i": 151,
+   "name": "MIDI CC 75"
+  },
+  {
+   "i": 152,
+   "name": "MIDI CC 76"
+  },
+  {
+   "i": 153,
+   "name": "MIDI CC 77"
+  },
+  {
+   "i": 154,
+   "name": "MIDI CC 78"
+  },
+  {
+   "i": 155,
+   "name": "MIDI CC 79"
+  },
+  {
+   "i": 156,
+   "name": "MIDI CC 80"
+  },
+  {
+   "i": 157,
+   "name": "MIDI CC 81"
+  },
+  {
+   "i": 158,
+   "name": "MIDI CC 82"
+  },
+  {
+   "i": 159,
+   "name": "MIDI CC 83"
+  },
+  {
+   "i": 160,
+   "name": "MIDI CC 84"
+  },
+  {
+   "i": 161,
+   "name": "MIDI CC 85"
+  },
+  {
+   "i": 162,
+   "name": "MIDI CC 86"
+  },
+  {
+   "i": 163,
+   "name": "MIDI CC 87"
+  },
+  {
+   "i": 164,
+   "name": "MIDI CC 88"
+  },
+  {
+   "i": 165,
+   "name": "MIDI CC 89"
+  },
+  {
+   "i": 166,
+   "name": "MIDI CC 90"
+  },
+  {
+   "i": 167,
+   "name": "MIDI CC 91"
+  },
+  {
+   "i": 168,
+   "name": "MIDI CC 92"
+  },
+  {
+   "i": 169,
+   "name": "MIDI CC 93"
+  },
+  {
+   "i": 170,
+   "name": "MIDI CC 94"
+  },
+  {
+   "i": 171,
+   "name": "MIDI CC 95"
+  },
+  {
+   "i": 172,
+   "name": "MIDI CC 96"
+  },
+  {
+   "i": 173,
+   "name": "MIDI CC 97"
+  },
+  {
+   "i": 174,
+   "name": "MIDI CC 98"
+  },
+  {
+   "i": 175,
+   "name": "MIDI CC 99"
+  },
+  {
+   "i": 176,
+   "name": "MIDI CC 100"
+  },
+  {
+   "i": 177,
+   "name": "MIDI CC 101"
+  },
+  {
+   "i": 178,
+   "name": "MIDI CC 102"
+  },
+  {
+   "i": 179,
+   "name": "MIDI CC 103"
+  },
+  {
+   "i": 180,
+   "name": "MIDI CC 104"
+  },
+  {
+   "i": 181,
+   "name": "MIDI CC 105"
+  },
+  {
+   "i": 182,
+   "name": "MIDI CC 106"
+  },
+  {
+   "i": 183,
+   "name": "MIDI CC 107"
+  },
+  {
+   "i": 184,
+   "name": "MIDI CC 108"
+  },
+  {
+   "i": 185,
+   "name": "MIDI CC 109"
+  },
+  {
+   "i": 186,
+   "name": "MIDI CC 110"
+  },
+  {
+   "i": 187,
+   "name": "MIDI CC 111"
+  },
+  {
+   "i": 188,
+   "name": "MIDI CC 112"
+  },
+  {
+   "i": 189,
+   "name": "MIDI CC 113"
+  },
+  {
+   "i": 190,
+   "name": "MIDI CC 114"
+  },
+  {
+   "i": 191,
+   "name": "MIDI CC 115"
+  },
+  {
+   "i": 192,
+   "name": "MIDI CC 116"
+  },
+  {
+   "i": 193,
+   "name": "MIDI CC 117"
+  },
+  {
+   "i": 194,
+   "name": "MIDI CC 118"
+  },
+  {
+   "i": 195,
+   "name": "MIDI CC 119"
+  },
+  {
+   "i": 196,
+   "name": "MIDI CC 120"
+  },
+  {
+   "i": 197,
+   "name": "MIDI CC 121"
+  },
+  {
+   "i": 198,
+   "name": "MIDI CC 122"
+  },
+  {
+   "i": 199,
+   "name": "MIDI CC 123"
+  },
+  {
+   "i": 200,
+   "name": "MIDI CC 124"
+  },
+  {
+   "i": 201,
+   "name": "MIDI CC 125"
+  },
+  {
+   "i": 202,
+   "name": "MIDI CC 126"
+  },
+  {
+   "i": 203,
+   "name": "MIDI CC 127"
+  },
+  {
+   "i": 204,
+   "name": "Chn. Aftertouch"
+  }
+ ]
+}

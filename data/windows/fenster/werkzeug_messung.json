@@ -1,0 +1,78 @@
+{
+  "id": "taste.open_tool_selector_for_active_window",
+  "laeufe": [
+    {
+      "lauf": 1,
+      "status": "ok",
+      "hinweis": "Popup „ohne gemessene Größe“ (Fenster ohne Titel, 305 × 514, fl_fenster id 16123730; zu geht es mit fl_fenster schliessen: nur Escape an FL, ohne Auswahl) ist in FL offen. Solange es offen ist, geht nichts über die Verbindung an FL; ich habe danach nichts mehr gelesen. Darin auswählen kann nur der Nutzer; fl_fenster schliessen schickt nur Escape an FL und wählt nichts aus.",
+      "vorher_offen": 0,
+      "offen": [
+        {
+          "klasse": "TQuickPopupMenuWindow",
+          "rahmen": [
+            1614.0,
+            20.0,
+            305.0,
+            514.0
+          ]
+        }
+      ],
+      "bild": {
+        "pfad": "data/windows/fenster/werkzeug_bilder/lauf1.png",
+        "sha256": "f1973fb1dfdaea369b6924e50a0dadcad982d4c183e309faa66180215cbc8506"
+      },
+      "wm_close": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0
+    },
+    {
+      "lauf": 2,
+      "status": "ok",
+      "hinweis": "Popup „ohne gemessene Größe“ (Fenster ohne Titel, 305 × 514, fl_fenster id 16189266; zu geht es mit fl_fenster schliessen: nur Escape an FL, ohne Auswahl) ist in FL offen. Solange es offen ist, geht nichts über die Verbindung an FL; ich habe danach nichts mehr gelesen. Darin auswählen kann nur der Nutzer; fl_fenster schliessen schickt nur Escape an FL und wählt nichts aus.",
+      "vorher_offen": 0,
+      "offen": [
+        {
+          "klasse": "TQuickPopupMenuWindow",
+          "rahmen": [
+            1614.0,
+            20.0,
+            305.0,
+            514.0
+          ]
+        }
+      ],
+      "bild": {
+        "pfad": "data/windows/fenster/werkzeug_bilder/lauf2.png",
+        "sha256": "f1973fb1dfdaea369b6924e50a0dadcad982d4c183e309faa66180215cbc8506"
+      },
+      "wm_close": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0
+    },
+    {
+      "lauf": 3,
+      "status": "ok",
+      "hinweis": "Popup „ohne gemessene Größe“ (Fenster ohne Titel, 305 × 514, fl_fenster id 16254802; zu geht es mit fl_fenster schliessen: nur Escape an FL, ohne Auswahl) ist in FL offen. Solange es offen ist, geht nichts über die Verbindung an FL; ich habe danach nichts mehr gelesen. Darin auswählen kann nur der Nutzer; fl_fenster schliessen schickt nur Escape an FL und wählt nichts aus.",
+      "vorher_offen": 0,
+      "offen": [
+        {
+          "klasse": "TQuickPopupMenuWindow",
+          "rahmen": [
+            1614.0,
+            20.0,
+            305.0,
+            514.0
+          ]
+        }
+      ],
+      "bild": {
+        "pfad": "data/windows/fenster/werkzeug_bilder/lauf3.png",
+        "sha256": "f1973fb1dfdaea369b6924e50a0dadcad982d4c183e309faa66180215cbc8506"
+      },
+      "wm_close": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0
+    }
+  ],
+  "bestanden": true
+}

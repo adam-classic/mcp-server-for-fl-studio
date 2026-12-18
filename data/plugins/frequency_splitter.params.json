@@ -1,0 +1,65 @@
+{
+ "plugin": "Frequency Splitter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 14,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Low/Mid Freq"
+  },
+  {
+   "i": 1,
+   "name": "Mid/High Freq"
+  },
+  {
+   "i": 2,
+   "name": "Low/Mid Slope"
+  },
+  {
+   "i": 3,
+   "name": "Mid/High Slope"
+  },
+  {
+   "i": 4,
+   "name": "Linear phase"
+  },
+  {
+   "i": 5,
+   "name": "Number of bands"
+  },
+  {
+   "i": 6,
+   "name": "Linear Phase Quality"
+  },
+  {
+   "i": 7,
+   "name": "Linear phase mod speed"
+  },
+  {
+   "i": 8,
+   "name": "Low"
+  },
+  {
+   "i": 9,
+   "name": "Mid"
+  },
+  {
+   "i": 10,
+   "name": "High"
+  },
+  {
+   "i": 11,
+   "name": "Low main output"
+  },
+  {
+   "i": 12,
+   "name": "Mid main output"
+  },
+  {
+   "i": 13,
+   "name": "High main output"
+  }
+ ]
+}

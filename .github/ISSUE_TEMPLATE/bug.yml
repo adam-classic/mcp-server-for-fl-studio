@@ -1,0 +1,34 @@
+name: Something doesn't work
+description: Report a bug or wrong answer.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. This page is public, so please leave out personal data such as names, file paths and project files.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you ask, and what happened instead?
+      description: Copy the request and the answer or error message if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [macOS, Windows]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: FL Studio (Help > About) and this plugin (`claude plugin list`).
+      placeholder: FL Studio 26.2.2, plugin 0.2.19
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: FL's language, theme, screen scaling, or how to make it happen again.

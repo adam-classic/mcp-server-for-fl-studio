@@ -1,0 +1,1577 @@
+{
+ "klang": {
+  "hinweis": "Nur für Klangwünsche ohne eindeutigen Plugin-Namen (fl_mcp/klang.py, Task 17b, Entscheidung 2026-11-12): Klangwort → Effektart → Plugins. effektarten.plugins sind FLs eigene Effekte, gruppiert nach FLs Menü „Hinzufügen › Effekt“ (kategorie); klang.py zeigt davon nur, was installiert ist. klangwoerter: Ein Muster aus mehreren Wörtern muss als zusammenhängende Wortfolge in der Frage stehen; ein Wort mit * am Ende ist ein Wortanfang. Umlaute als ae, oe, ue, ss. art_unklar: Wörter, bei denen offen ist, ob ein Effekt oder eine Bearbeitung gemeint ist; die Möglichkeiten stehen im Klartext da. klaert: Steht eines dieser Wörter in der Frage, ist die Art schon gesagt, und art_unklar greift nicht. beliebig: Mit einem dieser Wörter bleibt es ein Klangwunsch, auch wenn ein Effekt-Name fällt („einen Limiter oder irgendeinen Effekt, der …“). kein_klang: Mit einem dieser Wörter geht es nicht um Klang („Farbe heller“). Bewusst nicht dabei (geprüft gegen die 717 Sätze der Suchprüfung und die Fehlalarme der Code-Prüfung): Stereobreite (der Mixer hat dafür einen eigenen Regler), höher/tiefer (meist ein Befehl mit Wert), gleichmäßig, dichter, punch (treffen Noten-Befehle und Punch-In). effektnamen und bestimmt: Steht vor einem dieser Effekt-Wörter ein bestimmter Artikel („den Hall auf dem Lead“), ist ein vorhandener Effekt gemeint, kein Klangwunsch.",
+  "effektarten": {
+   "hall": {
+    "de": "Hall",
+    "kategorie": "Delay reverb",
+    "plugins": [
+     "Fruity Convolver",
+     "Fruity Reeverb 2",
+     "LuxeVerb"
+    ]
+   },
+   "echo": {
+    "de": "Echo (Delay)",
+    "kategorie": "Delay reverb",
+    "plugins": [
+     "Fruity Delay 2",
+     "Fruity Delay 3",
+     "Fruity Delay Bank",
+     "Multiband Delay"
+    ]
+   },
+   "verzerrung": {
+    "de": "Verzerrung",
+    "kategorie": "Distortion",
+    "plugins": [
+     "Distructor",
+     "Fruity Blood Overdrive",
+     "Fruity Fast Dist",
+     "Fruity Soft Clipper",
+     "Fruity Squeeze",
+     "Fruity WaveShaper",
+     "Hardcore"
+    ]
+   },
+   "dynamik": {
+    "de": "Dynamik (Kompressor, Limiter)",
+    "kategorie": "Dynamics",
+    "plugins": [
+     "Emphasis",
+     "Emphasizer",
+     "Fruity Compressor",
+     "Fruity Limiter",
+     "Fruity Multiband Compressor",
+     "Maximus",
+     "Soundgoodizer",
+     "Transient Processor"
+    ]
+   },
+   "filter": {
+    "de": "Filter",
+    "kategorie": "Filter",
+    "plugins": [
+     "Fruity Filter",
+     "Fruity Love Philter"
+    ]
+   },
+   "eq": {
+    "de": "Equalizer",
+    "kategorie": "Filter",
+    "plugins": [
+     "EQUO",
+     "Fruity Parametric EQ",
+     "Fruity Parametric EQ 2"
+    ]
+   },
+   "chorus": {
+    "de": "Chorus",
+    "kategorie": "Flanger",
+    "plugins": [
+     "Fruity Chorus",
+     "Hyper Chorus",
+     "Vintage Chorus"
+    ]
+   },
+   "flanger": {
+    "de": "Flanger",
+    "kategorie": "Flanger",
+    "plugins": [
+     "Fruity Flanger",
+     "Fruity Flangus"
+    ]
+   },
+   "phaser": {
+    "de": "Phaser",
+    "kategorie": "Flanger",
+    "plugins": [
+     "Fruity Phaser",
+     "Vintage Phaser"
+    ]
+   },
+   "tonhoehe": {
+    "de": "Tonhöhe",
+    "kategorie": "Misc",
+    "plugins": [
+     "Frequency Shifter",
+     "Newtone",
+     "Pitch Shifter",
+     "Pitcher"
+    ]
+   },
+   "stotter": {
+    "de": "Stotter- und Zerhack-Effekt",
+    "kategorie": "Misc",
+    "plugins": [
+     "Effector",
+     "Fruity Scratcher",
+     "Gross Beat"
+    ]
+   },
+   "vocoder": {
+    "de": "Vocoder",
+    "kategorie": "Misc",
+    "plugins": [
+     "Fruity Vocoder",
+     "Vocodex"
+    ]
+   }
+  },
+  "klangwoerter": {
+   "hall": [
+    "hall"
+   ],
+   "hallig*": [
+    "hall"
+   ],
+   "nachhall*": [
+    "hall"
+   ],
+   "raeumlich*": [
+    "hall"
+   ],
+   "raum": [
+    "hall"
+   ],
+   "weiter weg": [
+    "hall"
+   ],
+   "atmosphaer*": [
+    "hall"
+   ],
+   "groesser kling*": [
+    "hall"
+   ],
+   "kathedrale*": [
+    "hall"
+   ],
+   "kirche*": [
+    "hall"
+   ],
+   "laenger kling*": [
+    "hall",
+    "echo"
+   ],
+   "laenger nachkling*": [
+    "hall",
+    "echo"
+   ],
+   "nachkling*": [
+    "hall",
+    "echo"
+   ],
+   "ausklingen": [
+    "hall",
+    "echo"
+   ],
+   "verhall*": [
+    "hall",
+    "echo"
+   ],
+   "echo": [
+    "echo"
+   ],
+   "echos": [
+    "echo"
+   ],
+   "wiederhall*": [
+    "echo",
+    "hall"
+   ],
+   "dumpf*": [
+    "filter",
+    "eq"
+   ],
+   "heller": [
+    "eq",
+    "filter"
+   ],
+   "brillant*": [
+    "eq"
+   ],
+   "waermer": [
+    "eq",
+    "filter"
+   ],
+   "weicher": [
+    "filter",
+    "eq"
+   ],
+   "schaerfer": [
+    "eq"
+   ],
+   "duenner": [
+    "eq",
+    "filter"
+   ],
+   "weniger hoehen": [
+    "eq",
+    "filter"
+   ],
+   "mehr hoehen": [
+    "eq"
+   ],
+   "weniger bass": [
+    "eq",
+    "filter"
+   ],
+   "mehr bass": [
+    "eq"
+   ],
+   "weniger mitten": [
+    "eq"
+   ],
+   "mehr mitten": [
+    "eq"
+   ],
+   "mumpf*": [
+    "eq"
+   ],
+   "matschig*": [
+    "eq"
+   ],
+   "dreckig*": [
+    "verzerrung"
+   ],
+   "verzerr*": [
+    "verzerrung"
+   ],
+   "kratzig*": [
+    "verzerrung"
+   ],
+   "aggressiv*": [
+    "verzerrung"
+   ],
+   "rauer": [
+    "verzerrung"
+   ],
+   "crunch*": [
+    "verzerrung"
+   ],
+   "angezerrt*": [
+    "verzerrung"
+   ],
+   "kaputt kling*": [
+    "verzerrung"
+   ],
+   "druckvoll*": [
+    "dynamik"
+   ],
+   "knallig*": [
+    "dynamik"
+   ],
+   "fetter": [
+    "dynamik",
+    "verzerrung"
+   ],
+   "komprimier*": [
+    "dynamik"
+   ],
+   "pegelspitzen": [
+    "dynamik"
+   ],
+   "schweb*": [
+    "chorus",
+    "flanger",
+    "phaser"
+   ],
+   "schimmer*": [
+    "chorus"
+   ],
+   "eiern": [
+    "chorus",
+    "flanger"
+   ],
+   "leiern": [
+    "chorus",
+    "flanger"
+   ],
+   "wabern": [
+    "phaser",
+    "flanger"
+   ],
+   "wabernd*": [
+    "phaser",
+    "flanger"
+   ],
+   "duesenjet*": [
+    "flanger"
+   ],
+   "roboter*": [
+    "vocoder"
+   ],
+   "stotter* effekt*": [
+    "stotter"
+   ],
+   "stottereffekt*": [
+    "stotter"
+   ],
+   "zerhack* effekt*": [
+    "stotter"
+   ],
+   "effekt* stotter*": [
+    "stotter"
+   ],
+   "tonhoehen effekt*": [
+    "tonhoehe"
+   ],
+   "pitch effekt*": [
+    "tonhoehe"
+   ],
+   "pitcheffekt*": [
+    "tonhoehe"
+   ],
+   "mehr punch": [
+    "dynamik"
+   ],
+   "punchig*": [
+    "dynamik"
+   ]
+  },
+  "art_unklar": {
+   "stotter*": [
+    "die Noten in der Piano Roll zerhacken (Werkzeug Chop)",
+    "ein Stotter-Effekt auf der Mixer-Spur"
+   ],
+   "zerhack*": [
+    "die Noten in der Piano Roll zerhacken (Werkzeug Chop)",
+    "ein Stotter-Effekt auf der Mixer-Spur"
+   ],
+   "abgehackt*": [
+    "die Noten in der Piano Roll kürzen oder zerhacken",
+    "ein Stotter-Effekt auf der Mixer-Spur"
+   ],
+   "rueckwaerts": [
+    "das Sample im Kanal umdrehen (Reverse in den Kanal-Einstellungen)",
+    "ein Effekt, der rückwärts abspielt"
+   ]
+  },
+  "klaert": [
+   "noten",
+   "note",
+   "effekt",
+   "effekte",
+   "plugin",
+   "sample",
+   "samples"
+  ],
+  "beliebig": [
+   "irgendein*",
+   "irgendwas",
+   "irgendwelche*",
+   "sowas"
+  ],
+  "kein_klang": [
+   "farbe",
+   "farben",
+   "bildschirm",
+   "theme",
+   "fenster"
+  ],
+  "effektnamen": [
+   "hall",
+   "echo",
+   "echos"
+  ],
+  "bestimmt": [
+   "den",
+   "der",
+   "dem",
+   "des",
+   "das",
+   "beim",
+   "vom",
+   "im",
+   "am",
+   "zum"
+  ]
+ },
+ "module": {
+  "arrangement": {
+   "de": "Arrangement",
+   "en": "Arrangement"
+  },
+  "channels": {
+   "de": "Kanäle",
+   "en": "Channels"
+  },
+  "general": {
+   "de": "Allgemein",
+   "en": "General"
+  },
+  "mixer": {
+   "de": "Mixer",
+   "en": "Mixer"
+  },
+  "patterns": {
+   "de": "Patterns",
+   "en": "Patterns"
+  },
+  "playlist": {
+   "de": "Playlist",
+   "en": "Playlist"
+  },
+  "plugins": {
+   "de": "Plugins",
+   "en": "Plugins"
+  },
+  "transport": {
+   "de": "Transport",
+   "en": "Transport"
+  },
+  "ui": {
+   "de": "Oberfläche",
+   "en": "UI"
+  }
+ },
+ "verben": {
+  "add": "hinzufügen",
+  "arm": "scharfschalten",
+  "automate": "automatisieren",
+  "burn": "einbrennen",
+  "clear": "löschen/leeren",
+  "clone": "duplizieren",
+  "close": "schließen",
+  "copy": "kopieren",
+  "cut": "ausschneiden",
+  "delete": "löschen",
+  "deselect": "abwählen",
+  "dump": "ausgeben",
+  "enable": "aktivieren",
+  "ensure": "sicherstellen",
+  "enter": "bestätigen",
+  "escape": "abbrechen",
+  "fill": "füllen",
+  "find": "suchen",
+  "focus": "fokussieren",
+  "get": "lesen",
+  "hide": "verbergen",
+  "inc": "erhöhen",
+  "increment": "erhöhen",
+  "insert": "einfügen",
+  "is": "prüfen",
+  "jump": "springen",
+  "launch": "starten",
+  "link": "verknüpfen",
+  "lock": "sperren",
+  "move": "verschieben",
+  "mute": "stummschalten",
+  "navigate": "navigieren",
+  "open": "öffnen",
+  "paste": "einfügen",
+  "preview": "vorhören",
+  "process": "verarbeiten",
+  "quantize": "quantisieren",
+  "record": "aufnehmen",
+  "refresh": "aktualisieren",
+  "reroll": "neu würfeln",
+  "restore": "wiederherstellen",
+  "rewind": "zurückspulen",
+  "save": "speichern",
+  "scroll": "scrollen",
+  "select": "auswählen",
+  "set": "setzen",
+  "show": "anzeigen",
+  "solo": "solo schalten",
+  "start": "starten",
+  "stop": "stoppen",
+  "swap": "tauschen",
+  "toggle": "umschalten",
+  "trigger": "auslösen",
+  "undo": "rückgängig",
+  "update": "aktualisieren",
+  "zoom": "zoomen"
+ },
+ "woerter": {
+  "ac": "Automation-Clip",
+  "active": "aktiv",
+  "activity": "Aktivität",
+  "after": "nach",
+  "all": "alle",
+  "armed": "scharf",
+  "arp": "Arpeggiator",
+  "assigned": "zugewiesen",
+  "audio": "Audio",
+  "author": "Autor",
+  "auto": "automatisch",
+  "automation": "Automation",
+  "band": "Band",
+  "bandwidth": "Bandbreite",
+  "bar": "Takt",
+  "base": "Basis",
+  "beat": "Schlag",
+  "bit": "Bit",
+  "block": "Block",
+  "browser": "Browser",
+  "by": "nach",
+  "caption": "Beschriftung",
+  "chan": "Kanal",
+  "changed": "geändert",
+  "channel": "Kanal",
+  "channels": "Kanäle",
+  "chord": "Akkord",
+  "clip": "Clip",
+  "clips": "Clips",
+  "closing": "Schließen",
+  "color": "Farbe",
+  "continuous": "fortlaufend",
+  "controller": "Controller",
+  "count": "Anzahl",
+  "cr": "Channel Rack",
+  "crossfade": "Crossfade",
+  "cs": "Kanal-Einstellungen",
+  "current": "aktuell",
+  "cut": "Ausschnitt",
+  "default": "Standard",
+  "delay": "Delay",
+  "denominator": "Nenner",
+  "disp": "Anzeige",
+  "display": "Anzeige",
+  "dock": "Dock",
+  "down": "runter",
+  "each": "jeder",
+  "edit": "Bearbeiten",
+  "editor": "Editor",
+  "effect": "Effekt",
+  "empty": "leer",
+  "enabled": "aktiviert",
+  "end": "Ende",
+  "env": "Umhüllende/Hüllkurve",
+  "eq": "EQ/Equalizer",
+  "event": "Ereignis",
+  "fast": "schnell",
+  "fcut": "Filter-Cutoff",
+  "feed": "Feedback",
+  "file": "Datei",
+  "first": "erster",
+  "flag": "Flag",
+  "focused": "fokussiert",
+  "form": "Formular",
+  "forward": "vorwärts",
+  "freq": "Frequenz",
+  "frequency": "Frequenz",
+  "fres": "Filter-Resonanz",
+  "ftype": "Filter-Typ",
+  "fx": "Effekt",
+  "fxtrack": "Effekt-Spur",
+  "gain": "Pegel",
+  "gate": "Gate",
+  "gatetime": "Gate-Zeit",
+  "general": "Allgemein",
+  "genre": "Genre",
+  "global": "global",
+  "graph": "Graph",
+  "grid": "Raster",
+  "group": "Gruppe",
+  "high": "hoch",
+  "hint": "Hinweis",
+  "history": "Verlauf",
+  "hold": "halten",
+  "hole": "Lücke",
+  "hor": "horizontal",
+  "hw": "Hardware",
+  "id": "ID",
+  "in": "in",
+  "inc": "Erhöhung",
+  "index": "Index",
+  "info": "Info",
+  "input": "Eingang",
+  "item": "Element",
+  "jog": "Jog",
+  "last": "letzter",
+  "led": "LED",
+  "left": "links",
+  "length": "Länge",
+  "level": "Pegel",
+  "lfo": "LFO",
+  "lfoa": "LFO-Amplitude",
+  "lighted": "beleuchtet",
+  "live": "Live",
+  "log": "Protokoll",
+  "loop": "Loop",
+  "ma": "Modulation",
+  "main": "Haupt",
+  "mainvol": "Hauptlautstärke",
+  "marker": "Marker",
+  "max": "Maximum",
+  "menu": "Menü",
+  "metronome": "Metronom",
+  "mi": "Mixer",
+  "midi": "MIDI",
+  "min": "Minimum",
+  "misc": "Verschiedenes",
+  "mix": "Mix",
+  "mixer": "Mixer",
+  "mode": "Modus",
+  "msg": "Meldung",
+  "muted": "stumm",
+  "n": "N",
+  "name": "Name",
+  "next": "nächster",
+  "no": "nein",
+  "node": "Knoten",
+  "note": "Note",
+  "notification": "Benachrichtigung",
+  "num": "Anzahl",
+  "number": "Nummer",
+  "numerator": "Zähler",
+  "off": "aus",
+  "ofs": "Versatz",
+  "on": "an",
+  "one": "eins",
+  "pad": "Pad",
+  "pan": "Panorama/Panning",
+  "param": "Parameter",
+  "parameter": "Parameter",
+  "pat": "Pattern",
+  "pattern": "Pattern",
+  "patterns": "Patterns",
+  "peak": "Spitze",
+  "peaks": "Spitzen",
+  "performance": "Performance",
+  "picker": "Auswahl",
+  "pitch": "Tonhöhe",
+  "pl": "Playlist",
+  "playback": "Wiedergabe",
+  "playing": "spielend",
+  "plug": "Plugin",
+  "plugin": "Plugin",
+  "polarity": "Polarität",
+  "popup": "Popup",
+  "port": "Port",
+  "porta": "Portamento",
+  "portatime": "Portamento-Zeit",
+  "pos": "Position",
+  "position": "Position",
+  "ppb": "PPB",
+  "ppq": "PPQ",
+  "pps": "PPS",
+  "precount": "Vorzähler",
+  "preset": "Preset",
+  "prev": "vorheriger",
+  "previous": "vorheriger",
+  "prog": "Programm",
+  "project": "Projekt",
+  "q": "Güte",
+  "quick": "schnell",
+  "rec": "Aufnahme",
+  "recording": "Aufnahme",
+  "rect": "Rechteck",
+  "remote": "Fernsteuerung",
+  "repeat": "Wiederholung",
+  "reroll": "Würfeln",
+  "res": "Resonanz",
+  "rev": "umkehren",
+  "right": "rechts",
+  "root": "Grundton",
+  "route": "Routing",
+  "routing": "Routing",
+  "safe": "sicher",
+  "sample": "Sample",
+  "score": "Partitur",
+  "sel": "Auswahl",
+  "selected": "ausgewählt",
+  "selection": "Auswahl",
+  "send": "Send",
+  "sep": "Trennung",
+  "shuffle": "Shuffle",
+  "side": "Seite",
+  "slide": "Slide",
+  "slot": "Slot",
+  "slots": "Slots",
+  "smooth": "glätten",
+  "smp": "Sample",
+  "smpofs": "Sample-Versatz",
+  "snap": "Einrasten",
+  "song": "Song",
+  "songlength": "Songlänge",
+  "songposition": "Songposition",
+  "speed": "Tempo",
+  "ss": "Stereo-Trennung",
+  "start": "Start",
+  "starter": "Starter",
+  "startstop": "Start/Stopp",
+  "state": "Zustand",
+  "status": "Status",
+  "step": "Step",
+  "steps": "Steps",
+  "stereo": "Stereo",
+  "stop": "Stopp",
+  "stretch": "Stretch",
+  "stretchtime": "Stretch-Zeit",
+  "string": "Text",
+  "strip": "Strip",
+  "style": "Stil",
+  "swing": "Swing",
+  "swingmix": "Swing-Mix",
+  "tabs": "Tabs",
+  "target": "Ziel",
+  "tempo": "Tempo",
+  "tick": "Tick",
+  "time": "Zeit",
+  "timeofs": "Zeitversatz",
+  "title": "Titel",
+  "to": "zu",
+  "tool": "Werkzeug",
+  "track": "Spur",
+  "transport": "Transport",
+  "trig": "Auslöser",
+  "ts404": "TS404",
+  "type": "Typ",
+  "up": "hoch",
+  "use": "verwenden",
+  "valid": "gültig",
+  "value": "Wert",
+  "ver": "vertikal",
+  "version": "Version",
+  "vis": "sichtbar",
+  "visible": "sichtbar",
+  "vol": "Lautstärke",
+  "volume": "Lautstärke",
+  "window": "Fenster",
+  "with": "mit",
+  "wrapper": "Wrapper",
+  "yes": "ja",
+  "zone": "Zone"
+ },
+ "hinweis": "Schluessel sind kleingeschriebene camelCase-Teile von FL-Funktionsnamen. 'verben' gelten nur fuer das erste Wort, das Verb steht im Namen hinten.",
+ "suche": {
+  "hinweis": "Nur für die Katalog-Suche (catalog._suchwissen), nicht für die Importer. fuellwoerter: Wörter einer gesprochenen Frage, die keine FL-Funktion benennen; sie müssen nicht vorkommen und zählen nicht (Zahlen ebenso). schaltwoerter: schalten etwas ein oder aus; neben anderen Wörtern nicht nötig, zählen aber; allein sind sie die Frage. ausschaltwoerter: die Schaltwörter, die etwas beenden; sie verlangen das Gegenteil des bloßen Auslösens (das öffnet oder startet meist), bei gleichen Punkten geht ein Treffer vor, der sie trägt. wertwoerter: Richtung oder Farbe, meist ein Parameter; wie Schaltwörter, verlangen aber keine Handlung. braucht_ziel: Handlungen und Eigenschaften, die ohne Ziel offen sind; besteht eine Frage nur aus ihnen, ist sie mehrdeutig. lesefrage: Verben, mit denen eine Frage nach einem Zustand beginnt (auch „wie … ist“ ohne „ich“ und ohne ein Wort aus kuerzelwoerter, das nach dem Kürzel fragt); passende Leser stehen dann vorne. fragewoerter: Wörter, mit denen eine Frage beginnt; liest der beste Treffer nur und ist der Satz keine Frage (kein Fragewort, kein „?“, keine Zustandsfrage), fragt die Suche nach. einfuegewoerter: sagen „Plugin einfügen“; nötig, wenn ein Plugin-Name auch ein Wort des Katalogs ist (Send, Limiter). anleitungsfragewoerter: eine Wo/Wie-Frage, die keine Zustandsfrage ist, sucht Fenster, Kürzel oder Wissen (Leser hinten); nach ortsfragewoertern sind ortsfrage_fuellwoerter Füllwörter. benennungswoerter: im selben Satz ist ein Wort, das nichts im Katalog trifft, der neue Name (ein Wert). zustandswoerter: „wo … gerade“ fragt nach einem Zustand, nicht nach einem Ort. zielwoerter: nennt die Frage das Ziel, das ein Treffer nimmt (Spur, Kanal, Pattern), trägt das Wort ihn im Sicherheitstor auch aus der Beschreibung. bedingungswoerter: ein Satz mit „wenn“, „sobald“ … ist eine Bedingung, kein einzelner Befehl (Rückfrage). synonyme: Diktat-Wort -> Wörter, unter denen der Katalog es führt (Einzelwörter; gebeugte Formen trifft die Suche selbst).",
+  "fuellwoerter": [
+   "der",
+   "die",
+   "das",
+   "den",
+   "dem",
+   "des",
+   "ein",
+   "eine",
+   "einen",
+   "einem",
+   "einer",
+   "eines",
+   "ich",
+   "du",
+   "er",
+   "es",
+   "wir",
+   "man",
+   "mir",
+   "mich",
+   "dir",
+   "uns",
+   "mein",
+   "meine",
+   "meinen",
+   "meinem",
+   "dein",
+   "deine",
+   "dies",
+   "diese",
+   "dieser",
+   "dieses",
+   "diesen",
+   "etwas",
+   "was",
+   "wer",
+   "wie",
+   "wo",
+   "wann",
+   "warum",
+   "wieso",
+   "welche",
+   "welcher",
+   "welches",
+   "welchen",
+   "an",
+   "auf",
+   "aus",
+   "ab",
+   "um",
+   "zu",
+   "vor",
+   "in",
+   "im",
+   "ins",
+   "am",
+   "mit",
+   "von",
+   "vom",
+   "zum",
+   "zur",
+   "fuer",
+   "bei",
+   "beim",
+   "nach",
+   "ueber",
+   "unter",
+   "bis",
+   "durch",
+   "seit",
+   "und",
+   "oder",
+   "aber",
+   "dass",
+   "wenn",
+   "ob",
+   "dann",
+   "also",
+   "mal",
+   "bitte",
+   "danke",
+   "doch",
+   "halt",
+   "eben",
+   "noch",
+   "schon",
+   "nur",
+   "auch",
+   "sehr",
+   "so",
+   "ganz",
+   "gerade",
+   "jetzt",
+   "gleich",
+   "erst",
+   "einfach",
+   "eigentlich",
+   "ueberhaupt",
+   "irgendwie",
+   "aeh",
+   "aehm",
+   "hm",
+   "hmm",
+   "ok",
+   "okay",
+   "na",
+   "mach",
+   "mache",
+   "machen",
+   "tu",
+   "tue",
+   "lass",
+   "nimm",
+   "nehme",
+   "nimmt",
+   "geh",
+   "gehe",
+   "komm",
+   "komme",
+   "kann",
+   "kannst",
+   "koennen",
+   "koenntest",
+   "will",
+   "willst",
+   "moechte",
+   "moechtest",
+   "soll",
+   "sollst",
+   "muss",
+   "musst",
+   "brauch",
+   "brauche",
+   "hab",
+   "habe",
+   "hast",
+   "hat",
+   "haben",
+   "ist",
+   "sind",
+   "bin",
+   "wird",
+   "werden",
+   "wurde",
+   "gibt",
+   "geht",
+   "shortcut",
+   "shortcuts",
+   "taste",
+   "tasten",
+   "tastenkombi",
+   "tastenkombination",
+   "tastenkuerzel",
+   "kuerzel",
+   "hotkey",
+   "prozent",
+   "null",
+   "eins",
+   "zwei",
+   "drei",
+   "vier",
+   "fuenf",
+   "sechs",
+   "sieben",
+   "acht",
+   "neun",
+   "zehn",
+   "elf",
+   "zwoelf",
+   "ja",
+   "nein",
+   "per",
+   "sofort",
+   "andere",
+   "anderen",
+   "anderes",
+   "anderer",
+   "fl",
+   "studio",
+   "als",
+   "wieder",
+   "gib",
+   "los",
+   "ach",
+   "nee",
+   "war",
+   "sein",
+   "sollen",
+   "ganze",
+   "fürs",
+   "aufs",
+   "welchem",
+   "richtig",
+   "komplett",
+   "fertig",
+   "heute",
+   "erstmal",
+   "da",
+   "morgen",
+   "to",
+   "the",
+   "of",
+   "a",
+   "on",
+   "for",
+   "from",
+   "with",
+   "and",
+   "by",
+   "falls",
+   "sobald",
+   "bevor",
+   "nachdem",
+   "solange",
+   "sofern"
+  ],
+  "schaltwoerter": [
+   "starten",
+   "start",
+   "stoppen",
+   "stopp",
+   "schalten",
+   "einschalten",
+   "ausschalten",
+   "anschalten",
+   "abschalten",
+   "aktivieren",
+   "deaktivieren",
+   "anmachen",
+   "ausmachen",
+   "drehen",
+   "legen",
+   "hängen",
+   "setzen",
+   "stellen"
+  ],
+  "ausschaltwoerter": [
+   "stoppen",
+   "stopp",
+   "ausschalten",
+   "abschalten",
+   "deaktivieren",
+   "ausmachen"
+  ],
+  "wertwoerter": [
+   "nächster",
+   "vorheriger",
+   "erster",
+   "letzter",
+   "links",
+   "rechts",
+   "rot",
+   "blau",
+   "grün",
+   "gelb",
+   "orange",
+   "lila",
+   "violett",
+   "pink",
+   "rosa",
+   "weiß",
+   "schwarz",
+   "grau",
+   "braun",
+   "türkis",
+   "plus",
+   "minus",
+   "Halbton",
+   "Halbtöne",
+   "Cent",
+   "länger",
+   "kürzer",
+   "höher",
+   "tiefer",
+   "halb",
+   "halbe",
+   "doppelt",
+   "doppelte",
+   "Kick",
+   "Snare",
+   "Hihat",
+   "Hi",
+   "Clap",
+   "Bass",
+   "Bassline",
+   "Drums",
+   "Lead",
+   "Pad",
+   "Pluck",
+   "Perc",
+   "Vocals",
+   "Vox",
+   "Gesang",
+   "Intro",
+   "Outro",
+   "Refrain",
+   "Strophe",
+   "Drop",
+   "Song",
+   "Beat",
+   "aktuell",
+   "Anfang",
+   "Viertel"
+  ],
+  "braucht_ziel": [
+   "löschen",
+   "entfernen",
+   "kopieren",
+   "ausschneiden",
+   "einfügen",
+   "fügen",
+   "hinzufügen",
+   "öffnen",
+   "schließen",
+   "umbenennen",
+   "benennen",
+   "verschieben",
+   "duplizieren",
+   "klonen",
+   "färben",
+   "ändern",
+   "auswählen",
+   "markieren",
+   "stumm",
+   "stummschalten",
+   "solo",
+   "leiser",
+   "lauter",
+   "Lautstärke",
+   "Farbe",
+   "Name",
+   "Panorama",
+   "hinzu",
+   "Fenster",
+   "drehen",
+   "legen",
+   "hängen",
+   "schieben",
+   "setzen",
+   "stellen",
+   "weg",
+   "exportieren",
+   "quantisieren",
+   "schicken",
+   "schneller",
+   "langsamer",
+   "Tool",
+   "Werkzeug"
+  ],
+  "lesefrage": [
+   "ist",
+   "sind",
+   "hat",
+   "haben",
+   "hast",
+   "wird",
+   "wurde",
+   "läuft",
+   "spielt",
+   "heißt",
+   "nimmt",
+   "gibt",
+   "bin",
+   "bist"
+  ],
+  "kuerzelwoerter": [
+   "shortcut",
+   "shortcuts",
+   "taste",
+   "tasten",
+   "tastenkombi",
+   "tastenkombination",
+   "tastenkürzel",
+   "kürzel",
+   "hotkey"
+  ],
+  "fragewoerter": [
+   "was",
+   "wie",
+   "wer",
+   "wen",
+   "wem",
+   "wo",
+   "wann",
+   "warum",
+   "wieso",
+   "weshalb",
+   "welche",
+   "welcher",
+   "welches",
+   "welchen",
+   "wieviel",
+   "wieviele",
+   "womit",
+   "wodurch",
+   "wohin"
+  ],
+  "einfuegewoerter": [
+   "hinzufügen",
+   "hinzu",
+   "einfügen",
+   "fügen",
+   "laden",
+   "lad",
+   "rein",
+   "drauf",
+   "dazu",
+   "packen",
+   "pack",
+   "brauchen",
+   "brauch",
+   "nehmen",
+   "nimm"
+  ],
+  "anleitungsfragewoerter": [
+   "wo",
+   "wie",
+   "womit",
+   "wodurch",
+   "wohin"
+  ],
+  "ortsfragewoerter": [
+   "wo",
+   "wohin"
+  ],
+  "ortsfrage_fuellwoerter": [
+   "finde",
+   "finden",
+   "findet",
+   "ist",
+   "sind",
+   "steht",
+   "stehen",
+   "stell",
+   "stelle",
+   "stellt",
+   "kann",
+   "mache",
+   "mach"
+  ],
+  "benennungswoerter": [
+   "nennen",
+   "benennen",
+   "umbenennen",
+   "Name",
+   "Namen",
+   "heißen",
+   "taufen",
+   "Titel"
+  ],
+  "zustandswoerter": [
+   "gerade",
+   "aktuell",
+   "momentan",
+   "jetzt"
+  ],
+  "zielwoerter": {
+   "mixer": [
+    "Spur",
+    "Mixerspur",
+    "Insert",
+    "Track",
+    "Master"
+   ],
+   "playlist": [
+    "Spur",
+    "Track"
+   ],
+   "channels": [
+    "Kanal",
+    "Kanäle",
+    "Channel"
+   ],
+   "patterns": [
+    "Pattern"
+   ],
+   "slot": [
+    "Slot",
+    "Effekt"
+   ],
+   "kanal_oder_spur": [
+    "Kanal",
+    "Spur"
+   ]
+  },
+  "bedingungswoerter": [
+   "wenn",
+   "falls",
+   "sobald",
+   "bevor",
+   "nachdem",
+   "solange",
+   "sofern"
+  ],
+  "synonyme": {
+   "Geschwindigkeit": [
+    "Tempo",
+    "speed"
+   ],
+   "BPM": [
+    "Tempo"
+   ],
+   "Sidechain": [
+    "Routing"
+   ],
+   "Aufnahme": [
+    "aufnehmen",
+    "record"
+   ],
+   "färben": [
+    "Farbe",
+    "color"
+   ],
+   "nennen": [
+    "Name"
+   ],
+   "benennen": [
+    "Name",
+    "rename"
+   ],
+   "umbenennen": [
+    "Name",
+    "rename"
+   ],
+   "heiß": [
+    "Name",
+    "Titel",
+    "title"
+   ],
+   "leiser": [
+    "Lautstärke",
+    "volume"
+   ],
+   "lauter": [
+    "Lautstärke",
+    "volume"
+   ],
+   "db": [
+    "Lautstärke",
+    "volume"
+   ],
+   "zeigen": [
+    "anzeigen",
+    "show"
+   ],
+   "Master": [
+    "Haupt",
+    "main"
+   ],
+   "gemutet": [
+    "stumm",
+    "muted"
+   ],
+   "Pinsel": [
+    "paint"
+   ],
+   "Oktave": [
+    "octave"
+   ],
+   "transponieren": [
+    "transpose"
+   ],
+   "zufällig": [
+    "random",
+    "randomize"
+   ],
+   "umkehren": [
+    "invert"
+   ],
+   "verkleben": [
+    "glue"
+   ],
+   "kleben": [
+    "glue"
+   ],
+   "duplizieren": [
+    "duplicate"
+   ],
+   "gruppieren": [
+    "group"
+   ],
+   "rendern": [
+    "render"
+   ],
+   "viel": [
+    "Anzahl",
+    "count"
+   ],
+   "lang": [
+    "Länge",
+    "length"
+   ],
+   "stellen": [
+    "setzen",
+    "set"
+   ],
+   "Projekt": [
+    "Datei"
+   ],
+   "neue": [
+    "neu",
+    "hinzufügen",
+    "add"
+   ],
+   "ändern": [
+    "setzen",
+    "set"
+   ],
+   "wählen": [
+    "auswählen",
+    "select"
+   ],
+   "verwerfen": [
+    "discard"
+   ],
+   "öffnen": [
+    "show"
+   ],
+   "umgehen": [
+    "bypass"
+   ],
+   "Radierer": [
+    "delete"
+   ],
+   "fügen": [
+    "hinzufügen",
+    "einfügen"
+   ],
+   "rein": [
+    "hinzufügen",
+    "einfügen"
+   ],
+   "drauf": [
+    "hinzufügen",
+    "einfügen"
+   ],
+   "packen": [
+    "hinzufügen",
+    "einfügen"
+   ],
+   "spielen": [
+    "start",
+    "play"
+   ],
+   "abspielen": [
+    "start",
+    "play"
+   ],
+   "beenden": [
+    "exit",
+    "quit"
+   ],
+   "Note": [
+    "piano",
+    "roll"
+   ],
+   "läuft": [
+    "spielend",
+    "playing"
+   ],
+   "Bounce": [
+    "export",
+    "exportieren",
+    "rendern",
+    "render"
+   ],
+   "zurücknehmen": [
+    "undo",
+    "rückgängig"
+   ],
+   "Phase": [
+    "polarity",
+    "Polarität"
+   ],
+   "Soundkarte": [
+    "audio"
+   ],
+   "Kopie": [
+    "clone",
+    "klonen",
+    "duplicate"
+   ],
+   "raus": [
+    "out",
+    "entfernen"
+   ],
+   "schicken": [
+    "route",
+    "routing",
+    "send"
+   ],
+   "spulen": [
+    "rewind",
+    "forward"
+   ],
+   "vorspulen": [
+    "forward",
+    "fast"
+   ],
+   "zurückspulen": [
+    "rewind"
+   ],
+   "schneiden": [
+    "slice",
+    "cut",
+    "chop"
+   ],
+   "zerteilen": [
+    "slice",
+    "chop"
+   ],
+   "Klavier": [
+    "Klaviatur",
+    "piano"
+   ],
+   "abspeichern": [
+    "speichern",
+    "save"
+   ],
+   "sichern": [
+    "speichern",
+    "save"
+   ],
+   "überschreiben": [
+    "speichern",
+    "save"
+   ],
+   "Klick": [
+    "Metronom",
+    "metronome"
+   ],
+   "Regler": [
+    "Parameter"
+   ],
+   "Taktart": [
+    "signature",
+    "numerator",
+    "denominator"
+   ],
+   "verändern": [
+    "setzen",
+    "set"
+   ],
+   "unbenutzt": [
+    "verwendet",
+    "unused"
+   ],
+   "ungenutzt": [
+    "verwendet",
+    "unused"
+   ],
+   "markiert": [
+    "ausgewählt",
+    "selected"
+   ],
+   "weg": [
+    "entfernen",
+    "löschen",
+    "delete"
+   ],
+   "einstellen": [
+    "Einstellungen",
+    "settings"
+   ],
+   "Handbuch": [
+    "Hilfe",
+    "help"
+   ],
+   "Playhead": [
+    "Position"
+   ],
+   "Abspielposition": [
+    "Position"
+   ],
+   "Akkordfolge": [
+    "progression"
+   ],
+   "Goffer": [
+    "Gopher"
+   ],
+   "abdocken": [
+    "losgelöst"
+   ],
+   "abgedockt": [
+    "losgelöst"
+   ],
+   "detach": [
+    "losgelöst"
+   ],
+   "detached": [
+    "losgelöst"
+   ],
+   "ablösen": [
+    "losgelöst"
+   ],
+   "Ton": [
+    "Sound"
+   ],
+   "Töne": [
+    "Sound"
+   ],
+   "hängt": [
+    "panic"
+   ],
+   "hängen": [
+    "panic"
+   ],
+   "hängende": [
+    "panic"
+   ],
+   "benutzt": [
+    "verwendet"
+   ],
+   "genutzt": [
+    "verwendet"
+   ],
+   "Anteil": [
+    "Pegel",
+    "level"
+   ],
+   "Wet": [
+    "Mix"
+   ],
+   "Dry": [
+    "Mix"
+   ],
+   "Rack": [
+    "Kanäle",
+    "channels"
+   ],
+   "marke": [
+    "marker"
+   ]
+  }
+ }
+}

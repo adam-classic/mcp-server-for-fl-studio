@@ -1,0 +1,153 @@
+{
+ "plugin": "Vintage Phaser",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 36,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "MinimaleFrequenz"
+  },
+  {
+   "i": 1,
+   "name": "Maximale Frequenz"
+  },
+  {
+   "i": 2,
+   "name": "Feedback"
+  },
+  {
+   "i": 3,
+   "name": "Manuelle Frequenz"
+  },
+  {
+   "i": 4,
+   "name": "Manuelle Frequenz"
+  },
+  {
+   "i": 5,
+   "name": "Hohe Qualität"
+  },
+  {
+   "i": 6,
+   "name": "Rate"
+  },
+  {
+   "i": 7,
+   "name": "Tempo-Synchronisation"
+  },
+  {
+   "i": 8,
+   "name": "LFO-Typ"
+  },
+  {
+   "i": 9,
+   "name": "Spannung"
+  },
+  {
+   "i": 10,
+   "name": "Start phase"
+  },
+  {
+   "i": 11,
+   "name": "LR Phase"
+  },
+  {
+   "i": 12,
+   "name": "Delay Aktiv"
+  },
+  {
+   "i": 13,
+   "name": "Delay Tonhöhe halten"
+  },
+  {
+   "i": 14,
+   "name": "Delay Mix"
+  },
+  {
+   "i": 15,
+   "name": "Delay Stereo"
+  },
+  {
+   "i": 16,
+   "name": "Delay Zeit"
+  },
+  {
+   "i": 17,
+   "name": "Tempo-Synchronisation"
+  },
+  {
+   "i": 18,
+   "name": "Delay Feedback"
+  },
+  {
+   "i": 19,
+   "name": "Delay Tiefpass-Filter"
+  },
+  {
+   "i": 20,
+   "name": "Delay Hochpass-Filter"
+  },
+  {
+   "i": 21,
+   "name": "Mix"
+  },
+  {
+   "i": 22,
+   "name": "Mono Input"
+  },
+  {
+   "i": 23,
+   "name": "Rauschen"
+  },
+  {
+   "i": 24,
+   "name": "Noise-Gate"
+  },
+  {
+   "i": 25,
+   "name": "Farbe Low-Shelf Lautstärke"
+  },
+  {
+   "i": 26,
+   "name": "Farbe Low-Shelf Frequenz"
+  },
+  {
+   "i": 27,
+   "name": "Input HP Frequenz"
+  },
+  {
+   "i": 28,
+   "name": "Feedback HP Frequenz"
+  },
+  {
+   "i": 29,
+   "name": "Rate Frequenz"
+  },
+  {
+   "i": 30,
+   "name": "Rate Frequenz 2"
+  },
+  {
+   "i": 31,
+   "name": "LFO Skalierung der maximalen Tiefe"
+  },
+  {
+   "i": 32,
+   "name": "LFO maximale tiefe (runter ziehen)"
+  },
+  {
+   "i": 33,
+   "name": "Engine"
+  },
+  {
+   "i": 34,
+   "name": "Verzerren"
+  },
+  {
+   "i": 35,
+   "name": "Feedback umkehren"
+  }
+ ]
+}

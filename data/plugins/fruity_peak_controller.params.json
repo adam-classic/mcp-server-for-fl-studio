@@ -1,0 +1,49 @@
+{
+ "plugin": "Fruity peak controller",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 10,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Peak Basis-Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Peak Stärke"
+  },
+  {
+   "i": 2,
+   "name": "Peak-Spannung"
+  },
+  {
+   "i": 3,
+   "name": "Peak Decay Geschwindigkeit"
+  },
+  {
+   "i": 4,
+   "name": "LFO-Grundpegel"
+  },
+  {
+   "i": 5,
+   "name": "LFO Modulationstiefe"
+  },
+  {
+   "i": 6,
+   "name": "LFO-Spannung"
+  },
+  {
+   "i": 7,
+   "name": "LFO-Rate"
+  },
+  {
+   "i": 8,
+   "name": "LFO-Form"
+  },
+  {
+   "i": 9,
+   "name": "LFO-Phase"
+  }
+ ]
+}

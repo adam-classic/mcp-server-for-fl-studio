@@ -1,0 +1,33 @@
+{
+ "plugin": "Fruity Stereo Shaper",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Lautstärke rechter in linker Kanal"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärke linker Kanal"
+  },
+  {
+   "i": 2,
+   "name": "Lautstärke rechter Kanal"
+  },
+  {
+   "i": 3,
+   "name": "Lautstärke linker in rechter Kanal"
+  },
+  {
+   "i": 4,
+   "name": "Links / Rechts Delay"
+  },
+  {
+   "i": 5,
+   "name": "Lings / Rechts dephasierung"
+  }
+ ]
+}

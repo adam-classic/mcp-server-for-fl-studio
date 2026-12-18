@@ -1,0 +1,145 @@
+{
+ "fenster": "Channel Rack",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Raster 8 Punkte, rechter Teil von Wispr Flow verdeckt) Rechter Teil des Kopfs (L10, 17.11., nach Wispr Flow): map_window über Ursprung + (200, 0), 300 × 30, Schritt 5; acht Flächen, Punkte relativ zum Ursprung 667, 191 im Fensterbild.",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widChannelRack",
+  "anker": {
+   "bild": "channel_rack.anker.png",
+   "versatz": [
+    -238,
+    -3
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "kanaloptionen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Channel Rack: Menü Kanaloptionen öffnen",
+   "name_en": "Channel rack: open channel options menu",
+   "beschreibung": "Öffnet das Menü der Kanaloptionen (Pfeil oben links im Channel Rack). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Kanaloptionen",
+   "x": 14,
+   "y": 14
+  },
+  "channel_display_filter": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Channel Rack: Kanal-Anzeigefilter öffnen",
+   "name_en": "Channel rack: open channel display filter",
+   "beschreibung": "Öffnet die Liste des Kanal-Anzeigefilters (Feld „Alle“). Die Liste ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Kanal-Anzeigefilter",
+   "x": 142,
+   "y": 14
+  },
+  "neuer_kanal": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Channel Rack: Menü „Neuen Kanal hinzufügen“ öffnen",
+   "name_en": "Channel rack: open add channel menu",
+   "beschreibung": "Öffnet das Menü zum Hinzufügen eines Kanals (Plus unter den Kanälen). Es fügt selbst nichts hinzu; das Menü ist danach offen.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Neuen Kanal hinzufügen",
+   "x": 150,
+   "y": 110
+  },
+  "loop_starter": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Loop Starter-Modus ein- oder ausschalten",
+   "x": 38,
+   "y": 14
+  },
+  "kanal_knopf": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Sampler",
+   "x": 142,
+   "y": 62
+  },
+  "zielspur": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Zielspur im Mixer",
+   "x": 78,
+   "y": 62
+  },
+  "kanal_schaltflaechen_skalieren": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Klicken & ziehen, um Kanal-Schaltflächen zu skalieren",
+   "x": 202.5,
+   "y": 17.5
+  },
+  "pattern_wiedergeben": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Pattern wiedergeben / pausieren",
+   "x": 222.5,
+   "y": 12.5,
+   "live": "nie"
+  },
+  "haupt_swing": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Haupt-Swing",
+   "x": 347.5,
+   "y": 17.5
+  },
+  "pattern_laenge": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Pattern-Länge",
+   "x": 382.5,
+   "y": 12.5
+  },
+  "loop_modus": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Loop-Modus",
+   "x": 412.5,
+   "y": 12.5
+  },
+  "grafischer_editor": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Grafischer Editor",
+   "x": 437.5,
+   "y": 12.5
+  },
+  "step_sequenzer_ansicht": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Interaktiver Step-Sequenzer / Piano Roll-Übersicht",
+   "x": 462.5,
+   "y": 12.5
+  },
+  "schliessen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Schließen",
+   "x": 482.5,
+   "y": 17.5
+  }
+ }
+}

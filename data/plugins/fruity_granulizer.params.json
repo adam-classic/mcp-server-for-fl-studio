@@ -1,0 +1,389 @@
+{
+ "plugin": "Fruity granulizer",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 103,
+ "ohne_namen": 8,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Grain Attack-Zeit"
+  },
+  {
+   "i": 1,
+   "name": "Granular Halte-Zeit"
+  },
+  {
+   "i": 2,
+   "name": "Grainabstand"
+  },
+  {
+   "i": 3,
+   "name": "Wellenabstand"
+  },
+  {
+   "i": 4,
+   "name": "Effekt-Tiefe"
+  },
+  {
+   "i": 5,
+   "name": " Effekt-Geschwindigkeit"
+  },
+  {
+   "i": 6,
+   "name": "Zufälligkeit"
+  },
+  {
+   "i": 7,
+   "name": "Stereo-Separation"
+  },
+  {
+   "i": 8,
+   "name": "Ton wiederholen"
+  },
+  {
+   "i": 9,
+   "name": "Ton halten"
+  },
+  {
+   "i": 10,
+   "name": "Sample Start"
+  },
+  {
+   "i": 11,
+   "name": "Transienten Haltezeit"
+  },
+  {
+   "i": 13,
+   "name": "Panning envelope - Hüllkurve verwenden"
+  },
+  {
+   "i": 14,
+   "name": "Panning envelope - Predelay-Zeit"
+  },
+  {
+   "i": 15,
+   "name": "Panning envelope - Attack-Zeit"
+  },
+  {
+   "i": 16,
+   "name": "Panning envelope - old-Zeit"
+  },
+  {
+   "i": 17,
+   "name": "Panning envelope - Decay-Zeit"
+  },
+  {
+   "i": 18,
+   "name": "Panning envelope - Sustain-Pegel"
+  },
+  {
+   "i": 19,
+   "name": "Panning envelope - Release-Zeit"
+  },
+  {
+   "i": 20,
+   "name": "Panning envelope - Modulationstiefe"
+  },
+  {
+   "i": 21,
+   "name": "Panning LFO - Predelay-Zeit"
+  },
+  {
+   "i": 22,
+   "name": "Panning LFO - Attack-Zeit"
+  },
+  {
+   "i": 23,
+   "name": "Panning LFO - Anteil"
+  },
+  {
+   "i": 24,
+   "name": "Panning LFO - Rate"
+  },
+  {
+   "i": 25,
+   "name": "Panning LFO - Wellenform"
+  },
+  {
+   "i": 26,
+   "name": "Panning envelope - Attack-Spannung"
+  },
+  {
+   "i": 27,
+   "name": "Panning envelope - Decay-Spannung"
+  },
+  {
+   "i": 28,
+   "name": "Panning envelope - Release-Spannung"
+  },
+  {
+   "i": 30,
+   "name": "Volume envelope - Hüllkurve verwenden"
+  },
+  {
+   "i": 31,
+   "name": "Volume envelope - Predelay-Zeit"
+  },
+  {
+   "i": 32,
+   "name": "Volume envelope - Attack-Zeit"
+  },
+  {
+   "i": 33,
+   "name": "Volume envelope - old-Zeit"
+  },
+  {
+   "i": 34,
+   "name": "Volume envelope - Decay-Zeit"
+  },
+  {
+   "i": 35,
+   "name": "Volume envelope - Sustain-Pegel"
+  },
+  {
+   "i": 36,
+   "name": "Volume envelope - Release-Zeit"
+  },
+  {
+   "i": 37,
+   "name": "Volume envelope - Modulationstiefe"
+  },
+  {
+   "i": 38,
+   "name": "Volume LFO - Predelay-Zeit"
+  },
+  {
+   "i": 39,
+   "name": "Volume LFO - Attack-Zeit"
+  },
+  {
+   "i": 40,
+   "name": "Volume LFO - Anteil"
+  },
+  {
+   "i": 41,
+   "name": "Volume LFO - Rate"
+  },
+  {
+   "i": 42,
+   "name": "Volume LFO - Wellenform"
+  },
+  {
+   "i": 43,
+   "name": "Volume envelope - Attack-Spannung"
+  },
+  {
+   "i": 44,
+   "name": "Volume envelope - Decay-Spannung"
+  },
+  {
+   "i": 45,
+   "name": "Volume envelope - Release-Spannung"
+  },
+  {
+   "i": 47,
+   "name": "Filter cutoff envelope - Hüllkurve verwenden"
+  },
+  {
+   "i": 48,
+   "name": "Filter cutoff envelope - Predelay-Zeit"
+  },
+  {
+   "i": 49,
+   "name": "Filter cutoff envelope - Attack-Zeit"
+  },
+  {
+   "i": 50,
+   "name": "Filter cutoff envelope - old-Zeit"
+  },
+  {
+   "i": 51,
+   "name": "Filter cutoff envelope - Decay-Zeit"
+  },
+  {
+   "i": 52,
+   "name": "Filter cutoff envelope - Sustain-Pegel"
+  },
+  {
+   "i": 53,
+   "name": "Filter cutoff envelope - Release-Zeit"
+  },
+  {
+   "i": 54,
+   "name": "Filter cutoff envelope - Modulationstiefe"
+  },
+  {
+   "i": 55,
+   "name": "Filter cutoff LFO - Predelay-Zeit"
+  },
+  {
+   "i": 56,
+   "name": "Filter cutoff LFO - Attack-Zeit"
+  },
+  {
+   "i": 57,
+   "name": "Filter cutoff LFO - Anteil"
+  },
+  {
+   "i": 58,
+   "name": "Filter cutoff LFO - Rate"
+  },
+  {
+   "i": 59,
+   "name": "Filter cutoff LFO - Wellenform"
+  },
+  {
+   "i": 60,
+   "name": "Filter cutoff envelope - Attack-Spannung"
+  },
+  {
+   "i": 61,
+   "name": "Filter cutoff envelope - Decay-Spannung"
+  },
+  {
+   "i": 62,
+   "name": "Filter cutoff envelope - Release-Spannung"
+  },
+  {
+   "i": 64,
+   "name": "Filter resonance envelope - Hüllkurve verwenden"
+  },
+  {
+   "i": 65,
+   "name": "Filter resonance envelope - Predelay-Zeit"
+  },
+  {
+   "i": 66,
+   "name": "Filter resonance envelope - Attack-Zeit"
+  },
+  {
+   "i": 67,
+   "name": "Filter resonance envelope - old-Zeit"
+  },
+  {
+   "i": 68,
+   "name": "Filter resonance envelope - Decay-Zeit"
+  },
+  {
+   "i": 69,
+   "name": "Filter resonance envelope - Sustain-Pegel"
+  },
+  {
+   "i": 70,
+   "name": "Filter resonance envelope - Release-Zeit"
+  },
+  {
+   "i": 71,
+   "name": "Filter resonance envelope - Modulationstiefe"
+  },
+  {
+   "i": 72,
+   "name": "Filter resonance LFO - Predelay-Zeit"
+  },
+  {
+   "i": 73,
+   "name": "Filter resonance LFO - Attack-Zeit"
+  },
+  {
+   "i": 74,
+   "name": "Filter resonance LFO - Anteil"
+  },
+  {
+   "i": 75,
+   "name": "Filter resonance LFO - Rate"
+  },
+  {
+   "i": 76,
+   "name": "Filter resonance LFO - Wellenform"
+  },
+  {
+   "i": 77,
+   "name": "Filter resonance envelope - Attack-Spannung"
+  },
+  {
+   "i": 78,
+   "name": "Filter resonance envelope - Decay-Spannung"
+  },
+  {
+   "i": 79,
+   "name": "Filter resonance envelope - Release-Spannung"
+  },
+  {
+   "i": 81,
+   "name": "Pitch envelope - Hüllkurve verwenden"
+  },
+  {
+   "i": 82,
+   "name": "Pitch envelope - Predelay-Zeit"
+  },
+  {
+   "i": 83,
+   "name": "Pitch envelope - Attack-Zeit"
+  },
+  {
+   "i": 84,
+   "name": "Pitch envelope - old-Zeit"
+  },
+  {
+   "i": 85,
+   "name": "Pitch envelope - Decay-Zeit"
+  },
+  {
+   "i": 86,
+   "name": "Pitch envelope - Sustain-Pegel"
+  },
+  {
+   "i": 87,
+   "name": "Pitch envelope - Release-Zeit"
+  },
+  {
+   "i": 88,
+   "name": "Pitch envelope - Modulationstiefe"
+  },
+  {
+   "i": 89,
+   "name": "Pitch LFO - Predelay-Zeit"
+  },
+  {
+   "i": 90,
+   "name": "Pitch LFO - Attack-Zeit"
+  },
+  {
+   "i": 91,
+   "name": "Pitch LFO - Anteil"
+  },
+  {
+   "i": 92,
+   "name": "Pitch LFO - Rate"
+  },
+  {
+   "i": 93,
+   "name": "Pitch LFO - Wellenform"
+  },
+  {
+   "i": 94,
+   "name": "Pitch envelope - Attack-Spannung"
+  },
+  {
+   "i": 95,
+   "name": "Pitch envelope - Decay-Spannung"
+  },
+  {
+   "i": 96,
+   "name": "Pitch envelope - Release-Spannung"
+  },
+  {
+   "i": 99,
+   "name": "Filterfrequenz (Modulation X)"
+  },
+  {
+   "i": 100,
+   "name": "Filterbandbreite (Modulation Y)"
+  },
+  {
+   "i": 102,
+   "name": "Filter-Typ"
+  }
+ ]
+}

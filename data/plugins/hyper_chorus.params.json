@@ -1,0 +1,53 @@
+{
+ "plugin": "Hyper Chorus",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 11,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Delay"
+  },
+  {
+   "i": 1,
+   "name": "Feedback"
+  },
+  {
+   "i": 2,
+   "name": "Modulationsrate"
+  },
+  {
+   "i": 3,
+   "name": "Modulationstiefe"
+  },
+  {
+   "i": 4,
+   "name": "Bewegungstiefe"
+  },
+  {
+   "i": 5,
+   "name": "Bewegungsgeschwindigkeit"
+  },
+  {
+   "i": 6,
+   "name": "Delay lines"
+  },
+  {
+   "i": 7,
+   "name": "Tiefpass"
+  },
+  {
+   "i": 8,
+   "name": "Hochpass"
+  },
+  {
+   "i": 9,
+   "name": "Mix"
+  },
+  {
+   "i": 10,
+   "name": "LFO-Phasendifferenz"
+  }
+ ]
+}

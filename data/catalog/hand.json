@@ -1,0 +1,156 @@
+{
+ "quelle": {
+  "hand": "Task 10b: von Hand geschrieben. Plugins per Name einfügen über die Menüleiste (Route menubar, ziel einfuegen); Namen und Menüpfade aus FLs Menü „Hinzufügen (A)“ (names.einlesen)."
+ },
+ "eintraege": [
+  {
+   "id": "plugin.generator_hinzufuegen",
+   "name_de": "Generator hinzufügen",
+   "name_en": "Add generator",
+   "beschreibung": "Generator-Plugin (Synth, Sampler, Drum) per Name laden und als neuen Kanal am Ende des Channel Racks einfügen (über das Menü „Hinzufügen (A)“); danach liest es seinen Namen aus FL zurück. Der Name muss exakt in FLs eigener Plugin-Liste stehen; bei mehreren Treffern kommt eine Rückfrage. Ergebnis: Kanal-Index und Name. FL wählt dabei den neuen Kanal aus; ein Rückgängig nimmt den Kanal zurück, nicht die Auswahl.",
+   "ort": "Channel Rack",
+   "shortcut_mac": null,
+   "menue": ["Hinzufügen (A)"],
+   "route": "menubar",
+   "ziel": {"einfuegen": "generator"},
+   "params": [
+    {"name": "plugin", "typ": "generator", "min": null, "max": null, "index_von": null}
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "plugin.effekt_hinzufuegen",
+   "name_de": "Effekt hinzufügen",
+   "name_en": "Add effect",
+   "beschreibung": "Effekt-Plugin per Name in eine Mixer-Spur einfügen (laden): über das Menü „Hinzufügen (A) › Effekt (E)“ in den ersten freien Slot der Spur `spur`, danach liest es seinen Namen aus FL zurück. Der Name muss exakt in FLs eigener Plugin-Liste stehen; bei mehreren Treffern kommt eine Rückfrage. Hat die Spur keinen freien Slot, wird nichts eingefügt. Die Spur wird dabei zur aktiven Mixer-Spur. Ergebnis: Spur, Slot und Name.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": ["Hinzufügen (A)", "Effekt (E)"],
+   "route": "menubar",
+   "ziel": {"einfuegen": "effekt"},
+   "params": [
+    {"name": "plugin", "typ": "effekt", "min": null, "max": null, "index_von": null},
+    {"name": "spur", "typ": "int", "min": 0, "max": null, "index_von": "mixer"}
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "pianoroll.script_starten",
+   "name_de": "Piano-Roll-Skript starten",
+   "name_en": "Run piano roll script",
+   "beschreibung": "Startet ein Piano-Roll-Skript über das Menü der Piano Roll (Menü › Tools › Spalte Skripte › Name): ein Klick auf den Menü-Pfeil, der Zeiger auf „Tools“ (das Untermenü geht von selbst auf), ein Klick auf den Namen; der Dialog des Skripts ist das Ergebnis und bleibt offen (mit fl_fenster ansehen und schließen). Die Zeile des Skripts wird in der Liste über ihr Referenzbild gesucht, weil sie sich mit jedem neuen Skript verschiebt. Bewegt kurz die Maus und holt FL nach vorne. Die Noten-Route (noten.schreiben) startet so „Claude Notes“.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "menue",
+    "folge": [
+     {
+      "karte": "popups/pianoroll_menue",
+      "element": "tools"
+     },
+     {
+      "karte": "popups/pianoroll_tools",
+      "element": "$name"
+     }
+    ],
+    "pruefung": {
+     "art": "fenster",
+     "titel_beginnt": "$name"
+    }
+   },
+   "params": [
+    {
+     "name": "name",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false,
+   "oeffnet_dialog": true
+  },
+  {
+   "id": "noten.schreiben",
+   "name_de": "Noten in die Piano Roll schreiben",
+   "name_en": "Write notes to the piano roll",
+   "beschreibung": "Schreibt genannte Noten in die Piano Roll von Kanal `kanal` im aktuellen Pattern, über das Piano-Roll-Skript „Claude Notes“. `noten`: Liste aus {key (0 bis 127, 60 = C5), step und len in Sechzehnteln ab Pattern-Anfang, vel und pan 0 bis 1 (freiwillig)}. `modus` „hinzufuegen“ lässt vorhandene Noten stehen; „ersetzen“ (Standard) löscht alle Noten des Kanals im Pattern und fragt darum vorher: nur nach dem Ja des Nutzers erneut mit bestaetigt=true, `pattern` und `kanal_name` (Nummer und Kanalname aus der Rückfrage; das Ja gilt nur für dieses Ziel). Geschrieben wird nur ins aktuelle Pattern. Holt FL nach vorne; beim ersten Mal je FL-Sitzung über vier Klicks im Menü der Piano Roll. Einfacher über das Werkzeug fl_noten.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "notes",
+   "ziel": {},
+   "params": [
+    {
+     "name": "kanal",
+     "typ": "int",
+     "min": 0,
+     "max": null,
+     "index_von": "channels"
+    },
+    {
+     "name": "noten",
+     "typ": "noten",
+     "min": null,
+     "max": null,
+     "index_von": null
+    },
+    {
+     "name": "modus",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": "ersetzen"
+    },
+    {
+     "name": "pattern",
+     "typ": "int",
+     "min": 1,
+     "max": null,
+     "index_von": "patterns",
+     "optional": true,
+     "default": null
+    },
+    {
+     "name": "kanal_name",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null,
+     "optional": true,
+     "default": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  }
+ ]
+}

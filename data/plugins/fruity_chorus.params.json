@@ -1,0 +1,57 @@
+{
+ "plugin": "Fruity Chorus",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 12,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Delay"
+  },
+  {
+   "i": 1,
+   "name": "Tiefe"
+  },
+  {
+   "i": 2,
+   "name": "Stereo"
+  },
+  {
+   "i": 3,
+   "name": "LFO 1 Frequenz"
+  },
+  {
+   "i": 4,
+   "name": "LFO 2 Frequenz"
+  },
+  {
+   "i": 5,
+   "name": "LFO 3 Frequenz"
+  },
+  {
+   "i": 6,
+   "name": "LFO 1 Wellenform"
+  },
+  {
+   "i": 7,
+   "name": "LFO 2 Form"
+  },
+  {
+   "i": 8,
+   "name": "LFO 3 Wellenform"
+  },
+  {
+   "i": 9,
+   "name": "Cross-Typ"
+  },
+  {
+   "i": 10,
+   "name": "Cross Cutoff"
+  },
+  {
+   "i": 11,
+   "name": "Nur wet"
+  }
+ ]
+}

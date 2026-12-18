@@ -1,0 +1,38 @@
+{
+  "stand": "2026-11-21",
+  "frage": "Wo stehen unter Windows die Punkte Gruppenauswahl / Gruppe umbenennen / Ausgewählte Entgruppieren (Mac: Pattern-Menü)?",
+  "pattern_menue": "fehlen im Hauptmenü PATTERN (P): ohne Auswahl, mit Muster 1 gewählt, und mit zwei benannten Mustern (Bilder bilder/pattern_menue_*.png); ebenso im Rechtsklick-Menü des Muster-Wählers der Werkzeugleiste",
+  "gefunden": "Rechtsklick auf einen Eintrag der Muster-Liste links in der Playlist: dasselbe Menü plus „Gruppenauswahl... (G)“; „Ausgewählte Entgruppieren...“ ebenso nach Auswahl aller Muster",
+  "ablauf_gemessen": {
+    "vorher": {
+      "zahl": 0,
+      "aktiv": -1
+    },
+    "schritte": "Muster 1 gewählt, Rechtsklick auf „Pattern 1“ (Liste), Gruppenauswahl geklickt, Dialog „Patterngruppenname“ (TNameEditForm), A B Return",
+    "mit_gruppe": {
+      "zahl": 1,
+      "aktiv": 0,
+      "name": "ab",
+      "muster": [
+        1
+      ]
+    },
+    "entgruppiert": "alle Muster gewählt, Rechtsklick auf den ersten Eintrag, Ausgewählte Entgruppieren",
+    "nachher": {
+      "zahl": 0,
+      "aktiv": -1
+    },
+    "offen_danach": [],
+    "hauptfenster_frei": true
+  },
+  "muster_liste": "im Layout dieses PCs bei x 285 bis 430, y 145 bis 845 (Bildschirm); geklickt wird nur auf einen Eintrag, den die Texterkennung dort genau einmal mit dem Namen liest",
+  "testkopie": "die Windows-Testkopie hat nur „Pattern 1“ (patternCount 0, am Mac 2); ein Name legt ein Muster an, leerer Name nimmt es wieder weg (gemessen: 2 -> 0)",
+  "umsetzung": "windows/abnahme.py: _gruppe_anlegen_windows, _gruppen_weg_windows (MAC_HELFER)",
+  "live_abnahme": "21.11.: patterns.getActivePatternGroup, getPatternGroupCount, getPatternGroupName, getPatternsInGroup bestanden (api_nacht_lesend_teil.json, Fingerabdruck gleich, danach 0 Gruppen, Namen leer)",
+  "lehren": [
+    "das Kontextmenü gruppiert das aktuelle Muster: vorher jumpToPattern und prüfen, dass nur dieses gewählt ist",
+    "der Standardname „Pattern 2“ legt kein Muster an, ein eigener Name schon",
+    "menue.ocr liefert Original-Pixel auch bei Faktor 2 (halbiert traf die Zeile darüber)",
+    "das Muster-Symbol vor dem Namen liest die Texterkennung als „3“"
+  ]
+}

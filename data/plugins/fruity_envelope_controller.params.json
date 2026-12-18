@@ -1,0 +1,369 @@
+{
+ "plugin": "Fruity Envelope Controller",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 90,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Articulator 1 - Basis Level"
+  },
+  {
+   "i": 1,
+   "name": "Articulator 1 - Hüllkurven Level"
+  },
+  {
+   "i": 2,
+   "name": "Articulator 1 - LFO Pegel"
+  },
+  {
+   "i": 3,
+   "name": "Articulator 1 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 4,
+   "name": "Articulator 1 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 5,
+   "name": "Articulator 1 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 6,
+   "name": "Articulator 1 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 7,
+   "name": "Articulator 1 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 8,
+   "name": "Articulator 1 - LFO-Spannung"
+  },
+  {
+   "i": 9,
+   "name": "Articulator 1 - LFO-Schräglage"
+  },
+  {
+   "i": 10,
+   "name": "Articulator 1 - LFO-Pulsbreite"
+  },
+  {
+   "i": 11,
+   "name": "Articulator 2 - Basis Level"
+  },
+  {
+   "i": 12,
+   "name": "Articulator 2 - Hüllkurven Level"
+  },
+  {
+   "i": 13,
+   "name": "Articulator 2 - LFO Pegel"
+  },
+  {
+   "i": 14,
+   "name": "Articulator 2 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 15,
+   "name": "Articulator 2 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 16,
+   "name": "Articulator 2 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 17,
+   "name": "Articulator 2 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 18,
+   "name": "Articulator 2 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 19,
+   "name": "Articulator 2 - LFO-Spannung"
+  },
+  {
+   "i": 20,
+   "name": "Articulator 2 - LFO-Schräglage"
+  },
+  {
+   "i": 21,
+   "name": "Articulator 2 - LFO-Pulsbreite"
+  },
+  {
+   "i": 22,
+   "name": "Articulator 3 - Basis Level"
+  },
+  {
+   "i": 23,
+   "name": "Articulator 3 - Hüllkurven Level"
+  },
+  {
+   "i": 24,
+   "name": "Articulator 3 - LFO Pegel"
+  },
+  {
+   "i": 25,
+   "name": "Articulator 3 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 26,
+   "name": "Articulator 3 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 27,
+   "name": "Articulator 3 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 28,
+   "name": "Articulator 3 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 29,
+   "name": "Articulator 3 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 30,
+   "name": "Articulator 3 - LFO-Spannung"
+  },
+  {
+   "i": 31,
+   "name": "Articulator 3 - LFO-Schräglage"
+  },
+  {
+   "i": 32,
+   "name": "Articulator 3 - LFO-Pulsbreite"
+  },
+  {
+   "i": 33,
+   "name": "Articulator 4 - Basis Level"
+  },
+  {
+   "i": 34,
+   "name": "Articulator 4 - Hüllkurven Level"
+  },
+  {
+   "i": 35,
+   "name": "Articulator 4 - LFO Pegel"
+  },
+  {
+   "i": 36,
+   "name": "Articulator 4 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 37,
+   "name": "Articulator 4 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 38,
+   "name": "Articulator 4 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 39,
+   "name": "Articulator 4 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 40,
+   "name": "Articulator 4 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 41,
+   "name": "Articulator 4 - LFO-Spannung"
+  },
+  {
+   "i": 42,
+   "name": "Articulator 4 - LFO-Schräglage"
+  },
+  {
+   "i": 43,
+   "name": "Articulator 4 - LFO-Pulsbreite"
+  },
+  {
+   "i": 44,
+   "name": "Articulator 5 - Basis Level"
+  },
+  {
+   "i": 45,
+   "name": "Articulator 5 - Hüllkurven Level"
+  },
+  {
+   "i": 46,
+   "name": "Articulator 5 - LFO Pegel"
+  },
+  {
+   "i": 47,
+   "name": "Articulator 5 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 48,
+   "name": "Articulator 5 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 49,
+   "name": "Articulator 5 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 50,
+   "name": "Articulator 5 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 51,
+   "name": "Articulator 5 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 52,
+   "name": "Articulator 5 - LFO-Spannung"
+  },
+  {
+   "i": 53,
+   "name": "Articulator 5 - LFO-Schräglage"
+  },
+  {
+   "i": 54,
+   "name": "Articulator 5 - LFO-Pulsbreite"
+  },
+  {
+   "i": 55,
+   "name": "Articulator 6 - Basis Level"
+  },
+  {
+   "i": 56,
+   "name": "Articulator 6 - Hüllkurven Level"
+  },
+  {
+   "i": 57,
+   "name": "Articulator 6 - LFO Pegel"
+  },
+  {
+   "i": 58,
+   "name": "Articulator 6 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 59,
+   "name": "Articulator 6 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 60,
+   "name": "Articulator 6 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 61,
+   "name": "Articulator 6 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 62,
+   "name": "Articulator 6 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 63,
+   "name": "Articulator 6 - LFO-Spannung"
+  },
+  {
+   "i": 64,
+   "name": "Articulator 6 - LFO-Schräglage"
+  },
+  {
+   "i": 65,
+   "name": "Articulator 6 - LFO-Pulsbreite"
+  },
+  {
+   "i": 66,
+   "name": "Articulator 7 - Basis Level"
+  },
+  {
+   "i": 67,
+   "name": "Articulator 7 - Hüllkurven Level"
+  },
+  {
+   "i": 68,
+   "name": "Articulator 7 - LFO Pegel"
+  },
+  {
+   "i": 69,
+   "name": "Articulator 7 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 70,
+   "name": "Articulator 7 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 71,
+   "name": "Articulator 7 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 72,
+   "name": "Articulator 7 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 73,
+   "name": "Articulator 7 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 74,
+   "name": "Articulator 7 - LFO-Spannung"
+  },
+  {
+   "i": 75,
+   "name": "Articulator 7 - LFO-Schräglage"
+  },
+  {
+   "i": 76,
+   "name": "Articulator 7 - LFO-Pulsbreite"
+  },
+  {
+   "i": 77,
+   "name": "Articulator 8 - Basis Level"
+  },
+  {
+   "i": 78,
+   "name": "Articulator 8 - Hüllkurven Level"
+  },
+  {
+   "i": 79,
+   "name": "Articulator 8 - LFO Pegel"
+  },
+  {
+   "i": 80,
+   "name": "Articulator 8 - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 81,
+   "name": "Articulator 8 - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 82,
+   "name": "Articulator 8 - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 83,
+   "name": "Articulator 8 - Release-Zeit Skalierung"
+  },
+  {
+   "i": 84,
+   "name": "Articulator 8 - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 85,
+   "name": "Articulator 8 - LFO-Spannung"
+  },
+  {
+   "i": 86,
+   "name": "Articulator 8 - LFO-Schräglage"
+  },
+  {
+   "i": 87,
+   "name": "Articulator 8 - LFO-Pulsbreite"
+  },
+  {
+   "i": 88,
+   "name": "Globale Modulation X"
+  },
+  {
+   "i": 89,
+   "name": "Globale Modulation Y"
+  }
+ ]
+}

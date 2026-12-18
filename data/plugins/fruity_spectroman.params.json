@@ -1,0 +1,21 @@
+{
+ "plugin": "Fruity Spectroman",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 3,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Output Modus"
+  },
+  {
+   "i": 1,
+   "name": "Amplifikation"
+  },
+  {
+   "i": 2,
+   "name": "Frequenzskala (Mittenfrequenz)"
+  }
+ ]
+}

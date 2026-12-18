@@ -1,0 +1,925 @@
+{
+ "quelle": "Handbuch-Seiten pianoroll.htm, pianoroll_menu.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu. Noten setzen läuft über die Noten-Route (notes:noten.schreiben). Die Fenster der Werkzeuge (Quantizer, Arpeggiator, Strum …) und der Dialog „Claude Notes“ sind eigene Dialoge und stehen hier nur als Menüpunkt.",
+ "elemente": [
+  {
+   "name": "Tools",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "tools_knopf"
+  },
+  {
+   "name": "Snap to grid",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "api:ui.setSnapMode"
+  },
+  {
+   "name": "Snap to scale",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "snap_to_scale"
+  },
+  {
+   "name": "Root note",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "root_note",
+   "karte": "popups/pianoroll_skala"
+  },
+  {
+   "name": "Snap PR notes to scale",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "snap_pr_notes_to_scale",
+   "karte": "popups/pianoroll_skala"
+  },
+  {
+   "name": "Snap incoming MIDI",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "snap_incoming_midi",
+   "karte": "popups/pianoroll_skala"
+  },
+  {
+   "name": "Piano roll shading",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "piano_roll_shading",
+   "karte": "popups/pianoroll_skala"
+  },
+  {
+   "name": "Chord Stamp",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "chord_stamp"
+  },
+  {
+   "name": "Only one",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "only_one",
+   "karte": "popups/pianoroll_stamp"
+  },
+  {
+   "name": "Draw",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_draw_tool_pencil"
+  },
+  {
+   "name": "Paint",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_paint_tool"
+  },
+  {
+   "name": "Paint drum sequencer mode",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "paint_drum_sequencer_mode"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_delete_tool"
+  },
+  {
+   "name": "Mute",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_mute_tool"
+  },
+  {
+   "name": "Interpolate",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "interpolate"
+  },
+  {
+   "name": "Slice",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_slice_tool"
+  },
+  {
+   "name": "Select",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_select_tool"
+  },
+  {
+   "name": "Zoom to selection",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_zoom_to_selection"
+  },
+  {
+   "name": "Zoom in/out",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_zoom_in"
+  },
+  {
+   "name": "Quick-zoom 1, 2 & 3",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "wissen:wissen.piano_roll_horizontal_zoom_levels_1_to_3"
+  },
+  {
+   "name": "Zoom out far",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "clicks",
+   "element": "zoom_out_far",
+   "karte": "popups/pianoroll_zoom"
+  },
+  {
+   "name": "On Selection",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "wissen:wissen.piano_roll_zoom_on_selection"
+  },
+  {
+   "name": "Play selected",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "keys:taste.piano_roll_playback_tool"
+  },
+  {
+   "name": "Play / Pause",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "api:transport.start"
+  },
+  {
+   "name": "Piano roll Context Tool-Menu",
+   "handbuch": "pianoroll.htm#Toolbar icons",
+   "weg": "wissen:wissen.piano_roll_open_piano_roll_context_tool_menu"
+  },
+  {
+   "name": "Target Channel",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "target_channel"
+  },
+  {
+   "name": "Event editor target",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "event_editor_target"
+  },
+  {
+   "name": "Portamento Toggle",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "keys:taste.piano_roll_portamento_toggle"
+  },
+  {
+   "name": "Slide Toggle",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "keys:taste.piano_roll_slide_note_toggle"
+  },
+  {
+   "name": "Note color / Color group selector",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "note_color_color_group_selector"
+  },
+  {
+   "name": "Piano roll menu",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "menue"
+  },
+  {
+   "name": "Preview keyboard",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "preview_keyboard",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Horizontal & Vertical Zoom controls",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "api:ui.horZoom"
+  },
+  {
+   "name": "Ghost notes",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "keys:taste.piano_roll_ghost_channels_on_off"
+  },
+  {
+   "name": "Event Editor",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "event_editor"
+  },
+  {
+   "name": "Splitter handle",
+   "handbuch": "pianoroll.htm#Target Channel",
+   "weg": "clicks",
+   "element": "splitter_handle"
+  },
+  {
+   "name": "Adding Notes",
+   "handbuch": "pianoroll.htm#Adding Notes",
+   "weg": "notes:noten.schreiben"
+  },
+  {
+   "name": "Note properties",
+   "handbuch": "pianoroll.htm#Adding Notes",
+   "weg": "wissen:wissen.piano_roll_open_note_properties"
+  },
+  {
+   "name": "Levels",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "levels",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Slide",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "slide",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Porta",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "porta",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Color",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "color",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Time",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "time",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Duration",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "duration",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Reset",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "reset",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Accept",
+   "handbuch": "pianoroll.htm#Note Properties Dialog",
+   "weg": "clicks",
+   "element": "accept",
+   "karte": "note_properties"
+  },
+  {
+   "name": "Open score...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "clicks",
+   "element": "open_score",
+   "karte": "popups/pianoroll_file"
+  },
+  {
+   "name": "Save score as...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "save_score_as",
+   "karte": "popups/pianoroll_file"
+  },
+  {
+   "name": "Import MIDI file...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "wissen:wissen.piano_roll_import_midi_file"
+  },
+  {
+   "name": "Export as MIDI file...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "export_as_midi_file",
+   "karte": "popups/pianoroll_file"
+  },
+  {
+   "name": "Paste from MIDI clipboard...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "keys:taste.piano_roll_paste_from_midi_clipboard"
+  },
+  {
+   "name": "Copy to MIDI clipboard...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "clicks",
+   "element": "copy_to_midi_clipboard",
+   "karte": "popups/pianoroll_file"
+  },
+  {
+   "name": "Export as score sheet...",
+   "handbuch": "pianoroll_menu.htm#File",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "export_as_score_sheet",
+   "karte": "popups/pianoroll_file"
+  },
+  {
+   "name": "Cut",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_cut_selection"
+  },
+  {
+   "name": "Copy",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_copy_selection"
+  },
+  {
+   "name": "Paste",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_paste_selection"
+  },
+  {
+   "name": "Duplicate",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_duplicate_selection_to_right"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_delete_selected"
+  },
+  {
+   "name": "Shift left",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_move_selection_left"
+  },
+  {
+   "name": "Shift right",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_move_selection_right"
+  },
+  {
+   "name": "Rotate left",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "rotate_left",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Rotate right",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "rotate_right",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Transpose up",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_move_selection_up"
+  },
+  {
+   "name": "Transpose down",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_move_selection_down"
+  },
+  {
+   "name": "Transpose one octave up",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_transpose_selection_1_octave_up"
+  },
+  {
+   "name": "Transpose one octave down",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_transpose_selection_1_octave_down"
+  },
+  {
+   "name": "Discard lengths",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_discard_selected_note_lengths"
+  },
+  {
+   "name": "Allow resizing from left",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_allow_resizing_from_left"
+  },
+  {
+   "name": "Nudge notes with mouse wheel",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "nudge_notes_with_mouse_wheel",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Change color",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_change_color_of_selected_note_s"
+  },
+  {
+   "name": "Mute / Unmute",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "keys:taste.piano_roll_mute_selection"
+  },
+  {
+   "name": "Insert space",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_insert_space_equal_to_selection"
+  },
+  {
+   "name": "Slice & insert space",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "slice_insert_space",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Delete space",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_delete_space_equal_to_selection"
+  },
+  {
+   "name": "Trim selection",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "trim_selection",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Insert current controller value",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "wissen:wissen.piano_roll_insert_current_controller_value"
+  },
+  {
+   "name": "Turn into automation clip",
+   "handbuch": "pianoroll_menu.htm#Edit",
+   "weg": "clicks",
+   "element": "turn_into_automation_clip",
+   "karte": "popups/pianoroll_edit"
+  },
+  {
+   "name": "Tools Riff machine",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "clicks",
+   "element": "tools",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Riff machine",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "menubar:menue.tools.riff_machine"
+  },
+  {
+   "name": "Quick legato",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_quick_legato"
+  },
+  {
+   "name": "Quick quantize",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_quick_quantize"
+  },
+  {
+   "name": "Quick quantize start times",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "clicks",
+   "element": "quick_quantize_start_times",
+   "karte": "popups/pianoroll_tools"
+  },
+  {
+   "name": "Quantize",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_quantize"
+  },
+  {
+   "name": "Quick chop",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_quick_chop"
+  },
+  {
+   "name": "Chop",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_chop_tool"
+  },
+  {
+   "name": "Glue",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_glue_selected_notes"
+  },
+  {
+   "name": "Arpeggiate",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_arpeggiator"
+  },
+  {
+   "name": "Strum",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_strum_tool"
+  },
+  {
+   "name": "Flam",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_flam"
+  },
+  {
+   "name": "Claw machine",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_claw_machine_tool"
+  },
+  {
+   "name": "Limit",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_limit_tool"
+  },
+  {
+   "name": "Flip",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_score_flipper_tool"
+  },
+  {
+   "name": "Randomize",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_randomize_tool"
+  },
+  {
+   "name": "LFO",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "keys:taste.piano_roll_open_lfo_tool"
+  },
+  {
+   "name": "Run last script again",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "clicks",
+   "element": "run_last_script_again",
+   "karte": "popups/pianoroll_tools"
+  },
+  {
+   "name": "Script list",
+   "handbuch": "pianoroll_menu.htm#Tools",
+   "weg": "clicks",
+   "element": "skripte",
+   "karte": "popups/pianoroll_tools"
+  },
+  {
+   "name": "Only one",
+   "handbuch": "pianoroll_menu.htm#Stamp",
+   "weg": "clicks",
+   "element": "only_one_2",
+   "karte": "popups/pianoroll_stamp"
+  },
+  {
+   "name": "Grid Color",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "keys:taste.piano_roll_grid_color"
+  },
+  {
+   "name": "Grid contrast",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "grid_contrast",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Invert grid",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "invert_grid",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Time segments",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "time_segments",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Shadow",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "shadow",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Rounded",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "rounded",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Note colors (palette)",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "note_colors_palette",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Edit palette",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "edit_palette",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Save preset as",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "save_preset_as",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Browse presets",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "browse_presets",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Precise time indicator",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "precise_time_indicator",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Mini piano roll preview",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "mini_piano_roll_preview",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Scale highlighting",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "scale_highlighting",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Create custom scales",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "create_custom_scales",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Note length in properties",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "note_length_in_properties",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Ghost channels",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "keys:taste.piano_roll_ghost_channels_on_off"
+  },
+  {
+   "name": "Editable ghosts",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "editable_ghosts",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Background waveform",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "background_waveform",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Keyboard style",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "keyboard_style",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Keyboard labels",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "keyboard_labels",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Swap panels",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "swap_panels",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Flip separator",
+   "handbuch": "pianoroll_menu.htm#View",
+   "weg": "clicks",
+   "element": "flip_separator",
+   "karte": "popups/pianoroll_view"
+  },
+  {
+   "name": "Snap",
+   "handbuch": "pianoroll_menu.htm#Snap",
+   "weg": "api:ui.setSnapMode"
+  },
+  {
+   "name": "Deselect",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_deselect_selection"
+  },
+  {
+   "name": "Select all",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "wissen:wissen.piano_roll_select_all"
+  },
+  {
+   "name": "Select one at random",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_select_at_random"
+  },
+  {
+   "name": "Select more at random",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "select_more_at_random",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Select by color",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_select_by_color"
+  },
+  {
+   "name": "Select odd",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "select_odd",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Select muted",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "select_muted",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Select overlapping notes",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "select_overlapping_notes",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Select stacked notes",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "select_stacked_notes",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Invert selection",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_invert_selection"
+  },
+  {
+   "name": "Select time around selection",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_select_time_around_selection"
+  },
+  {
+   "name": "Select previous time",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_select_time_before_or_after_selection_left"
+  },
+  {
+   "name": "Select next time",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "keys:taste.piano_roll_select_time_before_or_after_selection_right"
+  },
+  {
+   "name": "Magic lasso",
+   "handbuch": "pianoroll_menu.htm#Select",
+   "weg": "clicks",
+   "element": "magic_lasso",
+   "karte": "popups/pianoroll_select"
+  },
+  {
+   "name": "Group",
+   "handbuch": "pianoroll_menu.htm#Group",
+   "weg": "keys:taste.piano_roll_group_selected"
+  },
+  {
+   "name": "Ungroup",
+   "handbuch": "pianoroll_menu.htm#Group",
+   "weg": "keys:taste.piano_roll_ungroup_selected_notes"
+  },
+  {
+   "name": "Zoom in/ Zoom out",
+   "handbuch": "pianoroll_menu.htm#Zoom",
+   "weg": "keys:taste.piano_roll_zoom_in"
+  },
+  {
+   "name": "Quick-zoom 1, 2 & 3",
+   "handbuch": "pianoroll_menu.htm#Zoom",
+   "weg": "wissen:wissen.piano_roll_horizontal_zoom_levels_1_to_3"
+  },
+  {
+   "name": "Zoom out far",
+   "handbuch": "pianoroll_menu.htm#Zoom",
+   "weg": "clicks",
+   "element": "zoom_out_far_2",
+   "karte": "popups/pianoroll_zoom"
+  },
+  {
+   "name": "Add one",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "clicks",
+   "element": "add_one",
+   "karte": "popups/pianoroll_marker"
+  },
+  {
+   "name": "Add auto",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "api:arrangement.addAutoTimeMarker"
+  },
+  {
+   "name": "Add two",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "clicks",
+   "element": "add_two",
+   "karte": "popups/pianoroll_marker"
+  },
+  {
+   "name": "Add one every",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "clicks",
+   "element": "add_one_every",
+   "karte": "popups/pianoroll_marker"
+  },
+  {
+   "name": "Add time signature change",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "keys:taste.piano_roll_set_a_time_signature"
+  },
+  {
+   "name": "Add key marker",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "clicks",
+   "element": "add_key_marker",
+   "karte": "popups/pianoroll_marker"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "pianoroll_menu.htm#Time Markers",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/pianoroll_marker"
+  },
+  {
+   "name": "Target channel",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "target_channel",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Target control",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "target_control",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Auto Locate Channel",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "auto_locate_channel",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Auto Smoothing",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "auto_smoothing",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Preview notes during playback",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "preview_notes_during_playback",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Center",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "center",
+   "karte": "popups/pianoroll_menue"
+  },
+  {
+   "name": "Detached",
+   "handbuch": "pianoroll_menu.htm#Target channel",
+   "weg": "clicks",
+   "element": "detached",
+   "karte": "popups/pianoroll_menue"
+  }
+ ]
+}

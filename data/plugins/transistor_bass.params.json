@@ -1,0 +1,177 @@
+{
+ "plugin": "Transistor Bass",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 42,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Stimmung"
+  },
+  {
+   "i": 1,
+   "name": "Wellenform"
+  },
+  {
+   "i": 2,
+   "name": "Cutoff"
+  },
+  {
+   "i": 3,
+   "name": "Cutoff folgt den Noten"
+  },
+  {
+   "i": 4,
+   "name": "Resonanz"
+  },
+  {
+   "i": 5,
+   "name": "Hüllkurven-Mod"
+  },
+  {
+   "i": 6,
+   "name": "Decay"
+  },
+  {
+   "i": 7,
+   "name": "Akzent"
+  },
+  {
+   "i": 8,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 9,
+   "name": "HP"
+  },
+  {
+   "i": 10,
+   "name": "Minimum Decay"
+  },
+  {
+   "i": 11,
+   "name": "Pulsbreite"
+  },
+  {
+   "i": 12,
+   "name": "LFO -> Pulsbreiten-Geschwindigkeit"
+  },
+  {
+   "i": 13,
+   "name": "LFO -> Pulsbreiten-Tiefe"
+  },
+  {
+   "i": 14,
+   "name": "Hall"
+  },
+  {
+   "i": 15,
+   "name": "Hall low cut"
+  },
+  {
+   "i": 16,
+   "name": "Hall high cut"
+  },
+  {
+   "i": 17,
+   "name": "Hall Pre-Delay"
+  },
+  {
+   "i": 18,
+   "name": "Hall Pre-Delay Feedback"
+  },
+  {
+   "i": 19,
+   "name": "Hall Raumgröße"
+  },
+  {
+   "i": 20,
+   "name": "Hall Diffusion"
+  },
+  {
+   "i": 21,
+   "name": "Hall Decay"
+  },
+  {
+   "i": 22,
+   "name": "Hall Höhendämpfung"
+  },
+  {
+   "i": 23,
+   "name": "Hallbreite"
+  },
+  {
+   "i": 24,
+   "name": "Hall Dry Menge"
+  },
+  {
+   "i": 25,
+   "name": "Hall frühe Reflexionen-Menge"
+  },
+  {
+   "i": 26,
+   "name": "Hall Wet Menge"
+  },
+  {
+   "i": 27,
+   "name": "Verzerrung"
+  },
+  {
+   "i": 28,
+   "name": "Verzerrung HP"
+  },
+  {
+   "i": 29,
+   "name": "Verzerrung Drive"
+  },
+  {
+   "i": 30,
+   "name": "Verzerrung Ton"
+  },
+  {
+   "i": 31,
+   "name": "Verzerrung Lautstärke"
+  },
+  {
+   "i": 32,
+   "name": "Delay"
+  },
+  {
+   "i": 33,
+   "name": "Delay BPM-Sync"
+  },
+  {
+   "i": 34,
+   "name": "Delay Menge"
+  },
+  {
+   "i": 35,
+   "name": "Delay-Zeit"
+  },
+  {
+   "i": 36,
+   "name": "Delay rechter tap Punkt"
+  },
+  {
+   "i": 37,
+   "name": "Delay Feedback"
+  },
+  {
+   "i": 38,
+   "name": "Delay Ton"
+  },
+  {
+   "i": 39,
+   "name": "Delay Stereo"
+  },
+  {
+   "i": 40,
+   "name": "Klicks"
+  },
+  {
+   "i": 41,
+   "name": "303 Puls"
+  }
+ ]
+}

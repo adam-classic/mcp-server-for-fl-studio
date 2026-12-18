@@ -1,0 +1,92 @@
+{
+  "menue_id": "menue.ansicht.tempo_tapper",
+  "klasse": "TTapTempoForm",
+  "laeufe": [
+    {
+      "lauf": 1,
+      "status": "ok",
+      "hinweis": "",
+      "offen": [
+        [
+          "Tempo-Tapper",
+          [
+            882.0,
+            369.0,
+            156.0,
+            294.0
+          ]
+        ]
+      ],
+      "post": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0,
+      "haupt_frei": true,
+      "menues": 0,
+      "gleich": false,
+      "stand": {
+        "tempo": 140000,
+        "kanaele": 1,
+        "verlauf": 79,
+        "pos": 23
+      }
+    },
+    {
+      "lauf": 2,
+      "status": "ok",
+      "hinweis": "",
+      "offen": [
+        [
+          "Tempo-Tapper",
+          [
+            882.0,
+            369.0,
+            156.0,
+            294.0
+          ]
+        ]
+      ],
+      "post": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0,
+      "haupt_frei": true,
+      "menues": 0,
+      "gleich": false,
+      "stand": {
+        "tempo": 140000,
+        "kanaele": 1,
+        "verlauf": 80,
+        "pos": 24
+      }
+    },
+    {
+      "lauf": 3,
+      "status": "ok",
+      "hinweis": "",
+      "offen": [
+        [
+          "Tempo-Tapper",
+          [
+            882.0,
+            369.0,
+            156.0,
+            294.0
+          ]
+        ]
+      ],
+      "post": true,
+      "zu_nach_s": 0.05,
+      "danach_offen": 0,
+      "haupt_frei": true,
+      "menues": 0,
+      "gleich": false,
+      "stand": {
+        "tempo": 140000,
+        "kanaele": 1,
+        "verlauf": 81,
+        "pos": 25
+      }
+    }
+  ],
+  "bestanden": true,
+  "hinweis": "gleich False nur wegen FLs Verlauf: je Öffnen kommt ein Eintrag „Regleranpassung (Tempo)“ dazu (am Mac genauso, menubar_nacht._tapper: nicht verglichen). Tempo 140 und Kanäle blieben in allen drei Läufen gleich."
+}

@@ -1,0 +1,793 @@
+{
+ "plugin": "Distructor",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 196,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Module 1: Blood overdrive - Pre band"
+  },
+  {
+   "i": 1,
+   "name": "Module 1: Blood overdrive - Color"
+  },
+  {
+   "i": 2,
+   "name": "Module 1: Blood overdrive - Pre amp"
+  },
+  {
+   "i": 3,
+   "name": "Module 1: Blood overdrive - Post gain"
+  },
+  {
+   "i": 4,
+   "name": "Module 1: Blood overdrive - Post filter"
+  },
+  {
+   "i": 5,
+   "name": "Module 1: Blood overdrive - X100"
+  },
+  {
+   "i": 6,
+   "name": "Module 1: Wave folder - Pre amp"
+  },
+  {
+   "i": 7,
+   "name": "Module 1: Wave folder - Crossover"
+  },
+  {
+   "i": 8,
+   "name": "Module 1: Wave folder - Asymmetry"
+  },
+  {
+   "i": 9,
+   "name": "Module 1: Wave folder - Threshold"
+  },
+  {
+   "i": 10,
+   "name": "Module 1: Aperture - Pre amp"
+  },
+  {
+   "i": 11,
+   "name": "Module 1: Aperture - Crossover"
+  },
+  {
+   "i": 12,
+   "name": "Module 1: Aperture - Asymmetry"
+  },
+  {
+   "i": 13,
+   "name": "Module 1: Aperture - Threshold"
+  },
+  {
+   "i": 14,
+   "name": "Module 1: Aperture - Warp point"
+  },
+  {
+   "i": 15,
+   "name": "Module 1: Aperture - Mode"
+  },
+  {
+   "i": 16,
+   "name": "Module 1: Fast dist - Pre amp"
+  },
+  {
+   "i": 17,
+   "name": "Module 1: Fast dist - Threshold"
+  },
+  {
+   "i": 18,
+   "name": "Module 1: Fast dist - Postgain"
+  },
+  {
+   "i": 19,
+   "name": "Module 1: Fast dist - Mix"
+  },
+  {
+   "i": 20,
+   "name": "Module 1: Fast dist - Type"
+  },
+  {
+   "i": 21,
+   "name": "Module 1: Soft clipper - Threshold"
+  },
+  {
+   "i": 22,
+   "name": "Module 1: Soft clipper - Post gain"
+  },
+  {
+   "i": 23,
+   "name": "Module 1: Harmor classic - Pre amp"
+  },
+  {
+   "i": 24,
+   "name": "Module 1: Harmor classic - Asymmetry"
+  },
+  {
+   "i": 25,
+   "name": "Module 1: Harmor classic - Wet vol"
+  },
+  {
+   "i": 26,
+   "name": "Module 1: Harmor classic - Dry mix"
+  },
+  {
+   "i": 27,
+   "name": "Module 1: Harmor classic - Filter cut"
+  },
+  {
+   "i": 28,
+   "name": "Module 1: Abrasive - Pre amp"
+  },
+  {
+   "i": 29,
+   "name": "Module 1: Abrasive - Gate thresh"
+  },
+  {
+   "i": 30,
+   "name": "Module 1: Abrasive - Dry/wet"
+  },
+  {
+   "i": 31,
+   "name": "Module 1: Abrasive - Post gain"
+  },
+  {
+   "i": 32,
+   "name": "Module 1: Abrasive - Noise bp"
+  },
+  {
+   "i": 33,
+   "name": "Module 1: Abrasive - Filter"
+  },
+  {
+   "i": 34,
+   "name": "Module 1: Crusher - Rate crush"
+  },
+  {
+   "i": 35,
+   "name": "Module 1: Crusher - Bit crush"
+  },
+  {
+   "i": 36,
+   "name": "Module 1: Input volume"
+  },
+  {
+   "i": 37,
+   "name": "Module 1: Mix volume"
+  },
+  {
+   "i": 38,
+   "name": "Module 1: Output volume"
+  },
+  {
+   "i": 39,
+   "name": "Module 1: Filter Cutoff"
+  },
+  {
+   "i": 40,
+   "name": "Module 1: Filter Resonance"
+  },
+  {
+   "i": 41,
+   "name": "Module 1: Input stereo separation"
+  },
+  {
+   "i": 42,
+   "name": "Module 1: Output stereo separation"
+  },
+  {
+   "i": 43,
+   "name": "Module 1: Chorus delay"
+  },
+  {
+   "i": 44,
+   "name": "Module 1: Chorus feedback"
+  },
+  {
+   "i": 45,
+   "name": "Module 1: Chorus speed"
+  },
+  {
+   "i": 46,
+   "name": "Module 1: Chorus depth"
+  },
+  {
+   "i": 47,
+   "name": "Module 1: Chorus blur"
+  },
+  {
+   "i": 48,
+   "name": "Module 1: Chorus color"
+  },
+  {
+   "i": 49,
+   "name": "Module 2: Blood overdrive - Pre band"
+  },
+  {
+   "i": 50,
+   "name": "Module 2: Blood overdrive - Color"
+  },
+  {
+   "i": 51,
+   "name": "Module 2: Blood overdrive - Pre amp"
+  },
+  {
+   "i": 52,
+   "name": "Module 2: Blood overdrive - Post gain"
+  },
+  {
+   "i": 53,
+   "name": "Module 2: Blood overdrive - Post filter"
+  },
+  {
+   "i": 54,
+   "name": "Module 2: Blood overdrive - X100"
+  },
+  {
+   "i": 55,
+   "name": "Module 2: Wave folder - Pre amp"
+  },
+  {
+   "i": 56,
+   "name": "Module 2: Wave folder - Crossover"
+  },
+  {
+   "i": 57,
+   "name": "Module 2: Wave folder - Asymmetry"
+  },
+  {
+   "i": 58,
+   "name": "Module 2: Wave folder - Threshold"
+  },
+  {
+   "i": 59,
+   "name": "Module 2: Aperture - Pre amp"
+  },
+  {
+   "i": 60,
+   "name": "Module 2: Aperture - Crossover"
+  },
+  {
+   "i": 61,
+   "name": "Module 2: Aperture - Asymmetry"
+  },
+  {
+   "i": 62,
+   "name": "Module 2: Aperture - Threshold"
+  },
+  {
+   "i": 63,
+   "name": "Module 2: Aperture - Warp point"
+  },
+  {
+   "i": 64,
+   "name": "Module 2: Aperture - Mode"
+  },
+  {
+   "i": 65,
+   "name": "Module 2: Fast dist - Pre amp"
+  },
+  {
+   "i": 66,
+   "name": "Module 2: Fast dist - Threshold"
+  },
+  {
+   "i": 67,
+   "name": "Module 2: Fast dist - Postgain"
+  },
+  {
+   "i": 68,
+   "name": "Module 2: Fast dist - Mix"
+  },
+  {
+   "i": 69,
+   "name": "Module 2: Fast dist - Type"
+  },
+  {
+   "i": 70,
+   "name": "Module 2: Soft clipper - Threshold"
+  },
+  {
+   "i": 71,
+   "name": "Module 2: Soft clipper - Post gain"
+  },
+  {
+   "i": 72,
+   "name": "Module 2: Harmor classic - Pre amp"
+  },
+  {
+   "i": 73,
+   "name": "Module 2: Harmor classic - Asymmetry"
+  },
+  {
+   "i": 74,
+   "name": "Module 2: Harmor classic - Wet vol"
+  },
+  {
+   "i": 75,
+   "name": "Module 2: Harmor classic - Dry mix"
+  },
+  {
+   "i": 76,
+   "name": "Module 2: Harmor classic - Filter cut"
+  },
+  {
+   "i": 77,
+   "name": "Module 2: Abrasive - Pre amp"
+  },
+  {
+   "i": 78,
+   "name": "Module 2: Abrasive - Gate thresh"
+  },
+  {
+   "i": 79,
+   "name": "Module 2: Abrasive - Dry/wet"
+  },
+  {
+   "i": 80,
+   "name": "Module 2: Abrasive - Post gain"
+  },
+  {
+   "i": 81,
+   "name": "Module 2: Abrasive - Noise bp"
+  },
+  {
+   "i": 82,
+   "name": "Module 2: Abrasive - Filter"
+  },
+  {
+   "i": 83,
+   "name": "Module 2: Crusher - Rate crush"
+  },
+  {
+   "i": 84,
+   "name": "Module 2: Crusher - Bit crush"
+  },
+  {
+   "i": 85,
+   "name": "Module 2: Input volume"
+  },
+  {
+   "i": 86,
+   "name": "Module 2: Mix volume"
+  },
+  {
+   "i": 87,
+   "name": "Module 2: Output volume"
+  },
+  {
+   "i": 88,
+   "name": "Module 2: Filter Cutoff"
+  },
+  {
+   "i": 89,
+   "name": "Module 2: Filter Resonance"
+  },
+  {
+   "i": 90,
+   "name": "Module 2: Input stereo separation"
+  },
+  {
+   "i": 91,
+   "name": "Module 2: Output stereo separation"
+  },
+  {
+   "i": 92,
+   "name": "Module 2: Chorus delay"
+  },
+  {
+   "i": 93,
+   "name": "Module 2: Chorus feedback"
+  },
+  {
+   "i": 94,
+   "name": "Module 2: Chorus speed"
+  },
+  {
+   "i": 95,
+   "name": "Module 2: Chorus depth"
+  },
+  {
+   "i": 96,
+   "name": "Module 2: Chorus blur"
+  },
+  {
+   "i": 97,
+   "name": "Module 2: Chorus color"
+  },
+  {
+   "i": 98,
+   "name": "Module 3: Blood overdrive - Pre band"
+  },
+  {
+   "i": 99,
+   "name": "Module 3: Blood overdrive - Color"
+  },
+  {
+   "i": 100,
+   "name": "Module 3: Blood overdrive - Pre amp"
+  },
+  {
+   "i": 101,
+   "name": "Module 3: Blood overdrive - Post gain"
+  },
+  {
+   "i": 102,
+   "name": "Module 3: Blood overdrive - Post filter"
+  },
+  {
+   "i": 103,
+   "name": "Module 3: Blood overdrive - X100"
+  },
+  {
+   "i": 104,
+   "name": "Module 3: Wave folder - Pre amp"
+  },
+  {
+   "i": 105,
+   "name": "Module 3: Wave folder - Crossover"
+  },
+  {
+   "i": 106,
+   "name": "Module 3: Wave folder - Asymmetry"
+  },
+  {
+   "i": 107,
+   "name": "Module 3: Wave folder - Threshold"
+  },
+  {
+   "i": 108,
+   "name": "Module 3: Aperture - Pre amp"
+  },
+  {
+   "i": 109,
+   "name": "Module 3: Aperture - Crossover"
+  },
+  {
+   "i": 110,
+   "name": "Module 3: Aperture - Asymmetry"
+  },
+  {
+   "i": 111,
+   "name": "Module 3: Aperture - Threshold"
+  },
+  {
+   "i": 112,
+   "name": "Module 3: Aperture - Warp point"
+  },
+  {
+   "i": 113,
+   "name": "Module 3: Aperture - Mode"
+  },
+  {
+   "i": 114,
+   "name": "Module 3: Fast dist - Pre amp"
+  },
+  {
+   "i": 115,
+   "name": "Module 3: Fast dist - Threshold"
+  },
+  {
+   "i": 116,
+   "name": "Module 3: Fast dist - Postgain"
+  },
+  {
+   "i": 117,
+   "name": "Module 3: Fast dist - Mix"
+  },
+  {
+   "i": 118,
+   "name": "Module 3: Fast dist - Type"
+  },
+  {
+   "i": 119,
+   "name": "Module 3: Soft clipper - Threshold"
+  },
+  {
+   "i": 120,
+   "name": "Module 3: Soft clipper - Post gain"
+  },
+  {
+   "i": 121,
+   "name": "Module 3: Harmor classic - Pre amp"
+  },
+  {
+   "i": 122,
+   "name": "Module 3: Harmor classic - Asymmetry"
+  },
+  {
+   "i": 123,
+   "name": "Module 3: Harmor classic - Wet vol"
+  },
+  {
+   "i": 124,
+   "name": "Module 3: Harmor classic - Dry mix"
+  },
+  {
+   "i": 125,
+   "name": "Module 3: Harmor classic - Filter cut"
+  },
+  {
+   "i": 126,
+   "name": "Module 3: Abrasive - Pre amp"
+  },
+  {
+   "i": 127,
+   "name": "Module 3: Abrasive - Gate thresh"
+  },
+  {
+   "i": 128,
+   "name": "Module 3: Abrasive - Dry/wet"
+  },
+  {
+   "i": 129,
+   "name": "Module 3: Abrasive - Post gain"
+  },
+  {
+   "i": 130,
+   "name": "Module 3: Abrasive - Noise bp"
+  },
+  {
+   "i": 131,
+   "name": "Module 3: Abrasive - Filter"
+  },
+  {
+   "i": 132,
+   "name": "Module 3: Crusher - Rate crush"
+  },
+  {
+   "i": 133,
+   "name": "Module 3: Crusher - Bit crush"
+  },
+  {
+   "i": 134,
+   "name": "Module 3: Input volume"
+  },
+  {
+   "i": 135,
+   "name": "Module 3: Mix volume"
+  },
+  {
+   "i": 136,
+   "name": "Module 3: Output volume"
+  },
+  {
+   "i": 137,
+   "name": "Module 3: Filter Cutoff"
+  },
+  {
+   "i": 138,
+   "name": "Module 3: Filter Resonance"
+  },
+  {
+   "i": 139,
+   "name": "Module 3: Input stereo separation"
+  },
+  {
+   "i": 140,
+   "name": "Module 3: Output stereo separation"
+  },
+  {
+   "i": 141,
+   "name": "Module 3: Chorus delay"
+  },
+  {
+   "i": 142,
+   "name": "Module 3: Chorus feedback"
+  },
+  {
+   "i": 143,
+   "name": "Module 3: Chorus speed"
+  },
+  {
+   "i": 144,
+   "name": "Module 3: Chorus depth"
+  },
+  {
+   "i": 145,
+   "name": "Module 3: Chorus blur"
+  },
+  {
+   "i": 146,
+   "name": "Module 3: Chorus color"
+  },
+  {
+   "i": 147,
+   "name": "Module 4: Blood overdrive - Pre band"
+  },
+  {
+   "i": 148,
+   "name": "Module 4: Blood overdrive - Color"
+  },
+  {
+   "i": 149,
+   "name": "Module 4: Blood overdrive - Pre amp"
+  },
+  {
+   "i": 150,
+   "name": "Module 4: Blood overdrive - Post gain"
+  },
+  {
+   "i": 151,
+   "name": "Module 4: Blood overdrive - Post filter"
+  },
+  {
+   "i": 152,
+   "name": "Module 4: Blood overdrive - X100"
+  },
+  {
+   "i": 153,
+   "name": "Module 4: Wave folder - Pre amp"
+  },
+  {
+   "i": 154,
+   "name": "Module 4: Wave folder - Crossover"
+  },
+  {
+   "i": 155,
+   "name": "Module 4: Wave folder - Asymmetry"
+  },
+  {
+   "i": 156,
+   "name": "Module 4: Wave folder - Threshold"
+  },
+  {
+   "i": 157,
+   "name": "Module 4: Aperture - Pre amp"
+  },
+  {
+   "i": 158,
+   "name": "Module 4: Aperture - Crossover"
+  },
+  {
+   "i": 159,
+   "name": "Module 4: Aperture - Asymmetry"
+  },
+  {
+   "i": 160,
+   "name": "Module 4: Aperture - Threshold"
+  },
+  {
+   "i": 161,
+   "name": "Module 4: Aperture - Warp point"
+  },
+  {
+   "i": 162,
+   "name": "Module 4: Aperture - Mode"
+  },
+  {
+   "i": 163,
+   "name": "Module 4: Fast dist - Pre amp"
+  },
+  {
+   "i": 164,
+   "name": "Module 4: Fast dist - Threshold"
+  },
+  {
+   "i": 165,
+   "name": "Module 4: Fast dist - Postgain"
+  },
+  {
+   "i": 166,
+   "name": "Module 4: Fast dist - Mix"
+  },
+  {
+   "i": 167,
+   "name": "Module 4: Fast dist - Type"
+  },
+  {
+   "i": 168,
+   "name": "Module 4: Soft clipper - Threshold"
+  },
+  {
+   "i": 169,
+   "name": "Module 4: Soft clipper - Post gain"
+  },
+  {
+   "i": 170,
+   "name": "Module 4: Harmor classic - Pre amp"
+  },
+  {
+   "i": 171,
+   "name": "Module 4: Harmor classic - Asymmetry"
+  },
+  {
+   "i": 172,
+   "name": "Module 4: Harmor classic - Wet vol"
+  },
+  {
+   "i": 173,
+   "name": "Module 4: Harmor classic - Dry mix"
+  },
+  {
+   "i": 174,
+   "name": "Module 4: Harmor classic - Filter cut"
+  },
+  {
+   "i": 175,
+   "name": "Module 4: Abrasive - Pre amp"
+  },
+  {
+   "i": 176,
+   "name": "Module 4: Abrasive - Gate thresh"
+  },
+  {
+   "i": 177,
+   "name": "Module 4: Abrasive - Dry/wet"
+  },
+  {
+   "i": 178,
+   "name": "Module 4: Abrasive - Post gain"
+  },
+  {
+   "i": 179,
+   "name": "Module 4: Abrasive - Noise bp"
+  },
+  {
+   "i": 180,
+   "name": "Module 4: Abrasive - Filter"
+  },
+  {
+   "i": 181,
+   "name": "Module 4: Crusher - Rate crush"
+  },
+  {
+   "i": 182,
+   "name": "Module 4: Crusher - Bit crush"
+  },
+  {
+   "i": 183,
+   "name": "Module 4: Input volume"
+  },
+  {
+   "i": 184,
+   "name": "Module 4: Mix volume"
+  },
+  {
+   "i": 185,
+   "name": "Module 4: Output volume"
+  },
+  {
+   "i": 186,
+   "name": "Module 4: Filter Cutoff"
+  },
+  {
+   "i": 187,
+   "name": "Module 4: Filter Resonance"
+  },
+  {
+   "i": 188,
+   "name": "Module 4: Input stereo separation"
+  },
+  {
+   "i": 189,
+   "name": "Module 4: Output stereo separation"
+  },
+  {
+   "i": 190,
+   "name": "Module 4: Chorus delay"
+  },
+  {
+   "i": 191,
+   "name": "Module 4: Chorus feedback"
+  },
+  {
+   "i": 192,
+   "name": "Module 4: Chorus speed"
+  },
+  {
+   "i": 193,
+   "name": "Module 4: Chorus depth"
+  },
+  {
+   "i": 194,
+   "name": "Module 4: Chorus blur"
+  },
+  {
+   "i": 195,
+   "name": "Module 4: Chorus color"
+  }
+ ]
+}

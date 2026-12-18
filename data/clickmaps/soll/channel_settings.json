@@ -1,0 +1,869 @@
+{
+ "quelle": "Handbuch-Seiten chansettings.htm, chansettings_main.htm, chansettings_sampler.htm, chansettings_ins.htm, chansettings_misc.htm, chansettings_layer.htm, plugins/wrapper.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu. Von der Wrapper-Seite (plugins/wrapper.htm) stehen hier nur die MIDI-Ports je Kanal, als ausgeschlossen.",
+ "elemente": [
+  {
+   "name": "Save channel state as",
+   "handbuch": "chansettings.htm#Options",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "save_channel_state_as"
+  },
+  {
+   "name": "Route to free mixer track",
+   "handbuch": "chansettings.htm#Options",
+   "weg": "keys:taste.channel_rack_route_selected_channel_s_to_free_mixer_track_s"
+  },
+  {
+   "name": "Plugin GUI",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "plugin_gui"
+  },
+  {
+   "name": "VST/AU Wrapper Settings",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "vst_au_wrapper_settings"
+  },
+  {
+   "name": "Sample Settings",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "sample_settings"
+  },
+  {
+   "name": "Envelope / Instrument Settings",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "envelope_instrument_settings"
+  },
+  {
+   "name": "Miscellaneous Settings",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "miscellaneous_settings"
+  },
+  {
+   "name": "ON",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.muteChannel"
+  },
+  {
+   "name": "Solo",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.soloChannel"
+  },
+  {
+   "name": "PAN",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.setChannelPan"
+  },
+  {
+   "name": "VOL/MIX LEVEL",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.setChannelVolume"
+  },
+  {
+   "name": "PITCH / RANGE",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.setChannelPitch"
+  },
+  {
+   "name": "Mixer track selector",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "api:channels.setTargetFxTrack"
+  },
+  {
+   "name": "Auto-assign",
+   "handbuch": "chansettings_main.htm#Controls",
+   "weg": "clicks",
+   "element": "auto_assign"
+  },
+  {
+   "name": "Load sample file",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "load_sample_file"
+  },
+  {
+   "name": "Locate sample in browser",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "locate_sample_in_browser"
+  },
+  {
+   "name": "Remove sample",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "remove_sample"
+  },
+  {
+   "name": "Keep on Disk",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "keep_on_disk"
+  },
+  {
+   "name": "Resample",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "resample"
+  },
+  {
+   "name": "Load regions",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "load_regions"
+  },
+  {
+   "name": "Load slice markers",
+   "handbuch": "chansettings_sampler.htm#File",
+   "weg": "clicks",
+   "element": "load_slice_markers"
+  },
+  {
+   "name": "Start Offset",
+   "handbuch": "chansettings_sampler.htm#Playback",
+   "weg": "rec:REC_Chan_SmpOfs"
+  },
+  {
+   "name": "Loop Start / End",
+   "handbuch": "chansettings_sampler.htm#Playback",
+   "weg": "clicks",
+   "element": "loop_start_end"
+  },
+  {
+   "name": "Use loop points",
+   "handbuch": "chansettings_sampler.htm#Playback",
+   "weg": "clicks",
+   "element": "use_loop_points"
+  },
+  {
+   "name": "Ping pong loop",
+   "handbuch": "chansettings_sampler.htm#Playback",
+   "weg": "clicks",
+   "element": "ping_pong_loop"
+  },
+  {
+   "name": "Out only (no bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.nur_ausgang_kein_bleeding"
+  },
+  {
+   "name": "Transient (no bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.transiente_kein_bleeding"
+  },
+  {
+   "name": "Transient (bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.transiente_bleeding"
+  },
+  {
+   "name": "Generic (bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.generisch_bleeding"
+  },
+  {
+   "name": "Smooth (bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.geglaettet_bleeding"
+  },
+  {
+   "name": "Crossfade (bleeding)",
+   "handbuch": "chansettings_sampler.htm#Declicking",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.crossfade_bleeding"
+  },
+  {
+   "name": "PITCH (Pitch Shift)",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "pitch_pitch_shift"
+  },
+  {
+   "name": "MUL (Time Multiplier)",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "mul_time_multiplier"
+  },
+  {
+   "name": "TIME (Sample Duration)",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "rec:REC_Chan_StretchTime"
+  },
+  {
+   "name": "Autodetect",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "autodetect"
+  },
+  {
+   "name": "Project tempo",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "project_tempo"
+  },
+  {
+   "name": "Beat/Bar #",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "beat_bar"
+  },
+  {
+   "name": "Mode (Stretch Method)",
+   "handbuch": "chansettings_sampler.htm#Time stretching",
+   "weg": "clicks",
+   "element": "mode_stretch_method"
+  },
+  {
+   "name": "Remove DC offset",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "remove_dc_offset"
+  },
+  {
+   "name": "Reverse polarity",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "reverse_polarity"
+  },
+  {
+   "name": "Normalize",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "normalize"
+  },
+  {
+   "name": "Fade stereo",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "fade_stereo"
+  },
+  {
+   "name": "Reverse",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "reverse"
+  },
+  {
+   "name": "Swap stereo",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "swap_stereo"
+  },
+  {
+   "name": "Sample Start (SMP START)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "sample_start_smp_start"
+  },
+  {
+   "name": "Length",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "length"
+  },
+  {
+   "name": "Fade in (IN)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "fade_in_in"
+  },
+  {
+   "name": "Fade out (OUT)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "fade_out_out"
+  },
+  {
+   "name": "Crossfade",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "crossfade"
+  },
+  {
+   "name": "Trim threshold (TRIM)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "trim_threshold_trim"
+  },
+  {
+   "name": "Boost",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "boost"
+  },
+  {
+   "name": "Clip",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "clip"
+  },
+  {
+   "name": "EQ",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "eq"
+  },
+  {
+   "name": "Ring Modulation amount (RM MIX)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "ring_modulation_amount_rm_mix"
+  },
+  {
+   "name": "Ring Modulation Frequency (RM FREQ)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "ring_modulation_frequency_rm_freq"
+  },
+  {
+   "name": "Cutoff (CUT)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "cutoff_cut"
+  },
+  {
+   "name": "Resonance (RES)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "resonance_res"
+  },
+  {
+   "name": "Reverb",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "reverb"
+  },
+  {
+   "name": "A/B",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "a_b"
+  },
+  {
+   "name": "Stereo Delay",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "stereo_delay"
+  },
+  {
+   "name": "Pitch bend (POGO)",
+   "handbuch": "chansettings_sampler.htm#Precomputed Processes",
+   "weg": "clicks",
+   "element": "pitch_bend_pogo"
+  },
+  {
+   "name": "Preview",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "preview",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Reload",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "reload",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Locate file",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "locate_file",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Copy audio to clipboard",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "copy_audio_to_clipboard",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Paste audio from clipboard",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "paste_audio_from_clipboard",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Edit in audio editor",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "edit_in_audio_editor",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Edit in pitch corrector",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "edit_in_pitch_corrector",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Edit in time warper",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "edit_in_time_warper",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Open in new sampler channel",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "open_in_new_sampler_channel",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Open in new Fruity Granulizer channel",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "open_in_new_fruity_granulizer_channel",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Open in new Fruity Slicer channel",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "open_in_new_fruity_slicer_channel",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Open in new Slicex channel",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "open_in_new_slicex_channel",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Detect tempo",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "detect_tempo",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Get properties",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "get_properties",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Spectrum view",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "spectrum_view",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "Multichannel waveform view",
+   "handbuch": "chansettings_sampler.htm#Waveform Controls",
+   "weg": "clicks",
+   "element": "multichannel_waveform_view",
+   "karte": "popups/sampler_wellenform"
+  },
+  {
+   "name": "tab buttons bar",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "clicks",
+   "element": "tab_buttons_bar"
+  },
+  {
+   "name": "orange LED",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "clicks",
+   "element": "orange_led"
+  },
+  {
+   "name": "Presets menu",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "clicks",
+   "element": "presets_menu"
+  },
+  {
+   "name": "Delay",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Attack (ATT)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Tension (below the knob)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "clicks",
+   "element": "tension_below_the_knob"
+  },
+  {
+   "name": "Hold",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Decay (DEC)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Sustain (SUS)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Release (REL)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Amount (AMT)",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "rec:REC_Chan_Env_First"
+  },
+  {
+   "name": "Tempo",
+   "handbuch": "chansettings_ins.htm#Envelopes & Instrument Settings",
+   "weg": "clicks",
+   "element": "tempo"
+  },
+  {
+   "name": "shape selector",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "clicks",
+   "element": "shape_selector"
+  },
+  {
+   "name": "Delay",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "rec:REC_Chan_Env_LFO_First"
+  },
+  {
+   "name": "Attack (ATT)",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "rec:REC_Chan_Env_LFO_First"
+  },
+  {
+   "name": "Amount (AMT)",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "rec:REC_Chan_Env_LFO_First"
+  },
+  {
+   "name": "Speed",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "rec:REC_Chan_Env_LFO_First"
+  },
+  {
+   "name": "Tempo",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "clicks",
+   "element": "tempo_2"
+  },
+  {
+   "name": "Global",
+   "handbuch": "chansettings_ins.htm#LFO Section",
+   "weg": "clicks",
+   "element": "global"
+  },
+  {
+   "name": "MOD X",
+   "handbuch": "chansettings_ins.htm#Filter Section",
+   "weg": "rec:REC_Chan_FCut"
+  },
+  {
+   "name": "MOD Y",
+   "handbuch": "chansettings_ins.htm#Filter Section",
+   "weg": "rec:REC_Chan_FRes"
+  },
+  {
+   "name": "filter type",
+   "handbuch": "chansettings_ins.htm#Filter Section",
+   "weg": "rec:REC_Chan_FType"
+  },
+  {
+   "name": "Panning (PAN)",
+   "handbuch": "chansettings_misc.htm#Levels Adjustment",
+   "weg": "api:channels.setChannelPan"
+  },
+  {
+   "name": "Volume (VOL)",
+   "handbuch": "chansettings_misc.htm#Levels Adjustment",
+   "weg": "api:channels.setChannelVolume"
+  },
+  {
+   "name": "Modulation (MODX/MODY)",
+   "handbuch": "chansettings_misc.htm#Levels Adjustment",
+   "weg": "rec:REC_Chan_FCut"
+  },
+  {
+   "name": "Polyphony MAX",
+   "handbuch": "chansettings_misc.htm#Polyphony",
+   "weg": "clicks",
+   "element": "polyphony_max"
+  },
+  {
+   "name": "SLIDE",
+   "handbuch": "chansettings_misc.htm#Polyphony",
+   "weg": "rec:REC_Chan_PortaTime"
+  },
+  {
+   "name": "Mono",
+   "handbuch": "chansettings_misc.htm#Polyphony",
+   "weg": "clicks",
+   "element": "mono"
+  },
+  {
+   "name": "Porta",
+   "handbuch": "chansettings_misc.htm#Polyphony",
+   "weg": "clicks",
+   "element": "porta"
+  },
+  {
+   "name": "Gate",
+   "handbuch": "chansettings_misc.htm#Time",
+   "weg": "rec:REC_Chan_GateTime"
+  },
+  {
+   "name": "Shift",
+   "handbuch": "chansettings_misc.htm#Time",
+   "weg": "rec:REC_Chan_TimeOfs"
+  },
+  {
+   "name": "Swing",
+   "handbuch": "chansettings_misc.htm#Time",
+   "weg": "rec:REC_Chan_SwingMix"
+  },
+  {
+   "name": "Truncate swing notes",
+   "handbuch": "chansettings_misc.htm#Time",
+   "weg": "clicks",
+   "element": "truncate_swing_notes"
+  },
+  {
+   "name": "Full porta",
+   "handbuch": "chansettings_misc.htm#Time",
+   "weg": "clicks",
+   "element": "full_porta"
+  },
+  {
+   "name": "Vol / Key",
+   "handbuch": "chansettings_misc.htm#Tracking",
+   "weg": "clicks",
+   "element": "vol_key"
+  },
+  {
+   "name": "Mod X / Mod Y",
+   "handbuch": "chansettings_misc.htm#Tracking",
+   "weg": "clicks",
+   "element": "mod_x_mod_y"
+  },
+  {
+   "name": "Middle value (Mid)",
+   "handbuch": "chansettings_misc.htm#Tracking",
+   "weg": "clicks",
+   "element": "middle_value_mid"
+  },
+  {
+   "name": "Cut",
+   "handbuch": "chansettings_misc.htm#Cut Group",
+   "weg": "clicks",
+   "element": "cut"
+  },
+  {
+   "name": "Cut by",
+   "handbuch": "chansettings_misc.htm#Cut Group",
+   "weg": "clicks",
+   "element": "cut_by"
+  },
+  {
+   "name": "select a direction from the icons",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "clicks",
+   "element": "arp_richtung"
+  },
+  {
+   "name": "Time",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "rec:REC_Chan_Arp_Time"
+  },
+  {
+   "name": "Gate",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "rec:REC_Chan_Arp_Gate"
+  },
+  {
+   "name": "Slide",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "clicks",
+   "element": "slide"
+  },
+  {
+   "name": "Range",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "clicks",
+   "element": "range"
+  },
+  {
+   "name": "Repeat",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "rec:REC_Chan_Arp_Repeat"
+  },
+  {
+   "name": "Chord",
+   "handbuch": "chansettings_misc.htm#Arpeggiator",
+   "weg": "rec:REC_Chan_Arp_Chord"
+  },
+  {
+   "name": "Feedback (FEED)",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_First"
+  },
+  {
+   "name": "Pan",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_First"
+  },
+  {
+   "name": "Cutoff (MODX)",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_First"
+  },
+  {
+   "name": "Resonance (MODY)",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_First"
+  },
+  {
+   "name": "Pitch",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_First"
+  },
+  {
+   "name": "Time",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "rec:REC_Chan_Delay_Time"
+  },
+  {
+   "name": "Number of Echoes (# ECH)",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "clicks",
+   "element": "number_of_echoes_ech"
+  },
+  {
+   "name": "Ping Pong",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "clicks",
+   "element": "ping_pong"
+  },
+  {
+   "name": "Fat Mode",
+   "handbuch": "chansettings_misc.htm#Echo Delay",
+   "weg": "clicks",
+   "element": "fat_mode"
+  },
+  {
+   "name": "Reset",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "reset"
+  },
+  {
+   "name": "Enable Main Pitch",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "enable_main_pitch"
+  },
+  {
+   "name": "Add to Key",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "add_to_key"
+  },
+  {
+   "name": "Fine tuning (FINE)",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "fine_tuning_fine"
+  },
+  {
+   "name": "Root Key",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "root_key"
+  },
+  {
+   "name": "Key Region",
+   "handbuch": "chansettings_misc.htm#Keyboard",
+   "weg": "clicks",
+   "element": "key_region"
+  },
+  {
+   "name": "Set children",
+   "handbuch": "chansettings_layer.htm#Layering section",
+   "weg": "clicks",
+   "element": "set_children"
+  },
+  {
+   "name": "Show children",
+   "handbuch": "chansettings_layer.htm#Layering section",
+   "weg": "clicks",
+   "element": "show_children"
+  },
+  {
+   "name": "Random",
+   "handbuch": "chansettings_layer.htm#Layering section",
+   "weg": "clicks",
+   "element": "random"
+  },
+  {
+   "name": "Crossfade",
+   "handbuch": "chansettings_layer.htm#Layering section",
+   "weg": "clicks",
+   "element": "crossfade_2"
+  },
+  {
+   "name": "Fade knob",
+   "handbuch": "chansettings_layer.htm#Layering section",
+   "weg": "clicks",
+   "element": "fade_knob"
+  },
+  {
+   "name": "Split children",
+   "handbuch": "chansettings_layer.htm#Layering menu",
+   "weg": "clicks",
+   "element": "split_children",
+   "karte": "popups/layer_menue"
+  },
+  {
+   "name": "Reset children",
+   "handbuch": "chansettings_layer.htm#Layering menu",
+   "weg": "clicks",
+   "element": "reset_children",
+   "karte": "popups/layer_menue"
+  },
+  {
+   "name": "Group children",
+   "handbuch": "chansettings_layer.htm#Layering menu",
+   "weg": "clicks",
+   "element": "group_children",
+   "karte": "popups/layer_menue"
+  },
+  {
+   "name": "Delete children",
+   "handbuch": "chansettings_layer.htm#Layering menu",
+   "weg": "clicks",
+   "element": "delete_children",
+   "karte": "popups/layer_menue"
+  },
+  {
+   "name": "Input port / Output port",
+   "handbuch": "plugins/wrapper.htm#MIDI",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (MIDI-Hauptschalter) und Feste Regel 5 (MIDI-Einstellungen nicht anfassen); Auftrag Task 15, Step 7: die MIDI-Ports je Kanal werden nie geklickt",
+   "element": "input_port_output_port"
+  }
+ ]
+}

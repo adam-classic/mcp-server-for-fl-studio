@@ -1,0 +1,4125 @@
+{
+ "plugin": "Fruity Slicer 2",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 1040,
+ "ohne_namen": 11,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Monophon"
+  },
+  {
+   "i": 1,
+   "name": "Cutoff"
+  },
+  {
+   "i": 2,
+   "name": "Res"
+  },
+  {
+   "i": 3,
+   "name": "Transponieren"
+  },
+  {
+   "i": 4,
+   "name": "Verstimmen"
+  },
+  {
+   "i": 16,
+   "name": "Slice 1 Transponieren"
+  },
+  {
+   "i": 17,
+   "name": "Slice 2 Transponieren"
+  },
+  {
+   "i": 18,
+   "name": "Slice 3 Transponieren"
+  },
+  {
+   "i": 19,
+   "name": "Slice 4 Transponieren"
+  },
+  {
+   "i": 20,
+   "name": "Slice 5 Transponieren"
+  },
+  {
+   "i": 21,
+   "name": "Slice 6 Transponieren"
+  },
+  {
+   "i": 22,
+   "name": "Slice 7 Transponieren"
+  },
+  {
+   "i": 23,
+   "name": "Slice 8 Transponieren"
+  },
+  {
+   "i": 24,
+   "name": "Slice 9 Transponieren"
+  },
+  {
+   "i": 25,
+   "name": "Slice 10 Transponieren"
+  },
+  {
+   "i": 26,
+   "name": "Slice 11 Transponieren"
+  },
+  {
+   "i": 27,
+   "name": "Slice 12 Transponieren"
+  },
+  {
+   "i": 28,
+   "name": "Slice 13 Transponieren"
+  },
+  {
+   "i": 29,
+   "name": "Slice 14 Transponieren"
+  },
+  {
+   "i": 30,
+   "name": "Slice 15 Transponieren"
+  },
+  {
+   "i": 31,
+   "name": "Slice 16 Transponieren"
+  },
+  {
+   "i": 32,
+   "name": "Slice 17 Transponieren"
+  },
+  {
+   "i": 33,
+   "name": "Slice 18 Transponieren"
+  },
+  {
+   "i": 34,
+   "name": "Slice 19 Transponieren"
+  },
+  {
+   "i": 35,
+   "name": "Slice 20 Transponieren"
+  },
+  {
+   "i": 36,
+   "name": "Slice 21 Transponieren"
+  },
+  {
+   "i": 37,
+   "name": "Slice 22 Transponieren"
+  },
+  {
+   "i": 38,
+   "name": "Slice 23 Transponieren"
+  },
+  {
+   "i": 39,
+   "name": "Slice 24 Transponieren"
+  },
+  {
+   "i": 40,
+   "name": "Slice 25 Transponieren"
+  },
+  {
+   "i": 41,
+   "name": "Slice 26 Transponieren"
+  },
+  {
+   "i": 42,
+   "name": "Slice 27 Transponieren"
+  },
+  {
+   "i": 43,
+   "name": "Slice 28 Transponieren"
+  },
+  {
+   "i": 44,
+   "name": "Slice 29 Transponieren"
+  },
+  {
+   "i": 45,
+   "name": "Slice 30 Transponieren"
+  },
+  {
+   "i": 46,
+   "name": "Slice 31 Transponieren"
+  },
+  {
+   "i": 47,
+   "name": "Slice 32 Transponieren"
+  },
+  {
+   "i": 48,
+   "name": "Slice 33 Transponieren"
+  },
+  {
+   "i": 49,
+   "name": "Slice 34 Transponieren"
+  },
+  {
+   "i": 50,
+   "name": "Slice 35 Transponieren"
+  },
+  {
+   "i": 51,
+   "name": "Slice 36 Transponieren"
+  },
+  {
+   "i": 52,
+   "name": "Slice 37 Transponieren"
+  },
+  {
+   "i": 53,
+   "name": "Slice 38 Transponieren"
+  },
+  {
+   "i": 54,
+   "name": "Slice 39 Transponieren"
+  },
+  {
+   "i": 55,
+   "name": "Slice 40 Transponieren"
+  },
+  {
+   "i": 56,
+   "name": "Slice 41 Transponieren"
+  },
+  {
+   "i": 57,
+   "name": "Slice 42 Transponieren"
+  },
+  {
+   "i": 58,
+   "name": "Slice 43 Transponieren"
+  },
+  {
+   "i": 59,
+   "name": "Slice 44 Transponieren"
+  },
+  {
+   "i": 60,
+   "name": "Slice 45 Transponieren"
+  },
+  {
+   "i": 61,
+   "name": "Slice 46 Transponieren"
+  },
+  {
+   "i": 62,
+   "name": "Slice 47 Transponieren"
+  },
+  {
+   "i": 63,
+   "name": "Slice 48 Transponieren"
+  },
+  {
+   "i": 64,
+   "name": "Slice 49 Transponieren"
+  },
+  {
+   "i": 65,
+   "name": "Slice 50 Transponieren"
+  },
+  {
+   "i": 66,
+   "name": "Slice 51 Transponieren"
+  },
+  {
+   "i": 67,
+   "name": "Slice 52 Transponieren"
+  },
+  {
+   "i": 68,
+   "name": "Slice 53 Transponieren"
+  },
+  {
+   "i": 69,
+   "name": "Slice 54 Transponieren"
+  },
+  {
+   "i": 70,
+   "name": "Slice 55 Transponieren"
+  },
+  {
+   "i": 71,
+   "name": "Slice 56 Transponieren"
+  },
+  {
+   "i": 72,
+   "name": "Slice 57 Transponieren"
+  },
+  {
+   "i": 73,
+   "name": "Slice 58 Transponieren"
+  },
+  {
+   "i": 74,
+   "name": "Slice 59 Transponieren"
+  },
+  {
+   "i": 75,
+   "name": "Slice 60 Transponieren"
+  },
+  {
+   "i": 76,
+   "name": "Slice 61 Transponieren"
+  },
+  {
+   "i": 77,
+   "name": "Slice 62 Transponieren"
+  },
+  {
+   "i": 78,
+   "name": "Slice 63 Transponieren"
+  },
+  {
+   "i": 79,
+   "name": "Slice 64 Transponieren"
+  },
+  {
+   "i": 80,
+   "name": "Slice 65 Transponieren"
+  },
+  {
+   "i": 81,
+   "name": "Slice 66 Transponieren"
+  },
+  {
+   "i": 82,
+   "name": "Slice 67 Transponieren"
+  },
+  {
+   "i": 83,
+   "name": "Slice 68 Transponieren"
+  },
+  {
+   "i": 84,
+   "name": "Slice 69 Transponieren"
+  },
+  {
+   "i": 85,
+   "name": "Slice 70 Transponieren"
+  },
+  {
+   "i": 86,
+   "name": "Slice 71 Transponieren"
+  },
+  {
+   "i": 87,
+   "name": "Slice 72 Transponieren"
+  },
+  {
+   "i": 88,
+   "name": "Slice 73 Transponieren"
+  },
+  {
+   "i": 89,
+   "name": "Slice 74 Transponieren"
+  },
+  {
+   "i": 90,
+   "name": "Slice 75 Transponieren"
+  },
+  {
+   "i": 91,
+   "name": "Slice 76 Transponieren"
+  },
+  {
+   "i": 92,
+   "name": "Slice 77 Transponieren"
+  },
+  {
+   "i": 93,
+   "name": "Slice 78 Transponieren"
+  },
+  {
+   "i": 94,
+   "name": "Slice 79 Transponieren"
+  },
+  {
+   "i": 95,
+   "name": "Slice 80 Transponieren"
+  },
+  {
+   "i": 96,
+   "name": "Slice 81 Transponieren"
+  },
+  {
+   "i": 97,
+   "name": "Slice 82 Transponieren"
+  },
+  {
+   "i": 98,
+   "name": "Slice 83 Transponieren"
+  },
+  {
+   "i": 99,
+   "name": "Slice 84 Transponieren"
+  },
+  {
+   "i": 100,
+   "name": "Slice 85 Transponieren"
+  },
+  {
+   "i": 101,
+   "name": "Slice 86 Transponieren"
+  },
+  {
+   "i": 102,
+   "name": "Slice 87 Transponieren"
+  },
+  {
+   "i": 103,
+   "name": "Slice 88 Transponieren"
+  },
+  {
+   "i": 104,
+   "name": "Slice 89 Transponieren"
+  },
+  {
+   "i": 105,
+   "name": "Slice 90 Transponieren"
+  },
+  {
+   "i": 106,
+   "name": "Slice 91 Transponieren"
+  },
+  {
+   "i": 107,
+   "name": "Slice 92 Transponieren"
+  },
+  {
+   "i": 108,
+   "name": "Slice 93 Transponieren"
+  },
+  {
+   "i": 109,
+   "name": "Slice 94 Transponieren"
+  },
+  {
+   "i": 110,
+   "name": "Slice 95 Transponieren"
+  },
+  {
+   "i": 111,
+   "name": "Slice 96 Transponieren"
+  },
+  {
+   "i": 112,
+   "name": "Slice 97 Transponieren"
+  },
+  {
+   "i": 113,
+   "name": "Slice 98 Transponieren"
+  },
+  {
+   "i": 114,
+   "name": "Slice 99 Transponieren"
+  },
+  {
+   "i": 115,
+   "name": "Slice 100 Transponieren"
+  },
+  {
+   "i": 116,
+   "name": "Slice 101 Transponieren"
+  },
+  {
+   "i": 117,
+   "name": "Slice 102 Transponieren"
+  },
+  {
+   "i": 118,
+   "name": "Slice 103 Transponieren"
+  },
+  {
+   "i": 119,
+   "name": "Slice 104 Transponieren"
+  },
+  {
+   "i": 120,
+   "name": "Slice 105 Transponieren"
+  },
+  {
+   "i": 121,
+   "name": "Slice 106 Transponieren"
+  },
+  {
+   "i": 122,
+   "name": "Slice 107 Transponieren"
+  },
+  {
+   "i": 123,
+   "name": "Slice 108 Transponieren"
+  },
+  {
+   "i": 124,
+   "name": "Slice 109 Transponieren"
+  },
+  {
+   "i": 125,
+   "name": "Slice 110 Transponieren"
+  },
+  {
+   "i": 126,
+   "name": "Slice 111 Transponieren"
+  },
+  {
+   "i": 127,
+   "name": "Slice 112 Transponieren"
+  },
+  {
+   "i": 128,
+   "name": "Slice 113 Transponieren"
+  },
+  {
+   "i": 129,
+   "name": "Slice 114 Transponieren"
+  },
+  {
+   "i": 130,
+   "name": "Slice 115 Transponieren"
+  },
+  {
+   "i": 131,
+   "name": "Slice 116 Transponieren"
+  },
+  {
+   "i": 132,
+   "name": "Slice 117 Transponieren"
+  },
+  {
+   "i": 133,
+   "name": "Slice 118 Transponieren"
+  },
+  {
+   "i": 134,
+   "name": "Slice 119 Transponieren"
+  },
+  {
+   "i": 135,
+   "name": "Slice 120 Transponieren"
+  },
+  {
+   "i": 136,
+   "name": "Slice 121 Transponieren"
+  },
+  {
+   "i": 137,
+   "name": "Slice 122 Transponieren"
+  },
+  {
+   "i": 138,
+   "name": "Slice 123 Transponieren"
+  },
+  {
+   "i": 139,
+   "name": "Slice 124 Transponieren"
+  },
+  {
+   "i": 140,
+   "name": "Slice 125 Transponieren"
+  },
+  {
+   "i": 141,
+   "name": "Slice 126 Transponieren"
+  },
+  {
+   "i": 142,
+   "name": "Slice 127 Transponieren"
+  },
+  {
+   "i": 143,
+   "name": "Slice 128 Transponieren"
+  },
+  {
+   "i": 144,
+   "name": "Slice 1 Verstimmen"
+  },
+  {
+   "i": 145,
+   "name": "Slice 2 Verstimmen"
+  },
+  {
+   "i": 146,
+   "name": "Slice 3 Verstimmen"
+  },
+  {
+   "i": 147,
+   "name": "Slice 4 Verstimmen"
+  },
+  {
+   "i": 148,
+   "name": "Slice 5 Verstimmen"
+  },
+  {
+   "i": 149,
+   "name": "Slice 6 Verstimmen"
+  },
+  {
+   "i": 150,
+   "name": "Slice 7 Verstimmen"
+  },
+  {
+   "i": 151,
+   "name": "Slice 8 Verstimmen"
+  },
+  {
+   "i": 152,
+   "name": "Slice 9 Verstimmen"
+  },
+  {
+   "i": 153,
+   "name": "Slice 10 Verstimmen"
+  },
+  {
+   "i": 154,
+   "name": "Slice 11 Verstimmen"
+  },
+  {
+   "i": 155,
+   "name": "Slice 12 Verstimmen"
+  },
+  {
+   "i": 156,
+   "name": "Slice 13 Verstimmen"
+  },
+  {
+   "i": 157,
+   "name": "Slice 14 Verstimmen"
+  },
+  {
+   "i": 158,
+   "name": "Slice 15 Verstimmen"
+  },
+  {
+   "i": 159,
+   "name": "Slice 16 Verstimmen"
+  },
+  {
+   "i": 160,
+   "name": "Slice 17 Verstimmen"
+  },
+  {
+   "i": 161,
+   "name": "Slice 18 Verstimmen"
+  },
+  {
+   "i": 162,
+   "name": "Slice 19 Verstimmen"
+  },
+  {
+   "i": 163,
+   "name": "Slice 20 Verstimmen"
+  },
+  {
+   "i": 164,
+   "name": "Slice 21 Verstimmen"
+  },
+  {
+   "i": 165,
+   "name": "Slice 22 Verstimmen"
+  },
+  {
+   "i": 166,
+   "name": "Slice 23 Verstimmen"
+  },
+  {
+   "i": 167,
+   "name": "Slice 24 Verstimmen"
+  },
+  {
+   "i": 168,
+   "name": "Slice 25 Verstimmen"
+  },
+  {
+   "i": 169,
+   "name": "Slice 26 Verstimmen"
+  },
+  {
+   "i": 170,
+   "name": "Slice 27 Verstimmen"
+  },
+  {
+   "i": 171,
+   "name": "Slice 28 Verstimmen"
+  },
+  {
+   "i": 172,
+   "name": "Slice 29 Verstimmen"
+  },
+  {
+   "i": 173,
+   "name": "Slice 30 Verstimmen"
+  },
+  {
+   "i": 174,
+   "name": "Slice 31 Verstimmen"
+  },
+  {
+   "i": 175,
+   "name": "Slice 32 Verstimmen"
+  },
+  {
+   "i": 176,
+   "name": "Slice 33 Verstimmen"
+  },
+  {
+   "i": 177,
+   "name": "Slice 34 Verstimmen"
+  },
+  {
+   "i": 178,
+   "name": "Slice 35 Verstimmen"
+  },
+  {
+   "i": 179,
+   "name": "Slice 36 Verstimmen"
+  },
+  {
+   "i": 180,
+   "name": "Slice 37 Verstimmen"
+  },
+  {
+   "i": 181,
+   "name": "Slice 38 Verstimmen"
+  },
+  {
+   "i": 182,
+   "name": "Slice 39 Verstimmen"
+  },
+  {
+   "i": 183,
+   "name": "Slice 40 Verstimmen"
+  },
+  {
+   "i": 184,
+   "name": "Slice 41 Verstimmen"
+  },
+  {
+   "i": 185,
+   "name": "Slice 42 Verstimmen"
+  },
+  {
+   "i": 186,
+   "name": "Slice 43 Verstimmen"
+  },
+  {
+   "i": 187,
+   "name": "Slice 44 Verstimmen"
+  },
+  {
+   "i": 188,
+   "name": "Slice 45 Verstimmen"
+  },
+  {
+   "i": 189,
+   "name": "Slice 46 Verstimmen"
+  },
+  {
+   "i": 190,
+   "name": "Slice 47 Verstimmen"
+  },
+  {
+   "i": 191,
+   "name": "Slice 48 Verstimmen"
+  },
+  {
+   "i": 192,
+   "name": "Slice 49 Verstimmen"
+  },
+  {
+   "i": 193,
+   "name": "Slice 50 Verstimmen"
+  },
+  {
+   "i": 194,
+   "name": "Slice 51 Verstimmen"
+  },
+  {
+   "i": 195,
+   "name": "Slice 52 Verstimmen"
+  },
+  {
+   "i": 196,
+   "name": "Slice 53 Verstimmen"
+  },
+  {
+   "i": 197,
+   "name": "Slice 54 Verstimmen"
+  },
+  {
+   "i": 198,
+   "name": "Slice 55 Verstimmen"
+  },
+  {
+   "i": 199,
+   "name": "Slice 56 Verstimmen"
+  },
+  {
+   "i": 200,
+   "name": "Slice 57 Verstimmen"
+  },
+  {
+   "i": 201,
+   "name": "Slice 58 Verstimmen"
+  },
+  {
+   "i": 202,
+   "name": "Slice 59 Verstimmen"
+  },
+  {
+   "i": 203,
+   "name": "Slice 60 Verstimmen"
+  },
+  {
+   "i": 204,
+   "name": "Slice 61 Verstimmen"
+  },
+  {
+   "i": 205,
+   "name": "Slice 62 Verstimmen"
+  },
+  {
+   "i": 206,
+   "name": "Slice 63 Verstimmen"
+  },
+  {
+   "i": 207,
+   "name": "Slice 64 Verstimmen"
+  },
+  {
+   "i": 208,
+   "name": "Slice 65 Verstimmen"
+  },
+  {
+   "i": 209,
+   "name": "Slice 66 Verstimmen"
+  },
+  {
+   "i": 210,
+   "name": "Slice 67 Verstimmen"
+  },
+  {
+   "i": 211,
+   "name": "Slice 68 Verstimmen"
+  },
+  {
+   "i": 212,
+   "name": "Slice 69 Verstimmen"
+  },
+  {
+   "i": 213,
+   "name": "Slice 70 Verstimmen"
+  },
+  {
+   "i": 214,
+   "name": "Slice 71 Verstimmen"
+  },
+  {
+   "i": 215,
+   "name": "Slice 72 Verstimmen"
+  },
+  {
+   "i": 216,
+   "name": "Slice 73 Verstimmen"
+  },
+  {
+   "i": 217,
+   "name": "Slice 74 Verstimmen"
+  },
+  {
+   "i": 218,
+   "name": "Slice 75 Verstimmen"
+  },
+  {
+   "i": 219,
+   "name": "Slice 76 Verstimmen"
+  },
+  {
+   "i": 220,
+   "name": "Slice 77 Verstimmen"
+  },
+  {
+   "i": 221,
+   "name": "Slice 78 Verstimmen"
+  },
+  {
+   "i": 222,
+   "name": "Slice 79 Verstimmen"
+  },
+  {
+   "i": 223,
+   "name": "Slice 80 Verstimmen"
+  },
+  {
+   "i": 224,
+   "name": "Slice 81 Verstimmen"
+  },
+  {
+   "i": 225,
+   "name": "Slice 82 Verstimmen"
+  },
+  {
+   "i": 226,
+   "name": "Slice 83 Verstimmen"
+  },
+  {
+   "i": 227,
+   "name": "Slice 84 Verstimmen"
+  },
+  {
+   "i": 228,
+   "name": "Slice 85 Verstimmen"
+  },
+  {
+   "i": 229,
+   "name": "Slice 86 Verstimmen"
+  },
+  {
+   "i": 230,
+   "name": "Slice 87 Verstimmen"
+  },
+  {
+   "i": 231,
+   "name": "Slice 88 Verstimmen"
+  },
+  {
+   "i": 232,
+   "name": "Slice 89 Verstimmen"
+  },
+  {
+   "i": 233,
+   "name": "Slice 90 Verstimmen"
+  },
+  {
+   "i": 234,
+   "name": "Slice 91 Verstimmen"
+  },
+  {
+   "i": 235,
+   "name": "Slice 92 Verstimmen"
+  },
+  {
+   "i": 236,
+   "name": "Slice 93 Verstimmen"
+  },
+  {
+   "i": 237,
+   "name": "Slice 94 Verstimmen"
+  },
+  {
+   "i": 238,
+   "name": "Slice 95 Verstimmen"
+  },
+  {
+   "i": 239,
+   "name": "Slice 96 Verstimmen"
+  },
+  {
+   "i": 240,
+   "name": "Slice 97 Verstimmen"
+  },
+  {
+   "i": 241,
+   "name": "Slice 98 Verstimmen"
+  },
+  {
+   "i": 242,
+   "name": "Slice 99 Verstimmen"
+  },
+  {
+   "i": 243,
+   "name": "Slice 100 Verstimmen"
+  },
+  {
+   "i": 244,
+   "name": "Slice 101 Verstimmen"
+  },
+  {
+   "i": 245,
+   "name": "Slice 102 Verstimmen"
+  },
+  {
+   "i": 246,
+   "name": "Slice 103 Verstimmen"
+  },
+  {
+   "i": 247,
+   "name": "Slice 104 Verstimmen"
+  },
+  {
+   "i": 248,
+   "name": "Slice 105 Verstimmen"
+  },
+  {
+   "i": 249,
+   "name": "Slice 106 Verstimmen"
+  },
+  {
+   "i": 250,
+   "name": "Slice 107 Verstimmen"
+  },
+  {
+   "i": 251,
+   "name": "Slice 108 Verstimmen"
+  },
+  {
+   "i": 252,
+   "name": "Slice 109 Verstimmen"
+  },
+  {
+   "i": 253,
+   "name": "Slice 110 Verstimmen"
+  },
+  {
+   "i": 254,
+   "name": "Slice 111 Verstimmen"
+  },
+  {
+   "i": 255,
+   "name": "Slice 112 Verstimmen"
+  },
+  {
+   "i": 256,
+   "name": "Slice 113 Verstimmen"
+  },
+  {
+   "i": 257,
+   "name": "Slice 114 Verstimmen"
+  },
+  {
+   "i": 258,
+   "name": "Slice 115 Verstimmen"
+  },
+  {
+   "i": 259,
+   "name": "Slice 116 Verstimmen"
+  },
+  {
+   "i": 260,
+   "name": "Slice 117 Verstimmen"
+  },
+  {
+   "i": 261,
+   "name": "Slice 118 Verstimmen"
+  },
+  {
+   "i": 262,
+   "name": "Slice 119 Verstimmen"
+  },
+  {
+   "i": 263,
+   "name": "Slice 120 Verstimmen"
+  },
+  {
+   "i": 264,
+   "name": "Slice 121 Verstimmen"
+  },
+  {
+   "i": 265,
+   "name": "Slice 122 Verstimmen"
+  },
+  {
+   "i": 266,
+   "name": "Slice 123 Verstimmen"
+  },
+  {
+   "i": 267,
+   "name": "Slice 124 Verstimmen"
+  },
+  {
+   "i": 268,
+   "name": "Slice 125 Verstimmen"
+  },
+  {
+   "i": 269,
+   "name": "Slice 126 Verstimmen"
+  },
+  {
+   "i": 270,
+   "name": "Slice 127 Verstimmen"
+  },
+  {
+   "i": 271,
+   "name": "Slice 128 Verstimmen"
+  },
+  {
+   "i": 272,
+   "name": "Slice 1 Lautstärke"
+  },
+  {
+   "i": 273,
+   "name": "Slice 2 Lautstärke"
+  },
+  {
+   "i": 274,
+   "name": "Slice 3 Lautstärke"
+  },
+  {
+   "i": 275,
+   "name": "Slice 4 Lautstärke"
+  },
+  {
+   "i": 276,
+   "name": "Slice 5 Lautstärke"
+  },
+  {
+   "i": 277,
+   "name": "Slice 6 Lautstärke"
+  },
+  {
+   "i": 278,
+   "name": "Slice 7 Lautstärke"
+  },
+  {
+   "i": 279,
+   "name": "Slice 8 Lautstärke"
+  },
+  {
+   "i": 280,
+   "name": "Slice 9 Lautstärke"
+  },
+  {
+   "i": 281,
+   "name": "Slice 10 Lautstärke"
+  },
+  {
+   "i": 282,
+   "name": "Slice 11 Lautstärke"
+  },
+  {
+   "i": 283,
+   "name": "Slice 12 Lautstärke"
+  },
+  {
+   "i": 284,
+   "name": "Slice 13 Lautstärke"
+  },
+  {
+   "i": 285,
+   "name": "Slice 14 Lautstärke"
+  },
+  {
+   "i": 286,
+   "name": "Slice 15 Lautstärke"
+  },
+  {
+   "i": 287,
+   "name": "Slice 16 Lautstärke"
+  },
+  {
+   "i": 288,
+   "name": "Slice 17 Lautstärke"
+  },
+  {
+   "i": 289,
+   "name": "Slice 18 Lautstärke"
+  },
+  {
+   "i": 290,
+   "name": "Slice 19 Lautstärke"
+  },
+  {
+   "i": 291,
+   "name": "Slice 20 Lautstärke"
+  },
+  {
+   "i": 292,
+   "name": "Slice 21 Lautstärke"
+  },
+  {
+   "i": 293,
+   "name": "Slice 22 Lautstärke"
+  },
+  {
+   "i": 294,
+   "name": "Slice 23 Lautstärke"
+  },
+  {
+   "i": 295,
+   "name": "Slice 24 Lautstärke"
+  },
+  {
+   "i": 296,
+   "name": "Slice 25 Lautstärke"
+  },
+  {
+   "i": 297,
+   "name": "Slice 26 Lautstärke"
+  },
+  {
+   "i": 298,
+   "name": "Slice 27 Lautstärke"
+  },
+  {
+   "i": 299,
+   "name": "Slice 28 Lautstärke"
+  },
+  {
+   "i": 300,
+   "name": "Slice 29 Lautstärke"
+  },
+  {
+   "i": 301,
+   "name": "Slice 30 Lautstärke"
+  },
+  {
+   "i": 302,
+   "name": "Slice 31 Lautstärke"
+  },
+  {
+   "i": 303,
+   "name": "Slice 32 Lautstärke"
+  },
+  {
+   "i": 304,
+   "name": "Slice 33 Lautstärke"
+  },
+  {
+   "i": 305,
+   "name": "Slice 34 Lautstärke"
+  },
+  {
+   "i": 306,
+   "name": "Slice 35 Lautstärke"
+  },
+  {
+   "i": 307,
+   "name": "Slice 36 Lautstärke"
+  },
+  {
+   "i": 308,
+   "name": "Slice 37 Lautstärke"
+  },
+  {
+   "i": 309,
+   "name": "Slice 38 Lautstärke"
+  },
+  {
+   "i": 310,
+   "name": "Slice 39 Lautstärke"
+  },
+  {
+   "i": 311,
+   "name": "Slice 40 Lautstärke"
+  },
+  {
+   "i": 312,
+   "name": "Slice 41 Lautstärke"
+  },
+  {
+   "i": 313,
+   "name": "Slice 42 Lautstärke"
+  },
+  {
+   "i": 314,
+   "name": "Slice 43 Lautstärke"
+  },
+  {
+   "i": 315,
+   "name": "Slice 44 Lautstärke"
+  },
+  {
+   "i": 316,
+   "name": "Slice 45 Lautstärke"
+  },
+  {
+   "i": 317,
+   "name": "Slice 46 Lautstärke"
+  },
+  {
+   "i": 318,
+   "name": "Slice 47 Lautstärke"
+  },
+  {
+   "i": 319,
+   "name": "Slice 48 Lautstärke"
+  },
+  {
+   "i": 320,
+   "name": "Slice 49 Lautstärke"
+  },
+  {
+   "i": 321,
+   "name": "Slice 50 Lautstärke"
+  },
+  {
+   "i": 322,
+   "name": "Slice 51 Lautstärke"
+  },
+  {
+   "i": 323,
+   "name": "Slice 52 Lautstärke"
+  },
+  {
+   "i": 324,
+   "name": "Slice 53 Lautstärke"
+  },
+  {
+   "i": 325,
+   "name": "Slice 54 Lautstärke"
+  },
+  {
+   "i": 326,
+   "name": "Slice 55 Lautstärke"
+  },
+  {
+   "i": 327,
+   "name": "Slice 56 Lautstärke"
+  },
+  {
+   "i": 328,
+   "name": "Slice 57 Lautstärke"
+  },
+  {
+   "i": 329,
+   "name": "Slice 58 Lautstärke"
+  },
+  {
+   "i": 330,
+   "name": "Slice 59 Lautstärke"
+  },
+  {
+   "i": 331,
+   "name": "Slice 60 Lautstärke"
+  },
+  {
+   "i": 332,
+   "name": "Slice 61 Lautstärke"
+  },
+  {
+   "i": 333,
+   "name": "Slice 62 Lautstärke"
+  },
+  {
+   "i": 334,
+   "name": "Slice 63 Lautstärke"
+  },
+  {
+   "i": 335,
+   "name": "Slice 64 Lautstärke"
+  },
+  {
+   "i": 336,
+   "name": "Slice 65 Lautstärke"
+  },
+  {
+   "i": 337,
+   "name": "Slice 66 Lautstärke"
+  },
+  {
+   "i": 338,
+   "name": "Slice 67 Lautstärke"
+  },
+  {
+   "i": 339,
+   "name": "Slice 68 Lautstärke"
+  },
+  {
+   "i": 340,
+   "name": "Slice 69 Lautstärke"
+  },
+  {
+   "i": 341,
+   "name": "Slice 70 Lautstärke"
+  },
+  {
+   "i": 342,
+   "name": "Slice 71 Lautstärke"
+  },
+  {
+   "i": 343,
+   "name": "Slice 72 Lautstärke"
+  },
+  {
+   "i": 344,
+   "name": "Slice 73 Lautstärke"
+  },
+  {
+   "i": 345,
+   "name": "Slice 74 Lautstärke"
+  },
+  {
+   "i": 346,
+   "name": "Slice 75 Lautstärke"
+  },
+  {
+   "i": 347,
+   "name": "Slice 76 Lautstärke"
+  },
+  {
+   "i": 348,
+   "name": "Slice 77 Lautstärke"
+  },
+  {
+   "i": 349,
+   "name": "Slice 78 Lautstärke"
+  },
+  {
+   "i": 350,
+   "name": "Slice 79 Lautstärke"
+  },
+  {
+   "i": 351,
+   "name": "Slice 80 Lautstärke"
+  },
+  {
+   "i": 352,
+   "name": "Slice 81 Lautstärke"
+  },
+  {
+   "i": 353,
+   "name": "Slice 82 Lautstärke"
+  },
+  {
+   "i": 354,
+   "name": "Slice 83 Lautstärke"
+  },
+  {
+   "i": 355,
+   "name": "Slice 84 Lautstärke"
+  },
+  {
+   "i": 356,
+   "name": "Slice 85 Lautstärke"
+  },
+  {
+   "i": 357,
+   "name": "Slice 86 Lautstärke"
+  },
+  {
+   "i": 358,
+   "name": "Slice 87 Lautstärke"
+  },
+  {
+   "i": 359,
+   "name": "Slice 88 Lautstärke"
+  },
+  {
+   "i": 360,
+   "name": "Slice 89 Lautstärke"
+  },
+  {
+   "i": 361,
+   "name": "Slice 90 Lautstärke"
+  },
+  {
+   "i": 362,
+   "name": "Slice 91 Lautstärke"
+  },
+  {
+   "i": 363,
+   "name": "Slice 92 Lautstärke"
+  },
+  {
+   "i": 364,
+   "name": "Slice 93 Lautstärke"
+  },
+  {
+   "i": 365,
+   "name": "Slice 94 Lautstärke"
+  },
+  {
+   "i": 366,
+   "name": "Slice 95 Lautstärke"
+  },
+  {
+   "i": 367,
+   "name": "Slice 96 Lautstärke"
+  },
+  {
+   "i": 368,
+   "name": "Slice 97 Lautstärke"
+  },
+  {
+   "i": 369,
+   "name": "Slice 98 Lautstärke"
+  },
+  {
+   "i": 370,
+   "name": "Slice 99 Lautstärke"
+  },
+  {
+   "i": 371,
+   "name": "Slice 100 Lautstärke"
+  },
+  {
+   "i": 372,
+   "name": "Slice 101 Lautstärke"
+  },
+  {
+   "i": 373,
+   "name": "Slice 102 Lautstärke"
+  },
+  {
+   "i": 374,
+   "name": "Slice 103 Lautstärke"
+  },
+  {
+   "i": 375,
+   "name": "Slice 104 Lautstärke"
+  },
+  {
+   "i": 376,
+   "name": "Slice 105 Lautstärke"
+  },
+  {
+   "i": 377,
+   "name": "Slice 106 Lautstärke"
+  },
+  {
+   "i": 378,
+   "name": "Slice 107 Lautstärke"
+  },
+  {
+   "i": 379,
+   "name": "Slice 108 Lautstärke"
+  },
+  {
+   "i": 380,
+   "name": "Slice 109 Lautstärke"
+  },
+  {
+   "i": 381,
+   "name": "Slice 110 Lautstärke"
+  },
+  {
+   "i": 382,
+   "name": "Slice 111 Lautstärke"
+  },
+  {
+   "i": 383,
+   "name": "Slice 112 Lautstärke"
+  },
+  {
+   "i": 384,
+   "name": "Slice 113 Lautstärke"
+  },
+  {
+   "i": 385,
+   "name": "Slice 114 Lautstärke"
+  },
+  {
+   "i": 386,
+   "name": "Slice 115 Lautstärke"
+  },
+  {
+   "i": 387,
+   "name": "Slice 116 Lautstärke"
+  },
+  {
+   "i": 388,
+   "name": "Slice 117 Lautstärke"
+  },
+  {
+   "i": 389,
+   "name": "Slice 118 Lautstärke"
+  },
+  {
+   "i": 390,
+   "name": "Slice 119 Lautstärke"
+  },
+  {
+   "i": 391,
+   "name": "Slice 120 Lautstärke"
+  },
+  {
+   "i": 392,
+   "name": "Slice 121 Lautstärke"
+  },
+  {
+   "i": 393,
+   "name": "Slice 122 Lautstärke"
+  },
+  {
+   "i": 394,
+   "name": "Slice 123 Lautstärke"
+  },
+  {
+   "i": 395,
+   "name": "Slice 124 Lautstärke"
+  },
+  {
+   "i": 396,
+   "name": "Slice 125 Lautstärke"
+  },
+  {
+   "i": 397,
+   "name": "Slice 126 Lautstärke"
+  },
+  {
+   "i": 398,
+   "name": "Slice 127 Lautstärke"
+  },
+  {
+   "i": 399,
+   "name": "Slice 128 Lautstärke"
+  },
+  {
+   "i": 400,
+   "name": "Slice 1 Pan"
+  },
+  {
+   "i": 401,
+   "name": "Slice 2 Pan"
+  },
+  {
+   "i": 402,
+   "name": "Slice 3 Pan"
+  },
+  {
+   "i": 403,
+   "name": "Slice 4 Pan"
+  },
+  {
+   "i": 404,
+   "name": "Slice 5 Pan"
+  },
+  {
+   "i": 405,
+   "name": "Slice 6 Pan"
+  },
+  {
+   "i": 406,
+   "name": "Slice 7 Pan"
+  },
+  {
+   "i": 407,
+   "name": "Slice 8 Pan"
+  },
+  {
+   "i": 408,
+   "name": "Slice 9 Pan"
+  },
+  {
+   "i": 409,
+   "name": "Slice 10 Pan"
+  },
+  {
+   "i": 410,
+   "name": "Slice 11 Pan"
+  },
+  {
+   "i": 411,
+   "name": "Slice 12 Pan"
+  },
+  {
+   "i": 412,
+   "name": "Slice 13 Pan"
+  },
+  {
+   "i": 413,
+   "name": "Slice 14 Pan"
+  },
+  {
+   "i": 414,
+   "name": "Slice 15 Pan"
+  },
+  {
+   "i": 415,
+   "name": "Slice 16 Pan"
+  },
+  {
+   "i": 416,
+   "name": "Slice 17 Pan"
+  },
+  {
+   "i": 417,
+   "name": "Slice 18 Pan"
+  },
+  {
+   "i": 418,
+   "name": "Slice 19 Pan"
+  },
+  {
+   "i": 419,
+   "name": "Slice 20 Pan"
+  },
+  {
+   "i": 420,
+   "name": "Slice 21 Pan"
+  },
+  {
+   "i": 421,
+   "name": "Slice 22 Pan"
+  },
+  {
+   "i": 422,
+   "name": "Slice 23 Pan"
+  },
+  {
+   "i": 423,
+   "name": "Slice 24 Pan"
+  },
+  {
+   "i": 424,
+   "name": "Slice 25 Pan"
+  },
+  {
+   "i": 425,
+   "name": "Slice 26 Pan"
+  },
+  {
+   "i": 426,
+   "name": "Slice 27 Pan"
+  },
+  {
+   "i": 427,
+   "name": "Slice 28 Pan"
+  },
+  {
+   "i": 428,
+   "name": "Slice 29 Pan"
+  },
+  {
+   "i": 429,
+   "name": "Slice 30 Pan"
+  },
+  {
+   "i": 430,
+   "name": "Slice 31 Pan"
+  },
+  {
+   "i": 431,
+   "name": "Slice 32 Pan"
+  },
+  {
+   "i": 432,
+   "name": "Slice 33 Pan"
+  },
+  {
+   "i": 433,
+   "name": "Slice 34 Pan"
+  },
+  {
+   "i": 434,
+   "name": "Slice 35 Pan"
+  },
+  {
+   "i": 435,
+   "name": "Slice 36 Pan"
+  },
+  {
+   "i": 436,
+   "name": "Slice 37 Pan"
+  },
+  {
+   "i": 437,
+   "name": "Slice 38 Pan"
+  },
+  {
+   "i": 438,
+   "name": "Slice 39 Pan"
+  },
+  {
+   "i": 439,
+   "name": "Slice 40 Pan"
+  },
+  {
+   "i": 440,
+   "name": "Slice 41 Pan"
+  },
+  {
+   "i": 441,
+   "name": "Slice 42 Pan"
+  },
+  {
+   "i": 442,
+   "name": "Slice 43 Pan"
+  },
+  {
+   "i": 443,
+   "name": "Slice 44 Pan"
+  },
+  {
+   "i": 444,
+   "name": "Slice 45 Pan"
+  },
+  {
+   "i": 445,
+   "name": "Slice 46 Pan"
+  },
+  {
+   "i": 446,
+   "name": "Slice 47 Pan"
+  },
+  {
+   "i": 447,
+   "name": "Slice 48 Pan"
+  },
+  {
+   "i": 448,
+   "name": "Slice 49 Pan"
+  },
+  {
+   "i": 449,
+   "name": "Slice 50 Pan"
+  },
+  {
+   "i": 450,
+   "name": "Slice 51 Pan"
+  },
+  {
+   "i": 451,
+   "name": "Slice 52 Pan"
+  },
+  {
+   "i": 452,
+   "name": "Slice 53 Pan"
+  },
+  {
+   "i": 453,
+   "name": "Slice 54 Pan"
+  },
+  {
+   "i": 454,
+   "name": "Slice 55 Pan"
+  },
+  {
+   "i": 455,
+   "name": "Slice 56 Pan"
+  },
+  {
+   "i": 456,
+   "name": "Slice 57 Pan"
+  },
+  {
+   "i": 457,
+   "name": "Slice 58 Pan"
+  },
+  {
+   "i": 458,
+   "name": "Slice 59 Pan"
+  },
+  {
+   "i": 459,
+   "name": "Slice 60 Pan"
+  },
+  {
+   "i": 460,
+   "name": "Slice 61 Pan"
+  },
+  {
+   "i": 461,
+   "name": "Slice 62 Pan"
+  },
+  {
+   "i": 462,
+   "name": "Slice 63 Pan"
+  },
+  {
+   "i": 463,
+   "name": "Slice 64 Pan"
+  },
+  {
+   "i": 464,
+   "name": "Slice 65 Pan"
+  },
+  {
+   "i": 465,
+   "name": "Slice 66 Pan"
+  },
+  {
+   "i": 466,
+   "name": "Slice 67 Pan"
+  },
+  {
+   "i": 467,
+   "name": "Slice 68 Pan"
+  },
+  {
+   "i": 468,
+   "name": "Slice 69 Pan"
+  },
+  {
+   "i": 469,
+   "name": "Slice 70 Pan"
+  },
+  {
+   "i": 470,
+   "name": "Slice 71 Pan"
+  },
+  {
+   "i": 471,
+   "name": "Slice 72 Pan"
+  },
+  {
+   "i": 472,
+   "name": "Slice 73 Pan"
+  },
+  {
+   "i": 473,
+   "name": "Slice 74 Pan"
+  },
+  {
+   "i": 474,
+   "name": "Slice 75 Pan"
+  },
+  {
+   "i": 475,
+   "name": "Slice 76 Pan"
+  },
+  {
+   "i": 476,
+   "name": "Slice 77 Pan"
+  },
+  {
+   "i": 477,
+   "name": "Slice 78 Pan"
+  },
+  {
+   "i": 478,
+   "name": "Slice 79 Pan"
+  },
+  {
+   "i": 479,
+   "name": "Slice 80 Pan"
+  },
+  {
+   "i": 480,
+   "name": "Slice 81 Pan"
+  },
+  {
+   "i": 481,
+   "name": "Slice 82 Pan"
+  },
+  {
+   "i": 482,
+   "name": "Slice 83 Pan"
+  },
+  {
+   "i": 483,
+   "name": "Slice 84 Pan"
+  },
+  {
+   "i": 484,
+   "name": "Slice 85 Pan"
+  },
+  {
+   "i": 485,
+   "name": "Slice 86 Pan"
+  },
+  {
+   "i": 486,
+   "name": "Slice 87 Pan"
+  },
+  {
+   "i": 487,
+   "name": "Slice 88 Pan"
+  },
+  {
+   "i": 488,
+   "name": "Slice 89 Pan"
+  },
+  {
+   "i": 489,
+   "name": "Slice 90 Pan"
+  },
+  {
+   "i": 490,
+   "name": "Slice 91 Pan"
+  },
+  {
+   "i": 491,
+   "name": "Slice 92 Pan"
+  },
+  {
+   "i": 492,
+   "name": "Slice 93 Pan"
+  },
+  {
+   "i": 493,
+   "name": "Slice 94 Pan"
+  },
+  {
+   "i": 494,
+   "name": "Slice 95 Pan"
+  },
+  {
+   "i": 495,
+   "name": "Slice 96 Pan"
+  },
+  {
+   "i": 496,
+   "name": "Slice 97 Pan"
+  },
+  {
+   "i": 497,
+   "name": "Slice 98 Pan"
+  },
+  {
+   "i": 498,
+   "name": "Slice 99 Pan"
+  },
+  {
+   "i": 499,
+   "name": "Slice 100 Pan"
+  },
+  {
+   "i": 500,
+   "name": "Slice 101 Pan"
+  },
+  {
+   "i": 501,
+   "name": "Slice 102 Pan"
+  },
+  {
+   "i": 502,
+   "name": "Slice 103 Pan"
+  },
+  {
+   "i": 503,
+   "name": "Slice 104 Pan"
+  },
+  {
+   "i": 504,
+   "name": "Slice 105 Pan"
+  },
+  {
+   "i": 505,
+   "name": "Slice 106 Pan"
+  },
+  {
+   "i": 506,
+   "name": "Slice 107 Pan"
+  },
+  {
+   "i": 507,
+   "name": "Slice 108 Pan"
+  },
+  {
+   "i": 508,
+   "name": "Slice 109 Pan"
+  },
+  {
+   "i": 509,
+   "name": "Slice 110 Pan"
+  },
+  {
+   "i": 510,
+   "name": "Slice 111 Pan"
+  },
+  {
+   "i": 511,
+   "name": "Slice 112 Pan"
+  },
+  {
+   "i": 512,
+   "name": "Slice 113 Pan"
+  },
+  {
+   "i": 513,
+   "name": "Slice 114 Pan"
+  },
+  {
+   "i": 514,
+   "name": "Slice 115 Pan"
+  },
+  {
+   "i": 515,
+   "name": "Slice 116 Pan"
+  },
+  {
+   "i": 516,
+   "name": "Slice 117 Pan"
+  },
+  {
+   "i": 517,
+   "name": "Slice 118 Pan"
+  },
+  {
+   "i": 518,
+   "name": "Slice 119 Pan"
+  },
+  {
+   "i": 519,
+   "name": "Slice 120 Pan"
+  },
+  {
+   "i": 520,
+   "name": "Slice 121 Pan"
+  },
+  {
+   "i": 521,
+   "name": "Slice 122 Pan"
+  },
+  {
+   "i": 522,
+   "name": "Slice 123 Pan"
+  },
+  {
+   "i": 523,
+   "name": "Slice 124 Pan"
+  },
+  {
+   "i": 524,
+   "name": "Slice 125 Pan"
+  },
+  {
+   "i": 525,
+   "name": "Slice 126 Pan"
+  },
+  {
+   "i": 526,
+   "name": "Slice 127 Pan"
+  },
+  {
+   "i": 527,
+   "name": "Slice 128 Pan"
+  },
+  {
+   "i": 528,
+   "name": "Slice 1 Attack"
+  },
+  {
+   "i": 529,
+   "name": "Slice 2 Attack"
+  },
+  {
+   "i": 530,
+   "name": "Slice 3 Attack"
+  },
+  {
+   "i": 531,
+   "name": "Slice 4 Attack"
+  },
+  {
+   "i": 532,
+   "name": "Slice 5 Attack"
+  },
+  {
+   "i": 533,
+   "name": "Slice 6 Attack"
+  },
+  {
+   "i": 534,
+   "name": "Slice 7 Attack"
+  },
+  {
+   "i": 535,
+   "name": "Slice 8 Attack"
+  },
+  {
+   "i": 536,
+   "name": "Slice 9 Attack"
+  },
+  {
+   "i": 537,
+   "name": "Slice 10 Attack"
+  },
+  {
+   "i": 538,
+   "name": "Slice 11 Attack"
+  },
+  {
+   "i": 539,
+   "name": "Slice 12 Attack"
+  },
+  {
+   "i": 540,
+   "name": "Slice 13 Attack"
+  },
+  {
+   "i": 541,
+   "name": "Slice 14 Attack"
+  },
+  {
+   "i": 542,
+   "name": "Slice 15 Attack"
+  },
+  {
+   "i": 543,
+   "name": "Slice 16 Attack"
+  },
+  {
+   "i": 544,
+   "name": "Slice 17 Attack"
+  },
+  {
+   "i": 545,
+   "name": "Slice 18 Attack"
+  },
+  {
+   "i": 546,
+   "name": "Slice 19 Attack"
+  },
+  {
+   "i": 547,
+   "name": "Slice 20 Attack"
+  },
+  {
+   "i": 548,
+   "name": "Slice 21 Attack"
+  },
+  {
+   "i": 549,
+   "name": "Slice 22 Attack"
+  },
+  {
+   "i": 550,
+   "name": "Slice 23 Attack"
+  },
+  {
+   "i": 551,
+   "name": "Slice 24 Attack"
+  },
+  {
+   "i": 552,
+   "name": "Slice 25 Attack"
+  },
+  {
+   "i": 553,
+   "name": "Slice 26 Attack"
+  },
+  {
+   "i": 554,
+   "name": "Slice 27 Attack"
+  },
+  {
+   "i": 555,
+   "name": "Slice 28 Attack"
+  },
+  {
+   "i": 556,
+   "name": "Slice 29 Attack"
+  },
+  {
+   "i": 557,
+   "name": "Slice 30 Attack"
+  },
+  {
+   "i": 558,
+   "name": "Slice 31 Attack"
+  },
+  {
+   "i": 559,
+   "name": "Slice 32 Attack"
+  },
+  {
+   "i": 560,
+   "name": "Slice 33 Attack"
+  },
+  {
+   "i": 561,
+   "name": "Slice 34 Attack"
+  },
+  {
+   "i": 562,
+   "name": "Slice 35 Attack"
+  },
+  {
+   "i": 563,
+   "name": "Slice 36 Attack"
+  },
+  {
+   "i": 564,
+   "name": "Slice 37 Attack"
+  },
+  {
+   "i": 565,
+   "name": "Slice 38 Attack"
+  },
+  {
+   "i": 566,
+   "name": "Slice 39 Attack"
+  },
+  {
+   "i": 567,
+   "name": "Slice 40 Attack"
+  },
+  {
+   "i": 568,
+   "name": "Slice 41 Attack"
+  },
+  {
+   "i": 569,
+   "name": "Slice 42 Attack"
+  },
+  {
+   "i": 570,
+   "name": "Slice 43 Attack"
+  },
+  {
+   "i": 571,
+   "name": "Slice 44 Attack"
+  },
+  {
+   "i": 572,
+   "name": "Slice 45 Attack"
+  },
+  {
+   "i": 573,
+   "name": "Slice 46 Attack"
+  },
+  {
+   "i": 574,
+   "name": "Slice 47 Attack"
+  },
+  {
+   "i": 575,
+   "name": "Slice 48 Attack"
+  },
+  {
+   "i": 576,
+   "name": "Slice 49 Attack"
+  },
+  {
+   "i": 577,
+   "name": "Slice 50 Attack"
+  },
+  {
+   "i": 578,
+   "name": "Slice 51 Attack"
+  },
+  {
+   "i": 579,
+   "name": "Slice 52 Attack"
+  },
+  {
+   "i": 580,
+   "name": "Slice 53 Attack"
+  },
+  {
+   "i": 581,
+   "name": "Slice 54 Attack"
+  },
+  {
+   "i": 582,
+   "name": "Slice 55 Attack"
+  },
+  {
+   "i": 583,
+   "name": "Slice 56 Attack"
+  },
+  {
+   "i": 584,
+   "name": "Slice 57 Attack"
+  },
+  {
+   "i": 585,
+   "name": "Slice 58 Attack"
+  },
+  {
+   "i": 586,
+   "name": "Slice 59 Attack"
+  },
+  {
+   "i": 587,
+   "name": "Slice 60 Attack"
+  },
+  {
+   "i": 588,
+   "name": "Slice 61 Attack"
+  },
+  {
+   "i": 589,
+   "name": "Slice 62 Attack"
+  },
+  {
+   "i": 590,
+   "name": "Slice 63 Attack"
+  },
+  {
+   "i": 591,
+   "name": "Slice 64 Attack"
+  },
+  {
+   "i": 592,
+   "name": "Slice 65 Attack"
+  },
+  {
+   "i": 593,
+   "name": "Slice 66 Attack"
+  },
+  {
+   "i": 594,
+   "name": "Slice 67 Attack"
+  },
+  {
+   "i": 595,
+   "name": "Slice 68 Attack"
+  },
+  {
+   "i": 596,
+   "name": "Slice 69 Attack"
+  },
+  {
+   "i": 597,
+   "name": "Slice 70 Attack"
+  },
+  {
+   "i": 598,
+   "name": "Slice 71 Attack"
+  },
+  {
+   "i": 599,
+   "name": "Slice 72 Attack"
+  },
+  {
+   "i": 600,
+   "name": "Slice 73 Attack"
+  },
+  {
+   "i": 601,
+   "name": "Slice 74 Attack"
+  },
+  {
+   "i": 602,
+   "name": "Slice 75 Attack"
+  },
+  {
+   "i": 603,
+   "name": "Slice 76 Attack"
+  },
+  {
+   "i": 604,
+   "name": "Slice 77 Attack"
+  },
+  {
+   "i": 605,
+   "name": "Slice 78 Attack"
+  },
+  {
+   "i": 606,
+   "name": "Slice 79 Attack"
+  },
+  {
+   "i": 607,
+   "name": "Slice 80 Attack"
+  },
+  {
+   "i": 608,
+   "name": "Slice 81 Attack"
+  },
+  {
+   "i": 609,
+   "name": "Slice 82 Attack"
+  },
+  {
+   "i": 610,
+   "name": "Slice 83 Attack"
+  },
+  {
+   "i": 611,
+   "name": "Slice 84 Attack"
+  },
+  {
+   "i": 612,
+   "name": "Slice 85 Attack"
+  },
+  {
+   "i": 613,
+   "name": "Slice 86 Attack"
+  },
+  {
+   "i": 614,
+   "name": "Slice 87 Attack"
+  },
+  {
+   "i": 615,
+   "name": "Slice 88 Attack"
+  },
+  {
+   "i": 616,
+   "name": "Slice 89 Attack"
+  },
+  {
+   "i": 617,
+   "name": "Slice 90 Attack"
+  },
+  {
+   "i": 618,
+   "name": "Slice 91 Attack"
+  },
+  {
+   "i": 619,
+   "name": "Slice 92 Attack"
+  },
+  {
+   "i": 620,
+   "name": "Slice 93 Attack"
+  },
+  {
+   "i": 621,
+   "name": "Slice 94 Attack"
+  },
+  {
+   "i": 622,
+   "name": "Slice 95 Attack"
+  },
+  {
+   "i": 623,
+   "name": "Slice 96 Attack"
+  },
+  {
+   "i": 624,
+   "name": "Slice 97 Attack"
+  },
+  {
+   "i": 625,
+   "name": "Slice 98 Attack"
+  },
+  {
+   "i": 626,
+   "name": "Slice 99 Attack"
+  },
+  {
+   "i": 627,
+   "name": "Slice 100 Attack"
+  },
+  {
+   "i": 628,
+   "name": "Slice 101 Attack"
+  },
+  {
+   "i": 629,
+   "name": "Slice 102 Attack"
+  },
+  {
+   "i": 630,
+   "name": "Slice 103 Attack"
+  },
+  {
+   "i": 631,
+   "name": "Slice 104 Attack"
+  },
+  {
+   "i": 632,
+   "name": "Slice 105 Attack"
+  },
+  {
+   "i": 633,
+   "name": "Slice 106 Attack"
+  },
+  {
+   "i": 634,
+   "name": "Slice 107 Attack"
+  },
+  {
+   "i": 635,
+   "name": "Slice 108 Attack"
+  },
+  {
+   "i": 636,
+   "name": "Slice 109 Attack"
+  },
+  {
+   "i": 637,
+   "name": "Slice 110 Attack"
+  },
+  {
+   "i": 638,
+   "name": "Slice 111 Attack"
+  },
+  {
+   "i": 639,
+   "name": "Slice 112 Attack"
+  },
+  {
+   "i": 640,
+   "name": "Slice 113 Attack"
+  },
+  {
+   "i": 641,
+   "name": "Slice 114 Attack"
+  },
+  {
+   "i": 642,
+   "name": "Slice 115 Attack"
+  },
+  {
+   "i": 643,
+   "name": "Slice 116 Attack"
+  },
+  {
+   "i": 644,
+   "name": "Slice 117 Attack"
+  },
+  {
+   "i": 645,
+   "name": "Slice 118 Attack"
+  },
+  {
+   "i": 646,
+   "name": "Slice 119 Attack"
+  },
+  {
+   "i": 647,
+   "name": "Slice 120 Attack"
+  },
+  {
+   "i": 648,
+   "name": "Slice 121 Attack"
+  },
+  {
+   "i": 649,
+   "name": "Slice 122 Attack"
+  },
+  {
+   "i": 650,
+   "name": "Slice 123 Attack"
+  },
+  {
+   "i": 651,
+   "name": "Slice 124 Attack"
+  },
+  {
+   "i": 652,
+   "name": "Slice 125 Attack"
+  },
+  {
+   "i": 653,
+   "name": "Slice 126 Attack"
+  },
+  {
+   "i": 654,
+   "name": "Slice 127 Attack"
+  },
+  {
+   "i": 655,
+   "name": "Slice 128 Attack"
+  },
+  {
+   "i": 656,
+   "name": "Slice 1 Release"
+  },
+  {
+   "i": 657,
+   "name": "Slice 2 Release"
+  },
+  {
+   "i": 658,
+   "name": "Slice 3 Release"
+  },
+  {
+   "i": 659,
+   "name": "Slice 4 Release"
+  },
+  {
+   "i": 660,
+   "name": "Slice 5 Release"
+  },
+  {
+   "i": 661,
+   "name": "Slice 6 Release"
+  },
+  {
+   "i": 662,
+   "name": "Slice 7 Release"
+  },
+  {
+   "i": 663,
+   "name": "Slice 8 Release"
+  },
+  {
+   "i": 664,
+   "name": "Slice 9 Release"
+  },
+  {
+   "i": 665,
+   "name": "Slice 10 Release"
+  },
+  {
+   "i": 666,
+   "name": "Slice 11 Release"
+  },
+  {
+   "i": 667,
+   "name": "Slice 12 Release"
+  },
+  {
+   "i": 668,
+   "name": "Slice 13 Release"
+  },
+  {
+   "i": 669,
+   "name": "Slice 14 Release"
+  },
+  {
+   "i": 670,
+   "name": "Slice 15 Release"
+  },
+  {
+   "i": 671,
+   "name": "Slice 16 Release"
+  },
+  {
+   "i": 672,
+   "name": "Slice 17 Release"
+  },
+  {
+   "i": 673,
+   "name": "Slice 18 Release"
+  },
+  {
+   "i": 674,
+   "name": "Slice 19 Release"
+  },
+  {
+   "i": 675,
+   "name": "Slice 20 Release"
+  },
+  {
+   "i": 676,
+   "name": "Slice 21 Release"
+  },
+  {
+   "i": 677,
+   "name": "Slice 22 Release"
+  },
+  {
+   "i": 678,
+   "name": "Slice 23 Release"
+  },
+  {
+   "i": 679,
+   "name": "Slice 24 Release"
+  },
+  {
+   "i": 680,
+   "name": "Slice 25 Release"
+  },
+  {
+   "i": 681,
+   "name": "Slice 26 Release"
+  },
+  {
+   "i": 682,
+   "name": "Slice 27 Release"
+  },
+  {
+   "i": 683,
+   "name": "Slice 28 Release"
+  },
+  {
+   "i": 684,
+   "name": "Slice 29 Release"
+  },
+  {
+   "i": 685,
+   "name": "Slice 30 Release"
+  },
+  {
+   "i": 686,
+   "name": "Slice 31 Release"
+  },
+  {
+   "i": 687,
+   "name": "Slice 32 Release"
+  },
+  {
+   "i": 688,
+   "name": "Slice 33 Release"
+  },
+  {
+   "i": 689,
+   "name": "Slice 34 Release"
+  },
+  {
+   "i": 690,
+   "name": "Slice 35 Release"
+  },
+  {
+   "i": 691,
+   "name": "Slice 36 Release"
+  },
+  {
+   "i": 692,
+   "name": "Slice 37 Release"
+  },
+  {
+   "i": 693,
+   "name": "Slice 38 Release"
+  },
+  {
+   "i": 694,
+   "name": "Slice 39 Release"
+  },
+  {
+   "i": 695,
+   "name": "Slice 40 Release"
+  },
+  {
+   "i": 696,
+   "name": "Slice 41 Release"
+  },
+  {
+   "i": 697,
+   "name": "Slice 42 Release"
+  },
+  {
+   "i": 698,
+   "name": "Slice 43 Release"
+  },
+  {
+   "i": 699,
+   "name": "Slice 44 Release"
+  },
+  {
+   "i": 700,
+   "name": "Slice 45 Release"
+  },
+  {
+   "i": 701,
+   "name": "Slice 46 Release"
+  },
+  {
+   "i": 702,
+   "name": "Slice 47 Release"
+  },
+  {
+   "i": 703,
+   "name": "Slice 48 Release"
+  },
+  {
+   "i": 704,
+   "name": "Slice 49 Release"
+  },
+  {
+   "i": 705,
+   "name": "Slice 50 Release"
+  },
+  {
+   "i": 706,
+   "name": "Slice 51 Release"
+  },
+  {
+   "i": 707,
+   "name": "Slice 52 Release"
+  },
+  {
+   "i": 708,
+   "name": "Slice 53 Release"
+  },
+  {
+   "i": 709,
+   "name": "Slice 54 Release"
+  },
+  {
+   "i": 710,
+   "name": "Slice 55 Release"
+  },
+  {
+   "i": 711,
+   "name": "Slice 56 Release"
+  },
+  {
+   "i": 712,
+   "name": "Slice 57 Release"
+  },
+  {
+   "i": 713,
+   "name": "Slice 58 Release"
+  },
+  {
+   "i": 714,
+   "name": "Slice 59 Release"
+  },
+  {
+   "i": 715,
+   "name": "Slice 60 Release"
+  },
+  {
+   "i": 716,
+   "name": "Slice 61 Release"
+  },
+  {
+   "i": 717,
+   "name": "Slice 62 Release"
+  },
+  {
+   "i": 718,
+   "name": "Slice 63 Release"
+  },
+  {
+   "i": 719,
+   "name": "Slice 64 Release"
+  },
+  {
+   "i": 720,
+   "name": "Slice 65 Release"
+  },
+  {
+   "i": 721,
+   "name": "Slice 66 Release"
+  },
+  {
+   "i": 722,
+   "name": "Slice 67 Release"
+  },
+  {
+   "i": 723,
+   "name": "Slice 68 Release"
+  },
+  {
+   "i": 724,
+   "name": "Slice 69 Release"
+  },
+  {
+   "i": 725,
+   "name": "Slice 70 Release"
+  },
+  {
+   "i": 726,
+   "name": "Slice 71 Release"
+  },
+  {
+   "i": 727,
+   "name": "Slice 72 Release"
+  },
+  {
+   "i": 728,
+   "name": "Slice 73 Release"
+  },
+  {
+   "i": 729,
+   "name": "Slice 74 Release"
+  },
+  {
+   "i": 730,
+   "name": "Slice 75 Release"
+  },
+  {
+   "i": 731,
+   "name": "Slice 76 Release"
+  },
+  {
+   "i": 732,
+   "name": "Slice 77 Release"
+  },
+  {
+   "i": 733,
+   "name": "Slice 78 Release"
+  },
+  {
+   "i": 734,
+   "name": "Slice 79 Release"
+  },
+  {
+   "i": 735,
+   "name": "Slice 80 Release"
+  },
+  {
+   "i": 736,
+   "name": "Slice 81 Release"
+  },
+  {
+   "i": 737,
+   "name": "Slice 82 Release"
+  },
+  {
+   "i": 738,
+   "name": "Slice 83 Release"
+  },
+  {
+   "i": 739,
+   "name": "Slice 84 Release"
+  },
+  {
+   "i": 740,
+   "name": "Slice 85 Release"
+  },
+  {
+   "i": 741,
+   "name": "Slice 86 Release"
+  },
+  {
+   "i": 742,
+   "name": "Slice 87 Release"
+  },
+  {
+   "i": 743,
+   "name": "Slice 88 Release"
+  },
+  {
+   "i": 744,
+   "name": "Slice 89 Release"
+  },
+  {
+   "i": 745,
+   "name": "Slice 90 Release"
+  },
+  {
+   "i": 746,
+   "name": "Slice 91 Release"
+  },
+  {
+   "i": 747,
+   "name": "Slice 92 Release"
+  },
+  {
+   "i": 748,
+   "name": "Slice 93 Release"
+  },
+  {
+   "i": 749,
+   "name": "Slice 94 Release"
+  },
+  {
+   "i": 750,
+   "name": "Slice 95 Release"
+  },
+  {
+   "i": 751,
+   "name": "Slice 96 Release"
+  },
+  {
+   "i": 752,
+   "name": "Slice 97 Release"
+  },
+  {
+   "i": 753,
+   "name": "Slice 98 Release"
+  },
+  {
+   "i": 754,
+   "name": "Slice 99 Release"
+  },
+  {
+   "i": 755,
+   "name": "Slice 100 Release"
+  },
+  {
+   "i": 756,
+   "name": "Slice 101 Release"
+  },
+  {
+   "i": 757,
+   "name": "Slice 102 Release"
+  },
+  {
+   "i": 758,
+   "name": "Slice 103 Release"
+  },
+  {
+   "i": 759,
+   "name": "Slice 104 Release"
+  },
+  {
+   "i": 760,
+   "name": "Slice 105 Release"
+  },
+  {
+   "i": 761,
+   "name": "Slice 106 Release"
+  },
+  {
+   "i": 762,
+   "name": "Slice 107 Release"
+  },
+  {
+   "i": 763,
+   "name": "Slice 108 Release"
+  },
+  {
+   "i": 764,
+   "name": "Slice 109 Release"
+  },
+  {
+   "i": 765,
+   "name": "Slice 110 Release"
+  },
+  {
+   "i": 766,
+   "name": "Slice 111 Release"
+  },
+  {
+   "i": 767,
+   "name": "Slice 112 Release"
+  },
+  {
+   "i": 768,
+   "name": "Slice 113 Release"
+  },
+  {
+   "i": 769,
+   "name": "Slice 114 Release"
+  },
+  {
+   "i": 770,
+   "name": "Slice 115 Release"
+  },
+  {
+   "i": 771,
+   "name": "Slice 116 Release"
+  },
+  {
+   "i": 772,
+   "name": "Slice 117 Release"
+  },
+  {
+   "i": 773,
+   "name": "Slice 118 Release"
+  },
+  {
+   "i": 774,
+   "name": "Slice 119 Release"
+  },
+  {
+   "i": 775,
+   "name": "Slice 120 Release"
+  },
+  {
+   "i": 776,
+   "name": "Slice 121 Release"
+  },
+  {
+   "i": 777,
+   "name": "Slice 122 Release"
+  },
+  {
+   "i": 778,
+   "name": "Slice 123 Release"
+  },
+  {
+   "i": 779,
+   "name": "Slice 124 Release"
+  },
+  {
+   "i": 780,
+   "name": "Slice 125 Release"
+  },
+  {
+   "i": 781,
+   "name": "Slice 126 Release"
+  },
+  {
+   "i": 782,
+   "name": "Slice 127 Release"
+  },
+  {
+   "i": 783,
+   "name": "Slice 128 Release"
+  },
+  {
+   "i": 784,
+   "name": "Slice 1 Cutoff"
+  },
+  {
+   "i": 785,
+   "name": "Slice 2 Cutoff"
+  },
+  {
+   "i": 786,
+   "name": "Slice 3 Cutoff"
+  },
+  {
+   "i": 787,
+   "name": "Slice 4 Cutoff"
+  },
+  {
+   "i": 788,
+   "name": "Slice 5 Cutoff"
+  },
+  {
+   "i": 789,
+   "name": "Slice 6 Cutoff"
+  },
+  {
+   "i": 790,
+   "name": "Slice 7 Cutoff"
+  },
+  {
+   "i": 791,
+   "name": "Slice 8 Cutoff"
+  },
+  {
+   "i": 792,
+   "name": "Slice 9 Cutoff"
+  },
+  {
+   "i": 793,
+   "name": "Slice 10 Cutoff"
+  },
+  {
+   "i": 794,
+   "name": "Slice 11 Cutoff"
+  },
+  {
+   "i": 795,
+   "name": "Slice 12 Cutoff"
+  },
+  {
+   "i": 796,
+   "name": "Slice 13 Cutoff"
+  },
+  {
+   "i": 797,
+   "name": "Slice 14 Cutoff"
+  },
+  {
+   "i": 798,
+   "name": "Slice 15 Cutoff"
+  },
+  {
+   "i": 799,
+   "name": "Slice 16 Cutoff"
+  },
+  {
+   "i": 800,
+   "name": "Slice 17 Cutoff"
+  },
+  {
+   "i": 801,
+   "name": "Slice 18 Cutoff"
+  },
+  {
+   "i": 802,
+   "name": "Slice 19 Cutoff"
+  },
+  {
+   "i": 803,
+   "name": "Slice 20 Cutoff"
+  },
+  {
+   "i": 804,
+   "name": "Slice 21 Cutoff"
+  },
+  {
+   "i": 805,
+   "name": "Slice 22 Cutoff"
+  },
+  {
+   "i": 806,
+   "name": "Slice 23 Cutoff"
+  },
+  {
+   "i": 807,
+   "name": "Slice 24 Cutoff"
+  },
+  {
+   "i": 808,
+   "name": "Slice 25 Cutoff"
+  },
+  {
+   "i": 809,
+   "name": "Slice 26 Cutoff"
+  },
+  {
+   "i": 810,
+   "name": "Slice 27 Cutoff"
+  },
+  {
+   "i": 811,
+   "name": "Slice 28 Cutoff"
+  },
+  {
+   "i": 812,
+   "name": "Slice 29 Cutoff"
+  },
+  {
+   "i": 813,
+   "name": "Slice 30 Cutoff"
+  },
+  {
+   "i": 814,
+   "name": "Slice 31 Cutoff"
+  },
+  {
+   "i": 815,
+   "name": "Slice 32 Cutoff"
+  },
+  {
+   "i": 816,
+   "name": "Slice 33 Cutoff"
+  },
+  {
+   "i": 817,
+   "name": "Slice 34 Cutoff"
+  },
+  {
+   "i": 818,
+   "name": "Slice 35 Cutoff"
+  },
+  {
+   "i": 819,
+   "name": "Slice 36 Cutoff"
+  },
+  {
+   "i": 820,
+   "name": "Slice 37 Cutoff"
+  },
+  {
+   "i": 821,
+   "name": "Slice 38 Cutoff"
+  },
+  {
+   "i": 822,
+   "name": "Slice 39 Cutoff"
+  },
+  {
+   "i": 823,
+   "name": "Slice 40 Cutoff"
+  },
+  {
+   "i": 824,
+   "name": "Slice 41 Cutoff"
+  },
+  {
+   "i": 825,
+   "name": "Slice 42 Cutoff"
+  },
+  {
+   "i": 826,
+   "name": "Slice 43 Cutoff"
+  },
+  {
+   "i": 827,
+   "name": "Slice 44 Cutoff"
+  },
+  {
+   "i": 828,
+   "name": "Slice 45 Cutoff"
+  },
+  {
+   "i": 829,
+   "name": "Slice 46 Cutoff"
+  },
+  {
+   "i": 830,
+   "name": "Slice 47 Cutoff"
+  },
+  {
+   "i": 831,
+   "name": "Slice 48 Cutoff"
+  },
+  {
+   "i": 832,
+   "name": "Slice 49 Cutoff"
+  },
+  {
+   "i": 833,
+   "name": "Slice 50 Cutoff"
+  },
+  {
+   "i": 834,
+   "name": "Slice 51 Cutoff"
+  },
+  {
+   "i": 835,
+   "name": "Slice 52 Cutoff"
+  },
+  {
+   "i": 836,
+   "name": "Slice 53 Cutoff"
+  },
+  {
+   "i": 837,
+   "name": "Slice 54 Cutoff"
+  },
+  {
+   "i": 838,
+   "name": "Slice 55 Cutoff"
+  },
+  {
+   "i": 839,
+   "name": "Slice 56 Cutoff"
+  },
+  {
+   "i": 840,
+   "name": "Slice 57 Cutoff"
+  },
+  {
+   "i": 841,
+   "name": "Slice 58 Cutoff"
+  },
+  {
+   "i": 842,
+   "name": "Slice 59 Cutoff"
+  },
+  {
+   "i": 843,
+   "name": "Slice 60 Cutoff"
+  },
+  {
+   "i": 844,
+   "name": "Slice 61 Cutoff"
+  },
+  {
+   "i": 845,
+   "name": "Slice 62 Cutoff"
+  },
+  {
+   "i": 846,
+   "name": "Slice 63 Cutoff"
+  },
+  {
+   "i": 847,
+   "name": "Slice 64 Cutoff"
+  },
+  {
+   "i": 848,
+   "name": "Slice 65 Cutoff"
+  },
+  {
+   "i": 849,
+   "name": "Slice 66 Cutoff"
+  },
+  {
+   "i": 850,
+   "name": "Slice 67 Cutoff"
+  },
+  {
+   "i": 851,
+   "name": "Slice 68 Cutoff"
+  },
+  {
+   "i": 852,
+   "name": "Slice 69 Cutoff"
+  },
+  {
+   "i": 853,
+   "name": "Slice 70 Cutoff"
+  },
+  {
+   "i": 854,
+   "name": "Slice 71 Cutoff"
+  },
+  {
+   "i": 855,
+   "name": "Slice 72 Cutoff"
+  },
+  {
+   "i": 856,
+   "name": "Slice 73 Cutoff"
+  },
+  {
+   "i": 857,
+   "name": "Slice 74 Cutoff"
+  },
+  {
+   "i": 858,
+   "name": "Slice 75 Cutoff"
+  },
+  {
+   "i": 859,
+   "name": "Slice 76 Cutoff"
+  },
+  {
+   "i": 860,
+   "name": "Slice 77 Cutoff"
+  },
+  {
+   "i": 861,
+   "name": "Slice 78 Cutoff"
+  },
+  {
+   "i": 862,
+   "name": "Slice 79 Cutoff"
+  },
+  {
+   "i": 863,
+   "name": "Slice 80 Cutoff"
+  },
+  {
+   "i": 864,
+   "name": "Slice 81 Cutoff"
+  },
+  {
+   "i": 865,
+   "name": "Slice 82 Cutoff"
+  },
+  {
+   "i": 866,
+   "name": "Slice 83 Cutoff"
+  },
+  {
+   "i": 867,
+   "name": "Slice 84 Cutoff"
+  },
+  {
+   "i": 868,
+   "name": "Slice 85 Cutoff"
+  },
+  {
+   "i": 869,
+   "name": "Slice 86 Cutoff"
+  },
+  {
+   "i": 870,
+   "name": "Slice 87 Cutoff"
+  },
+  {
+   "i": 871,
+   "name": "Slice 88 Cutoff"
+  },
+  {
+   "i": 872,
+   "name": "Slice 89 Cutoff"
+  },
+  {
+   "i": 873,
+   "name": "Slice 90 Cutoff"
+  },
+  {
+   "i": 874,
+   "name": "Slice 91 Cutoff"
+  },
+  {
+   "i": 875,
+   "name": "Slice 92 Cutoff"
+  },
+  {
+   "i": 876,
+   "name": "Slice 93 Cutoff"
+  },
+  {
+   "i": 877,
+   "name": "Slice 94 Cutoff"
+  },
+  {
+   "i": 878,
+   "name": "Slice 95 Cutoff"
+  },
+  {
+   "i": 879,
+   "name": "Slice 96 Cutoff"
+  },
+  {
+   "i": 880,
+   "name": "Slice 97 Cutoff"
+  },
+  {
+   "i": 881,
+   "name": "Slice 98 Cutoff"
+  },
+  {
+   "i": 882,
+   "name": "Slice 99 Cutoff"
+  },
+  {
+   "i": 883,
+   "name": "Slice 100 Cutoff"
+  },
+  {
+   "i": 884,
+   "name": "Slice 101 Cutoff"
+  },
+  {
+   "i": 885,
+   "name": "Slice 102 Cutoff"
+  },
+  {
+   "i": 886,
+   "name": "Slice 103 Cutoff"
+  },
+  {
+   "i": 887,
+   "name": "Slice 104 Cutoff"
+  },
+  {
+   "i": 888,
+   "name": "Slice 105 Cutoff"
+  },
+  {
+   "i": 889,
+   "name": "Slice 106 Cutoff"
+  },
+  {
+   "i": 890,
+   "name": "Slice 107 Cutoff"
+  },
+  {
+   "i": 891,
+   "name": "Slice 108 Cutoff"
+  },
+  {
+   "i": 892,
+   "name": "Slice 109 Cutoff"
+  },
+  {
+   "i": 893,
+   "name": "Slice 110 Cutoff"
+  },
+  {
+   "i": 894,
+   "name": "Slice 111 Cutoff"
+  },
+  {
+   "i": 895,
+   "name": "Slice 112 Cutoff"
+  },
+  {
+   "i": 896,
+   "name": "Slice 113 Cutoff"
+  },
+  {
+   "i": 897,
+   "name": "Slice 114 Cutoff"
+  },
+  {
+   "i": 898,
+   "name": "Slice 115 Cutoff"
+  },
+  {
+   "i": 899,
+   "name": "Slice 116 Cutoff"
+  },
+  {
+   "i": 900,
+   "name": "Slice 117 Cutoff"
+  },
+  {
+   "i": 901,
+   "name": "Slice 118 Cutoff"
+  },
+  {
+   "i": 902,
+   "name": "Slice 119 Cutoff"
+  },
+  {
+   "i": 903,
+   "name": "Slice 120 Cutoff"
+  },
+  {
+   "i": 904,
+   "name": "Slice 121 Cutoff"
+  },
+  {
+   "i": 905,
+   "name": "Slice 122 Cutoff"
+  },
+  {
+   "i": 906,
+   "name": "Slice 123 Cutoff"
+  },
+  {
+   "i": 907,
+   "name": "Slice 124 Cutoff"
+  },
+  {
+   "i": 908,
+   "name": "Slice 125 Cutoff"
+  },
+  {
+   "i": 909,
+   "name": "Slice 126 Cutoff"
+  },
+  {
+   "i": 910,
+   "name": "Slice 127 Cutoff"
+  },
+  {
+   "i": 911,
+   "name": "Slice 128 Cutoff"
+  },
+  {
+   "i": 912,
+   "name": "Slice 1 Res"
+  },
+  {
+   "i": 913,
+   "name": "Slice 2 Res"
+  },
+  {
+   "i": 914,
+   "name": "Slice 3 Res"
+  },
+  {
+   "i": 915,
+   "name": "Slice 4 Res"
+  },
+  {
+   "i": 916,
+   "name": "Slice 5 Res"
+  },
+  {
+   "i": 917,
+   "name": "Slice 6 Res"
+  },
+  {
+   "i": 918,
+   "name": "Slice 7 Res"
+  },
+  {
+   "i": 919,
+   "name": "Slice 8 Res"
+  },
+  {
+   "i": 920,
+   "name": "Slice 9 Res"
+  },
+  {
+   "i": 921,
+   "name": "Slice 10 Res"
+  },
+  {
+   "i": 922,
+   "name": "Slice 11 Res"
+  },
+  {
+   "i": 923,
+   "name": "Slice 12 Res"
+  },
+  {
+   "i": 924,
+   "name": "Slice 13 Res"
+  },
+  {
+   "i": 925,
+   "name": "Slice 14 Res"
+  },
+  {
+   "i": 926,
+   "name": "Slice 15 Res"
+  },
+  {
+   "i": 927,
+   "name": "Slice 16 Res"
+  },
+  {
+   "i": 928,
+   "name": "Slice 17 Res"
+  },
+  {
+   "i": 929,
+   "name": "Slice 18 Res"
+  },
+  {
+   "i": 930,
+   "name": "Slice 19 Res"
+  },
+  {
+   "i": 931,
+   "name": "Slice 20 Res"
+  },
+  {
+   "i": 932,
+   "name": "Slice 21 Res"
+  },
+  {
+   "i": 933,
+   "name": "Slice 22 Res"
+  },
+  {
+   "i": 934,
+   "name": "Slice 23 Res"
+  },
+  {
+   "i": 935,
+   "name": "Slice 24 Res"
+  },
+  {
+   "i": 936,
+   "name": "Slice 25 Res"
+  },
+  {
+   "i": 937,
+   "name": "Slice 26 Res"
+  },
+  {
+   "i": 938,
+   "name": "Slice 27 Res"
+  },
+  {
+   "i": 939,
+   "name": "Slice 28 Res"
+  },
+  {
+   "i": 940,
+   "name": "Slice 29 Res"
+  },
+  {
+   "i": 941,
+   "name": "Slice 30 Res"
+  },
+  {
+   "i": 942,
+   "name": "Slice 31 Res"
+  },
+  {
+   "i": 943,
+   "name": "Slice 32 Res"
+  },
+  {
+   "i": 944,
+   "name": "Slice 33 Res"
+  },
+  {
+   "i": 945,
+   "name": "Slice 34 Res"
+  },
+  {
+   "i": 946,
+   "name": "Slice 35 Res"
+  },
+  {
+   "i": 947,
+   "name": "Slice 36 Res"
+  },
+  {
+   "i": 948,
+   "name": "Slice 37 Res"
+  },
+  {
+   "i": 949,
+   "name": "Slice 38 Res"
+  },
+  {
+   "i": 950,
+   "name": "Slice 39 Res"
+  },
+  {
+   "i": 951,
+   "name": "Slice 40 Res"
+  },
+  {
+   "i": 952,
+   "name": "Slice 41 Res"
+  },
+  {
+   "i": 953,
+   "name": "Slice 42 Res"
+  },
+  {
+   "i": 954,
+   "name": "Slice 43 Res"
+  },
+  {
+   "i": 955,
+   "name": "Slice 44 Res"
+  },
+  {
+   "i": 956,
+   "name": "Slice 45 Res"
+  },
+  {
+   "i": 957,
+   "name": "Slice 46 Res"
+  },
+  {
+   "i": 958,
+   "name": "Slice 47 Res"
+  },
+  {
+   "i": 959,
+   "name": "Slice 48 Res"
+  },
+  {
+   "i": 960,
+   "name": "Slice 49 Res"
+  },
+  {
+   "i": 961,
+   "name": "Slice 50 Res"
+  },
+  {
+   "i": 962,
+   "name": "Slice 51 Res"
+  },
+  {
+   "i": 963,
+   "name": "Slice 52 Res"
+  },
+  {
+   "i": 964,
+   "name": "Slice 53 Res"
+  },
+  {
+   "i": 965,
+   "name": "Slice 54 Res"
+  },
+  {
+   "i": 966,
+   "name": "Slice 55 Res"
+  },
+  {
+   "i": 967,
+   "name": "Slice 56 Res"
+  },
+  {
+   "i": 968,
+   "name": "Slice 57 Res"
+  },
+  {
+   "i": 969,
+   "name": "Slice 58 Res"
+  },
+  {
+   "i": 970,
+   "name": "Slice 59 Res"
+  },
+  {
+   "i": 971,
+   "name": "Slice 60 Res"
+  },
+  {
+   "i": 972,
+   "name": "Slice 61 Res"
+  },
+  {
+   "i": 973,
+   "name": "Slice 62 Res"
+  },
+  {
+   "i": 974,
+   "name": "Slice 63 Res"
+  },
+  {
+   "i": 975,
+   "name": "Slice 64 Res"
+  },
+  {
+   "i": 976,
+   "name": "Slice 65 Res"
+  },
+  {
+   "i": 977,
+   "name": "Slice 66 Res"
+  },
+  {
+   "i": 978,
+   "name": "Slice 67 Res"
+  },
+  {
+   "i": 979,
+   "name": "Slice 68 Res"
+  },
+  {
+   "i": 980,
+   "name": "Slice 69 Res"
+  },
+  {
+   "i": 981,
+   "name": "Slice 70 Res"
+  },
+  {
+   "i": 982,
+   "name": "Slice 71 Res"
+  },
+  {
+   "i": 983,
+   "name": "Slice 72 Res"
+  },
+  {
+   "i": 984,
+   "name": "Slice 73 Res"
+  },
+  {
+   "i": 985,
+   "name": "Slice 74 Res"
+  },
+  {
+   "i": 986,
+   "name": "Slice 75 Res"
+  },
+  {
+   "i": 987,
+   "name": "Slice 76 Res"
+  },
+  {
+   "i": 988,
+   "name": "Slice 77 Res"
+  },
+  {
+   "i": 989,
+   "name": "Slice 78 Res"
+  },
+  {
+   "i": 990,
+   "name": "Slice 79 Res"
+  },
+  {
+   "i": 991,
+   "name": "Slice 80 Res"
+  },
+  {
+   "i": 992,
+   "name": "Slice 81 Res"
+  },
+  {
+   "i": 993,
+   "name": "Slice 82 Res"
+  },
+  {
+   "i": 994,
+   "name": "Slice 83 Res"
+  },
+  {
+   "i": 995,
+   "name": "Slice 84 Res"
+  },
+  {
+   "i": 996,
+   "name": "Slice 85 Res"
+  },
+  {
+   "i": 997,
+   "name": "Slice 86 Res"
+  },
+  {
+   "i": 998,
+   "name": "Slice 87 Res"
+  },
+  {
+   "i": 999,
+   "name": "Slice 88 Res"
+  },
+  {
+   "i": 1000,
+   "name": "Slice 89 Res"
+  },
+  {
+   "i": 1001,
+   "name": "Slice 90 Res"
+  },
+  {
+   "i": 1002,
+   "name": "Slice 91 Res"
+  },
+  {
+   "i": 1003,
+   "name": "Slice 92 Res"
+  },
+  {
+   "i": 1004,
+   "name": "Slice 93 Res"
+  },
+  {
+   "i": 1005,
+   "name": "Slice 94 Res"
+  },
+  {
+   "i": 1006,
+   "name": "Slice 95 Res"
+  },
+  {
+   "i": 1007,
+   "name": "Slice 96 Res"
+  },
+  {
+   "i": 1008,
+   "name": "Slice 97 Res"
+  },
+  {
+   "i": 1009,
+   "name": "Slice 98 Res"
+  },
+  {
+   "i": 1010,
+   "name": "Slice 99 Res"
+  },
+  {
+   "i": 1011,
+   "name": "Slice 100 Res"
+  },
+  {
+   "i": 1012,
+   "name": "Slice 101 Res"
+  },
+  {
+   "i": 1013,
+   "name": "Slice 102 Res"
+  },
+  {
+   "i": 1014,
+   "name": "Slice 103 Res"
+  },
+  {
+   "i": 1015,
+   "name": "Slice 104 Res"
+  },
+  {
+   "i": 1016,
+   "name": "Slice 105 Res"
+  },
+  {
+   "i": 1017,
+   "name": "Slice 106 Res"
+  },
+  {
+   "i": 1018,
+   "name": "Slice 107 Res"
+  },
+  {
+   "i": 1019,
+   "name": "Slice 108 Res"
+  },
+  {
+   "i": 1020,
+   "name": "Slice 109 Res"
+  },
+  {
+   "i": 1021,
+   "name": "Slice 110 Res"
+  },
+  {
+   "i": 1022,
+   "name": "Slice 111 Res"
+  },
+  {
+   "i": 1023,
+   "name": "Slice 112 Res"
+  },
+  {
+   "i": 1024,
+   "name": "Slice 113 Res"
+  },
+  {
+   "i": 1025,
+   "name": "Slice 114 Res"
+  },
+  {
+   "i": 1026,
+   "name": "Slice 115 Res"
+  },
+  {
+   "i": 1027,
+   "name": "Slice 116 Res"
+  },
+  {
+   "i": 1028,
+   "name": "Slice 117 Res"
+  },
+  {
+   "i": 1029,
+   "name": "Slice 118 Res"
+  },
+  {
+   "i": 1030,
+   "name": "Slice 119 Res"
+  },
+  {
+   "i": 1031,
+   "name": "Slice 120 Res"
+  },
+  {
+   "i": 1032,
+   "name": "Slice 121 Res"
+  },
+  {
+   "i": 1033,
+   "name": "Slice 122 Res"
+  },
+  {
+   "i": 1034,
+   "name": "Slice 123 Res"
+  },
+  {
+   "i": 1035,
+   "name": "Slice 124 Res"
+  },
+  {
+   "i": 1036,
+   "name": "Slice 125 Res"
+  },
+  {
+   "i": 1037,
+   "name": "Slice 126 Res"
+  },
+  {
+   "i": 1038,
+   "name": "Slice 127 Res"
+  },
+  {
+   "i": 1039,
+   "name": "Slice 128 Res"
+  }
+ ]
+}

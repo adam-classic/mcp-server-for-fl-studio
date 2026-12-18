@@ -1,0 +1,21 @@
+{
+ "plugin": "Fruity send",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 3,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Panning-Send"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärken-Send"
+  },
+  {
+   "i": 2,
+   "name": "Dry Pegel"
+  }
+ ]
+}

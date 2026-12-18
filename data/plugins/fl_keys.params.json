@@ -1,0 +1,69 @@
+{
+ "plugin": "FL Keys",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 15,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Decay"
+  },
+  {
+   "i": 1,
+   "name": "Release"
+  },
+  {
+   "i": 2,
+   "name": "Härte"
+  },
+  {
+   "i": 3,
+   "name": "Velocity zu Härte"
+  },
+  {
+   "i": 4,
+   "name": "Dämpfen"
+  },
+  {
+   "i": 5,
+   "name": "Velocity zu Dämpfen"
+  },
+  {
+   "i": 6,
+   "name": "Velocity Empfindlichkeit"
+  },
+  {
+   "i": 7,
+   "name": "Stereo"
+  },
+  {
+   "i": 8,
+   "name": "Stimmen"
+  },
+  {
+   "i": 9,
+   "name": "Verstimmen"
+  },
+  {
+   "i": 10,
+   "name": "Stretch"
+  },
+  {
+   "i": 11,
+   "name": "Höhen"
+  },
+  {
+   "i": 12,
+   "name": "Panning/Tremolo"
+  },
+  {
+   "i": 13,
+   "name": "LFO Rate"
+  },
+  {
+   "i": 14,
+   "name": "Übersteuern"
+  }
+ ]
+}

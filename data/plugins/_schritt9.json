@@ -1,0 +1,1235 @@
+{
+ "quelle": "Task 16 Step 9 (tests/abnahme/schritt9.py)",
+ "begonnen": "2026-11-17 01:02:44",
+ "karten": {
+  "3x_osc": {
+   "beginn": "2026-11-17 01:02:44",
+   "plugin": "3x Osc",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.3x_osc.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.9,
+   "status": "bestanden"
+  },
+  "autogun": {
+   "beginn": "2026-11-17 01:03:06",
+   "plugin": "Autogun",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.autogun.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.4,
+   "status": "bestanden"
+  },
+  "bassdrum": {
+   "beginn": "2026-11-17 01:03:25",
+   "plugin": "Bassdrum",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.bassdrum.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "beepmap": {
+   "beginn": "2026-11-17 01:03:45",
+   "plugin": "BeepMap",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.beepmap.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.3,
+   "status": "bestanden"
+  },
+  "boobass": {
+   "beginn": "2026-11-17 01:04:06",
+   "plugin": "BooBass",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.boobass.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.9,
+   "status": "bestanden"
+  },
+  "control_surface": {
+   "beginn": "2026-11-17 11:09:20",
+   "plugin": "Control Surface",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.control_surface.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.5,
+   "status": "bestanden"
+  },
+  "distructor": {
+   "beginn": "2026-11-17 11:09:42",
+   "plugin": "Distructor",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.distructor.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.3,
+   "status": "bestanden"
+  },
+  "drumpad": {
+   "beginn": "2026-11-17 01:05:07",
+   "plugin": "Drumpad",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.drumpad.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.5,
+   "status": "bestanden"
+  },
+  "edison": {
+   "beginn": "2026-11-17 11:10:03",
+   "plugin": "Edison",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.edison.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.7,
+   "status": "bestanden"
+  },
+  "effector": {
+   "beginn": "2026-11-17 11:10:25",
+   "plugin": "Effector",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.effector.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.9,
+   "status": "bestanden"
+  },
+  "emphasis": {
+   "beginn": "2026-11-17 11:10:47",
+   "plugin": "Emphasis",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.emphasis.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.8,
+   "status": "bestanden"
+  },
+  "emphasizer": {
+   "beginn": "2026-11-17 11:11:09",
+   "plugin": "Emphasizer",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.emphasizer.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.7,
+   "status": "bestanden"
+  },
+  "equo": {
+   "beginn": "2026-11-17 11:11:28",
+   "plugin": "EQUO",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.equo.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.6,
+   "status": "bestanden"
+  },
+  "fl_keys": {
+   "beginn": "2026-11-17 01:06:06",
+   "plugin": "FL Keys",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fl_keys.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.8,
+   "status": "bestanden"
+  },
+  "flex": {
+   "beginn": "2026-11-17 01:06:27",
+   "plugin": "FLEX",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.flex.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.6,
+   "status": "bestanden"
+  },
+  "fpc": {
+   "beginn": "2026-11-17 01:06:49",
+   "plugin": "FPC",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fpc.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.3,
+   "status": "bestanden"
+  },
+  "frequency_shifter": {
+   "beginn": "2026-11-17 11:11:49",
+   "plugin": "Frequency Shifter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.frequency_shifter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.8,
+   "status": "bestanden"
+  },
+  "frequency_splitter": {
+   "beginn": "2026-11-17 11:12:09",
+   "plugin": "Frequency Splitter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.frequency_splitter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.4,
+   "status": "bestanden"
+  },
+  "fruit_kick": {
+   "beginn": "2026-11-17 01:07:28",
+   "plugin": "Fruit kick",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruit_kick.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.9,
+   "status": "bestanden"
+  },
+  "fruity_balance": {
+   "beginn": "2026-11-17 11:12:29",
+   "plugin": "Fruity Balance",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_balance.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.5,
+   "status": "bestanden"
+  },
+  "fruity_blood_overdrive": {
+   "beginn": "2026-11-17 11:12:50",
+   "plugin": "Fruity Blood Overdrive",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_blood_overdrive.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.0,
+   "status": "bestanden"
+  },
+  "fruity_chorus": {
+   "beginn": "2026-11-17 11:13:11",
+   "plugin": "Fruity Chorus",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_chorus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ],
+    "plugin.fruity_chorus.klick.preset_auswaehlen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 27.9,
+   "status": "bestanden"
+  },
+  "fruity_compressor": {
+   "beginn": "2026-11-17 11:13:38",
+   "plugin": "Fruity Compressor",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_compressor.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ],
+    "plugin.fruity_compressor.klick.preset_auswaehlen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 29.9,
+   "status": "bestanden"
+  },
+  "fruity_convolver": {
+   "beginn": "2026-11-17 11:14:08",
+   "plugin": "Fruity Convolver",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_convolver.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.6,
+   "status": "bestanden"
+  },
+  "fruity_delay_2": {
+   "beginn": "2026-11-17 11:14:30",
+   "plugin": "Fruity delay 2",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_delay_2.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.8,
+   "status": "bestanden"
+  },
+  "fruity_delay_3": {
+   "beginn": "2026-11-17 11:14:50",
+   "plugin": "Fruity Delay 3",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_delay_3.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.9,
+   "status": "bestanden"
+  },
+  "fruity_delay_bank": {
+   "beginn": "2026-11-17 11:15:10",
+   "plugin": "Fruity delay bank",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_delay_bank.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.0,
+   "status": "bestanden"
+  },
+  "fruity_drumsynth_live": {
+   "beginn": "2026-11-17 01:08:53",
+   "plugin": "Fruity DrumSynth Live",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_drumsynth_live.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.2,
+   "status": "bestanden"
+  },
+  "fruity_dx10": {
+   "beginn": "2026-11-17 01:09:12",
+   "plugin": "Fruity DX10",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_dx10.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.7,
+   "status": "bestanden"
+  },
+  "fruity_envelope_controller": {
+   "beginn": "2026-11-17 01:09:32",
+   "plugin": "Fruity Envelope Controller",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_envelope_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "fruity_fast_dist": {
+   "beginn": "2026-11-17 11:15:31",
+   "plugin": "Fruity Fast Dist",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_fast_dist.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.0,
+   "status": "bestanden"
+  },
+  "fruity_filter": {
+   "beginn": "2026-11-17 11:15:52",
+   "plugin": "Fruity Filter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_filter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.2,
+   "status": "bestanden"
+  },
+  "fruity_flanger": {
+   "beginn": "2026-11-17 11:16:13",
+   "plugin": "Fruity Flanger",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_flanger.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.6,
+   "status": "bestanden"
+  },
+  "fruity_flangus": {
+   "beginn": "2026-11-17 11:16:34",
+   "plugin": "Fruity Flangus",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_flangus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.8,
+   "status": "bestanden"
+  },
+  "fruity_formula_controller": {
+   "beginn": "2026-11-17 11:16:56",
+   "plugin": "Fruity formula controller",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_formula_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.1,
+   "status": "bestanden"
+  },
+  "fruity_granulizer": {
+   "beginn": "2026-11-17 11:17:19",
+   "plugin": "Fruity granulizer",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_granulizer.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.5,
+   "status": "bestanden"
+  },
+  "fruity_keyboard_controller": {
+   "beginn": "2026-11-17 11:17:39",
+   "plugin": "Fruity Keyboard Controller",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_keyboard_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.5,
+   "status": "bestanden"
+  },
+  "fruity_limiter": {
+   "beginn": "2026-11-17 11:18:02",
+   "plugin": "Fruity Limiter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_limiter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ],
+    "plugin.fruity_limiter.klick.preset_auswaehlen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 29.1,
+   "status": "bestanden"
+  },
+  "fruity_love_philter": {
+   "beginn": "2026-11-17 11:18:31",
+   "plugin": "Fruity Love Philter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_love_philter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.7,
+   "status": "bestanden"
+  },
+  "fruity_multiband_compressor": {
+   "beginn": "2026-11-17 11:18:50",
+   "plugin": "Fruity Multiband Compressor",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_multiband_compressor.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.6,
+   "status": "bestanden"
+  },
+  "fruity_panomatic": {
+   "beginn": "2026-11-17 11:19:10",
+   "plugin": "Fruity PanOMatic",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_panomatic.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.5,
+   "status": "bestanden"
+  },
+  "fruity_parametric_eq": {
+   "beginn": "2026-11-17 11:19:30",
+   "plugin": "Fruity parametric EQ",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_parametric_eq.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.2,
+   "status": "bestanden"
+  },
+  "fruity_parametric_eq_2": {
+   "beginn": "2026-11-17 11:19:52",
+   "plugin": "Fruity parametric EQ 2",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_parametric_eq_2.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.9,
+   "status": "bestanden"
+  },
+  "fruity_peak_controller": {
+   "beginn": "2026-11-17 11:20:12",
+   "plugin": "Fruity peak controller",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_peak_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.3,
+   "status": "bestanden"
+  },
+  "fruity_phaser": {
+   "beginn": "2026-11-17 11:20:32",
+   "plugin": "Fruity Phaser",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_phaser.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.4,
+   "status": "bestanden"
+  },
+  "fruity_reeverb_2": {
+   "beginn": "2026-11-17 11:20:52",
+   "plugin": "Fruity Reeverb 2",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_reeverb_2.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "fruity_scratcher": {
+   "beginn": "2026-11-17 11:21:12",
+   "plugin": "Fruity Scratcher",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_scratcher.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.0,
+   "status": "bestanden"
+  },
+  "fruity_send": {
+   "beginn": "2026-11-17 11:21:32",
+   "plugin": "Fruity send",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_send.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.3,
+   "status": "bestanden"
+  },
+  "fruity_slicer": {
+   "beginn": "2026-11-17 11:21:53",
+   "plugin": "Fruity Slicer",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_slicer.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.1,
+   "status": "bestanden"
+  },
+  "fruity_slicer_2": {
+   "beginn": "2026-11-17 11:22:12",
+   "plugin": "Fruity Slicer 2",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_slicer_2.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.3,
+   "status": "bestanden"
+  },
+  "fruity_soft_clipper": {
+   "beginn": "2026-11-17 11:22:32",
+   "plugin": "Fruity soft clipper",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_soft_clipper.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.1,
+   "status": "bestanden"
+  },
+  "fruity_squeeze": {
+   "beginn": "2026-11-17 11:22:52",
+   "plugin": "Fruity Squeeze",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_squeeze.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.9,
+   "status": "bestanden"
+  },
+  "fruity_stereo_enhancer": {
+   "beginn": "2026-11-17 11:23:12",
+   "plugin": "Fruity Stereo Enhancer",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_stereo_enhancer.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "fruity_stereo_shaper": {
+   "beginn": "2026-11-17 11:23:32",
+   "plugin": "Fruity Stereo Shaper",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_stereo_shaper.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.7,
+   "status": "bestanden"
+  },
+  "fruity_vocoder": {
+   "beginn": "2026-11-17 11:23:53",
+   "plugin": "Fruity Vocoder",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_vocoder.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.1,
+   "status": "bestanden"
+  },
+  "fruity_voltage_controller": {
+   "beginn": "2026-11-17 11:24:13",
+   "plugin": "Fruity Voltage Controller",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_voltage_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.5,
+   "status": "bestanden"
+  },
+  "fruity_waveshaper": {
+   "beginn": "2026-11-17 11:24:33",
+   "plugin": "Fruity WaveShaper",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_waveshaper.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "fruity_x_y_controller": {
+   "beginn": "2026-11-17 11:24:53",
+   "plugin": "Fruity X-Y controller",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_x_y_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.3,
+   "status": "bestanden"
+  },
+  "fruity_x_y_z_controller": {
+   "beginn": "2026-11-17 11:25:12",
+   "plugin": "Fruity X-Y-Z Controller",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.fruity_x_y_z_controller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.4,
+   "status": "bestanden"
+  },
+  "gms": {
+   "beginn": "2026-11-17 11:25:33",
+   "plugin": "GMS",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.gms.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.9,
+   "status": "bestanden"
+  },
+  "gross_beat": {
+   "beginn": "2026-11-17 11:25:54",
+   "plugin": "Gross Beat",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.gross_beat.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.1,
+   "status": "bestanden"
+  },
+  "hardcore": {
+   "beginn": "2026-11-17 11:26:16",
+   "plugin": "Hardcore",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.hardcore.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 23.8,
+   "status": "bestanden"
+  },
+  "hyper_chorus": {
+   "beginn": "2026-11-17 11:26:39",
+   "plugin": "Hyper Chorus",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.hyper_chorus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.4,
+   "status": "bestanden"
+  },
+  "kepler": {
+   "beginn": "2026-11-17 11:27:01",
+   "plugin": "Kepler",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.kepler.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.9,
+   "status": "bestanden"
+  },
+  "low_lifter": {
+   "beginn": "2026-11-17 11:27:22",
+   "plugin": "Low Lifter",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.low_lifter.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.8,
+   "status": "bestanden"
+  },
+  "luxeverb": {
+   "beginn": "2026-11-17 11:27:42",
+   "plugin": "LuxeVerb",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.luxeverb.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 23.1,
+   "status": "bestanden"
+  },
+  "maximus": {
+   "beginn": "2026-11-17 11:28:06",
+   "plugin": "Maximus",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.maximus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.5,
+   "status": "bestanden"
+  },
+  "midi_out": {
+   "beginn": "2026-11-17 11:28:28",
+   "plugin": "MIDI Out",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.midi_out.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.5,
+   "status": "bestanden"
+  },
+  "minisynth": {
+   "beginn": "2026-11-17 11:28:49",
+   "plugin": "MiniSynth",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.minisynth.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.2,
+   "status": "bestanden"
+  },
+  "multiband_delay": {
+   "beginn": "2026-11-17 11:29:10",
+   "plugin": "Multiband Delay",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.multiband_delay.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.0,
+   "status": "bestanden"
+  },
+  "plucked": {
+   "beginn": "2026-11-17 11:29:32",
+   "plugin": "PLUCKED!",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.plucked.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.0,
+   "status": "bestanden"
+  },
+  "slicex": {
+   "beginn": "2026-11-17 11:29:52",
+   "plugin": "Slicex",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.slicex.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.4,
+   "status": "bestanden"
+  },
+  "soundfont_player": {
+   "beginn": "2026-11-17 11:30:11",
+   "plugin": "SoundFont Player",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.soundfont_player.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.6,
+   "status": "bestanden"
+  },
+  "soundgoodizer": {
+   "beginn": "2026-11-17 11:30:32",
+   "plugin": "Soundgoodizer",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.soundgoodizer.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "spreader": {
+   "beginn": "2026-11-17 11:30:52",
+   "plugin": "Spreader",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.spreader.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.3,
+   "status": "bestanden"
+  },
+  "sytrus": {
+   "beginn": "2026-11-17 11:31:13",
+   "plugin": "Sytrus",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.sytrus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 22.2,
+   "status": "bestanden"
+  },
+  "transient_processor": {
+   "beginn": "2026-11-17 11:31:35",
+   "plugin": "Transient Processor",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.transient_processor.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.5,
+   "status": "bestanden"
+  },
+  "transistor_bass": {
+   "beginn": "2026-11-17 11:31:57",
+   "plugin": "Transistor Bass",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.transistor_bass.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 21.0,
+   "status": "bestanden"
+  },
+  "vintage_chorus": {
+   "beginn": "2026-11-17 11:32:18",
+   "plugin": "Vintage Chorus",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.vintage_chorus.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 23.0,
+   "status": "bestanden"
+  },
+  "vintage_phaser": {
+   "beginn": "2026-11-17 11:32:41",
+   "plugin": "Vintage Phaser",
+   "art": "effekt",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.vintage_phaser.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 20.2,
+   "status": "bestanden"
+  },
+  "wave_traveller": {
+   "beginn": "2026-11-17 11:33:01",
+   "plugin": "Wave Traveller",
+   "art": "generator",
+   "laden": "ok",
+   "pytest_rc": 0,
+   "urteile": {
+    "plugin.wave_traveller.klick.plugin_optionen": [
+     "bestanden",
+     3
+    ]
+   },
+   "zeit_s": 19.6,
+   "status": "bestanden"
+  }
+ },
+ "stand": "2026-11-17 11:33:21",
+ "notiz_l10": "17.11. 11:10: Ursache der losgelösten Editoren war die Einstellung Tools › Wechsel alle Plugin-Editoren zu › Losgelöst (gilt auch für neue Editoren); auf Befestigt zurückgestellt, losgelöste Stücke neu."
+}

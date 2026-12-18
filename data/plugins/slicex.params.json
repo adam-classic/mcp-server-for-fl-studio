@@ -1,0 +1,1417 @@
+{
+ "plugin": "Slicex",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 352,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Wiedergabe / Pause"
+  },
+  {
+   "i": 1,
+   "name": "Live auswahl"
+  },
+  {
+   "i": 2,
+   "name": "Master-Pegel"
+  },
+  {
+   "i": 3,
+   "name": "Master Zufälligkeitsgrad"
+  },
+  {
+   "i": 4,
+   "name": "Master LFO-Pegel"
+  },
+  {
+   "i": 5,
+   "name": "Master-Tonhöhe"
+  },
+  {
+   "i": 6,
+   "name": "Modulation X"
+  },
+  {
+   "i": 7,
+   "name": "Modulation Y"
+  },
+  {
+   "i": 8,
+   "name": "Art Gruppe 1 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 9,
+   "name": "Art Gruppe 1 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 10,
+   "name": "Art Gruppe 1 - Filter-Resonanz"
+  },
+  {
+   "i": 11,
+   "name": "Art Gruppe 1 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 12,
+   "name": "Art Gruppe 1 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 13,
+   "name": "Art Gruppe 1 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 14,
+   "name": "Art Gruppe 1 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 15,
+   "name": "Art Gruppe 1 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 16,
+   "name": "Art Gruppe 1 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 17,
+   "name": "Art Gruppe 1 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 18,
+   "name": "Art Gruppe 1 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 19,
+   "name": "Art Gruppe 1 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 20,
+   "name": "Art Gruppe 1 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 21,
+   "name": "Art Gruppe 1 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 22,
+   "name": "Art Gruppe 1 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 23,
+   "name": "Art Gruppe 1 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 24,
+   "name": "Art Gruppe 1 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 25,
+   "name": "Art Gruppe 1 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 26,
+   "name": "Art Gruppe 1 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 27,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 28,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 29,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 30,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 31,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 32,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 33,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 34,
+   "name": "Art Gruppe 1 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 35,
+   "name": "Art Gruppe 1 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 36,
+   "name": "Art Gruppe 1 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 37,
+   "name": "Art Gruppe 1 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 38,
+   "name": "Art Gruppe 1 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 39,
+   "name": "Art Gruppe 1 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 40,
+   "name": "Art Gruppe 1 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 41,
+   "name": "Art Gruppe 1 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 42,
+   "name": "Art Gruppe 1 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 43,
+   "name": "Art Gruppe 1 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 44,
+   "name": "Art Gruppe 1 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 45,
+   "name": "Art Gruppe 1 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 46,
+   "name": "Art Gruppe 1 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 47,
+   "name": "Art Gruppe 1 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 48,
+   "name": "Art Gruppe 1 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 49,
+   "name": "Art Gruppe 1 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 50,
+   "name": "Art Gruppe 1 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 51,
+   "name": "Art Gruppe 2 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 52,
+   "name": "Art Gruppe 2 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 53,
+   "name": "Art Gruppe 2 - Filter-Resonanz"
+  },
+  {
+   "i": 54,
+   "name": "Art Gruppe 2 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 55,
+   "name": "Art Gruppe 2 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 56,
+   "name": "Art Gruppe 2 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 57,
+   "name": "Art Gruppe 2 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 58,
+   "name": "Art Gruppe 2 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 59,
+   "name": "Art Gruppe 2 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 60,
+   "name": "Art Gruppe 2 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 61,
+   "name": "Art Gruppe 2 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 62,
+   "name": "Art Gruppe 2 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 63,
+   "name": "Art Gruppe 2 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 64,
+   "name": "Art Gruppe 2 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 65,
+   "name": "Art Gruppe 2 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 66,
+   "name": "Art Gruppe 2 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 67,
+   "name": "Art Gruppe 2 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 68,
+   "name": "Art Gruppe 2 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 69,
+   "name": "Art Gruppe 2 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 70,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 71,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 72,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 73,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 74,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 75,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 76,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 77,
+   "name": "Art Gruppe 2 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 78,
+   "name": "Art Gruppe 2 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 79,
+   "name": "Art Gruppe 2 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 80,
+   "name": "Art Gruppe 2 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 81,
+   "name": "Art Gruppe 2 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 82,
+   "name": "Art Gruppe 2 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 83,
+   "name": "Art Gruppe 2 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 84,
+   "name": "Art Gruppe 2 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 85,
+   "name": "Art Gruppe 2 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 86,
+   "name": "Art Gruppe 2 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 87,
+   "name": "Art Gruppe 2 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 88,
+   "name": "Art Gruppe 2 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 89,
+   "name": "Art Gruppe 2 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 90,
+   "name": "Art Gruppe 2 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 91,
+   "name": "Art Gruppe 2 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 92,
+   "name": "Art Gruppe 2 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 93,
+   "name": "Art Gruppe 2 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 94,
+   "name": "Art Gruppe 3 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 95,
+   "name": "Art Gruppe 3 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 96,
+   "name": "Art Gruppe 3 - Filter-Resonanz"
+  },
+  {
+   "i": 97,
+   "name": "Art Gruppe 3 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 98,
+   "name": "Art Gruppe 3 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 99,
+   "name": "Art Gruppe 3 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 100,
+   "name": "Art Gruppe 3 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 101,
+   "name": "Art Gruppe 3 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 102,
+   "name": "Art Gruppe 3 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 103,
+   "name": "Art Gruppe 3 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 104,
+   "name": "Art Gruppe 3 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 105,
+   "name": "Art Gruppe 3 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 106,
+   "name": "Art Gruppe 3 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 107,
+   "name": "Art Gruppe 3 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 108,
+   "name": "Art Gruppe 3 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 109,
+   "name": "Art Gruppe 3 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 110,
+   "name": "Art Gruppe 3 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 111,
+   "name": "Art Gruppe 3 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 112,
+   "name": "Art Gruppe 3 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 113,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 114,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 115,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 116,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 117,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 118,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 119,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 120,
+   "name": "Art Gruppe 3 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 121,
+   "name": "Art Gruppe 3 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 122,
+   "name": "Art Gruppe 3 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 123,
+   "name": "Art Gruppe 3 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 124,
+   "name": "Art Gruppe 3 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 125,
+   "name": "Art Gruppe 3 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 126,
+   "name": "Art Gruppe 3 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 127,
+   "name": "Art Gruppe 3 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 128,
+   "name": "Art Gruppe 3 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 129,
+   "name": "Art Gruppe 3 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 130,
+   "name": "Art Gruppe 3 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 131,
+   "name": "Art Gruppe 3 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 132,
+   "name": "Art Gruppe 3 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 133,
+   "name": "Art Gruppe 3 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 134,
+   "name": "Art Gruppe 3 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 135,
+   "name": "Art Gruppe 3 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 136,
+   "name": "Art Gruppe 3 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 137,
+   "name": "Art Gruppe 4 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 138,
+   "name": "Art Gruppe 4 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 139,
+   "name": "Art Gruppe 4 - Filter-Resonanz"
+  },
+  {
+   "i": 140,
+   "name": "Art Gruppe 4 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 141,
+   "name": "Art Gruppe 4 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 142,
+   "name": "Art Gruppe 4 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 143,
+   "name": "Art Gruppe 4 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 144,
+   "name": "Art Gruppe 4 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 145,
+   "name": "Art Gruppe 4 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 146,
+   "name": "Art Gruppe 4 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 147,
+   "name": "Art Gruppe 4 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 148,
+   "name": "Art Gruppe 4 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 149,
+   "name": "Art Gruppe 4 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 150,
+   "name": "Art Gruppe 4 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 151,
+   "name": "Art Gruppe 4 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 152,
+   "name": "Art Gruppe 4 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 153,
+   "name": "Art Gruppe 4 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 154,
+   "name": "Art Gruppe 4 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 155,
+   "name": "Art Gruppe 4 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 156,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 157,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 158,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 159,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 160,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 161,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 162,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 163,
+   "name": "Art Gruppe 4 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 164,
+   "name": "Art Gruppe 4 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 165,
+   "name": "Art Gruppe 4 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 166,
+   "name": "Art Gruppe 4 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 167,
+   "name": "Art Gruppe 4 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 168,
+   "name": "Art Gruppe 4 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 169,
+   "name": "Art Gruppe 4 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 170,
+   "name": "Art Gruppe 4 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 171,
+   "name": "Art Gruppe 4 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 172,
+   "name": "Art Gruppe 4 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 173,
+   "name": "Art Gruppe 4 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 174,
+   "name": "Art Gruppe 4 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 175,
+   "name": "Art Gruppe 4 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 176,
+   "name": "Art Gruppe 4 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 177,
+   "name": "Art Gruppe 4 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 178,
+   "name": "Art Gruppe 4 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 179,
+   "name": "Art Gruppe 4 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 180,
+   "name": "Art Gruppe 5 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 181,
+   "name": "Art Gruppe 5 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 182,
+   "name": "Art Gruppe 5 - Filter-Resonanz"
+  },
+  {
+   "i": 183,
+   "name": "Art Gruppe 5 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 184,
+   "name": "Art Gruppe 5 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 185,
+   "name": "Art Gruppe 5 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 186,
+   "name": "Art Gruppe 5 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 187,
+   "name": "Art Gruppe 5 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 188,
+   "name": "Art Gruppe 5 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 189,
+   "name": "Art Gruppe 5 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 190,
+   "name": "Art Gruppe 5 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 191,
+   "name": "Art Gruppe 5 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 192,
+   "name": "Art Gruppe 5 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 193,
+   "name": "Art Gruppe 5 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 194,
+   "name": "Art Gruppe 5 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 195,
+   "name": "Art Gruppe 5 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 196,
+   "name": "Art Gruppe 5 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 197,
+   "name": "Art Gruppe 5 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 198,
+   "name": "Art Gruppe 5 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 199,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 200,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 201,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 202,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 203,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 204,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 205,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 206,
+   "name": "Art Gruppe 5 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 207,
+   "name": "Art Gruppe 5 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 208,
+   "name": "Art Gruppe 5 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 209,
+   "name": "Art Gruppe 5 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 210,
+   "name": "Art Gruppe 5 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 211,
+   "name": "Art Gruppe 5 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 212,
+   "name": "Art Gruppe 5 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 213,
+   "name": "Art Gruppe 5 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 214,
+   "name": "Art Gruppe 5 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 215,
+   "name": "Art Gruppe 5 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 216,
+   "name": "Art Gruppe 5 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 217,
+   "name": "Art Gruppe 5 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 218,
+   "name": "Art Gruppe 5 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 219,
+   "name": "Art Gruppe 5 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 220,
+   "name": "Art Gruppe 5 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 221,
+   "name": "Art Gruppe 5 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 222,
+   "name": "Art Gruppe 5 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 223,
+   "name": "Art Gruppe 6 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 224,
+   "name": "Art Gruppe 6 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 225,
+   "name": "Art Gruppe 6 - Filter-Resonanz"
+  },
+  {
+   "i": 226,
+   "name": "Art Gruppe 6 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 227,
+   "name": "Art Gruppe 6 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 228,
+   "name": "Art Gruppe 6 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 229,
+   "name": "Art Gruppe 6 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 230,
+   "name": "Art Gruppe 6 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 231,
+   "name": "Art Gruppe 6 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 232,
+   "name": "Art Gruppe 6 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 233,
+   "name": "Art Gruppe 6 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 234,
+   "name": "Art Gruppe 6 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 235,
+   "name": "Art Gruppe 6 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 236,
+   "name": "Art Gruppe 6 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 237,
+   "name": "Art Gruppe 6 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 238,
+   "name": "Art Gruppe 6 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 239,
+   "name": "Art Gruppe 6 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 240,
+   "name": "Art Gruppe 6 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 241,
+   "name": "Art Gruppe 6 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 242,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 243,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 244,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 245,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 246,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 247,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 248,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 249,
+   "name": "Art Gruppe 6 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 250,
+   "name": "Art Gruppe 6 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 251,
+   "name": "Art Gruppe 6 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 252,
+   "name": "Art Gruppe 6 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 253,
+   "name": "Art Gruppe 6 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 254,
+   "name": "Art Gruppe 6 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 255,
+   "name": "Art Gruppe 6 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 256,
+   "name": "Art Gruppe 6 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 257,
+   "name": "Art Gruppe 6 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 258,
+   "name": "Art Gruppe 6 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 259,
+   "name": "Art Gruppe 6 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 260,
+   "name": "Art Gruppe 6 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 261,
+   "name": "Art Gruppe 6 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 262,
+   "name": "Art Gruppe 6 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 263,
+   "name": "Art Gruppe 6 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 264,
+   "name": "Art Gruppe 6 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 265,
+   "name": "Art Gruppe 6 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 266,
+   "name": "Art Gruppe 7 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 267,
+   "name": "Art Gruppe 7 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 268,
+   "name": "Art Gruppe 7 - Filter-Resonanz"
+  },
+  {
+   "i": 269,
+   "name": "Art Gruppe 7 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 270,
+   "name": "Art Gruppe 7 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 271,
+   "name": "Art Gruppe 7 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 272,
+   "name": "Art Gruppe 7 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 273,
+   "name": "Art Gruppe 7 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 274,
+   "name": "Art Gruppe 7 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 275,
+   "name": "Art Gruppe 7 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 276,
+   "name": "Art Gruppe 7 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 277,
+   "name": "Art Gruppe 7 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 278,
+   "name": "Art Gruppe 7 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 279,
+   "name": "Art Gruppe 7 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 280,
+   "name": "Art Gruppe 7 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 281,
+   "name": "Art Gruppe 7 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 282,
+   "name": "Art Gruppe 7 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 283,
+   "name": "Art Gruppe 7 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 284,
+   "name": "Art Gruppe 7 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 285,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 286,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 287,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 288,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 289,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 290,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 291,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 292,
+   "name": "Art Gruppe 7 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 293,
+   "name": "Art Gruppe 7 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 294,
+   "name": "Art Gruppe 7 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 295,
+   "name": "Art Gruppe 7 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 296,
+   "name": "Art Gruppe 7 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 297,
+   "name": "Art Gruppe 7 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 298,
+   "name": "Art Gruppe 7 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 299,
+   "name": "Art Gruppe 7 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 300,
+   "name": "Art Gruppe 7 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 301,
+   "name": "Art Gruppe 7 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 302,
+   "name": "Art Gruppe 7 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 303,
+   "name": "Art Gruppe 7 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 304,
+   "name": "Art Gruppe 7 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 305,
+   "name": "Art Gruppe 7 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 306,
+   "name": "Art Gruppe 7 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 307,
+   "name": "Art Gruppe 7 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 308,
+   "name": "Art Gruppe 7 - Geschwindigkeit - LFO-Pulsbreite"
+  },
+  {
+   "i": 309,
+   "name": "Art Gruppe 8 - Filter Cutoff Hüllkurve / LFO-Tiefe"
+  },
+  {
+   "i": 310,
+   "name": "Art Gruppe 8 - Filter Cutoff-Frequenz"
+  },
+  {
+   "i": 311,
+   "name": "Art Gruppe 8 - Filter-Resonanz"
+  },
+  {
+   "i": 312,
+   "name": "Art Gruppe 8 - Panning - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 313,
+   "name": "Art Gruppe 8 - Panning - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 314,
+   "name": "Art Gruppe 8 - Panning - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 315,
+   "name": "Art Gruppe 8 - Panning - Release-Zeit Skalierung"
+  },
+  {
+   "i": 316,
+   "name": "Art Gruppe 8 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 317,
+   "name": "Art Gruppe 8 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 318,
+   "name": "Art Gruppe 8 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 319,
+   "name": "Art Gruppe 8 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 320,
+   "name": "Art Gruppe 8 - Lautstärke - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 321,
+   "name": "Art Gruppe 8 - Lautstärke - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 322,
+   "name": "Art Gruppe 8 - Lautstärke - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 323,
+   "name": "Art Gruppe 8 - Lautstärke - Release-Zeit Skalierung"
+  },
+  {
+   "i": 324,
+   "name": "Art Gruppe 8 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 325,
+   "name": "Art Gruppe 8 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 326,
+   "name": "Art Gruppe 8 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 327,
+   "name": "Art Gruppe 8 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 328,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 329,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 330,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 331,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 332,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 333,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - LFO-Spannung"
+  },
+  {
+   "i": 334,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - LFO-Schräglage"
+  },
+  {
+   "i": 335,
+   "name": "Art Gruppe 8 - Filter Cutoff Frequenz - LFO-Pulsbreite"
+  },
+  {
+   "i": 336,
+   "name": "Art Gruppe 8 - Filterresonanz - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 337,
+   "name": "Art Gruppe 8 - Filterresonanz - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 338,
+   "name": "Art Gruppe 8 - Filterresonanz - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 339,
+   "name": "Art Gruppe 8 - Filterresonanz - Release-Zeit Skalierung"
+  },
+  {
+   "i": 340,
+   "name": "Art Gruppe 8 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 341,
+   "name": "Art Gruppe 8 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 342,
+   "name": "Art Gruppe 8 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 343,
+   "name": "Art Gruppe 8 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 344,
+   "name": "Art Gruppe 8 - Geschwindigkeit - Attack-Zeit Skalierung"
+  },
+  {
+   "i": 345,
+   "name": "Art Gruppe 8 - Geschwindigkeit - Decay-Zeit Skalierung"
+  },
+  {
+   "i": 346,
+   "name": "Art Gruppe 8 - Geschwindigkeit - Sustain-Pegel Versatz"
+  },
+  {
+   "i": 347,
+   "name": "Art Gruppe 8 - Geschwindigkeit - Release-Zeit Skalierung"
+  },
+  {
+   "i": 348,
+   "name": "Art Gruppe 8 - Geschwindigkeit - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 349,
+   "name": "Art Gruppe 8 - Geschwindigkeit - LFO-Spannung"
+  },
+  {
+   "i": 350,
+   "name": "Art Gruppe 8 - Geschwindigkeit - LFO-Schräglage"
+  },
+  {
+   "i": 351,
+   "name": "Art Gruppe 8 - Geschwindigkeit - LFO-Pulsbreite"
+  }
+ ]
+}

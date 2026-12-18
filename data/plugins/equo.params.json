@@ -1,0 +1,3377 @@
+{
+ "plugin": "EQUO",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 842,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Band-Shift"
+  },
+  {
+   "i": 1,
+   "name": "Band-Mix"
+  },
+  {
+   "i": 2,
+   "name": "Zwischen Banken Morphen"
+  },
+  {
+   "i": 3,
+   "name": "Bewegungs-Glättung"
+  },
+  {
+   "i": 4,
+   "name": "Ausgangslautstärke"
+  },
+  {
+   "i": 5,
+   "name": "Bank 0 - Lautstärke - band 1"
+  },
+  {
+   "i": 6,
+   "name": "Bank 0 - Lautstärke - band 2"
+  },
+  {
+   "i": 7,
+   "name": "Bank 0 - Lautstärke - band 3"
+  },
+  {
+   "i": 8,
+   "name": "Bank 0 - Lautstärke - band 4"
+  },
+  {
+   "i": 9,
+   "name": "Bank 0 - Lautstärke - band 5"
+  },
+  {
+   "i": 10,
+   "name": "Bank 0 - Lautstärke - band 6"
+  },
+  {
+   "i": 11,
+   "name": "Bank 0 - Lautstärke - band 7"
+  },
+  {
+   "i": 12,
+   "name": "Bank 0 - Lautstärke - band 8"
+  },
+  {
+   "i": 13,
+   "name": "Bank 0 - Lautstärke - band 9"
+  },
+  {
+   "i": 14,
+   "name": "Bank 0 - Lautstärke - band 10"
+  },
+  {
+   "i": 15,
+   "name": "Bank 0 - Lautstärke - band 11"
+  },
+  {
+   "i": 16,
+   "name": "Bank 0 - Lautstärke - band 12"
+  },
+  {
+   "i": 17,
+   "name": "Bank 0 - Lautstärke - band 13"
+  },
+  {
+   "i": 18,
+   "name": "Bank 0 - Lautstärke - band 14"
+  },
+  {
+   "i": 19,
+   "name": "Bank 0 - Lautstärke - band 15"
+  },
+  {
+   "i": 20,
+   "name": "Bank 0 - Lautstärke - band 16"
+  },
+  {
+   "i": 21,
+   "name": "Bank 0 - Lautstärke - band 17"
+  },
+  {
+   "i": 22,
+   "name": "Bank 0 - Lautstärke - band 18"
+  },
+  {
+   "i": 23,
+   "name": "Bank 0 - Lautstärke - band 19"
+  },
+  {
+   "i": 24,
+   "name": "Bank 0 - Lautstärke - band 20"
+  },
+  {
+   "i": 25,
+   "name": "Bank 0 - Lautstärke - band 21"
+  },
+  {
+   "i": 26,
+   "name": "Bank 0 - Lautstärke - band 22"
+  },
+  {
+   "i": 27,
+   "name": "Bank 0 - Lautstärke - band 23"
+  },
+  {
+   "i": 28,
+   "name": "Bank 0 - Lautstärke - band 24"
+  },
+  {
+   "i": 29,
+   "name": "Bank 0 - Lautstärke - band 25"
+  },
+  {
+   "i": 30,
+   "name": "Bank 0 - Lautstärke - band 26"
+  },
+  {
+   "i": 31,
+   "name": "Bank 0 - Lautstärke - band 27"
+  },
+  {
+   "i": 32,
+   "name": "Bank 0 - Lautstärke - band 28"
+  },
+  {
+   "i": 33,
+   "name": "Bank 0 - Lautstärke - band 29"
+  },
+  {
+   "i": 34,
+   "name": "Bank 0 - Lautstärke - band 30"
+  },
+  {
+   "i": 35,
+   "name": "Bank 0 - Lautstärke - band 31"
+  },
+  {
+   "i": 36,
+   "name": "Bank 0 - Panning - band 1"
+  },
+  {
+   "i": 37,
+   "name": "Bank 0 - Panning - band 2"
+  },
+  {
+   "i": 38,
+   "name": "Bank 0 - Panning - band 3"
+  },
+  {
+   "i": 39,
+   "name": "Bank 0 - Panning - band 4"
+  },
+  {
+   "i": 40,
+   "name": "Bank 0 - Panning - band 5"
+  },
+  {
+   "i": 41,
+   "name": "Bank 0 - Panning - band 6"
+  },
+  {
+   "i": 42,
+   "name": "Bank 0 - Panning - band 7"
+  },
+  {
+   "i": 43,
+   "name": "Bank 0 - Panning - band 8"
+  },
+  {
+   "i": 44,
+   "name": "Bank 0 - Panning - band 9"
+  },
+  {
+   "i": 45,
+   "name": "Bank 0 - Panning - band 10"
+  },
+  {
+   "i": 46,
+   "name": "Bank 0 - Panning - band 11"
+  },
+  {
+   "i": 47,
+   "name": "Bank 0 - Panning - band 12"
+  },
+  {
+   "i": 48,
+   "name": "Bank 0 - Panning - band 13"
+  },
+  {
+   "i": 49,
+   "name": "Bank 0 - Panning - band 14"
+  },
+  {
+   "i": 50,
+   "name": "Bank 0 - Panning - band 15"
+  },
+  {
+   "i": 51,
+   "name": "Bank 0 - Panning - band 16"
+  },
+  {
+   "i": 52,
+   "name": "Bank 0 - Panning - band 17"
+  },
+  {
+   "i": 53,
+   "name": "Bank 0 - Panning - band 18"
+  },
+  {
+   "i": 54,
+   "name": "Bank 0 - Panning - band 19"
+  },
+  {
+   "i": 55,
+   "name": "Bank 0 - Panning - band 20"
+  },
+  {
+   "i": 56,
+   "name": "Bank 0 - Panning - band 21"
+  },
+  {
+   "i": 57,
+   "name": "Bank 0 - Panning - band 22"
+  },
+  {
+   "i": 58,
+   "name": "Bank 0 - Panning - band 23"
+  },
+  {
+   "i": 59,
+   "name": "Bank 0 - Panning - band 24"
+  },
+  {
+   "i": 60,
+   "name": "Bank 0 - Panning - band 25"
+  },
+  {
+   "i": 61,
+   "name": "Bank 0 - Panning - band 26"
+  },
+  {
+   "i": 62,
+   "name": "Bank 0 - Panning - band 27"
+  },
+  {
+   "i": 63,
+   "name": "Bank 0 - Panning - band 28"
+  },
+  {
+   "i": 64,
+   "name": "Bank 0 - Panning - band 29"
+  },
+  {
+   "i": 65,
+   "name": "Bank 0 - Panning - band 30"
+  },
+  {
+   "i": 66,
+   "name": "Bank 0 - Panning - band 31"
+  },
+  {
+   "i": 67,
+   "name": "Bank 0 - send - band 1"
+  },
+  {
+   "i": 68,
+   "name": "Bank 0 - send - band 2"
+  },
+  {
+   "i": 69,
+   "name": "Bank 0 - send - band 3"
+  },
+  {
+   "i": 70,
+   "name": "Bank 0 - send - band 4"
+  },
+  {
+   "i": 71,
+   "name": "Bank 0 - send - band 5"
+  },
+  {
+   "i": 72,
+   "name": "Bank 0 - send - band 6"
+  },
+  {
+   "i": 73,
+   "name": "Bank 0 - send - band 7"
+  },
+  {
+   "i": 74,
+   "name": "Bank 0 - send - band 8"
+  },
+  {
+   "i": 75,
+   "name": "Bank 0 - send - band 9"
+  },
+  {
+   "i": 76,
+   "name": "Bank 0 - send - band 10"
+  },
+  {
+   "i": 77,
+   "name": "Bank 0 - send - band 11"
+  },
+  {
+   "i": 78,
+   "name": "Bank 0 - send - band 12"
+  },
+  {
+   "i": 79,
+   "name": "Bank 0 - send - band 13"
+  },
+  {
+   "i": 80,
+   "name": "Bank 0 - send - band 14"
+  },
+  {
+   "i": 81,
+   "name": "Bank 0 - send - band 15"
+  },
+  {
+   "i": 82,
+   "name": "Bank 0 - send - band 16"
+  },
+  {
+   "i": 83,
+   "name": "Bank 0 - send - band 17"
+  },
+  {
+   "i": 84,
+   "name": "Bank 0 - send - band 18"
+  },
+  {
+   "i": 85,
+   "name": "Bank 0 - send - band 19"
+  },
+  {
+   "i": 86,
+   "name": "Bank 0 - send - band 20"
+  },
+  {
+   "i": 87,
+   "name": "Bank 0 - send - band 21"
+  },
+  {
+   "i": 88,
+   "name": "Bank 0 - send - band 22"
+  },
+  {
+   "i": 89,
+   "name": "Bank 0 - send - band 23"
+  },
+  {
+   "i": 90,
+   "name": "Bank 0 - send - band 24"
+  },
+  {
+   "i": 91,
+   "name": "Bank 0 - send - band 25"
+  },
+  {
+   "i": 92,
+   "name": "Bank 0 - send - band 26"
+  },
+  {
+   "i": 93,
+   "name": "Bank 0 - send - band 27"
+  },
+  {
+   "i": 94,
+   "name": "Bank 0 - send - band 28"
+  },
+  {
+   "i": 95,
+   "name": "Bank 0 - send - band 29"
+  },
+  {
+   "i": 96,
+   "name": "Bank 0 - send - band 30"
+  },
+  {
+   "i": 97,
+   "name": "Bank 0 - send - band 31"
+  },
+  {
+   "i": 98,
+   "name": "Bank 1 - Lautstärke - band 1"
+  },
+  {
+   "i": 99,
+   "name": "Bank 1 - Lautstärke - band 2"
+  },
+  {
+   "i": 100,
+   "name": "Bank 1 - Lautstärke - band 3"
+  },
+  {
+   "i": 101,
+   "name": "Bank 1 - Lautstärke - band 4"
+  },
+  {
+   "i": 102,
+   "name": "Bank 1 - Lautstärke - band 5"
+  },
+  {
+   "i": 103,
+   "name": "Bank 1 - Lautstärke - band 6"
+  },
+  {
+   "i": 104,
+   "name": "Bank 1 - Lautstärke - band 7"
+  },
+  {
+   "i": 105,
+   "name": "Bank 1 - Lautstärke - band 8"
+  },
+  {
+   "i": 106,
+   "name": "Bank 1 - Lautstärke - band 9"
+  },
+  {
+   "i": 107,
+   "name": "Bank 1 - Lautstärke - band 10"
+  },
+  {
+   "i": 108,
+   "name": "Bank 1 - Lautstärke - band 11"
+  },
+  {
+   "i": 109,
+   "name": "Bank 1 - Lautstärke - band 12"
+  },
+  {
+   "i": 110,
+   "name": "Bank 1 - Lautstärke - band 13"
+  },
+  {
+   "i": 111,
+   "name": "Bank 1 - Lautstärke - band 14"
+  },
+  {
+   "i": 112,
+   "name": "Bank 1 - Lautstärke - band 15"
+  },
+  {
+   "i": 113,
+   "name": "Bank 1 - Lautstärke - band 16"
+  },
+  {
+   "i": 114,
+   "name": "Bank 1 - Lautstärke - band 17"
+  },
+  {
+   "i": 115,
+   "name": "Bank 1 - Lautstärke - band 18"
+  },
+  {
+   "i": 116,
+   "name": "Bank 1 - Lautstärke - band 19"
+  },
+  {
+   "i": 117,
+   "name": "Bank 1 - Lautstärke - band 20"
+  },
+  {
+   "i": 118,
+   "name": "Bank 1 - Lautstärke - band 21"
+  },
+  {
+   "i": 119,
+   "name": "Bank 1 - Lautstärke - band 22"
+  },
+  {
+   "i": 120,
+   "name": "Bank 1 - Lautstärke - band 23"
+  },
+  {
+   "i": 121,
+   "name": "Bank 1 - Lautstärke - band 24"
+  },
+  {
+   "i": 122,
+   "name": "Bank 1 - Lautstärke - band 25"
+  },
+  {
+   "i": 123,
+   "name": "Bank 1 - Lautstärke - band 26"
+  },
+  {
+   "i": 124,
+   "name": "Bank 1 - Lautstärke - band 27"
+  },
+  {
+   "i": 125,
+   "name": "Bank 1 - Lautstärke - band 28"
+  },
+  {
+   "i": 126,
+   "name": "Bank 1 - Lautstärke - band 29"
+  },
+  {
+   "i": 127,
+   "name": "Bank 1 - Lautstärke - band 30"
+  },
+  {
+   "i": 128,
+   "name": "Bank 1 - Lautstärke - band 31"
+  },
+  {
+   "i": 129,
+   "name": "Bank 1 - Panning - band 1"
+  },
+  {
+   "i": 130,
+   "name": "Bank 1 - Panning - band 2"
+  },
+  {
+   "i": 131,
+   "name": "Bank 1 - Panning - band 3"
+  },
+  {
+   "i": 132,
+   "name": "Bank 1 - Panning - band 4"
+  },
+  {
+   "i": 133,
+   "name": "Bank 1 - Panning - band 5"
+  },
+  {
+   "i": 134,
+   "name": "Bank 1 - Panning - band 6"
+  },
+  {
+   "i": 135,
+   "name": "Bank 1 - Panning - band 7"
+  },
+  {
+   "i": 136,
+   "name": "Bank 1 - Panning - band 8"
+  },
+  {
+   "i": 137,
+   "name": "Bank 1 - Panning - band 9"
+  },
+  {
+   "i": 138,
+   "name": "Bank 1 - Panning - band 10"
+  },
+  {
+   "i": 139,
+   "name": "Bank 1 - Panning - band 11"
+  },
+  {
+   "i": 140,
+   "name": "Bank 1 - Panning - band 12"
+  },
+  {
+   "i": 141,
+   "name": "Bank 1 - Panning - band 13"
+  },
+  {
+   "i": 142,
+   "name": "Bank 1 - Panning - band 14"
+  },
+  {
+   "i": 143,
+   "name": "Bank 1 - Panning - band 15"
+  },
+  {
+   "i": 144,
+   "name": "Bank 1 - Panning - band 16"
+  },
+  {
+   "i": 145,
+   "name": "Bank 1 - Panning - band 17"
+  },
+  {
+   "i": 146,
+   "name": "Bank 1 - Panning - band 18"
+  },
+  {
+   "i": 147,
+   "name": "Bank 1 - Panning - band 19"
+  },
+  {
+   "i": 148,
+   "name": "Bank 1 - Panning - band 20"
+  },
+  {
+   "i": 149,
+   "name": "Bank 1 - Panning - band 21"
+  },
+  {
+   "i": 150,
+   "name": "Bank 1 - Panning - band 22"
+  },
+  {
+   "i": 151,
+   "name": "Bank 1 - Panning - band 23"
+  },
+  {
+   "i": 152,
+   "name": "Bank 1 - Panning - band 24"
+  },
+  {
+   "i": 153,
+   "name": "Bank 1 - Panning - band 25"
+  },
+  {
+   "i": 154,
+   "name": "Bank 1 - Panning - band 26"
+  },
+  {
+   "i": 155,
+   "name": "Bank 1 - Panning - band 27"
+  },
+  {
+   "i": 156,
+   "name": "Bank 1 - Panning - band 28"
+  },
+  {
+   "i": 157,
+   "name": "Bank 1 - Panning - band 29"
+  },
+  {
+   "i": 158,
+   "name": "Bank 1 - Panning - band 30"
+  },
+  {
+   "i": 159,
+   "name": "Bank 1 - Panning - band 31"
+  },
+  {
+   "i": 160,
+   "name": "Bank 1 - send - band 1"
+  },
+  {
+   "i": 161,
+   "name": "Bank 1 - send - band 2"
+  },
+  {
+   "i": 162,
+   "name": "Bank 1 - send - band 3"
+  },
+  {
+   "i": 163,
+   "name": "Bank 1 - send - band 4"
+  },
+  {
+   "i": 164,
+   "name": "Bank 1 - send - band 5"
+  },
+  {
+   "i": 165,
+   "name": "Bank 1 - send - band 6"
+  },
+  {
+   "i": 166,
+   "name": "Bank 1 - send - band 7"
+  },
+  {
+   "i": 167,
+   "name": "Bank 1 - send - band 8"
+  },
+  {
+   "i": 168,
+   "name": "Bank 1 - send - band 9"
+  },
+  {
+   "i": 169,
+   "name": "Bank 1 - send - band 10"
+  },
+  {
+   "i": 170,
+   "name": "Bank 1 - send - band 11"
+  },
+  {
+   "i": 171,
+   "name": "Bank 1 - send - band 12"
+  },
+  {
+   "i": 172,
+   "name": "Bank 1 - send - band 13"
+  },
+  {
+   "i": 173,
+   "name": "Bank 1 - send - band 14"
+  },
+  {
+   "i": 174,
+   "name": "Bank 1 - send - band 15"
+  },
+  {
+   "i": 175,
+   "name": "Bank 1 - send - band 16"
+  },
+  {
+   "i": 176,
+   "name": "Bank 1 - send - band 17"
+  },
+  {
+   "i": 177,
+   "name": "Bank 1 - send - band 18"
+  },
+  {
+   "i": 178,
+   "name": "Bank 1 - send - band 19"
+  },
+  {
+   "i": 179,
+   "name": "Bank 1 - send - band 20"
+  },
+  {
+   "i": 180,
+   "name": "Bank 1 - send - band 21"
+  },
+  {
+   "i": 181,
+   "name": "Bank 1 - send - band 22"
+  },
+  {
+   "i": 182,
+   "name": "Bank 1 - send - band 23"
+  },
+  {
+   "i": 183,
+   "name": "Bank 1 - send - band 24"
+  },
+  {
+   "i": 184,
+   "name": "Bank 1 - send - band 25"
+  },
+  {
+   "i": 185,
+   "name": "Bank 1 - send - band 26"
+  },
+  {
+   "i": 186,
+   "name": "Bank 1 - send - band 27"
+  },
+  {
+   "i": 187,
+   "name": "Bank 1 - send - band 28"
+  },
+  {
+   "i": 188,
+   "name": "Bank 1 - send - band 29"
+  },
+  {
+   "i": 189,
+   "name": "Bank 1 - send - band 30"
+  },
+  {
+   "i": 190,
+   "name": "Bank 1 - send - band 31"
+  },
+  {
+   "i": 191,
+   "name": "Bank 2 - Lautstärke - band 1"
+  },
+  {
+   "i": 192,
+   "name": "Bank 2 - Lautstärke - band 2"
+  },
+  {
+   "i": 193,
+   "name": "Bank 2 - Lautstärke - band 3"
+  },
+  {
+   "i": 194,
+   "name": "Bank 2 - Lautstärke - band 4"
+  },
+  {
+   "i": 195,
+   "name": "Bank 2 - Lautstärke - band 5"
+  },
+  {
+   "i": 196,
+   "name": "Bank 2 - Lautstärke - band 6"
+  },
+  {
+   "i": 197,
+   "name": "Bank 2 - Lautstärke - band 7"
+  },
+  {
+   "i": 198,
+   "name": "Bank 2 - Lautstärke - band 8"
+  },
+  {
+   "i": 199,
+   "name": "Bank 2 - Lautstärke - band 9"
+  },
+  {
+   "i": 200,
+   "name": "Bank 2 - Lautstärke - band 10"
+  },
+  {
+   "i": 201,
+   "name": "Bank 2 - Lautstärke - band 11"
+  },
+  {
+   "i": 202,
+   "name": "Bank 2 - Lautstärke - band 12"
+  },
+  {
+   "i": 203,
+   "name": "Bank 2 - Lautstärke - band 13"
+  },
+  {
+   "i": 204,
+   "name": "Bank 2 - Lautstärke - band 14"
+  },
+  {
+   "i": 205,
+   "name": "Bank 2 - Lautstärke - band 15"
+  },
+  {
+   "i": 206,
+   "name": "Bank 2 - Lautstärke - band 16"
+  },
+  {
+   "i": 207,
+   "name": "Bank 2 - Lautstärke - band 17"
+  },
+  {
+   "i": 208,
+   "name": "Bank 2 - Lautstärke - band 18"
+  },
+  {
+   "i": 209,
+   "name": "Bank 2 - Lautstärke - band 19"
+  },
+  {
+   "i": 210,
+   "name": "Bank 2 - Lautstärke - band 20"
+  },
+  {
+   "i": 211,
+   "name": "Bank 2 - Lautstärke - band 21"
+  },
+  {
+   "i": 212,
+   "name": "Bank 2 - Lautstärke - band 22"
+  },
+  {
+   "i": 213,
+   "name": "Bank 2 - Lautstärke - band 23"
+  },
+  {
+   "i": 214,
+   "name": "Bank 2 - Lautstärke - band 24"
+  },
+  {
+   "i": 215,
+   "name": "Bank 2 - Lautstärke - band 25"
+  },
+  {
+   "i": 216,
+   "name": "Bank 2 - Lautstärke - band 26"
+  },
+  {
+   "i": 217,
+   "name": "Bank 2 - Lautstärke - band 27"
+  },
+  {
+   "i": 218,
+   "name": "Bank 2 - Lautstärke - band 28"
+  },
+  {
+   "i": 219,
+   "name": "Bank 2 - Lautstärke - band 29"
+  },
+  {
+   "i": 220,
+   "name": "Bank 2 - Lautstärke - band 30"
+  },
+  {
+   "i": 221,
+   "name": "Bank 2 - Lautstärke - band 31"
+  },
+  {
+   "i": 222,
+   "name": "Bank 2 - Panning - band 1"
+  },
+  {
+   "i": 223,
+   "name": "Bank 2 - Panning - band 2"
+  },
+  {
+   "i": 224,
+   "name": "Bank 2 - Panning - band 3"
+  },
+  {
+   "i": 225,
+   "name": "Bank 2 - Panning - band 4"
+  },
+  {
+   "i": 226,
+   "name": "Bank 2 - Panning - band 5"
+  },
+  {
+   "i": 227,
+   "name": "Bank 2 - Panning - band 6"
+  },
+  {
+   "i": 228,
+   "name": "Bank 2 - Panning - band 7"
+  },
+  {
+   "i": 229,
+   "name": "Bank 2 - Panning - band 8"
+  },
+  {
+   "i": 230,
+   "name": "Bank 2 - Panning - band 9"
+  },
+  {
+   "i": 231,
+   "name": "Bank 2 - Panning - band 10"
+  },
+  {
+   "i": 232,
+   "name": "Bank 2 - Panning - band 11"
+  },
+  {
+   "i": 233,
+   "name": "Bank 2 - Panning - band 12"
+  },
+  {
+   "i": 234,
+   "name": "Bank 2 - Panning - band 13"
+  },
+  {
+   "i": 235,
+   "name": "Bank 2 - Panning - band 14"
+  },
+  {
+   "i": 236,
+   "name": "Bank 2 - Panning - band 15"
+  },
+  {
+   "i": 237,
+   "name": "Bank 2 - Panning - band 16"
+  },
+  {
+   "i": 238,
+   "name": "Bank 2 - Panning - band 17"
+  },
+  {
+   "i": 239,
+   "name": "Bank 2 - Panning - band 18"
+  },
+  {
+   "i": 240,
+   "name": "Bank 2 - Panning - band 19"
+  },
+  {
+   "i": 241,
+   "name": "Bank 2 - Panning - band 20"
+  },
+  {
+   "i": 242,
+   "name": "Bank 2 - Panning - band 21"
+  },
+  {
+   "i": 243,
+   "name": "Bank 2 - Panning - band 22"
+  },
+  {
+   "i": 244,
+   "name": "Bank 2 - Panning - band 23"
+  },
+  {
+   "i": 245,
+   "name": "Bank 2 - Panning - band 24"
+  },
+  {
+   "i": 246,
+   "name": "Bank 2 - Panning - band 25"
+  },
+  {
+   "i": 247,
+   "name": "Bank 2 - Panning - band 26"
+  },
+  {
+   "i": 248,
+   "name": "Bank 2 - Panning - band 27"
+  },
+  {
+   "i": 249,
+   "name": "Bank 2 - Panning - band 28"
+  },
+  {
+   "i": 250,
+   "name": "Bank 2 - Panning - band 29"
+  },
+  {
+   "i": 251,
+   "name": "Bank 2 - Panning - band 30"
+  },
+  {
+   "i": 252,
+   "name": "Bank 2 - Panning - band 31"
+  },
+  {
+   "i": 253,
+   "name": "Bank 2 - send - band 1"
+  },
+  {
+   "i": 254,
+   "name": "Bank 2 - send - band 2"
+  },
+  {
+   "i": 255,
+   "name": "Bank 2 - send - band 3"
+  },
+  {
+   "i": 256,
+   "name": "Bank 2 - send - band 4"
+  },
+  {
+   "i": 257,
+   "name": "Bank 2 - send - band 5"
+  },
+  {
+   "i": 258,
+   "name": "Bank 2 - send - band 6"
+  },
+  {
+   "i": 259,
+   "name": "Bank 2 - send - band 7"
+  },
+  {
+   "i": 260,
+   "name": "Bank 2 - send - band 8"
+  },
+  {
+   "i": 261,
+   "name": "Bank 2 - send - band 9"
+  },
+  {
+   "i": 262,
+   "name": "Bank 2 - send - band 10"
+  },
+  {
+   "i": 263,
+   "name": "Bank 2 - send - band 11"
+  },
+  {
+   "i": 264,
+   "name": "Bank 2 - send - band 12"
+  },
+  {
+   "i": 265,
+   "name": "Bank 2 - send - band 13"
+  },
+  {
+   "i": 266,
+   "name": "Bank 2 - send - band 14"
+  },
+  {
+   "i": 267,
+   "name": "Bank 2 - send - band 15"
+  },
+  {
+   "i": 268,
+   "name": "Bank 2 - send - band 16"
+  },
+  {
+   "i": 269,
+   "name": "Bank 2 - send - band 17"
+  },
+  {
+   "i": 270,
+   "name": "Bank 2 - send - band 18"
+  },
+  {
+   "i": 271,
+   "name": "Bank 2 - send - band 19"
+  },
+  {
+   "i": 272,
+   "name": "Bank 2 - send - band 20"
+  },
+  {
+   "i": 273,
+   "name": "Bank 2 - send - band 21"
+  },
+  {
+   "i": 274,
+   "name": "Bank 2 - send - band 22"
+  },
+  {
+   "i": 275,
+   "name": "Bank 2 - send - band 23"
+  },
+  {
+   "i": 276,
+   "name": "Bank 2 - send - band 24"
+  },
+  {
+   "i": 277,
+   "name": "Bank 2 - send - band 25"
+  },
+  {
+   "i": 278,
+   "name": "Bank 2 - send - band 26"
+  },
+  {
+   "i": 279,
+   "name": "Bank 2 - send - band 27"
+  },
+  {
+   "i": 280,
+   "name": "Bank 2 - send - band 28"
+  },
+  {
+   "i": 281,
+   "name": "Bank 2 - send - band 29"
+  },
+  {
+   "i": 282,
+   "name": "Bank 2 - send - band 30"
+  },
+  {
+   "i": 283,
+   "name": "Bank 2 - send - band 31"
+  },
+  {
+   "i": 284,
+   "name": "Bank 3 - Lautstärke - band 1"
+  },
+  {
+   "i": 285,
+   "name": "Bank 3 - Lautstärke - band 2"
+  },
+  {
+   "i": 286,
+   "name": "Bank 3 - Lautstärke - band 3"
+  },
+  {
+   "i": 287,
+   "name": "Bank 3 - Lautstärke - band 4"
+  },
+  {
+   "i": 288,
+   "name": "Bank 3 - Lautstärke - band 5"
+  },
+  {
+   "i": 289,
+   "name": "Bank 3 - Lautstärke - band 6"
+  },
+  {
+   "i": 290,
+   "name": "Bank 3 - Lautstärke - band 7"
+  },
+  {
+   "i": 291,
+   "name": "Bank 3 - Lautstärke - band 8"
+  },
+  {
+   "i": 292,
+   "name": "Bank 3 - Lautstärke - band 9"
+  },
+  {
+   "i": 293,
+   "name": "Bank 3 - Lautstärke - band 10"
+  },
+  {
+   "i": 294,
+   "name": "Bank 3 - Lautstärke - band 11"
+  },
+  {
+   "i": 295,
+   "name": "Bank 3 - Lautstärke - band 12"
+  },
+  {
+   "i": 296,
+   "name": "Bank 3 - Lautstärke - band 13"
+  },
+  {
+   "i": 297,
+   "name": "Bank 3 - Lautstärke - band 14"
+  },
+  {
+   "i": 298,
+   "name": "Bank 3 - Lautstärke - band 15"
+  },
+  {
+   "i": 299,
+   "name": "Bank 3 - Lautstärke - band 16"
+  },
+  {
+   "i": 300,
+   "name": "Bank 3 - Lautstärke - band 17"
+  },
+  {
+   "i": 301,
+   "name": "Bank 3 - Lautstärke - band 18"
+  },
+  {
+   "i": 302,
+   "name": "Bank 3 - Lautstärke - band 19"
+  },
+  {
+   "i": 303,
+   "name": "Bank 3 - Lautstärke - band 20"
+  },
+  {
+   "i": 304,
+   "name": "Bank 3 - Lautstärke - band 21"
+  },
+  {
+   "i": 305,
+   "name": "Bank 3 - Lautstärke - band 22"
+  },
+  {
+   "i": 306,
+   "name": "Bank 3 - Lautstärke - band 23"
+  },
+  {
+   "i": 307,
+   "name": "Bank 3 - Lautstärke - band 24"
+  },
+  {
+   "i": 308,
+   "name": "Bank 3 - Lautstärke - band 25"
+  },
+  {
+   "i": 309,
+   "name": "Bank 3 - Lautstärke - band 26"
+  },
+  {
+   "i": 310,
+   "name": "Bank 3 - Lautstärke - band 27"
+  },
+  {
+   "i": 311,
+   "name": "Bank 3 - Lautstärke - band 28"
+  },
+  {
+   "i": 312,
+   "name": "Bank 3 - Lautstärke - band 29"
+  },
+  {
+   "i": 313,
+   "name": "Bank 3 - Lautstärke - band 30"
+  },
+  {
+   "i": 314,
+   "name": "Bank 3 - Lautstärke - band 31"
+  },
+  {
+   "i": 315,
+   "name": "Bank 3 - Panning - band 1"
+  },
+  {
+   "i": 316,
+   "name": "Bank 3 - Panning - band 2"
+  },
+  {
+   "i": 317,
+   "name": "Bank 3 - Panning - band 3"
+  },
+  {
+   "i": 318,
+   "name": "Bank 3 - Panning - band 4"
+  },
+  {
+   "i": 319,
+   "name": "Bank 3 - Panning - band 5"
+  },
+  {
+   "i": 320,
+   "name": "Bank 3 - Panning - band 6"
+  },
+  {
+   "i": 321,
+   "name": "Bank 3 - Panning - band 7"
+  },
+  {
+   "i": 322,
+   "name": "Bank 3 - Panning - band 8"
+  },
+  {
+   "i": 323,
+   "name": "Bank 3 - Panning - band 9"
+  },
+  {
+   "i": 324,
+   "name": "Bank 3 - Panning - band 10"
+  },
+  {
+   "i": 325,
+   "name": "Bank 3 - Panning - band 11"
+  },
+  {
+   "i": 326,
+   "name": "Bank 3 - Panning - band 12"
+  },
+  {
+   "i": 327,
+   "name": "Bank 3 - Panning - band 13"
+  },
+  {
+   "i": 328,
+   "name": "Bank 3 - Panning - band 14"
+  },
+  {
+   "i": 329,
+   "name": "Bank 3 - Panning - band 15"
+  },
+  {
+   "i": 330,
+   "name": "Bank 3 - Panning - band 16"
+  },
+  {
+   "i": 331,
+   "name": "Bank 3 - Panning - band 17"
+  },
+  {
+   "i": 332,
+   "name": "Bank 3 - Panning - band 18"
+  },
+  {
+   "i": 333,
+   "name": "Bank 3 - Panning - band 19"
+  },
+  {
+   "i": 334,
+   "name": "Bank 3 - Panning - band 20"
+  },
+  {
+   "i": 335,
+   "name": "Bank 3 - Panning - band 21"
+  },
+  {
+   "i": 336,
+   "name": "Bank 3 - Panning - band 22"
+  },
+  {
+   "i": 337,
+   "name": "Bank 3 - Panning - band 23"
+  },
+  {
+   "i": 338,
+   "name": "Bank 3 - Panning - band 24"
+  },
+  {
+   "i": 339,
+   "name": "Bank 3 - Panning - band 25"
+  },
+  {
+   "i": 340,
+   "name": "Bank 3 - Panning - band 26"
+  },
+  {
+   "i": 341,
+   "name": "Bank 3 - Panning - band 27"
+  },
+  {
+   "i": 342,
+   "name": "Bank 3 - Panning - band 28"
+  },
+  {
+   "i": 343,
+   "name": "Bank 3 - Panning - band 29"
+  },
+  {
+   "i": 344,
+   "name": "Bank 3 - Panning - band 30"
+  },
+  {
+   "i": 345,
+   "name": "Bank 3 - Panning - band 31"
+  },
+  {
+   "i": 346,
+   "name": "Bank 3 - send - band 1"
+  },
+  {
+   "i": 347,
+   "name": "Bank 3 - send - band 2"
+  },
+  {
+   "i": 348,
+   "name": "Bank 3 - send - band 3"
+  },
+  {
+   "i": 349,
+   "name": "Bank 3 - send - band 4"
+  },
+  {
+   "i": 350,
+   "name": "Bank 3 - send - band 5"
+  },
+  {
+   "i": 351,
+   "name": "Bank 3 - send - band 6"
+  },
+  {
+   "i": 352,
+   "name": "Bank 3 - send - band 7"
+  },
+  {
+   "i": 353,
+   "name": "Bank 3 - send - band 8"
+  },
+  {
+   "i": 354,
+   "name": "Bank 3 - send - band 9"
+  },
+  {
+   "i": 355,
+   "name": "Bank 3 - send - band 10"
+  },
+  {
+   "i": 356,
+   "name": "Bank 3 - send - band 11"
+  },
+  {
+   "i": 357,
+   "name": "Bank 3 - send - band 12"
+  },
+  {
+   "i": 358,
+   "name": "Bank 3 - send - band 13"
+  },
+  {
+   "i": 359,
+   "name": "Bank 3 - send - band 14"
+  },
+  {
+   "i": 360,
+   "name": "Bank 3 - send - band 15"
+  },
+  {
+   "i": 361,
+   "name": "Bank 3 - send - band 16"
+  },
+  {
+   "i": 362,
+   "name": "Bank 3 - send - band 17"
+  },
+  {
+   "i": 363,
+   "name": "Bank 3 - send - band 18"
+  },
+  {
+   "i": 364,
+   "name": "Bank 3 - send - band 19"
+  },
+  {
+   "i": 365,
+   "name": "Bank 3 - send - band 20"
+  },
+  {
+   "i": 366,
+   "name": "Bank 3 - send - band 21"
+  },
+  {
+   "i": 367,
+   "name": "Bank 3 - send - band 22"
+  },
+  {
+   "i": 368,
+   "name": "Bank 3 - send - band 23"
+  },
+  {
+   "i": 369,
+   "name": "Bank 3 - send - band 24"
+  },
+  {
+   "i": 370,
+   "name": "Bank 3 - send - band 25"
+  },
+  {
+   "i": 371,
+   "name": "Bank 3 - send - band 26"
+  },
+  {
+   "i": 372,
+   "name": "Bank 3 - send - band 27"
+  },
+  {
+   "i": 373,
+   "name": "Bank 3 - send - band 28"
+  },
+  {
+   "i": 374,
+   "name": "Bank 3 - send - band 29"
+  },
+  {
+   "i": 375,
+   "name": "Bank 3 - send - band 30"
+  },
+  {
+   "i": 376,
+   "name": "Bank 3 - send - band 31"
+  },
+  {
+   "i": 377,
+   "name": "Bank 4 - Lautstärke - band 1"
+  },
+  {
+   "i": 378,
+   "name": "Bank 4 - Lautstärke - band 2"
+  },
+  {
+   "i": 379,
+   "name": "Bank 4 - Lautstärke - band 3"
+  },
+  {
+   "i": 380,
+   "name": "Bank 4 - Lautstärke - band 4"
+  },
+  {
+   "i": 381,
+   "name": "Bank 4 - Lautstärke - band 5"
+  },
+  {
+   "i": 382,
+   "name": "Bank 4 - Lautstärke - band 6"
+  },
+  {
+   "i": 383,
+   "name": "Bank 4 - Lautstärke - band 7"
+  },
+  {
+   "i": 384,
+   "name": "Bank 4 - Lautstärke - band 8"
+  },
+  {
+   "i": 385,
+   "name": "Bank 4 - Lautstärke - band 9"
+  },
+  {
+   "i": 386,
+   "name": "Bank 4 - Lautstärke - band 10"
+  },
+  {
+   "i": 387,
+   "name": "Bank 4 - Lautstärke - band 11"
+  },
+  {
+   "i": 388,
+   "name": "Bank 4 - Lautstärke - band 12"
+  },
+  {
+   "i": 389,
+   "name": "Bank 4 - Lautstärke - band 13"
+  },
+  {
+   "i": 390,
+   "name": "Bank 4 - Lautstärke - band 14"
+  },
+  {
+   "i": 391,
+   "name": "Bank 4 - Lautstärke - band 15"
+  },
+  {
+   "i": 392,
+   "name": "Bank 4 - Lautstärke - band 16"
+  },
+  {
+   "i": 393,
+   "name": "Bank 4 - Lautstärke - band 17"
+  },
+  {
+   "i": 394,
+   "name": "Bank 4 - Lautstärke - band 18"
+  },
+  {
+   "i": 395,
+   "name": "Bank 4 - Lautstärke - band 19"
+  },
+  {
+   "i": 396,
+   "name": "Bank 4 - Lautstärke - band 20"
+  },
+  {
+   "i": 397,
+   "name": "Bank 4 - Lautstärke - band 21"
+  },
+  {
+   "i": 398,
+   "name": "Bank 4 - Lautstärke - band 22"
+  },
+  {
+   "i": 399,
+   "name": "Bank 4 - Lautstärke - band 23"
+  },
+  {
+   "i": 400,
+   "name": "Bank 4 - Lautstärke - band 24"
+  },
+  {
+   "i": 401,
+   "name": "Bank 4 - Lautstärke - band 25"
+  },
+  {
+   "i": 402,
+   "name": "Bank 4 - Lautstärke - band 26"
+  },
+  {
+   "i": 403,
+   "name": "Bank 4 - Lautstärke - band 27"
+  },
+  {
+   "i": 404,
+   "name": "Bank 4 - Lautstärke - band 28"
+  },
+  {
+   "i": 405,
+   "name": "Bank 4 - Lautstärke - band 29"
+  },
+  {
+   "i": 406,
+   "name": "Bank 4 - Lautstärke - band 30"
+  },
+  {
+   "i": 407,
+   "name": "Bank 4 - Lautstärke - band 31"
+  },
+  {
+   "i": 408,
+   "name": "Bank 4 - Panning - band 1"
+  },
+  {
+   "i": 409,
+   "name": "Bank 4 - Panning - band 2"
+  },
+  {
+   "i": 410,
+   "name": "Bank 4 - Panning - band 3"
+  },
+  {
+   "i": 411,
+   "name": "Bank 4 - Panning - band 4"
+  },
+  {
+   "i": 412,
+   "name": "Bank 4 - Panning - band 5"
+  },
+  {
+   "i": 413,
+   "name": "Bank 4 - Panning - band 6"
+  },
+  {
+   "i": 414,
+   "name": "Bank 4 - Panning - band 7"
+  },
+  {
+   "i": 415,
+   "name": "Bank 4 - Panning - band 8"
+  },
+  {
+   "i": 416,
+   "name": "Bank 4 - Panning - band 9"
+  },
+  {
+   "i": 417,
+   "name": "Bank 4 - Panning - band 10"
+  },
+  {
+   "i": 418,
+   "name": "Bank 4 - Panning - band 11"
+  },
+  {
+   "i": 419,
+   "name": "Bank 4 - Panning - band 12"
+  },
+  {
+   "i": 420,
+   "name": "Bank 4 - Panning - band 13"
+  },
+  {
+   "i": 421,
+   "name": "Bank 4 - Panning - band 14"
+  },
+  {
+   "i": 422,
+   "name": "Bank 4 - Panning - band 15"
+  },
+  {
+   "i": 423,
+   "name": "Bank 4 - Panning - band 16"
+  },
+  {
+   "i": 424,
+   "name": "Bank 4 - Panning - band 17"
+  },
+  {
+   "i": 425,
+   "name": "Bank 4 - Panning - band 18"
+  },
+  {
+   "i": 426,
+   "name": "Bank 4 - Panning - band 19"
+  },
+  {
+   "i": 427,
+   "name": "Bank 4 - Panning - band 20"
+  },
+  {
+   "i": 428,
+   "name": "Bank 4 - Panning - band 21"
+  },
+  {
+   "i": 429,
+   "name": "Bank 4 - Panning - band 22"
+  },
+  {
+   "i": 430,
+   "name": "Bank 4 - Panning - band 23"
+  },
+  {
+   "i": 431,
+   "name": "Bank 4 - Panning - band 24"
+  },
+  {
+   "i": 432,
+   "name": "Bank 4 - Panning - band 25"
+  },
+  {
+   "i": 433,
+   "name": "Bank 4 - Panning - band 26"
+  },
+  {
+   "i": 434,
+   "name": "Bank 4 - Panning - band 27"
+  },
+  {
+   "i": 435,
+   "name": "Bank 4 - Panning - band 28"
+  },
+  {
+   "i": 436,
+   "name": "Bank 4 - Panning - band 29"
+  },
+  {
+   "i": 437,
+   "name": "Bank 4 - Panning - band 30"
+  },
+  {
+   "i": 438,
+   "name": "Bank 4 - Panning - band 31"
+  },
+  {
+   "i": 439,
+   "name": "Bank 4 - send - band 1"
+  },
+  {
+   "i": 440,
+   "name": "Bank 4 - send - band 2"
+  },
+  {
+   "i": 441,
+   "name": "Bank 4 - send - band 3"
+  },
+  {
+   "i": 442,
+   "name": "Bank 4 - send - band 4"
+  },
+  {
+   "i": 443,
+   "name": "Bank 4 - send - band 5"
+  },
+  {
+   "i": 444,
+   "name": "Bank 4 - send - band 6"
+  },
+  {
+   "i": 445,
+   "name": "Bank 4 - send - band 7"
+  },
+  {
+   "i": 446,
+   "name": "Bank 4 - send - band 8"
+  },
+  {
+   "i": 447,
+   "name": "Bank 4 - send - band 9"
+  },
+  {
+   "i": 448,
+   "name": "Bank 4 - send - band 10"
+  },
+  {
+   "i": 449,
+   "name": "Bank 4 - send - band 11"
+  },
+  {
+   "i": 450,
+   "name": "Bank 4 - send - band 12"
+  },
+  {
+   "i": 451,
+   "name": "Bank 4 - send - band 13"
+  },
+  {
+   "i": 452,
+   "name": "Bank 4 - send - band 14"
+  },
+  {
+   "i": 453,
+   "name": "Bank 4 - send - band 15"
+  },
+  {
+   "i": 454,
+   "name": "Bank 4 - send - band 16"
+  },
+  {
+   "i": 455,
+   "name": "Bank 4 - send - band 17"
+  },
+  {
+   "i": 456,
+   "name": "Bank 4 - send - band 18"
+  },
+  {
+   "i": 457,
+   "name": "Bank 4 - send - band 19"
+  },
+  {
+   "i": 458,
+   "name": "Bank 4 - send - band 20"
+  },
+  {
+   "i": 459,
+   "name": "Bank 4 - send - band 21"
+  },
+  {
+   "i": 460,
+   "name": "Bank 4 - send - band 22"
+  },
+  {
+   "i": 461,
+   "name": "Bank 4 - send - band 23"
+  },
+  {
+   "i": 462,
+   "name": "Bank 4 - send - band 24"
+  },
+  {
+   "i": 463,
+   "name": "Bank 4 - send - band 25"
+  },
+  {
+   "i": 464,
+   "name": "Bank 4 - send - band 26"
+  },
+  {
+   "i": 465,
+   "name": "Bank 4 - send - band 27"
+  },
+  {
+   "i": 466,
+   "name": "Bank 4 - send - band 28"
+  },
+  {
+   "i": 467,
+   "name": "Bank 4 - send - band 29"
+  },
+  {
+   "i": 468,
+   "name": "Bank 4 - send - band 30"
+  },
+  {
+   "i": 469,
+   "name": "Bank 4 - send - band 31"
+  },
+  {
+   "i": 470,
+   "name": "Bank 5 - Lautstärke - band 1"
+  },
+  {
+   "i": 471,
+   "name": "Bank 5 - Lautstärke - band 2"
+  },
+  {
+   "i": 472,
+   "name": "Bank 5 - Lautstärke - band 3"
+  },
+  {
+   "i": 473,
+   "name": "Bank 5 - Lautstärke - band 4"
+  },
+  {
+   "i": 474,
+   "name": "Bank 5 - Lautstärke - band 5"
+  },
+  {
+   "i": 475,
+   "name": "Bank 5 - Lautstärke - band 6"
+  },
+  {
+   "i": 476,
+   "name": "Bank 5 - Lautstärke - band 7"
+  },
+  {
+   "i": 477,
+   "name": "Bank 5 - Lautstärke - band 8"
+  },
+  {
+   "i": 478,
+   "name": "Bank 5 - Lautstärke - band 9"
+  },
+  {
+   "i": 479,
+   "name": "Bank 5 - Lautstärke - band 10"
+  },
+  {
+   "i": 480,
+   "name": "Bank 5 - Lautstärke - band 11"
+  },
+  {
+   "i": 481,
+   "name": "Bank 5 - Lautstärke - band 12"
+  },
+  {
+   "i": 482,
+   "name": "Bank 5 - Lautstärke - band 13"
+  },
+  {
+   "i": 483,
+   "name": "Bank 5 - Lautstärke - band 14"
+  },
+  {
+   "i": 484,
+   "name": "Bank 5 - Lautstärke - band 15"
+  },
+  {
+   "i": 485,
+   "name": "Bank 5 - Lautstärke - band 16"
+  },
+  {
+   "i": 486,
+   "name": "Bank 5 - Lautstärke - band 17"
+  },
+  {
+   "i": 487,
+   "name": "Bank 5 - Lautstärke - band 18"
+  },
+  {
+   "i": 488,
+   "name": "Bank 5 - Lautstärke - band 19"
+  },
+  {
+   "i": 489,
+   "name": "Bank 5 - Lautstärke - band 20"
+  },
+  {
+   "i": 490,
+   "name": "Bank 5 - Lautstärke - band 21"
+  },
+  {
+   "i": 491,
+   "name": "Bank 5 - Lautstärke - band 22"
+  },
+  {
+   "i": 492,
+   "name": "Bank 5 - Lautstärke - band 23"
+  },
+  {
+   "i": 493,
+   "name": "Bank 5 - Lautstärke - band 24"
+  },
+  {
+   "i": 494,
+   "name": "Bank 5 - Lautstärke - band 25"
+  },
+  {
+   "i": 495,
+   "name": "Bank 5 - Lautstärke - band 26"
+  },
+  {
+   "i": 496,
+   "name": "Bank 5 - Lautstärke - band 27"
+  },
+  {
+   "i": 497,
+   "name": "Bank 5 - Lautstärke - band 28"
+  },
+  {
+   "i": 498,
+   "name": "Bank 5 - Lautstärke - band 29"
+  },
+  {
+   "i": 499,
+   "name": "Bank 5 - Lautstärke - band 30"
+  },
+  {
+   "i": 500,
+   "name": "Bank 5 - Lautstärke - band 31"
+  },
+  {
+   "i": 501,
+   "name": "Bank 5 - Panning - band 1"
+  },
+  {
+   "i": 502,
+   "name": "Bank 5 - Panning - band 2"
+  },
+  {
+   "i": 503,
+   "name": "Bank 5 - Panning - band 3"
+  },
+  {
+   "i": 504,
+   "name": "Bank 5 - Panning - band 4"
+  },
+  {
+   "i": 505,
+   "name": "Bank 5 - Panning - band 5"
+  },
+  {
+   "i": 506,
+   "name": "Bank 5 - Panning - band 6"
+  },
+  {
+   "i": 507,
+   "name": "Bank 5 - Panning - band 7"
+  },
+  {
+   "i": 508,
+   "name": "Bank 5 - Panning - band 8"
+  },
+  {
+   "i": 509,
+   "name": "Bank 5 - Panning - band 9"
+  },
+  {
+   "i": 510,
+   "name": "Bank 5 - Panning - band 10"
+  },
+  {
+   "i": 511,
+   "name": "Bank 5 - Panning - band 11"
+  },
+  {
+   "i": 512,
+   "name": "Bank 5 - Panning - band 12"
+  },
+  {
+   "i": 513,
+   "name": "Bank 5 - Panning - band 13"
+  },
+  {
+   "i": 514,
+   "name": "Bank 5 - Panning - band 14"
+  },
+  {
+   "i": 515,
+   "name": "Bank 5 - Panning - band 15"
+  },
+  {
+   "i": 516,
+   "name": "Bank 5 - Panning - band 16"
+  },
+  {
+   "i": 517,
+   "name": "Bank 5 - Panning - band 17"
+  },
+  {
+   "i": 518,
+   "name": "Bank 5 - Panning - band 18"
+  },
+  {
+   "i": 519,
+   "name": "Bank 5 - Panning - band 19"
+  },
+  {
+   "i": 520,
+   "name": "Bank 5 - Panning - band 20"
+  },
+  {
+   "i": 521,
+   "name": "Bank 5 - Panning - band 21"
+  },
+  {
+   "i": 522,
+   "name": "Bank 5 - Panning - band 22"
+  },
+  {
+   "i": 523,
+   "name": "Bank 5 - Panning - band 23"
+  },
+  {
+   "i": 524,
+   "name": "Bank 5 - Panning - band 24"
+  },
+  {
+   "i": 525,
+   "name": "Bank 5 - Panning - band 25"
+  },
+  {
+   "i": 526,
+   "name": "Bank 5 - Panning - band 26"
+  },
+  {
+   "i": 527,
+   "name": "Bank 5 - Panning - band 27"
+  },
+  {
+   "i": 528,
+   "name": "Bank 5 - Panning - band 28"
+  },
+  {
+   "i": 529,
+   "name": "Bank 5 - Panning - band 29"
+  },
+  {
+   "i": 530,
+   "name": "Bank 5 - Panning - band 30"
+  },
+  {
+   "i": 531,
+   "name": "Bank 5 - Panning - band 31"
+  },
+  {
+   "i": 532,
+   "name": "Bank 5 - send - band 1"
+  },
+  {
+   "i": 533,
+   "name": "Bank 5 - send - band 2"
+  },
+  {
+   "i": 534,
+   "name": "Bank 5 - send - band 3"
+  },
+  {
+   "i": 535,
+   "name": "Bank 5 - send - band 4"
+  },
+  {
+   "i": 536,
+   "name": "Bank 5 - send - band 5"
+  },
+  {
+   "i": 537,
+   "name": "Bank 5 - send - band 6"
+  },
+  {
+   "i": 538,
+   "name": "Bank 5 - send - band 7"
+  },
+  {
+   "i": 539,
+   "name": "Bank 5 - send - band 8"
+  },
+  {
+   "i": 540,
+   "name": "Bank 5 - send - band 9"
+  },
+  {
+   "i": 541,
+   "name": "Bank 5 - send - band 10"
+  },
+  {
+   "i": 542,
+   "name": "Bank 5 - send - band 11"
+  },
+  {
+   "i": 543,
+   "name": "Bank 5 - send - band 12"
+  },
+  {
+   "i": 544,
+   "name": "Bank 5 - send - band 13"
+  },
+  {
+   "i": 545,
+   "name": "Bank 5 - send - band 14"
+  },
+  {
+   "i": 546,
+   "name": "Bank 5 - send - band 15"
+  },
+  {
+   "i": 547,
+   "name": "Bank 5 - send - band 16"
+  },
+  {
+   "i": 548,
+   "name": "Bank 5 - send - band 17"
+  },
+  {
+   "i": 549,
+   "name": "Bank 5 - send - band 18"
+  },
+  {
+   "i": 550,
+   "name": "Bank 5 - send - band 19"
+  },
+  {
+   "i": 551,
+   "name": "Bank 5 - send - band 20"
+  },
+  {
+   "i": 552,
+   "name": "Bank 5 - send - band 21"
+  },
+  {
+   "i": 553,
+   "name": "Bank 5 - send - band 22"
+  },
+  {
+   "i": 554,
+   "name": "Bank 5 - send - band 23"
+  },
+  {
+   "i": 555,
+   "name": "Bank 5 - send - band 24"
+  },
+  {
+   "i": 556,
+   "name": "Bank 5 - send - band 25"
+  },
+  {
+   "i": 557,
+   "name": "Bank 5 - send - band 26"
+  },
+  {
+   "i": 558,
+   "name": "Bank 5 - send - band 27"
+  },
+  {
+   "i": 559,
+   "name": "Bank 5 - send - band 28"
+  },
+  {
+   "i": 560,
+   "name": "Bank 5 - send - band 29"
+  },
+  {
+   "i": 561,
+   "name": "Bank 5 - send - band 30"
+  },
+  {
+   "i": 562,
+   "name": "Bank 5 - send - band 31"
+  },
+  {
+   "i": 563,
+   "name": "Bank 6 - Lautstärke - band 1"
+  },
+  {
+   "i": 564,
+   "name": "Bank 6 - Lautstärke - band 2"
+  },
+  {
+   "i": 565,
+   "name": "Bank 6 - Lautstärke - band 3"
+  },
+  {
+   "i": 566,
+   "name": "Bank 6 - Lautstärke - band 4"
+  },
+  {
+   "i": 567,
+   "name": "Bank 6 - Lautstärke - band 5"
+  },
+  {
+   "i": 568,
+   "name": "Bank 6 - Lautstärke - band 6"
+  },
+  {
+   "i": 569,
+   "name": "Bank 6 - Lautstärke - band 7"
+  },
+  {
+   "i": 570,
+   "name": "Bank 6 - Lautstärke - band 8"
+  },
+  {
+   "i": 571,
+   "name": "Bank 6 - Lautstärke - band 9"
+  },
+  {
+   "i": 572,
+   "name": "Bank 6 - Lautstärke - band 10"
+  },
+  {
+   "i": 573,
+   "name": "Bank 6 - Lautstärke - band 11"
+  },
+  {
+   "i": 574,
+   "name": "Bank 6 - Lautstärke - band 12"
+  },
+  {
+   "i": 575,
+   "name": "Bank 6 - Lautstärke - band 13"
+  },
+  {
+   "i": 576,
+   "name": "Bank 6 - Lautstärke - band 14"
+  },
+  {
+   "i": 577,
+   "name": "Bank 6 - Lautstärke - band 15"
+  },
+  {
+   "i": 578,
+   "name": "Bank 6 - Lautstärke - band 16"
+  },
+  {
+   "i": 579,
+   "name": "Bank 6 - Lautstärke - band 17"
+  },
+  {
+   "i": 580,
+   "name": "Bank 6 - Lautstärke - band 18"
+  },
+  {
+   "i": 581,
+   "name": "Bank 6 - Lautstärke - band 19"
+  },
+  {
+   "i": 582,
+   "name": "Bank 6 - Lautstärke - band 20"
+  },
+  {
+   "i": 583,
+   "name": "Bank 6 - Lautstärke - band 21"
+  },
+  {
+   "i": 584,
+   "name": "Bank 6 - Lautstärke - band 22"
+  },
+  {
+   "i": 585,
+   "name": "Bank 6 - Lautstärke - band 23"
+  },
+  {
+   "i": 586,
+   "name": "Bank 6 - Lautstärke - band 24"
+  },
+  {
+   "i": 587,
+   "name": "Bank 6 - Lautstärke - band 25"
+  },
+  {
+   "i": 588,
+   "name": "Bank 6 - Lautstärke - band 26"
+  },
+  {
+   "i": 589,
+   "name": "Bank 6 - Lautstärke - band 27"
+  },
+  {
+   "i": 590,
+   "name": "Bank 6 - Lautstärke - band 28"
+  },
+  {
+   "i": 591,
+   "name": "Bank 6 - Lautstärke - band 29"
+  },
+  {
+   "i": 592,
+   "name": "Bank 6 - Lautstärke - band 30"
+  },
+  {
+   "i": 593,
+   "name": "Bank 6 - Lautstärke - band 31"
+  },
+  {
+   "i": 594,
+   "name": "Bank 6 - Panning - band 1"
+  },
+  {
+   "i": 595,
+   "name": "Bank 6 - Panning - band 2"
+  },
+  {
+   "i": 596,
+   "name": "Bank 6 - Panning - band 3"
+  },
+  {
+   "i": 597,
+   "name": "Bank 6 - Panning - band 4"
+  },
+  {
+   "i": 598,
+   "name": "Bank 6 - Panning - band 5"
+  },
+  {
+   "i": 599,
+   "name": "Bank 6 - Panning - band 6"
+  },
+  {
+   "i": 600,
+   "name": "Bank 6 - Panning - band 7"
+  },
+  {
+   "i": 601,
+   "name": "Bank 6 - Panning - band 8"
+  },
+  {
+   "i": 602,
+   "name": "Bank 6 - Panning - band 9"
+  },
+  {
+   "i": 603,
+   "name": "Bank 6 - Panning - band 10"
+  },
+  {
+   "i": 604,
+   "name": "Bank 6 - Panning - band 11"
+  },
+  {
+   "i": 605,
+   "name": "Bank 6 - Panning - band 12"
+  },
+  {
+   "i": 606,
+   "name": "Bank 6 - Panning - band 13"
+  },
+  {
+   "i": 607,
+   "name": "Bank 6 - Panning - band 14"
+  },
+  {
+   "i": 608,
+   "name": "Bank 6 - Panning - band 15"
+  },
+  {
+   "i": 609,
+   "name": "Bank 6 - Panning - band 16"
+  },
+  {
+   "i": 610,
+   "name": "Bank 6 - Panning - band 17"
+  },
+  {
+   "i": 611,
+   "name": "Bank 6 - Panning - band 18"
+  },
+  {
+   "i": 612,
+   "name": "Bank 6 - Panning - band 19"
+  },
+  {
+   "i": 613,
+   "name": "Bank 6 - Panning - band 20"
+  },
+  {
+   "i": 614,
+   "name": "Bank 6 - Panning - band 21"
+  },
+  {
+   "i": 615,
+   "name": "Bank 6 - Panning - band 22"
+  },
+  {
+   "i": 616,
+   "name": "Bank 6 - Panning - band 23"
+  },
+  {
+   "i": 617,
+   "name": "Bank 6 - Panning - band 24"
+  },
+  {
+   "i": 618,
+   "name": "Bank 6 - Panning - band 25"
+  },
+  {
+   "i": 619,
+   "name": "Bank 6 - Panning - band 26"
+  },
+  {
+   "i": 620,
+   "name": "Bank 6 - Panning - band 27"
+  },
+  {
+   "i": 621,
+   "name": "Bank 6 - Panning - band 28"
+  },
+  {
+   "i": 622,
+   "name": "Bank 6 - Panning - band 29"
+  },
+  {
+   "i": 623,
+   "name": "Bank 6 - Panning - band 30"
+  },
+  {
+   "i": 624,
+   "name": "Bank 6 - Panning - band 31"
+  },
+  {
+   "i": 625,
+   "name": "Bank 6 - send - band 1"
+  },
+  {
+   "i": 626,
+   "name": "Bank 6 - send - band 2"
+  },
+  {
+   "i": 627,
+   "name": "Bank 6 - send - band 3"
+  },
+  {
+   "i": 628,
+   "name": "Bank 6 - send - band 4"
+  },
+  {
+   "i": 629,
+   "name": "Bank 6 - send - band 5"
+  },
+  {
+   "i": 630,
+   "name": "Bank 6 - send - band 6"
+  },
+  {
+   "i": 631,
+   "name": "Bank 6 - send - band 7"
+  },
+  {
+   "i": 632,
+   "name": "Bank 6 - send - band 8"
+  },
+  {
+   "i": 633,
+   "name": "Bank 6 - send - band 9"
+  },
+  {
+   "i": 634,
+   "name": "Bank 6 - send - band 10"
+  },
+  {
+   "i": 635,
+   "name": "Bank 6 - send - band 11"
+  },
+  {
+   "i": 636,
+   "name": "Bank 6 - send - band 12"
+  },
+  {
+   "i": 637,
+   "name": "Bank 6 - send - band 13"
+  },
+  {
+   "i": 638,
+   "name": "Bank 6 - send - band 14"
+  },
+  {
+   "i": 639,
+   "name": "Bank 6 - send - band 15"
+  },
+  {
+   "i": 640,
+   "name": "Bank 6 - send - band 16"
+  },
+  {
+   "i": 641,
+   "name": "Bank 6 - send - band 17"
+  },
+  {
+   "i": 642,
+   "name": "Bank 6 - send - band 18"
+  },
+  {
+   "i": 643,
+   "name": "Bank 6 - send - band 19"
+  },
+  {
+   "i": 644,
+   "name": "Bank 6 - send - band 20"
+  },
+  {
+   "i": 645,
+   "name": "Bank 6 - send - band 21"
+  },
+  {
+   "i": 646,
+   "name": "Bank 6 - send - band 22"
+  },
+  {
+   "i": 647,
+   "name": "Bank 6 - send - band 23"
+  },
+  {
+   "i": 648,
+   "name": "Bank 6 - send - band 24"
+  },
+  {
+   "i": 649,
+   "name": "Bank 6 - send - band 25"
+  },
+  {
+   "i": 650,
+   "name": "Bank 6 - send - band 26"
+  },
+  {
+   "i": 651,
+   "name": "Bank 6 - send - band 27"
+  },
+  {
+   "i": 652,
+   "name": "Bank 6 - send - band 28"
+  },
+  {
+   "i": 653,
+   "name": "Bank 6 - send - band 29"
+  },
+  {
+   "i": 654,
+   "name": "Bank 6 - send - band 30"
+  },
+  {
+   "i": 655,
+   "name": "Bank 6 - send - band 31"
+  },
+  {
+   "i": 656,
+   "name": "Bank 7 - Lautstärke - band 1"
+  },
+  {
+   "i": 657,
+   "name": "Bank 7 - Lautstärke - band 2"
+  },
+  {
+   "i": 658,
+   "name": "Bank 7 - Lautstärke - band 3"
+  },
+  {
+   "i": 659,
+   "name": "Bank 7 - Lautstärke - band 4"
+  },
+  {
+   "i": 660,
+   "name": "Bank 7 - Lautstärke - band 5"
+  },
+  {
+   "i": 661,
+   "name": "Bank 7 - Lautstärke - band 6"
+  },
+  {
+   "i": 662,
+   "name": "Bank 7 - Lautstärke - band 7"
+  },
+  {
+   "i": 663,
+   "name": "Bank 7 - Lautstärke - band 8"
+  },
+  {
+   "i": 664,
+   "name": "Bank 7 - Lautstärke - band 9"
+  },
+  {
+   "i": 665,
+   "name": "Bank 7 - Lautstärke - band 10"
+  },
+  {
+   "i": 666,
+   "name": "Bank 7 - Lautstärke - band 11"
+  },
+  {
+   "i": 667,
+   "name": "Bank 7 - Lautstärke - band 12"
+  },
+  {
+   "i": 668,
+   "name": "Bank 7 - Lautstärke - band 13"
+  },
+  {
+   "i": 669,
+   "name": "Bank 7 - Lautstärke - band 14"
+  },
+  {
+   "i": 670,
+   "name": "Bank 7 - Lautstärke - band 15"
+  },
+  {
+   "i": 671,
+   "name": "Bank 7 - Lautstärke - band 16"
+  },
+  {
+   "i": 672,
+   "name": "Bank 7 - Lautstärke - band 17"
+  },
+  {
+   "i": 673,
+   "name": "Bank 7 - Lautstärke - band 18"
+  },
+  {
+   "i": 674,
+   "name": "Bank 7 - Lautstärke - band 19"
+  },
+  {
+   "i": 675,
+   "name": "Bank 7 - Lautstärke - band 20"
+  },
+  {
+   "i": 676,
+   "name": "Bank 7 - Lautstärke - band 21"
+  },
+  {
+   "i": 677,
+   "name": "Bank 7 - Lautstärke - band 22"
+  },
+  {
+   "i": 678,
+   "name": "Bank 7 - Lautstärke - band 23"
+  },
+  {
+   "i": 679,
+   "name": "Bank 7 - Lautstärke - band 24"
+  },
+  {
+   "i": 680,
+   "name": "Bank 7 - Lautstärke - band 25"
+  },
+  {
+   "i": 681,
+   "name": "Bank 7 - Lautstärke - band 26"
+  },
+  {
+   "i": 682,
+   "name": "Bank 7 - Lautstärke - band 27"
+  },
+  {
+   "i": 683,
+   "name": "Bank 7 - Lautstärke - band 28"
+  },
+  {
+   "i": 684,
+   "name": "Bank 7 - Lautstärke - band 29"
+  },
+  {
+   "i": 685,
+   "name": "Bank 7 - Lautstärke - band 30"
+  },
+  {
+   "i": 686,
+   "name": "Bank 7 - Lautstärke - band 31"
+  },
+  {
+   "i": 687,
+   "name": "Bank 7 - Panning - band 1"
+  },
+  {
+   "i": 688,
+   "name": "Bank 7 - Panning - band 2"
+  },
+  {
+   "i": 689,
+   "name": "Bank 7 - Panning - band 3"
+  },
+  {
+   "i": 690,
+   "name": "Bank 7 - Panning - band 4"
+  },
+  {
+   "i": 691,
+   "name": "Bank 7 - Panning - band 5"
+  },
+  {
+   "i": 692,
+   "name": "Bank 7 - Panning - band 6"
+  },
+  {
+   "i": 693,
+   "name": "Bank 7 - Panning - band 7"
+  },
+  {
+   "i": 694,
+   "name": "Bank 7 - Panning - band 8"
+  },
+  {
+   "i": 695,
+   "name": "Bank 7 - Panning - band 9"
+  },
+  {
+   "i": 696,
+   "name": "Bank 7 - Panning - band 10"
+  },
+  {
+   "i": 697,
+   "name": "Bank 7 - Panning - band 11"
+  },
+  {
+   "i": 698,
+   "name": "Bank 7 - Panning - band 12"
+  },
+  {
+   "i": 699,
+   "name": "Bank 7 - Panning - band 13"
+  },
+  {
+   "i": 700,
+   "name": "Bank 7 - Panning - band 14"
+  },
+  {
+   "i": 701,
+   "name": "Bank 7 - Panning - band 15"
+  },
+  {
+   "i": 702,
+   "name": "Bank 7 - Panning - band 16"
+  },
+  {
+   "i": 703,
+   "name": "Bank 7 - Panning - band 17"
+  },
+  {
+   "i": 704,
+   "name": "Bank 7 - Panning - band 18"
+  },
+  {
+   "i": 705,
+   "name": "Bank 7 - Panning - band 19"
+  },
+  {
+   "i": 706,
+   "name": "Bank 7 - Panning - band 20"
+  },
+  {
+   "i": 707,
+   "name": "Bank 7 - Panning - band 21"
+  },
+  {
+   "i": 708,
+   "name": "Bank 7 - Panning - band 22"
+  },
+  {
+   "i": 709,
+   "name": "Bank 7 - Panning - band 23"
+  },
+  {
+   "i": 710,
+   "name": "Bank 7 - Panning - band 24"
+  },
+  {
+   "i": 711,
+   "name": "Bank 7 - Panning - band 25"
+  },
+  {
+   "i": 712,
+   "name": "Bank 7 - Panning - band 26"
+  },
+  {
+   "i": 713,
+   "name": "Bank 7 - Panning - band 27"
+  },
+  {
+   "i": 714,
+   "name": "Bank 7 - Panning - band 28"
+  },
+  {
+   "i": 715,
+   "name": "Bank 7 - Panning - band 29"
+  },
+  {
+   "i": 716,
+   "name": "Bank 7 - Panning - band 30"
+  },
+  {
+   "i": 717,
+   "name": "Bank 7 - Panning - band 31"
+  },
+  {
+   "i": 718,
+   "name": "Bank 7 - send - band 1"
+  },
+  {
+   "i": 719,
+   "name": "Bank 7 - send - band 2"
+  },
+  {
+   "i": 720,
+   "name": "Bank 7 - send - band 3"
+  },
+  {
+   "i": 721,
+   "name": "Bank 7 - send - band 4"
+  },
+  {
+   "i": 722,
+   "name": "Bank 7 - send - band 5"
+  },
+  {
+   "i": 723,
+   "name": "Bank 7 - send - band 6"
+  },
+  {
+   "i": 724,
+   "name": "Bank 7 - send - band 7"
+  },
+  {
+   "i": 725,
+   "name": "Bank 7 - send - band 8"
+  },
+  {
+   "i": 726,
+   "name": "Bank 7 - send - band 9"
+  },
+  {
+   "i": 727,
+   "name": "Bank 7 - send - band 10"
+  },
+  {
+   "i": 728,
+   "name": "Bank 7 - send - band 11"
+  },
+  {
+   "i": 729,
+   "name": "Bank 7 - send - band 12"
+  },
+  {
+   "i": 730,
+   "name": "Bank 7 - send - band 13"
+  },
+  {
+   "i": 731,
+   "name": "Bank 7 - send - band 14"
+  },
+  {
+   "i": 732,
+   "name": "Bank 7 - send - band 15"
+  },
+  {
+   "i": 733,
+   "name": "Bank 7 - send - band 16"
+  },
+  {
+   "i": 734,
+   "name": "Bank 7 - send - band 17"
+  },
+  {
+   "i": 735,
+   "name": "Bank 7 - send - band 18"
+  },
+  {
+   "i": 736,
+   "name": "Bank 7 - send - band 19"
+  },
+  {
+   "i": 737,
+   "name": "Bank 7 - send - band 20"
+  },
+  {
+   "i": 738,
+   "name": "Bank 7 - send - band 21"
+  },
+  {
+   "i": 739,
+   "name": "Bank 7 - send - band 22"
+  },
+  {
+   "i": 740,
+   "name": "Bank 7 - send - band 23"
+  },
+  {
+   "i": 741,
+   "name": "Bank 7 - send - band 24"
+  },
+  {
+   "i": 742,
+   "name": "Bank 7 - send - band 25"
+  },
+  {
+   "i": 743,
+   "name": "Bank 7 - send - band 26"
+  },
+  {
+   "i": 744,
+   "name": "Bank 7 - send - band 27"
+  },
+  {
+   "i": 745,
+   "name": "Bank 7 - send - band 28"
+  },
+  {
+   "i": 746,
+   "name": "Bank 7 - send - band 29"
+  },
+  {
+   "i": 747,
+   "name": "Bank 7 - send - band 30"
+  },
+  {
+   "i": 748,
+   "name": "Bank 7 - send - band 31"
+  },
+  {
+   "i": 749,
+   "name": "Master - Lautstärke - band 1"
+  },
+  {
+   "i": 750,
+   "name": "Master - Lautstärke - band 2"
+  },
+  {
+   "i": 751,
+   "name": "Master - Lautstärke - band 3"
+  },
+  {
+   "i": 752,
+   "name": "Master - Lautstärke - band 4"
+  },
+  {
+   "i": 753,
+   "name": "Master - Lautstärke - band 5"
+  },
+  {
+   "i": 754,
+   "name": "Master - Lautstärke - band 6"
+  },
+  {
+   "i": 755,
+   "name": "Master - Lautstärke - band 7"
+  },
+  {
+   "i": 756,
+   "name": "Master - Lautstärke - band 8"
+  },
+  {
+   "i": 757,
+   "name": "Master - Lautstärke - band 9"
+  },
+  {
+   "i": 758,
+   "name": "Master - Lautstärke - band 10"
+  },
+  {
+   "i": 759,
+   "name": "Master - Lautstärke - band 11"
+  },
+  {
+   "i": 760,
+   "name": "Master - Lautstärke - band 12"
+  },
+  {
+   "i": 761,
+   "name": "Master - Lautstärke - band 13"
+  },
+  {
+   "i": 762,
+   "name": "Master - Lautstärke - band 14"
+  },
+  {
+   "i": 763,
+   "name": "Master - Lautstärke - band 15"
+  },
+  {
+   "i": 764,
+   "name": "Master - Lautstärke - band 16"
+  },
+  {
+   "i": 765,
+   "name": "Master - Lautstärke - band 17"
+  },
+  {
+   "i": 766,
+   "name": "Master - Lautstärke - band 18"
+  },
+  {
+   "i": 767,
+   "name": "Master - Lautstärke - band 19"
+  },
+  {
+   "i": 768,
+   "name": "Master - Lautstärke - band 20"
+  },
+  {
+   "i": 769,
+   "name": "Master - Lautstärke - band 21"
+  },
+  {
+   "i": 770,
+   "name": "Master - Lautstärke - band 22"
+  },
+  {
+   "i": 771,
+   "name": "Master - Lautstärke - band 23"
+  },
+  {
+   "i": 772,
+   "name": "Master - Lautstärke - band 24"
+  },
+  {
+   "i": 773,
+   "name": "Master - Lautstärke - band 25"
+  },
+  {
+   "i": 774,
+   "name": "Master - Lautstärke - band 26"
+  },
+  {
+   "i": 775,
+   "name": "Master - Lautstärke - band 27"
+  },
+  {
+   "i": 776,
+   "name": "Master - Lautstärke - band 28"
+  },
+  {
+   "i": 777,
+   "name": "Master - Lautstärke - band 29"
+  },
+  {
+   "i": 778,
+   "name": "Master - Lautstärke - band 30"
+  },
+  {
+   "i": 779,
+   "name": "Master - Lautstärke - band 31"
+  },
+  {
+   "i": 780,
+   "name": "Master - Panning - band 1"
+  },
+  {
+   "i": 781,
+   "name": "Master - Panning - band 2"
+  },
+  {
+   "i": 782,
+   "name": "Master - Panning - band 3"
+  },
+  {
+   "i": 783,
+   "name": "Master - Panning - band 4"
+  },
+  {
+   "i": 784,
+   "name": "Master - Panning - band 5"
+  },
+  {
+   "i": 785,
+   "name": "Master - Panning - band 6"
+  },
+  {
+   "i": 786,
+   "name": "Master - Panning - band 7"
+  },
+  {
+   "i": 787,
+   "name": "Master - Panning - band 8"
+  },
+  {
+   "i": 788,
+   "name": "Master - Panning - band 9"
+  },
+  {
+   "i": 789,
+   "name": "Master - Panning - band 10"
+  },
+  {
+   "i": 790,
+   "name": "Master - Panning - band 11"
+  },
+  {
+   "i": 791,
+   "name": "Master - Panning - band 12"
+  },
+  {
+   "i": 792,
+   "name": "Master - Panning - band 13"
+  },
+  {
+   "i": 793,
+   "name": "Master - Panning - band 14"
+  },
+  {
+   "i": 794,
+   "name": "Master - Panning - band 15"
+  },
+  {
+   "i": 795,
+   "name": "Master - Panning - band 16"
+  },
+  {
+   "i": 796,
+   "name": "Master - Panning - band 17"
+  },
+  {
+   "i": 797,
+   "name": "Master - Panning - band 18"
+  },
+  {
+   "i": 798,
+   "name": "Master - Panning - band 19"
+  },
+  {
+   "i": 799,
+   "name": "Master - Panning - band 20"
+  },
+  {
+   "i": 800,
+   "name": "Master - Panning - band 21"
+  },
+  {
+   "i": 801,
+   "name": "Master - Panning - band 22"
+  },
+  {
+   "i": 802,
+   "name": "Master - Panning - band 23"
+  },
+  {
+   "i": 803,
+   "name": "Master - Panning - band 24"
+  },
+  {
+   "i": 804,
+   "name": "Master - Panning - band 25"
+  },
+  {
+   "i": 805,
+   "name": "Master - Panning - band 26"
+  },
+  {
+   "i": 806,
+   "name": "Master - Panning - band 27"
+  },
+  {
+   "i": 807,
+   "name": "Master - Panning - band 28"
+  },
+  {
+   "i": 808,
+   "name": "Master - Panning - band 29"
+  },
+  {
+   "i": 809,
+   "name": "Master - Panning - band 30"
+  },
+  {
+   "i": 810,
+   "name": "Master - Panning - band 31"
+  },
+  {
+   "i": 811,
+   "name": "Master - send - band 1"
+  },
+  {
+   "i": 812,
+   "name": "Master - send - band 2"
+  },
+  {
+   "i": 813,
+   "name": "Master - send - band 3"
+  },
+  {
+   "i": 814,
+   "name": "Master - send - band 4"
+  },
+  {
+   "i": 815,
+   "name": "Master - send - band 5"
+  },
+  {
+   "i": 816,
+   "name": "Master - send - band 6"
+  },
+  {
+   "i": 817,
+   "name": "Master - send - band 7"
+  },
+  {
+   "i": 818,
+   "name": "Master - send - band 8"
+  },
+  {
+   "i": 819,
+   "name": "Master - send - band 9"
+  },
+  {
+   "i": 820,
+   "name": "Master - send - band 10"
+  },
+  {
+   "i": 821,
+   "name": "Master - send - band 11"
+  },
+  {
+   "i": 822,
+   "name": "Master - send - band 12"
+  },
+  {
+   "i": 823,
+   "name": "Master - send - band 13"
+  },
+  {
+   "i": 824,
+   "name": "Master - send - band 14"
+  },
+  {
+   "i": 825,
+   "name": "Master - send - band 15"
+  },
+  {
+   "i": 826,
+   "name": "Master - send - band 16"
+  },
+  {
+   "i": 827,
+   "name": "Master - send - band 17"
+  },
+  {
+   "i": 828,
+   "name": "Master - send - band 18"
+  },
+  {
+   "i": 829,
+   "name": "Master - send - band 19"
+  },
+  {
+   "i": 830,
+   "name": "Master - send - band 20"
+  },
+  {
+   "i": 831,
+   "name": "Master - send - band 21"
+  },
+  {
+   "i": 832,
+   "name": "Master - send - band 22"
+  },
+  {
+   "i": 833,
+   "name": "Master - send - band 23"
+  },
+  {
+   "i": 834,
+   "name": "Master - send - band 24"
+  },
+  {
+   "i": 835,
+   "name": "Master - send - band 25"
+  },
+  {
+   "i": 836,
+   "name": "Master - send - band 26"
+  },
+  {
+   "i": 837,
+   "name": "Master - send - band 27"
+  },
+  {
+   "i": 838,
+   "name": "Master - send - band 28"
+  },
+  {
+   "i": 839,
+   "name": "Master - send - band 29"
+  },
+  {
+   "i": 840,
+   "name": "Master - send - band 30"
+  },
+  {
+   "i": 841,
+   "name": "Master - send - band 31"
+  }
+ ]
+}

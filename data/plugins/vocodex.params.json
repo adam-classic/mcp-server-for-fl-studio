@@ -1,0 +1,89 @@
+{
+ "plugin": "Vocodex",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 20,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Wet-Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Soundgoodizer-Pegel"
+  },
+  {
+   "i": 2,
+   "name": "Modulator-Pegel (pass-through)"
+  },
+  {
+   "i": 3,
+   "name": "Modulator pass-through Hochpass-Frequenz"
+  },
+  {
+   "i": 4,
+   "name": "Carrier-Pegel (pass-through)"
+  },
+  {
+   "i": 5,
+   "name": "Träger pass-through Tiefpass-Frequenz"
+  },
+  {
+   "i": 6,
+   "name": "Zum Carrier hinzugefügter Rauschpegel"
+  },
+  {
+   "i": 7,
+   "name": "Hochpass-Frequenz für zugesetztes Rauschen (Träger)"
+  },
+  {
+   "i": 8,
+   "name": "old-Zeit"
+  },
+  {
+   "i": 9,
+   "name": "Attack-Zeit"
+  },
+  {
+   "i": 10,
+   "name": "Attack-Kurve"
+  },
+  {
+   "i": 11,
+   "name": "Release-Zeit"
+  },
+  {
+   "i": 12,
+   "name": "Release-Kurve"
+  },
+  {
+   "i": 13,
+   "name": "Hüllkurve-Einfrieren"
+  },
+  {
+   "i": 14,
+   "name": "Bandbreite"
+  },
+  {
+   "i": 15,
+   "name": "Filterebenheit"
+  },
+  {
+   "i": 16,
+   "name": "Modulator Bandbreiten-Multiplikator"
+  },
+  {
+   "i": 17,
+   "name": "Modulator Tonhöhenversatz"
+  },
+  {
+   "i": 18,
+   "name": "Modulator Unison Versatz"
+  },
+  {
+   "i": 19,
+   "name": "Modulator Unison Panning"
+  }
+ ]
+}

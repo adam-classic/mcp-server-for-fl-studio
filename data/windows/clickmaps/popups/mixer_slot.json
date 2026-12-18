@@ -1,0 +1,40 @@
+{
+ "fenster": "Mixer: Menü eines belegten Effekt-Slots",
+ "fl_version": "26.2",
+ "gemessen": "2026-12-05, Windows 11, FL 26.2, Bildschirm 1920 x 1080 bei 100 %; Popup 329 x 597; Bilder und Lage unter Windows über die Texterkennung neu (windows/popup_einmessen.py, Checkliste 56). Mac: 2026-11-17",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "ersetzen": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -32,
+     -7,
+     64,
+     14
+    ],
+    "datei": "mixer_slot.ersetzen.png"
+   },
+   "oeffnet_popup": true
+  },
+  "loeschen": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -40,
+     -7,
+     80,
+     14
+    ],
+    "datei": "mixer_slot.loeschen.png"
+   },
+   "destruktiv": true
+  }
+ }
+}

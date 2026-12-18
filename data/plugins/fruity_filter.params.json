@@ -1,0 +1,33 @@
+{
+ "plugin": "Fruity Filter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Cutoff Frequenz"
+  },
+  {
+   "i": 1,
+   "name": "Resonanz"
+  },
+  {
+   "i": 2,
+   "name": "Tiefpass"
+  },
+  {
+   "i": 3,
+   "name": "Bandpass"
+  },
+  {
+   "i": 4,
+   "name": "Hochpass"
+  },
+  {
+   "i": 5,
+   "name": "X 2"
+  }
+ ]
+}

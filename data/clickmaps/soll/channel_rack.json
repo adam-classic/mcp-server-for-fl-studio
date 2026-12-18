@@ -1,0 +1,675 @@
+{
+ "quelle": "Handbuch-Seiten channelrack.htm, stepsequencer_advancedfilltool.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu.",
+ "elemente": [
+  {
+   "name": "Channel Selector",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "api:channels.selectOneChannel"
+  },
+  {
+   "name": "Loop Starter",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "loop_starter",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Select unused channels",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "menubar:menue.tools.unbenutzte_kanaele_auswaehlen"
+  },
+  {
+   "name": "Clone selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_clone_selected_channels"
+  },
+  {
+   "name": "Move selected up",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_moves_the_selected_channel_s_up"
+  },
+  {
+   "name": "Move selected down",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_moves_the_selected_channel_s_down"
+  },
+  {
+   "name": "Color",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "color",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Name",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "name",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Track number",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "track_number",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Type",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "type",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Group selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_group_selected_channels"
+  },
+  {
+   "name": "Gradient",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "gradient",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Random",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "random",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Mute selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "mute_selected",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Unmute selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "unmute_selected",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Set swingmix for selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "set_swingmix_for_selected",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Global Swing",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "api:channels.setSwing"
+  },
+  {
+   "name": "Set truncate swing notes for selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "set_truncate_swing_notes_for_selected",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Assign selected to free mixer track(s)",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_route_selected_channel_s_to_free_mixer_track_s"
+  },
+  {
+   "name": "Change declicking for selected channels to",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.generisch_bleeding"
+  },
+  {
+   "name": "Zip selected",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_zip_selected_channel_s"
+  },
+  {
+   "name": "Unzip all",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "unzip_all",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Restretch all",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_force_restretch_of_all_audio_clip_channels"
+  },
+  {
+   "name": "Group playlist tracks created by Loop starter",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "group_playlist_tracks_created_by_loop_starte",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Auto resize",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "auto_resize",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Auto switch display filter",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "auto_switch_display_filter",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Channel button width",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "channel_button_width",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Channel name alignment",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "channel_name_alignment",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Focus selected channel on playback",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "focus_selected_channel_on_playback",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Mute removed steps",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "mute_removed_steps",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Show mixer track selectors",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "keys:taste.channel_rack_toggle_mixer_track_selectors"
+  },
+  {
+   "name": "Show complete piano roll preview",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "show_complete_piano_roll_preview",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Detached",
+   "handbuch": "channelrack.htm#Channel Options Menu",
+   "weg": "clicks",
+   "element": "detached",
+   "karte": "popups/channel_rack_menue"
+  },
+  {
+   "name": "Loop Starter Controls FL Cloud Badge",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "loop_starter_controls_fl_cloud_badge",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Genre",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "genre",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Auto tempo",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "auto_tempo",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Key (Toolbar)",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "key_toolbar",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Send to Playlist (Toolbar)",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "send_to_playlist_toolbar",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Dice Icon (Toolbar)",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "dice_icon_toolbar",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Replace all samples",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "replace_all_samples",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Replace samples for selected channels",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "replace_samples_for_selected_channels",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Generate steps for all channels",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "generate_steps_for_all_channels",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Generate steps for selected channels",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "generate_steps_for_selected_channels",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Replace sample",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "api:channels.rerollLoopStarterSample"
+  },
+  {
+   "name": "Generate steps (One-shot Channels only)",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "api:channels.rerollLoopStarterSteps"
+  },
+  {
+   "name": "Locked",
+   "handbuch": "channelrack.htm#Loop Starter Controls",
+   "weg": "clicks",
+   "element": "locked",
+   "karte": "popups/loop_starter"
+  },
+  {
+   "name": "Channel Display Filter",
+   "handbuch": "channelrack.htm#Channel Display Filter",
+   "weg": "clicks",
+   "element": "channel_display_filter"
+  },
+  {
+   "name": "Channel Swing",
+   "handbuch": "channelrack.htm#Global Swing",
+   "weg": "rec:REC_Chan_SwingMix"
+  },
+  {
+   "name": "Pattern Length",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "api:patterns.setPatternLength"
+  },
+  {
+   "name": "Loop step channels",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "loop_step_channels",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Loop all channels",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "loop_all_channels",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Advanced looping",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "advanced_looping",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Don't loop",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "don_t_loop",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Set to next beat",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "set_to_next_beat",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Set to next bar",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "set_to_next_bar",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Burn to pattern",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "burn_to_pattern",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Burn selected channels",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "burn_selected_channels",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Burn all looping channels",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "burn_all_looping_channels",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Colorful loop controls",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "colorful_loop_controls",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Always show advanced controls",
+   "handbuch": "channelrack.htm#Pattern Length",
+   "weg": "clicks",
+   "element": "always_show_advanced_controls",
+   "karte": "popups/channel_rack_loop"
+  },
+  {
+   "name": "Edit bars",
+   "handbuch": "channelrack.htm#Graph Editor",
+   "weg": "api:channels.setStepParameterByIndex"
+  },
+  {
+   "name": "Channel Panning",
+   "handbuch": "channelrack.htm#Channel Panning",
+   "weg": "api:channels.setChannelPan"
+  },
+  {
+   "name": "Channel Volume",
+   "handbuch": "channelrack.htm#Channel Panning",
+   "weg": "api:channels.setChannelVolume"
+  },
+  {
+   "name": "The Channel Button",
+   "handbuch": "channelrack.htm#Channel Button",
+   "weg": "api:channels.showCSForm"
+  },
+  {
+   "name": "Piano roll",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "piano_roll",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Graph editor",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "api:channels.showGraphEditor"
+  },
+  {
+   "name": "Change color",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "api:channels.setChannelColor"
+  },
+  {
+   "name": "Change icon",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "change_icon",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Load Sample",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "load_sample",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Cut self",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "cut_self",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Show waveform preview",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "show_waveform_preview",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Replace",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "replace",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Patcherize",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "patcherize",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Clone",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "clone",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "wissen:wissen.channel_rack_delete_selected_channel_s"
+  },
+  {
+   "name": "Separate from instrument track",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "separate_from_instrument_track",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Cut/Copy/Paste",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "wissen:wissen.channel_rack_copy_channel_steps_score"
+  },
+  {
+   "name": "Fill each 2/4/8 steps",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "api:channels.fillEachNSteps"
+  },
+  {
+   "name": "Rotate left",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "keys:taste.channel_rack_shift_steps_left"
+  },
+  {
+   "name": "Rotate right",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "keys:taste.channel_rack_shift_steps_right"
+  },
+  {
+   "name": "MIDI channel through",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (MIDI-Hauptschalter) und Feste Regel 5 (MIDI-Einstellungen nicht anfassen); Auftrag Task 15, Step 7: die MIDI-Ports je Kanal werden nie geklickt",
+   "element": "midi_channel_through",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Receive notes from",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (MIDI-Hauptschalter) und Feste Regel 5 (MIDI-Einstellungen nicht anfassen); Auftrag Task 15, Step 7: die MIDI-Ports je Kanal werden nie geklickt",
+   "element": "receive_notes_from",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Create DirectWave instrument",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "create_directwave_instrument",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Burn MIDI to (Current pattern / New pattern)",
+   "handbuch": "channelrack.htm#Channel Operations Menu",
+   "weg": "clicks",
+   "element": "burn_midi_to_current_pattern_new_pattern",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Select all Channels",
+   "handbuch": "channelrack.htm#Channel Selector",
+   "weg": "api:channels.selectAll"
+  },
+  {
+   "name": "Mute/Unmute",
+   "handbuch": "channelrack.htm#Mute Control",
+   "weg": "api:channels.muteChannel"
+  },
+  {
+   "name": "Solo/Unsolo",
+   "handbuch": "channelrack.htm#Mute Control",
+   "weg": "api:channels.soloChannel"
+  },
+  {
+   "name": "Lock state",
+   "handbuch": "channelrack.htm#Mute Control",
+   "weg": "clicks",
+   "element": "lock_state"
+  },
+  {
+   "name": "Activating & deactivating steps",
+   "handbuch": "channelrack.htm#Default beats per bar and bars",
+   "weg": "api:channels.setGridBit"
+  },
+  {
+   "name": "The Mixer Track Routing",
+   "handbuch": "channelrack.htm#Mixer Track Routing",
+   "weg": "api:channels.setTargetFxTrack"
+  },
+  {
+   "name": "Add a plugin",
+   "handbuch": "channelrack.htm#Add Plugin Channels",
+   "weg": "menubar:plugin.generator_hinzufuegen"
+  },
+  {
+   "name": "Advanced fill ...",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Advanced Fill Tool",
+   "weg": "clicks",
+   "element": "advanced_fill",
+   "karte": "popups/channel_rack_kanal"
+  },
+  {
+   "name": "Channel",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "channel",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Step ring",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "step_ring",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Center knob",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "center_knob",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Dice",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "dice",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Tick",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "tick",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Manual",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "manual",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Fill every",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "fill_every",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Euclidean",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "euclidean",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Sequence length",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "sequence_length",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Step count",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "step_count",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Reset",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "reset",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "All",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "all",
+   "karte": "advanced_fill"
+  },
+  {
+   "name": "Accept",
+   "handbuch": "stepsequencer_advancedfilltool.htm#Controls",
+   "weg": "clicks",
+   "element": "accept",
+   "karte": "advanced_fill"
+  }
+ ]
+}

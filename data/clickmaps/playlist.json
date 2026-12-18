@@ -1,0 +1,87 @@
+{
+ "fenster": "Playlist",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Raster 6 Punkte über die Werkzeugleiste) Ersatz-Anker (L9, 17.11. 00:01): Lautsprecher und Wort „Playlist“ im Kopf des Unterfensters (520, 84, 72 × 24), fokussiert und unfokussiert, Versatz zum Ursprung (266, 82). Element arrangements (L10, Kette 12): „Current Arrangement“ steht schon vor der Bewegung da und ändert sich daneben nicht; dazu jetzt das Bild des Felds (Wort „Arrangement“, 80 × 14 um den Punkt, Playlist fokussiert, Bild 16.11.). L10 nach Kette 17: Bild playlist.arrangements.png neu aus dem Fensterbild der Gegenprobe (17:06, Playlist fokussiert, wie die Route es vor dem Bild herstellt): fokussiert zeichnet FL die Kopfzeile hell, unfokussiert gedämpft (306 von 1120 Pixeln anders); das alte Bild stammte aus dem unfokussierten Zustand. Ausschnitt 603, 90, 80 × 14 (nur „Arrangement“, ohne „›“). Praxistest 6 (19.11. 01:50): Anker nur noch Lautsprecher und Wort „Playlist“ im Kopf (fokussiert und unfokussiert, Versatz -254, -2); das Lineal „2 3 4“ ist raus. Es wandert mit Zoom und Ansicht: live trafen beide Anker genau einmal, zeigten aber auf Ecken 4 Pixel auseinander (211, 78 gegen 215, 79); die Route lehnte ab („2 verschiedene Ecken“) oder nahm die Lineal-Ecke, dann passte das Bild von arrangements nicht (634 von 1120 Pixeln). An der Kopf-Ecke passt es genau (0 Pixel). Alle Elemente außer zelle liegen im Kopf (y 15); zelle misst playlist_raster selbst.",
+ "erkennung": {
+  "art": "innen",
+  "wid": "widPlaylist",
+  "anker": {
+   "bild": "playlist.anker_kopf.png",
+   "bild_unfokussiert": "playlist.anker_kopf_unfokussiert.png",
+   "versatz": [
+    -254,
+    -2
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "menue": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Playlist: Menü Playlist-Optionen öffnen",
+   "name_en": "Playlist: open playlist options menu",
+   "beschreibung": "Öffnet das Menü der Playlist-Optionen (Pfeil oben links in der Playlist). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Playlist Optionen",
+   "x": 11,
+   "y": 15
+  },
+  "arrangements": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Playlist: Menü Arrangements öffnen",
+   "name_en": "Playlist: open arrangements menu",
+   "beschreibung": "Öffnet das Menü der Arrangements (Feld mit dem Namen des aktuellen Arrangements). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Current Arrangement",
+   "x": 377,
+   "y": 15,
+   "bild": {
+    "rahmen": [
+     -40,
+     -7,
+     80,
+     14
+    ],
+    "datei": "playlist.arrangements.png"
+   }
+  },
+  "fang": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "An Raster ausrichten",
+   "x": 29,
+   "y": 15
+  },
+  "clip_quelle": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Aktuelle Clip-Quelle",
+   "x": 455,
+   "y": 15
+  },
+  "werkzeug_stift": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Stift",
+   "x": 59,
+   "y": 15
+  },
+  "zelle": {
+   "messen": "playlist_zelle",
+   "art": "klick",
+   "hinweis": null
+  }
+ }
+}

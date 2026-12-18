@@ -1,0 +1,1079 @@
+{
+ "dialoge": [
+  {
+   "titel": "",
+   "groesse": [
+    874,
+    573
+   ],
+   "geoeffnet_von": "FL-Start (nach jedem Neustart, auch mit Projektdatei; nach dem ersten Start einer neuen Version auch versteckt auf einem anderen Schreibtisch); menue.ansicht.willkommen_in_fl_studio",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Startfenster „Welcome to FL Studio“, laut AX modal und im Fokus; sperrt die Brücke, bis es zu ist. Links „Starte ein neues Projekt“ (Vorlagen), rechts News und „Letzte Projekte“ (darin auch das Original in testdata/: nie anklicken), unten „Zukünftig nicht mehr anzeigen“ (Einstellung: nie anklicken). Geschlossen wird über das × oben rechts (live 21.11. mit fenster.klicken an 860, 15: zu, danach „Claude Test - FL Studio 2026“ mit Verlauf 1/1). Escape gemessen 21.11. (escape_gemessen); im anderen Theme gilt theme_frei.",
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/welcome_to_fl_studio.meldung.png",
+    "bild_aktiv": "en/welcome_to_fl_studio.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      852,
+      7,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/welcome_to_fl_studio.x.png",
+     "bild_aktiv": "en/welcome_to_fl_studio.x.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-11-21, FL 26.1.7.5421 (phase-7, Theme-Endtest Mac): einmal Escape an FLs pid mit FL vorne schloss „Welcome to FL Studio“ ohne Auswahl, danach „Claude Test“ mit Verlauf 1/1; im bisherigen Theme (über Ansicht › Willkommen geöffnet) und zweimal nach einem FL-Start im anderen Theme, dessen eingefärbte Titelzeile nicht mehr zum Referenzbild passt (darum theme_frei: AX-Titel, Größe, modal). AX bietet dort nur AXRaise, keinen Schließknopf. Belege: side-session-notes …/Endtest-Theme-Mac/b_c/w_probe.json, b_c2/c1_willkommen.json, d_nur_theme/d3_willkommen.json.",
+   "titel_de": "Welcome to FL Studio"
+  },
+  {
+   "titel": "Semitones",
+   "groesse": [
+    210,
+    52
+   ],
+   "geoeffnet_von": "menue.pattern.transponieren",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Eingabefeld für die Halbtöne (leer, Schreibmarke), unten links ✓ (übernehmen) und ✗ (abbrechen), Beschriftung „Halbtöne“",
+   "meldung": {
+    "rahmen": [
+     43,
+     33,
+     56,
+     16
+    ],
+    "bild": "en/semitones.meldung.png",
+    "bild_aktiv": "en/semitones.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      26,
+      33,
+      15,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/semitones.x.png",
+     "bild_aktiv": "en/semitones.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      5,
+      33,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/semitones.ok.png",
+     "bild_aktiv": "en/semitones.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: FLs ui.escape mit FL vorne schloss ohne Auswahl (FL meldete „Halbtöne“ als fokussiertes Formular)",
+   "titel_de": "Halbtöne"
+  },
+  {
+   "titel": "Pattern 1 name",
+   "groesse": [
+    260,
+    52
+   ],
+   "geoeffnet_von": "menue.pattern.umbenennen_und_farbe",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Textfeld mit dem Pattern-Namen (markiert), unten ▸, ✓ (übernehmen), ✗ (abbrechen), Beschriftung „Pattern 1 Name“, rechts eine Farbfläche",
+   "meldung": {
+    "rahmen": [
+     64,
+     35,
+     88,
+     14
+    ],
+    "bild": "en/pattern_1_name.meldung.png",
+    "bild_aktiv": "en/pattern_1_name.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      47,
+      35,
+      14,
+      14
+     ],
+     "destruktiv": false,
+     "bild": "en/pattern_1_name.x.png",
+     "bild_aktiv": "en/pattern_1_name.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      26,
+      35,
+      15,
+      14
+     ],
+     "destruktiv": false,
+     "bild": "en/pattern_1_name.ok.png",
+     "bild_aktiv": "en/pattern_1_name.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL hinten) schloss ohne Auswahl; Patterns danach unverändert 0. Gemessen, weil der Dialog einmal unten links bei (0, 807) erschien und sein ✗ im Dock-Streifen lag.",
+   "titel_de": "Pattern 1 Name"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    198,
+    241
+   ],
+   "geoeffnet_von": "taste.piano_roll_flam",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Werkzeug-Dialog „Flamer“ der Piano Roll (Opt+F, taste.piano_roll_flam), 198 × 241, laut AX modal. Gemessen 16.11.: Escape über fenster.schliessen schloss ihn (1 von 1, Länge und isPatternDefault danach wie vorher); etwa 18 s danach stürzte FL ab (EAccessViolation, Zusammenhang offen, Beleg messung_phase45.json „N-b.absturz“). escape_sicher bleibt darum false.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      130,
+      201,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_flamer.ok.png",
+     "bild_aktiv": "en/piano_roll_flamer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_flamer.meldung.png",
+    "bild_aktiv": "en/piano_roll_flamer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_flam, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Flamer"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    304,
+    331
+   ],
+   "geoeffnet_von": "taste.piano_roll_arpeggiator",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Werkzeug-Dialog „Arpeggiator“ der Piano Roll (Opt+A, taste.piano_roll_arpeggiator), 304 × 331, laut AX modal. Gemessen 16.11. 11:07: Escape über fenster.schliessen schloss ihn (1 von 1, Länge und isPatternDefault danach wie vorher); wenige Sekunden später stürzte FL ab, an derselben Stelle wie nach „Piano Roll - Flamer“ (messung_phase45.json „N-b.absturz2“). escape_sicher bleibt false.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      236,
+      291,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_arpeggiator.ok.png",
+     "bild_aktiv": "en/piano_roll_arpeggiator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_arpeggiator.meldung.png",
+    "bild_aktiv": "en/piano_roll_arpeggiator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_arpeggiator, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Arpeggiator"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    216,
+    258
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_articulate_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      148,
+      218,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_artikulator.ok.png",
+     "bild_aktiv": "en/piano_roll_artikulator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_artikulator.meldung.png",
+    "bild_aktiv": "en/piano_roll_artikulator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_open_articulate_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Artikulator"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    282,
+    296
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_chop_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      256,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_chopper.ok.png",
+     "bild_aktiv": "en/piano_roll_chopper.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_chopper.meldung.png",
+    "bild_aktiv": "en/piano_roll_chopper.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_chop_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Chopper"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    172,
+    245
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_claw_machine_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      104,
+      205,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_claw_machine.ok.png",
+     "bild_aktiv": "en/piano_roll_claw_machine.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_claw_machine.meldung.png",
+    "bild_aktiv": "en/piano_roll_claw_machine.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_claw_machine_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Claw Machine"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    214,
+    323
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_lfo_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      146,
+      283,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_lfo.ok.png",
+     "bild_aktiv": "en/piano_roll_lfo.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_lfo.meldung.png",
+    "bild_aktiv": "en/piano_roll_lfo.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_lfo_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - LFO"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    432,
+    295
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_limit_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      364,
+      255,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_limiter_transposer.ok.png",
+     "bild_aktiv": "en/piano_roll_limiter_transposer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_limiter_transposer.meldung.png",
+    "bild_aktiv": "en/piano_roll_limiter_transposer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:12, L10 Gruppe nb (taste.piano_roll_open_limit_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Limiter / Transposer"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    282,
+    439
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_randomize_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      399,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_randomizer.ok.png",
+     "bild_aktiv": "en/piano_roll_randomizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_randomizer.meldung.png",
+    "bild_aktiv": "en/piano_roll_randomizer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:12, L10 Gruppe nb (taste.piano_roll_open_randomize_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Randomizer"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    172,
+    277
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_scale_levels_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      104,
+      237,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_pegel_skalierung.ok.png",
+     "bild_aktiv": "en/piano_roll_pegel_skalierung.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_pegel_skalierung.meldung.png",
+    "bild_aktiv": "en/piano_roll_pegel_skalierung.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_scale_levels_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Pegel-Skalierung"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    162,
+    160
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_score_flipper_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      94,
+      120,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_partitur_spiegeln.ok.png",
+     "bild_aktiv": "en/piano_roll_partitur_spiegeln.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_partitur_spiegeln.meldung.png",
+    "bild_aktiv": "en/piano_roll_partitur_spiegeln.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_score_flipper_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Partitur spiegeln"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    312,
+    219
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_strum_tool",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      244,
+      179,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_strumizer.ok.png",
+     "bild_aktiv": "en/piano_roll_strumizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_strumizer.meldung.png",
+    "bild_aktiv": "en/piano_roll_strumizer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_strum_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Piano Roll - Strumizer"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    156,
+    143
+   ],
+   "geoeffnet_von": "taste.piano_roll_set_a_time_signature",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Taktart-Dialog der Piano Roll (Opt+Shift+T): Felder „Zähler“ und „Nenner“, Knopf „Bestätigen“ (Fläche ok, übernimmt: destruktiv), × oben rechts; keine Meldung, als Meldung dient die Titelzeile (8, 4, 140, 18; 150 lag außerhalb des 156 breiten Fensters). Laut AX modal.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      88,
+      103,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/taktart_ndern.ok.png",
+     "bild_aktiv": "en/taktart_ndern.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     140,
+     18
+    ],
+    "bild": "en/taktart_ndern.meldung.png",
+    "bild_aktiv": "en/taktart_ndern.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:40, L10 Gruppe nb (taste.piano_roll_set_a_time_signature, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "titel_de": "Taktart ändern"
+  },
+  {
+   "titel": "Settings - Audio devices / mixer",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_audio_devices_mixer.x.png",
+     "bild_aktiv": "en/settings_audio_devices_mixer.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_audio_devices_mixer.meldung.png",
+    "bild_aktiv": "en/settings_audio_devices_mixer.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Audiogeräte / Mixer"
+  },
+  {
+   "titel": "Settings - System / miscellaneous",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_system_miscellaneous.x.png",
+     "bild_aktiv": "en/settings_system_miscellaneous.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_system_miscellaneous.meldung.png",
+    "bild_aktiv": "en/settings_system_miscellaneous.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - System / Verschiedenes"
+  },
+  {
+   "titel": "Settings - Files & folders",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_files_folders.x.png",
+     "bild_aktiv": "en/settings_files_folders.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_files_folders.meldung.png",
+    "bild_aktiv": "en/settings_files_folders.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Dateien & Ordner"
+  },
+  {
+   "titel": "Settings - Look and feel",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_look_and_feel.x.png",
+     "bild_aktiv": "en/settings_look_and_feel.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_look_and_feel.meldung.png",
+    "bild_aktiv": "en/settings_look_and_feel.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Optik und Haptik"
+  },
+  {
+   "titel": "Settings - Current project",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_current_project.x.png",
+     "bild_aktiv": "en/settings_current_project.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_current_project.meldung.png",
+    "bild_aktiv": "en/settings_current_project.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Aktuelles Projekt"
+  },
+  {
+   "titel": "Settings - Debugging log",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_debugging_log.x.png",
+     "bild_aktiv": "en/settings_debugging_log.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_debugging_log.meldung.png",
+    "bild_aktiv": "en/settings_debugging_log.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Debugging-Log"
+  },
+  {
+   "titel": "Settings - Project credits",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/settings_project_credits.x.png",
+     "bild_aktiv": "en/settings_project_credits.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "en/settings_project_credits.meldung.png",
+    "bild_aktiv": "en/settings_project_credits.meldung.aktiv.png"
+   },
+   "titel_de": "Einstellungen - Projekt-Informationen"
+  },
+  {
+   "titel": "Claude Notes",
+   "groesse": [
+    494,
+    166
+   ],
+   "geoeffnet_von": "noten.schreiben und pianoroll.script_starten (Piano-Roll-Skript „Claude Notes“)",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog: oben rechts der Schalter „Preview“ (an), darunter der Text des Skripts, unten „Reset“ und „Regenerate“, rechts „Accept“; kein Abbrechen-Knopf. Laut AX modal. Return übernimmt (gemessen 16.11.: zu nach 0,1 s, ein Verlaufs-Eintrag „Piano Roll Skript“). „Accept“ gilt als destruktiv: Er übernimmt, was das Skript schreibt; die Noten-Route bestätigt selbst mit Return.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      426,
+      126,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/claude_notes.ok.png",
+     "bild_aktiv": "en/claude_notes.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     34,
+     260,
+     18
+    ],
+    "bild": "en/claude_notes.meldung.png",
+    "bild_aktiv": "en/claude_notes.meldung.aktiv.png"
+   },
+   "escape_gemessen": "16.11., 2 Läufe (N.lauf.escape und .wiederholung2, Wegwerf-Kanal, acht Noten „hinzufuegen“): Escape über fenster.schliessen schloss den Dialog, die Vorschau ist zurückgenommen (Pattern-Länge 16 und isPatternDefault 1 wie vorher), es wurde nichts ausgewählt. FL legt dabei trotzdem einen Verlaufs-Eintrag „Piano Roll Skript“ ohne Änderung an.",
+   "titel_de": "Claude Notes"
+  },
+  {
+   "titel": "Randomized Arpeggiator",
+   "groesse": [
+    494,
+    302
+   ],
+   "geoeffnet_von": "pianoroll.script_starten (Piano-Roll-Skript „Randomized Arpeggiator“)",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog des FL-Skripts „Arpeggiator“ (Titel „Randomized Arpeggiator“, erschien 3,8 s nach dem Klick), Bedienelemente wie bei ScriptDialog üblich, rechts unten „Accept“. Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      426,
+      262,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/randomized_arpeggiator.ok.png",
+     "bild_aktiv": "en/randomized_arpeggiator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/randomized_arpeggiator.meldung.png",
+    "bild_aktiv": "en/randomized_arpeggiator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "16.11., Block N (N2.fremd.Arpeggiator): Skript „Arpeggiator“ über pianoroll.script_starten in einem leeren Pattern gestartet, Dialog über fenster.schliessen mit Escape geschlossen: zu, Pattern-Länge 16 und isPatternDefault 1 wie vorher; FL legt einen leeren Verlaufs-Eintrag „Piano Roll Skript“ an (wie bei „Claude Notes“). Weitere Läufe in Step 16.",
+   "titel_de": "Randomized Arpeggiator"
+  },
+  {
+   "titel": "Tempo (BPM)",
+   "groesse": [
+    210,
+    52
+   ],
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.wert_eingeben (zuletzt bearbeitet: Tempo)",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Textfeld mit dem Wert (140, markiert), unten ✓ (übernehmen) und ✗ (abbrechen), Beschriftung „Tempo (BPM)“",
+   "meldung": {
+    "rahmen": [
+     43,
+     33,
+     76,
+     16
+    ],
+    "bild": "en/tempo_bpm.meldung.png",
+    "bild_aktiv": "en/tempo_bpm.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      26,
+      33,
+      15,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/tempo_bpm.x.png",
+     "bild_aktiv": "en/tempo_bpm.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      5,
+      33,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "en/tempo_bpm.ok.png",
+     "bild_aktiv": "en/tempo_bpm.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL hinten) schloss ohne Auswahl; Tempo danach unverändert 140. Gemessen, weil der Dialog unten links bei (0, 807) erschien (FL legt Eingabe-Popups an den Zeiger) und sein ✗ im Dock-Streifen lag.",
+   "titel_de": "Tempo (BPM)"
+  },
+  {
+   "titel": "Recording",
+   "groesse": [
+    420,
+    424
+   ],
+   "geoeffnet_von": "transport.record",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Frage „Was soll aufgenommen werden?“ mit Anmerkungen, Kästchen „Zukünftig nicht mehr anzeigen“, fünf Auswahl-Knöpfe (Audio Edison, Audio-Clip, Noten und Automation, Alles, Hilfe); oben rechts × (schließen ohne Auswahl). transport.record schaltet die Aufnahme dabei schon scharf.",
+   "meldung": {
+    "rahmen": [
+     90,
+     42,
+     210,
+     20
+    ],
+    "bild": "en/recording.meldung.png",
+    "bild_aktiv": "en/recording.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      399,
+      7,
+      15,
+      15
+     ],
+     "destruktiv": false,
+     "bild": "en/recording.x.png",
+     "bild_aktiv": "en/recording.x.aktiv.png"
+    },
+    "noten_und_automation": {
+     "rahmen": [
+      101,
+      308,
+      220,
+      29
+     ],
+     "destruktiv": true,
+     "bild": "en/recording.noten_und_automation.png",
+     "bild_aktiv": "en/recording.noten_und_automation.aktiv.png",
+     "wahl": "Noten und Automation (B7, Entscheidung 17.11.: Aufnahme erlaubt); schaltet die Aufnahme auf Noten und Automation"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL kurz vorne) schloss ohne Auswahl; isRecording danach 0 (vorher 1)",
+   "knoepfe_gemessen": "2026-11-17, L10 pe Stufe A: Knopf „Noten und Automation“ aus data/fenster/gemessen/aufnahme.voll.aktiv.png (514 × 472, FL vorne); das inaktive Bild der Stufe A war 516 × 474 (FL setzt die Größe nach dem Öffnen), darum beide Referenzen aus dem aktiven Bild: geklickt wird nur mit FL vorne",
+   "titel_de": "Aufnahme"
+  },
+  {
+   "titel": "",
+   "groesse": [
+    282,
+    309
+   ],
+   "geoeffnet_von": "taste.piano_roll_quantize",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      269,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "en/piano_roll_quantizer.ok.png",
+     "bild_aktiv": "en/piano_roll_quantizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "en/piano_roll_quantizer.meldung.png",
+    "bild_aktiv": "en/piano_roll_quantizer.meldung.aktiv.png"
+   },
+   "titel_de": "Piano Roll - Quantizer",
+   "escape_gemessen": "2026-12-15, FL 26.2.2.5735 englisch, 4 Läufe (2 aus dem Hintergrund): Escape mit FL vorne schloss ohne Auswahl, danach Menüleiste gelesen, kein Absturz; bei 3 Läufen Noten und Verlauf verglichen: wie vorher"
+  },
+  {
+   "titel": "Warning",
+   "groesse": [
+    524,
+    202
+   ],
+   "geoeffnet_von": "general.dumpScoreLog (Pattern nicht leer)",
+   "gemessen": "2026-12-15, FL englisch, Fensterbild hinten und vorne; tests/abnahme/sprache_messen.py",
+   "text": "Rückfrage von FL nach general.dumpScoreLog, wenn das Pattern nicht leer ist: „Das aktuelle Pattern ist nicht leer. Soll der Eingabelog mit der existierenden Daten zusammengeführt werden, oder sie ersetzen?“ Knöpfe Zusammenführen, Ersetzen (beide destruktiv), Abbrechen (schließt ohne Auswahl). Laut AX modal.",
+   "knoepfe": {
+    "abbrechen": {
+     "rahmen": [
+      452,
+      162,
+      56,
+      22
+     ],
+     "destruktiv": false,
+     "bild": "en/warning.abbrechen.png",
+     "bild_aktiv": "en/warning.abbrechen.aktiv.png"
+    },
+    "ersetzen": {
+     "rahmen": [
+      382,
+      162,
+      56,
+      22
+     ],
+     "destruktiv": true,
+     "bild": "en/warning.ersetzen.png",
+     "bild_aktiv": "en/warning.ersetzen.aktiv.png"
+    },
+    "zusammenfuehren": {
+     "rahmen": [
+      312,
+      162,
+      56,
+      22
+     ],
+     "destruktiv": true,
+     "bild": "en/warning.zusammenfuehren.png",
+     "bild_aktiv": "en/warning.zusammenfuehren.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     95,
+     40,
+     300,
+     18
+    ],
+    "bild": "en/warning.meldung.png",
+    "bild_aktiv": "en/warning.meldung.aktiv.png"
+   },
+   "titel_de": "Warnung"
+  }
+ ]
+}

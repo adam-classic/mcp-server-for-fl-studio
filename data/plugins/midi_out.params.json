@@ -1,0 +1,301 @@
+{
+ "plugin": "MIDI Out",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 73,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "General-MIDI-Patch"
+  },
+  {
+   "i": 1,
+   "name": "Unbenannter Parameter 1"
+  },
+  {
+   "i": 2,
+   "name": "Unbenannter Parameter 2"
+  },
+  {
+   "i": 3,
+   "name": "Unbenannter Parameter 3"
+  },
+  {
+   "i": 4,
+   "name": "Unbenannter Parameter 4"
+  },
+  {
+   "i": 5,
+   "name": "Unbenannter Parameter 5"
+  },
+  {
+   "i": 6,
+   "name": "Unbenannter Parameter 6"
+  },
+  {
+   "i": 7,
+   "name": "Unbenannter Parameter 7"
+  },
+  {
+   "i": 8,
+   "name": "Unbenannter Parameter 8"
+  },
+  {
+   "i": 9,
+   "name": "Unbenannter Parameter 9"
+  },
+  {
+   "i": 10,
+   "name": "Unbenannter Parameter 10"
+  },
+  {
+   "i": 11,
+   "name": "Unbenannter Parameter 11"
+  },
+  {
+   "i": 12,
+   "name": "Unbenannter Parameter 12"
+  },
+  {
+   "i": 13,
+   "name": "Unbenannter Parameter 13"
+  },
+  {
+   "i": 14,
+   "name": "Unbenannter Parameter 14"
+  },
+  {
+   "i": 15,
+   "name": "Unbenannter Parameter 15"
+  },
+  {
+   "i": 16,
+   "name": "Unbenannter Parameter 16"
+  },
+  {
+   "i": 17,
+   "name": "Unbenannter Parameter 17"
+  },
+  {
+   "i": 18,
+   "name": "Unbenannter Parameter 18"
+  },
+  {
+   "i": 19,
+   "name": "Unbenannter Parameter 19"
+  },
+  {
+   "i": 20,
+   "name": "Unbenannter Parameter 20"
+  },
+  {
+   "i": 21,
+   "name": "Unbenannter Parameter 21"
+  },
+  {
+   "i": 22,
+   "name": "Unbenannter Parameter 22"
+  },
+  {
+   "i": 23,
+   "name": "Unbenannter Parameter 23"
+  },
+  {
+   "i": 24,
+   "name": "Unbenannter Parameter 24"
+  },
+  {
+   "i": 25,
+   "name": "Unbenannter Parameter 25"
+  },
+  {
+   "i": 26,
+   "name": "Unbenannter Parameter 26"
+  },
+  {
+   "i": 27,
+   "name": "Unbenannter Parameter 27"
+  },
+  {
+   "i": 28,
+   "name": "Unbenannter Parameter 28"
+  },
+  {
+   "i": 29,
+   "name": "Unbenannter Parameter 29"
+  },
+  {
+   "i": 30,
+   "name": "Unbenannter Parameter 30"
+  },
+  {
+   "i": 31,
+   "name": "Unbenannter Parameter 31"
+  },
+  {
+   "i": 32,
+   "name": "Unbenannter Parameter 32"
+  },
+  {
+   "i": 33,
+   "name": "Unbenannter Parameter 33"
+  },
+  {
+   "i": 34,
+   "name": "Unbenannter Parameter 34"
+  },
+  {
+   "i": 35,
+   "name": "Unbenannter Parameter 35"
+  },
+  {
+   "i": 36,
+   "name": "Unbenannter Parameter 36"
+  },
+  {
+   "i": 37,
+   "name": "Unbenannter Parameter 37"
+  },
+  {
+   "i": 38,
+   "name": "Unbenannter Parameter 38"
+  },
+  {
+   "i": 39,
+   "name": "Unbenannter Parameter 39"
+  },
+  {
+   "i": 40,
+   "name": "Unbenannter Parameter 40"
+  },
+  {
+   "i": 41,
+   "name": "Unbenannter Parameter 41"
+  },
+  {
+   "i": 42,
+   "name": "Unbenannter Parameter 42"
+  },
+  {
+   "i": 43,
+   "name": "Unbenannter Parameter 43"
+  },
+  {
+   "i": 44,
+   "name": "Unbenannter Parameter 44"
+  },
+  {
+   "i": 45,
+   "name": "Unbenannter Parameter 45"
+  },
+  {
+   "i": 46,
+   "name": "Unbenannter Parameter 46"
+  },
+  {
+   "i": 47,
+   "name": "Unbenannter Parameter 47"
+  },
+  {
+   "i": 48,
+   "name": "Unbenannter Parameter 48"
+  },
+  {
+   "i": 49,
+   "name": "Unbenannter Parameter 49"
+  },
+  {
+   "i": 50,
+   "name": "Unbenannter Parameter 50"
+  },
+  {
+   "i": 51,
+   "name": "Unbenannter Parameter 51"
+  },
+  {
+   "i": 52,
+   "name": "Unbenannter Parameter 52"
+  },
+  {
+   "i": 53,
+   "name": "Unbenannter Parameter 53"
+  },
+  {
+   "i": 54,
+   "name": "Unbenannter Parameter 54"
+  },
+  {
+   "i": 55,
+   "name": "Unbenannter Parameter 55"
+  },
+  {
+   "i": 56,
+   "name": "Unbenannter Parameter 56"
+  },
+  {
+   "i": 57,
+   "name": "Unbenannter Parameter 57"
+  },
+  {
+   "i": 58,
+   "name": "Unbenannter Parameter 58"
+  },
+  {
+   "i": 59,
+   "name": "Unbenannter Parameter 59"
+  },
+  {
+   "i": 60,
+   "name": "Unbenannter Parameter 60"
+  },
+  {
+   "i": 61,
+   "name": "Unbenannter Parameter 61"
+  },
+  {
+   "i": 62,
+   "name": "Unbenannter Parameter 62"
+  },
+  {
+   "i": 63,
+   "name": "Unbenannter Parameter 63"
+  },
+  {
+   "i": 64,
+   "name": "Unbenannter Parameter 64"
+  },
+  {
+   "i": 65,
+   "name": "Unbenannter Parameter 65"
+  },
+  {
+   "i": 66,
+   "name": "Unbenannter Parameter 66"
+  },
+  {
+   "i": 67,
+   "name": "Unbenannter Parameter 67"
+  },
+  {
+   "i": 68,
+   "name": "Unbenannter Parameter 68"
+  },
+  {
+   "i": 69,
+   "name": "Unbenannter Parameter 69"
+  },
+  {
+   "i": 70,
+   "name": "Unbenannter Parameter 70"
+  },
+  {
+   "i": 71,
+   "name": "Unbenannter Parameter 71"
+  },
+  {
+   "i": 72,
+   "name": "Unbenannter Parameter 72"
+  }
+ ]
+}

@@ -1,0 +1,1438 @@
+{
+ "quelle": "Handbuch-Seiten playlist.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu. Nicht aufgenommen: die Clip-Seiten playlist_audioclip.htm, playlist_automationclip.htm und playlist_performance.htm (ihre Bedienelemente liegen in den Kanal-Einstellungen der Clips bzw. gelten nur im Performance-Modus).",
+ "elemente": [
+  {
+   "name": "Playlist Menu",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "clicks",
+   "element": "menue"
+  },
+  {
+   "name": "Playlist Snap",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:ui.setSnapMode"
+  },
+  {
+   "name": "Add clips by Draw mode",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Add clips by Paint mode",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Mute",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Slip Edit",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Select",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:playlist.selectTool"
+  },
+  {
+   "name": "Zoom to selection",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "keys:taste.playlist_zoom_to_selection"
+  },
+  {
+   "name": "Zoom in/ Zoom out",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "keys:taste.playlist_zoom_in"
+  },
+  {
+   "name": "Quick-zoom 1, 2 & 3",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "wissen:wissen.playlist_horizontal_zoom_levels_1_to_3"
+  },
+  {
+   "name": "Zoom out",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "clicks",
+   "element": "zoom_out",
+   "karte": "popups/playlist_zoom"
+  },
+  {
+   "name": "On Selection",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "keys:taste.playlist_zoom_on_selection"
+  },
+  {
+   "name": "Play selected",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "keys:taste.playlist_playback_tool"
+  },
+  {
+   "name": "Play/Pause",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "api:transport.start"
+  },
+  {
+   "name": "Playlist Context Tool-Menu",
+   "handbuch": "playlist.htm#Tool Bar icons",
+   "weg": "wissen:wissen.playlist_open_playlist_context_tool_menu"
+  },
+  {
+   "name": "Arrangements",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "arrangements"
+  },
+  {
+   "name": "Clone",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "clone",
+   "karte": "popups/playlist_arrangement"
+  },
+  {
+   "name": "Rename",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "rename",
+   "karte": "popups/playlist_arrangement"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/playlist_arrangement"
+  },
+  {
+   "name": "Merge with",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "merge_with",
+   "karte": "popups/playlist_arrangement"
+  },
+  {
+   "name": "Add one",
+   "handbuch": "playlist.htm#Arrangements",
+   "weg": "clicks",
+   "element": "add_one",
+   "karte": "popups/playlist_arrangement"
+  },
+  {
+   "name": "Play Position Marker (indicated above)",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:transport.setSongPos"
+  },
+  {
+   "name": "Timeline Selection (indicated above)",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:arrangement.selectionSet"
+  },
+  {
+   "name": "Horizontal Zoom/Timeline Zoom (indicated above)",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:ui.horZoom"
+  },
+  {
+   "name": "Vertical Zoom (indicated above)",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:ui.verZoom"
+  },
+  {
+   "name": "Time Markers (indicated above)",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "keys:taste.playlist_add_time_marker"
+  },
+  {
+   "name": "Mute/Unmute",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:playlist.muteTrack"
+  },
+  {
+   "name": "Solo/Unsolo",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:playlist.soloTrack"
+  },
+  {
+   "name": "Lock state",
+   "handbuch": "playlist.htm#Play Position Marker",
+   "weg": "api:playlist.muteTrackLock"
+  },
+  {
+   "name": "Clip Menus (indicated above)",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "clip_menus_indicated_above"
+  },
+  {
+   "name": "Clip Tracks",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "zelle"
+  },
+  {
+   "name": "Rename/color",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "api:playlist.setTrackName"
+  },
+  {
+   "name": "Auto name",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "auto_name",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Auto name clips",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "auto_name_clips",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Reset",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "reset",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Track Mode",
+   "handbuch": "playlist.htm#Track Mode",
+   "weg": "clicks",
+   "element": "track_mode",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Select audio input",
+   "handbuch": "playlist.htm#Track Mode",
+   "weg": "clicks",
+   "element": "select_audio_input",
+   "karte": "popups/playlist_spur",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Recording location & Monitor options",
+   "handbuch": "playlist.htm#Track Mode",
+   "weg": "clicks",
+   "element": "recording_location_monitor_options",
+   "karte": "popups/playlist_spur",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Arm recording",
+   "handbuch": "playlist.htm#Track Mode",
+   "weg": "clicks",
+   "element": "arm_recording",
+   "karte": "popups/playlist_spur",
+   "live": "nie"
+  },
+  {
+   "name": "Size",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "size",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Lock to this size",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "lock_to_this_size",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Group with above track",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "group_with_above_track",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Auto color group",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "auto_color_group",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Lock to content",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "lock_to_content",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Merge pattern clips",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "merge_pattern_clips",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Send pattern instances here (Legacy projects only)",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "send_pattern_instances_here_legacy_projects",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "From track start",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "from_track_start",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "From song start",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "ausgeschlossen",
+   "grund": "data/clickmaps/README.md, Regel 2: Speichern, Export und Rendern werden nie geklickt (Feste Regel 1 für Phase 4 und 5: nie speichern, kein Export, kein Rendern)",
+   "element": "from_song_start",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Mute all clips/Unmute all clips",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "mute_all_clips_unmute_all_clips",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Insert one/ Delete",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "insert_one_delete",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Move up/ Move down",
+   "handbuch": "playlist.htm#Performance settings",
+   "weg": "clicks",
+   "element": "move_up_move_down",
+   "karte": "popups/playlist_spur"
+  },
+  {
+   "name": "Show Fades",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "show_fades",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Automatic crossfades (current project)",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "automatic_crossfades_current_project",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Create new clips with manual fades",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "create_new_clips_with_manual_fades",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Snap fade handles",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "snap_fade_handles",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Show fade previews",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "show_fade_previews",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Show gain scale",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "show_gain_scale",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Show gain value",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "show_gain_value",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Zero-Cross",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "zero_cross",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Stretch",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "keys:taste.playlist_switch_stretch_mode"
+  },
+  {
+   "name": "Create variants when stretching audio clips",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "create_variants_when_stretching_audio_clips",
+   "karte": "popups/playlist_audio_fokus"
+  },
+  {
+   "name": "Automation Icon",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "automation_icon"
+  },
+  {
+   "name": "Step",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "step",
+   "karte": "popups/playlist_automation_fokus"
+  },
+  {
+   "name": "Slide",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "slide",
+   "karte": "popups/playlist_automation_fokus"
+  },
+  {
+   "name": "Pattern Icon",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "pattern_icon"
+  },
+  {
+   "name": "Make unique as sample",
+   "handbuch": "playlist.htm#Audio Icon",
+   "weg": "clicks",
+   "element": "make_unique_as_sample"
+  },
+  {
+   "name": "Pattern/Audio/Automation Clip Preview",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "pattern_audio_automation_clip_preview",
+   "karte": "popups/playlist_clip",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Select source pattern/channel",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "select_source_pattern_channel",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Channel settings (Audio/Automation Clips)",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "channel_settings_audio_automation_clips",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Copy state/Paste state",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "copy_state_paste_state",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Flip vertically",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "flip_vertically",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Scale levels",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "scale_levels",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Normalize levels",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "normalize_levels",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Filter",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "filter",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Smooth up",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "smooth_up",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Turn all points smooth",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "turn_all_points_smooth",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Analyze audio file",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "analyze_audio_file",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Create sequence",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "create_sequence",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Focus on click",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "focus_on_click",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Edit pattern (Patterns)",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "edit_pattern_patterns",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Rename and recolor",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "rename_and_recolor",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Change color",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "change_color",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Make unique",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "make_unique",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Select all similar Clips",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "select_all_similar_clips",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Use current time signature (Patterns)",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "use_current_time_signature_patterns",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Chop (Clips)",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "chop_clips",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Edit sample",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "edit_sample",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Pitch correct sample",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "pitch_correct_sample",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Time-warp sample",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "time_warp_sample",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Extract stems from sample",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "extract_stems_from_sample",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Deverb",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "deverb",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Detect tempo",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "detect_tempo",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Fit to tempo",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "fit_to_tempo",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Volume/Pan",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "volume_pan",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Crossfade with",
+   "handbuch": "playlist.htm#Clip Menus",
+   "weg": "clicks",
+   "element": "crossfade_with",
+   "karte": "popups/playlist_clip"
+  },
+  {
+   "name": "Cut",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_cut_selection"
+  },
+  {
+   "name": "Copy",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_copy_selection"
+  },
+  {
+   "name": "Paste",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_paste_selection"
+  },
+  {
+   "name": "Duplicate",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_duplicate_selection_to_the_right"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Shift left/right",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_move_selection_left"
+  },
+  {
+   "name": "Shift up/down",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_move_selection_up"
+  },
+  {
+   "name": "Allow resizing from the left",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_toggle_resizing_from_left"
+  },
+  {
+   "name": "Nudge clips with mouse wheel",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "nudge_clips_with_mouse_wheel",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Dropping on track header locks to content",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "dropping_on_track_header_locks_to_content",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "As audio clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "as_audio_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "As audio tracks",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "as_audio_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "As instrument tracks",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "as_instrument_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Always ask",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "always_ask",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Mute/Unmute",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_mute_selection"
+  },
+  {
+   "name": "Insert space",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_add_space_according_to_timeline_selection"
+  },
+  {
+   "name": "Slice and insert space",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "slice_and_insert_space",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Delete space",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "wissen:wissen.playlist_delete_space_according_to_timeline_selection"
+  },
+  {
+   "name": "Merge pattern clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "merge_pattern_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Merge similar pattern clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "merge_similar_pattern_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Merge automation clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "merge_automation_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Keep links of the first selected clip",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "keep_links_of_the_first_selected_clip",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Merge all links",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "merge_all_links",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Delete all links",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "delete_all_links",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Pitch selected audio clips one semitone down",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_transpose_down"
+  },
+  {
+   "name": "Pitch selected audio clips one semitone up",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_transpose_up"
+  },
+  {
+   "name": "Reverse selected audio clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "keys:taste.playlist_reverse_audio_clips"
+  },
+  {
+   "name": "Automatic crossfades",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "automatic_crossfades",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Create new clips with manual fades",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "create_new_clips_with_manual_fades",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Snap fade handles",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "snap_fade_handles",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Create variants when stretching audio clips",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "create_variants_when_stretching_audio_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select tracks when samples are dropped",
+   "handbuch": "playlist.htm#Edit",
+   "weg": "clicks",
+   "element": "select_tracks_when_samples_are_dropped",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Quick quantize start times",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "keys:taste.playlist_quick_quantize_clip_start_times"
+  },
+  {
+   "name": "From selection start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "keys:taste.playlist_consolidate_selected_clips_starting_from_first_clip"
+  },
+  {
+   "name": "From song start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "keys:taste.playlist_consolidate_selected_clips_from_start_of_playlist"
+  },
+  {
+   "name": "From song start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spuren.vom_songstart"
+  },
+  {
+   "name": "From track start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spuren.von_trackstart"
+  },
+  {
+   "name": "Time selection",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spuren.zeitauswahl"
+  },
+  {
+   "name": "From song start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spur_gruppen.vom_songstart"
+  },
+  {
+   "name": "From track start",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spur_gruppen.von_trackstart"
+  },
+  {
+   "name": "Time selection",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "menubar:menue.datei.exportieren.alle_playlist_spur_gruppen.zeitauswahl"
+  },
+  {
+   "name": "Clone selected playlist track(s)",
+   "handbuch": "playlist.htm#Tools",
+   "weg": "clicks",
+   "element": "clone_selected_playlist_track_s",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Grid Color",
+   "handbuch": "playlist.htm#View",
+   "weg": "keys:taste.playlist_grid_color"
+  },
+  {
+   "name": "Grid contrast",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "grid_contrast",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Invert grid",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "invert_grid",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Track separators",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "track_separators",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Time segments",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "time_segments",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Keep labels on screen",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "keep_labels_on_screen",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Content in title bars",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "content_in_title_bars",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Resize all tracks",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "resize_all_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Hide collapsed grouped tracks",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "hide_collapsed_grouped_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show fade previews",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_fade_previews",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show gain value",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_gain_value",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show gain scale",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_gain_scale",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show gain previews",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_gain_previews",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Incremental scrolling",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "incremental_scrolling",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Precise time indicator",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "precise_time_indicator",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Performance clip progress",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "performance_clip_progress",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Performance track progress",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "performance_track_progress",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Mini playlist preview",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "mini_playlist_preview",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show time markers",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_time_markers",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show controls on audio tracks",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_controls_on_audio_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show levels on audio tracks",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_levels_on_audio_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show levels on instrument tracks",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "show_levels_on_instrument_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Remove background picture",
+   "handbuch": "playlist.htm#View",
+   "weg": "clicks",
+   "element": "remove_background_picture",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Snap",
+   "handbuch": "playlist.htm#Snap",
+   "weg": "api:ui.setSnapMode"
+  },
+  {
+   "name": "Deselect",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_deselect_selection"
+  },
+  {
+   "name": "Select all",
+   "handbuch": "playlist.htm#Select",
+   "weg": "wissen:wissen.playlist_select_all"
+  },
+  {
+   "name": "Select by selected source",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_select_all_clips_by_source"
+  },
+  {
+   "name": "Select muted",
+   "handbuch": "playlist.htm#Select",
+   "weg": "clicks",
+   "element": "select_muted",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select overlapping clips",
+   "handbuch": "playlist.htm#Select",
+   "weg": "clicks",
+   "element": "select_overlapping_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select stacked clips",
+   "handbuch": "playlist.htm#Select",
+   "weg": "clicks",
+   "element": "select_stacked_clips",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Invert selection",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_invert_selection"
+  },
+  {
+   "name": "Select time around selection",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_select_time_around_selection"
+  },
+  {
+   "name": "Select previous time",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_select_time_before_selection"
+  },
+  {
+   "name": "Select next time",
+   "handbuch": "playlist.htm#Select",
+   "weg": "keys:taste.playlist_select_time_after_selection"
+  },
+  {
+   "name": "Group",
+   "handbuch": "playlist.htm#Group",
+   "weg": "keys:taste.playlist_group_selected_clips"
+  },
+  {
+   "name": "Ungroup",
+   "handbuch": "playlist.htm#Group",
+   "weg": "keys:taste.playlist_ungroup_selection"
+  },
+  {
+   "name": "Zoom in/ Zoom out",
+   "handbuch": "playlist.htm#Zoom",
+   "weg": "keys:taste.playlist_zoom_in"
+  },
+  {
+   "name": "Quick-zoom 1, 2 & 3",
+   "handbuch": "playlist.htm#Zoom",
+   "weg": "wissen:wissen.playlist_horizontal_zoom_levels_1_to_3"
+  },
+  {
+   "name": "Zoom out far",
+   "handbuch": "playlist.htm#Zoom",
+   "weg": "clicks",
+   "element": "zoom_out_far",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Zoom on selection",
+   "handbuch": "playlist.htm#Zoom",
+   "weg": "keys:taste.playlist_zoom_on_selection"
+  },
+  {
+   "name": "Zoom on performance clips",
+   "handbuch": "playlist.htm#Zoom",
+   "weg": "keys:taste.playlist_zoom_on_performance_clips"
+  },
+  {
+   "name": "Add auto",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "api:arrangement.addAutoTimeMarker"
+  },
+  {
+   "name": "Add two",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "add_two",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Add one every",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "add_one_every",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Add jump to next bar",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "add_jump_to_next_bar",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Place loop",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "place_loop",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Delete",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "delete",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Change marker to loop",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "change_marker_to_loop",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Start recording/Stop recording at selection",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "start_recording_stop_recording_at_selection",
+   "karte": "popups/playlist_marker",
+   "live": "nie"
+  },
+  {
+   "name": "Move content left/right",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "move_content_left_right",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "None",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "none",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Start",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "start",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Loop",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "loop",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Marker loop",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "marker_loop",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Marker skip",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "marker_skip",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Marker pause",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "marker_pause",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Time signature",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "time_signature",
+   "karte": "popups/playlist_marker"
+  },
+  {
+   "name": "Start recording/Stop recording",
+   "handbuch": "playlist.htm#Time markers",
+   "weg": "clicks",
+   "element": "start_recording_stop_recording",
+   "karte": "popups/playlist_marker",
+   "live": "nie"
+  },
+  {
+   "name": "Enable",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "keys:taste.playlist_open_the_picker_panel"
+  },
+  {
+   "name": "Show on right side",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "show_on_right_side",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Width",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "width",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select linked channels",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "select_linked_channels",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select from playlist/channel rack",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "select_from_playlist_channel_rack",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Show empty patterns",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "show_empty_patterns",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Drag to rearrange",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "drag_to_rearrange",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Auto group patterns/channels",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "auto_group_patterns_channels",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Select unused",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "select_unused",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Sort",
+   "handbuch": "playlist.htm#Picker panel",
+   "weg": "clicks",
+   "element": "sort",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Current Clip source",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "current_clip_source",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Automatic",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "automatic",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Channel rack",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "channel_rack",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Piano roll",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "piano_roll",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Piano roll or event editor",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "piano_roll_or_event_editor",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Scroll to position",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "scroll_to_position",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Quantize song jumps",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "quantize_song_jumps",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Automation clips reset remote controls",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "automation_clips_reset_remote_controls",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Prepare for performance mode",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "menubar:menue.tools.fuer_performance_modus_vorbereiten"
+  },
+  {
+   "name": "Performance mode",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "wissen:wissen.playlist_toggle_performance_mode"
+  },
+  {
+   "name": "Change declicking for selected channels to",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "menubar:menue.tools.aender_declicking_fuer_ausgewaehlte_kanaele_zu.generisch_bleeding"
+  },
+  {
+   "name": "Lock all playlist tracks to content",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "menubar:menue.tools.alle_playlist_spuren_zu_inhalt_sperren"
+  },
+  {
+   "name": "Reset empty playlist tracks",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "menubar:menue.tools.leere_playlist_spuren_zuruecksetzen"
+  },
+  {
+   "name": "Collapse all grouped tracks",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "collapse_all_grouped_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Expand all grouped tracks",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "expand_all_grouped_tracks",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Center",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "center",
+   "karte": "popups/playlist_menue"
+  },
+  {
+   "name": "Detached",
+   "handbuch": "playlist.htm#Current Clip source",
+   "weg": "clicks",
+   "element": "detached",
+   "karte": "popups/playlist_menue"
+  }
+ ]
+}

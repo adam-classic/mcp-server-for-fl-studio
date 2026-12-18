@@ -1,0 +1,55 @@
+{
+  "name": "effekt_ersetzen",
+  "beschreibung": "Einen Effekt in einem Platz (Slot) einer Mixer-Spur durch einen anderen ersetzen (Slot-Menü: Löschen, dann den neuen Effekt in genau diesen Slot). Geht nur, wenn alle Slots davor belegt sind (FL nimmt den ersten freien). Zerstörend: läuft nur nach dem ausdrücklichen Ja des Nutzers.",
+  "suchwoerter": [
+    "effekt ersetzen",
+    "effekt tauschen",
+    "austauschen",
+    "ersetzen",
+    "stattdessen",
+    "dafür muss der alte weg"
+  ],
+  "stand": "ungeprueft",
+  "destruktiv": true,
+  "angaben": {
+    "spur": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer der Mixer-Spur"
+    },
+    "slot": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer des Effekt-Platzes (0 bis 9, aus fl_zustand)"
+    },
+    "plugin": {
+      "typ": "str",
+      "pflicht": true,
+      "text": "Name des neuen Effekts"
+    },
+    "erwartet": {
+      "typ": "str",
+      "pflicht": false,
+      "text": "Name des Plugins aus der Rückfrage (Pflicht mit bestaetigt; das Ja gilt nur ihm)"
+    }
+  },
+  "ermitteln": {
+    "alt": {
+      "mit": "plugin_im_slot",
+      "spur": "{{spur}}",
+      "slot": "{{slot}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "mixer.slot_ersetzen",
+      "params": {
+        "spur": "{{spur}}",
+        "slot": "{{slot}}",
+        "plugin": "{{plugin}}"
+      }
+    }
+  ],
+  "startwerte": {},
+  "meldung": "„{{alt}}“ in Slot {{slot}} der Mixer-Spur {{spur}} ist ersetzt; der neue Effekt liegt in diesem Slot (exakter Name im Ergebnis)."
+}

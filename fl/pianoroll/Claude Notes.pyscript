@@ -1,0 +1,82 @@
+"""Claude Notes: schreibt die Noten von Claude ins Piano Roll (fl-studio-mcp, Task 12).
+
+Läuft in FL als Piano-Roll-Skript. Liest den Auftrag aus claude_notes.json (geschrieben vom Server,
+src/fl_mcp/routes/notes.py): {"version": 1, "id", "modus": "ersetzen" | "hinzufuegen", "ersetzen_bestaetigt": bool,
+"noten": [{"key", "step", "len", "vel", "pan"}]}; step und len in Sechzehnteln. Importiert nur flpianoroll und json,
+öffnet nur die Notendatei (lesen) und die Antwortdatei daneben (schreiben).
+
+Regeln:
+- „ersetzen“ leert das Piano Roll nur, wenn ersetzen_bestaetigt true ist (Ja des Nutzers, vom Server nur nach der
+  Rückfrage gesetzt); dann stehen danach genau die Noten des Auftrags mit seinen Werten da. Ohne das Ja: Liegt etwas
+  Fremdes da (eine Note, die nicht genau so im Auftrag steht), tut das Skript nichts (Antwort: noten_vorhanden);
+  sonst legt es nur an, was fehlt.
+- Die Werte prüft das Skript selbst, bevor es das Piano Roll anfasst (Tonhöhe ganze Zahl 0 bis 127, Zeiten 0 bis
+  16 x 999 Sechzehntel, Länge über 0, vel und pan 0 bis 1, mindestens eine und höchstens 4096 Noten); bei einem
+  Fehler tut es nichts.
+- „hinzufuegen“ lässt alles Vorhandene unberührt.
+- Jeder andere Modus, eine andere Version, eine unlesbare Datei: nichts tun.
+- FL ruft apply für die Vorschau mehrfach: Eine Note, die es mit gleicher Tonhöhe, Zeit und Länge schon gibt, wird
+  nicht noch einmal angelegt; das Ergebnis ist nach jedem Lauf dasselbe.
+"""
+import flpianoroll as flp
+import json
+
+# tools/install_fl.py setzt beim Installieren den wirklichen Pfad ein (das Skript darf os nicht importieren)
+PATH = "@@CLAUDE_NOTES_JSON@@"
+
+
+def _zahl(v, lo, hi):
+    return type(v) in (int, float) and lo <= v <= hi
+
+
+def createDialog():
+    return flp.ScriptDialog("Claude Notes", "Schreibt die Noten von Claude ins Piano Roll.")
+
+
+def apply(form):
+    score = flp.score
+    sechzehntel = score.PPQ // 4
+    try:
+        with open(PATH, encoding="utf-8") as f:
+            auftrag = json.load(f)
+        modus = auftrag["modus"]
+        if auftrag["version"] != 1 or modus not in ("ersetzen", "hinzufuegen"):
+            return
+        roh = auftrag["noten"]
+        if type(roh) is not list or not roh or len(roh) > 4096:      # auch eine leere Liste: nichts tun (nie nur leeren)
+            return
+        noten = []
+        for n in roh:
+            if (type(n["key"]) is not int or not 0 <= n["key"] <= 127 or not _zahl(n["step"], 0, 15984)
+                    or not _zahl(n["len"], 0, 15984) or n["len"] == 0 or not _zahl(n["vel"], 0, 1)
+                    or not _zahl(n["pan"], 0, 1)):
+                return
+            noten.append((n["key"], round(n["step"] * sechzehntel), max(1, round(n["len"] * sechzehntel)), n["vel"],
+                          n["pan"]))
+    except Exception:
+        return
+    bestaetigt = auftrag.get("ersetzen_bestaetigt") is True
+    vorher = score.noteCount
+    soll = set(n[:3] for n in noten)
+    da = set((n.number, n.time, n.length) for n in (score.getNote(i) for i in range(vorher)))
+    status, geschrieben = "ok", 0
+    if modus == "ersetzen" and da - soll and not bestaetigt:
+        status = "noten_vorhanden"
+    else:
+        if modus == "ersetzen" and bestaetigt and vorher:
+            score.clearNotes(True)
+            da = set()
+        for number, time, length, velocity, pan in noten:
+            geschrieben += 1
+            if (number, time, length) in da:
+                continue
+            note = flp.Note()
+            note.number, note.time, note.length, note.velocity, note.pan = number, time, length, velocity, pan
+            score.addNote(note)
+            da.add((number, time, length))
+    try:
+        with open(PATH[:-5] + "_antwort.json", "w", encoding="utf-8") as f:
+            json.dump({"id": auftrag.get("id"), "vorher": vorher, "geschrieben": geschrieben,
+                       "nachher": score.noteCount, "status": status}, f)
+    except Exception:
+        pass

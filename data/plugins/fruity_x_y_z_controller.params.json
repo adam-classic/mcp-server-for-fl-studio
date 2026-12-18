@@ -1,0 +1,53 @@
+{
+ "plugin": "Fruity X-Y-Z Controller",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 11,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "X Wert"
+  },
+  {
+   "i": 1,
+   "name": "Y Wert"
+  },
+  {
+   "i": 2,
+   "name": "Z Wert"
+  },
+  {
+   "i": 3,
+   "name": "X Geschwindigkeit glätten"
+  },
+  {
+   "i": 4,
+   "name": "Y Geschwindigkeit glätten"
+  },
+  {
+   "i": 5,
+   "name": "Z Geschwindigkeit glätten"
+  },
+  {
+   "i": 6,
+   "name": "X Beschleunigung glätten"
+  },
+  {
+   "i": 7,
+   "name": "Y Beschleunigung glätten"
+  },
+  {
+   "i": 8,
+   "name": "Z Beschleunigung glätten"
+  },
+  {
+   "i": 9,
+   "name": "Globale Glättungs-Geschwindigkeit"
+  },
+  {
+   "i": 10,
+   "name": "Externe Controller-Geschwindigkeit"
+  }
+ ]
+}

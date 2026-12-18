@@ -1,0 +1,25 @@
+{
+ "fenster": "Kanal-Einstellungen",
+ "fl_version": "26.1.7",
+ "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %; befestigte Kanal-Einstellungen von Kanal 0, Anker neu bei 487, 390 (Abweichung zum Mac-Bild 1.4); Element aus der Mac-Karte (windows/kanal_karte.py). Mac: 2026-11-17",
+ "erkennung": {
+  "art": "os_kanal",
+  "anker": {
+   "bild": "kanal_einstellungen.anker.png",
+   "versatz": [
+    -8,
+    -32
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "declicking_methode": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Declicking-Methode",
+   "x": 190,
+   "y": 206
+  }
+ }
+}

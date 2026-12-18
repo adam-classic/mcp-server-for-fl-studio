@@ -1,0 +1,73 @@
+{
+ "plugin": "Fruity Voltage Controller",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 16,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Linkes Offset, Hauptausgang"
+  },
+  {
+   "i": 1,
+   "name": "Rechtes Offset, Hauptausgang"
+  },
+  {
+   "i": 2,
+   "name": "Linkes Offset, Ausgang 2"
+  },
+  {
+   "i": 3,
+   "name": "Rechtes Offset, Ausgang 2"
+  },
+  {
+   "i": 4,
+   "name": "Linkes Offset, Ausgang 3"
+  },
+  {
+   "i": 5,
+   "name": "Rechtes Offset, Ausgang 3"
+  },
+  {
+   "i": 6,
+   "name": "Linkes Offset, Ausgang 4"
+  },
+  {
+   "i": 7,
+   "name": "Rechtes Offset, Ausgang 4"
+  },
+  {
+   "i": 8,
+   "name": "Linke Skala, Hauptausgang"
+  },
+  {
+   "i": 9,
+   "name": "Rechte Skala, Hauptausgang"
+  },
+  {
+   "i": 10,
+   "name": "Linke Skala, Ausgang 2"
+  },
+  {
+   "i": 11,
+   "name": "Rechte Skala, Ausgang 2"
+  },
+  {
+   "i": 12,
+   "name": "Linke Skala, Ausgang 3"
+  },
+  {
+   "i": 13,
+   "name": "Rechte Skala, Ausgang 3"
+  },
+  {
+   "i": 14,
+   "name": "Linke Skala, Ausgang 4"
+  },
+  {
+   "i": 15,
+   "name": "Rechte Skala, Ausgang 4"
+  }
+ ]
+}

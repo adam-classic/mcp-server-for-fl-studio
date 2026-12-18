@@ -1,0 +1,81 @@
+{
+ "plugin": "Fruity Limiter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 18,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Soft-Saturations Schwellenwert"
+  },
+  {
+   "i": 2,
+   "name": "Limiter Obergrenze"
+  },
+  {
+   "i": 3,
+   "name": "Limiter Attack-Zeit"
+  },
+  {
+   "i": 4,
+   "name": "Limiter Attack-Kurve"
+  },
+  {
+   "i": 5,
+   "name": "Limiter Release-zeit"
+  },
+  {
+   "i": 6,
+   "name": "Limiter Release-Kurve"
+  },
+  {
+   "i": 7,
+   "name": "Limiter Peak-Zeitfenster"
+  },
+  {
+   "i": 8,
+   "name": "Kompressor Schwellenwert"
+  },
+  {
+   "i": 9,
+   "name": "Kompressor-Verhältnis"
+  },
+  {
+   "i": 10,
+   "name": "Kompressor-Knie"
+  },
+  {
+   "i": 11,
+   "name": "Kompressor Attack-Zeit"
+  },
+  {
+   "i": 12,
+   "name": "Kompressor Release-Zeit"
+  },
+  {
+   "i": 13,
+   "name": "Kompressor-Kurve"
+  },
+  {
+   "i": 14,
+   "name": "Kompressor RMS-Zeitfenster"
+  },
+  {
+   "i": 15,
+   "name": "Rausch-Lautstärke"
+  },
+  {
+   "i": 16,
+   "name": "Rausch-Schwellenwert"
+  },
+  {
+   "i": 17,
+   "name": "Rausch Release-Zeit"
+  }
+ ]
+}

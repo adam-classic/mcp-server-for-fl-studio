@@ -1,0 +1,177 @@
+{
+ "plugin": "FLEX",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 45,
+ "ohne_namen": 3,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Lautstärken-Hüllkurve Attack"
+  },
+  {
+   "i": 1,
+   "name": "Lautstärken-Hüllkurve Hold"
+  },
+  {
+   "i": 2,
+   "name": "Lautstärken-Hüllkurve Decay"
+  },
+  {
+   "i": 3,
+   "name": "Lautstärke Hüllkurven Sustain"
+  },
+  {
+   "i": 4,
+   "name": "Lautstärke Hüllkurven Release"
+  },
+  {
+   "i": 5,
+   "name": "Filter Hüllkurven Attack"
+  },
+  {
+   "i": 6,
+   "name": "Filter Hüllkurven Halten"
+  },
+  {
+   "i": 7,
+   "name": "Filter Hüllkurven Decay"
+  },
+  {
+   "i": 8,
+   "name": "Filter Hüllkurven Sustain"
+  },
+  {
+   "i": 9,
+   "name": "Filter Hüllkurven Release"
+  },
+  {
+   "i": 10,
+   "name": "Filter"
+  },
+  {
+   "i": 11,
+   "name": "Vibrato"
+  },
+  {
+   "i": 12,
+   "name": "Unison"
+  },
+  {
+   "i": 13,
+   "name": "Character"
+  },
+  {
+   "i": 14,
+   "name": "Reverb"
+  },
+  {
+   "i": 15,
+   "name": "Delay"
+  },
+  {
+   "i": 16,
+   "name": "Makro 6"
+  },
+  {
+   "i": 17,
+   "name": "Makro 7"
+  },
+  {
+   "i": 18,
+   "name": "Filter Cutoff"
+  },
+  {
+   "i": 19,
+   "name": "Master Hüllkuventiefe"
+  },
+  {
+   "i": 20,
+   "name": "Filter-Resonanz"
+  },
+  {
+   "i": 21,
+   "name": "Post filter cutoff"
+  },
+  {
+   "i": 22,
+   "name": "Post filter resonance"
+  },
+  {
+   "i": 25,
+   "name": "Delay Mix"
+  },
+  {
+   "i": 26,
+   "name": "Delay-Zeit"
+  },
+  {
+   "i": 27,
+   "name": "Delay Feedback"
+  },
+  {
+   "i": 28,
+   "name": "Delay Mod"
+  },
+  {
+   "i": 29,
+   "name": "Delayfarbe"
+  },
+  {
+   "i": 30,
+   "name": "Hall Mix"
+  },
+  {
+   "i": 31,
+   "name": "Hall Decay"
+  },
+  {
+   "i": 32,
+   "name": "Hallgröße"
+  },
+  {
+   "i": 33,
+   "name": "Hall Mod"
+  },
+  {
+   "i": 34,
+   "name": "Hallfarbe"
+  },
+  {
+   "i": 35,
+   "name": "Limiter Pre-Lautstärke"
+  },
+  {
+   "i": 36,
+   "name": "Ausgangslautstärke"
+  },
+  {
+   "i": 37,
+   "name": "Delay"
+  },
+  {
+   "i": 38,
+   "name": "Hall"
+  },
+  {
+   "i": 39,
+   "name": "Tonhöhe"
+  },
+  {
+   "i": 40,
+   "name": "Post-Filter"
+  },
+  {
+   "i": 41,
+   "name": "Limiter"
+  },
+  {
+   "i": 42,
+   "name": "LMH Mix"
+  },
+  {
+   "i": 44,
+   "name": "Hall Modulations-Geschwindigkeit"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "fenster": "Tools-Menü der Piano Roll (Spalten Eingebaut und Skripte)",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Block N (Task 12 Teil B, Step 9)",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "claude_notes": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "oeffnet_dialog": true,
+   "bild": {
+    "rahmen": [
+     -36,
+     -8,
+     72,
+     16
+    ],
+    "datei": "pianoroll_tools.claude_notes.png"
+   }
+  },
+  "arpeggiator": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "oeffnet_dialog": true,
+   "bild": {
+    "rahmen": [
+     -36,
+     -8,
+     72,
+     16
+    ],
+    "datei": "pianoroll_tools.arpeggiator.png"
+   }
+  }
+ }
+}

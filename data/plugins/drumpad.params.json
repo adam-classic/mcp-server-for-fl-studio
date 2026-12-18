@@ -1,0 +1,161 @@
+{
+ "plugin": "Drumpad",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 38,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Mallet retrig"
+  },
+  {
+   "i": 1,
+   "name": "Retrig"
+  },
+  {
+   "i": 2,
+   "name": "Mallet amplitude"
+  },
+  {
+   "i": 3,
+   "name": "Mallet decay"
+  },
+  {
+   "i": 4,
+   "name": "Mallet noise"
+  },
+  {
+   "i": 5,
+   "name": "Mallet noise RP"
+  },
+  {
+   "i": 6,
+   "name": "Membrane decay"
+  },
+  {
+   "i": 7,
+   "name": "Membrane cutoff"
+  },
+  {
+   "i": 8,
+   "name": "Membrane tension"
+  },
+  {
+   "i": 9,
+   "name": "Membrane phase"
+  },
+  {
+   "i": 10,
+   "name": "Membrane material"
+  },
+  {
+   "i": 11,
+   "name": "Membrane size"
+  },
+  {
+   "i": 12,
+   "name": "Membrane shape"
+  },
+  {
+   "i": 13,
+   "name": "LOW frequency"
+  },
+  {
+   "i": 14,
+   "name": "LOW reso"
+  },
+  {
+   "i": 15,
+   "name": "SOF frequency"
+  },
+  {
+   "i": 16,
+   "name": "SOF decay"
+  },
+  {
+   "i": 17,
+   "name": "SOF level"
+  },
+  {
+   "i": 18,
+   "name": "MID frequency"
+  },
+  {
+   "i": 19,
+   "name": "MID level"
+  },
+  {
+   "i": 20,
+   "name": "MID res"
+  },
+  {
+   "i": 21,
+   "name": "MID frequency mod"
+  },
+  {
+   "i": 22,
+   "name": "MID level mod"
+  },
+  {
+   "i": 23,
+   "name": "MID attack"
+  },
+  {
+   "i": 24,
+   "name": "HIGH frequency"
+  },
+  {
+   "i": 25,
+   "name": "HIGH level"
+  },
+  {
+   "i": 26,
+   "name": "HIGH res"
+  },
+  {
+   "i": 27,
+   "name": "Lo-Fi"
+  },
+  {
+   "i": 28,
+   "name": "Hold"
+  },
+  {
+   "i": 29,
+   "name": "Pitch"
+  },
+  {
+   "i": 30,
+   "name": "Pitch"
+  },
+  {
+   "i": 31,
+   "name": "Pitch"
+  },
+  {
+   "i": 32,
+   "name": "Pitch"
+  },
+  {
+   "i": 33,
+   "name": "Pitch"
+  },
+  {
+   "i": 34,
+   "name": "Velocity mod 1 value"
+  },
+  {
+   "i": 35,
+   "name": "Velocity mod 2 value"
+  },
+  {
+   "i": 36,
+   "name": "Velocity mod 3 value"
+  },
+  {
+   "i": 37,
+   "name": "Velocity mod 4 value"
+  }
+ ]
+}

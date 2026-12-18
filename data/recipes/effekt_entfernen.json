@@ -1,0 +1,49 @@
+{
+  "name": "effekt_entfernen",
+  "beschreibung": "Einen Effekt aus einem Platz (Slot) einer Mixer-Spur entfernen. Zerstörend: läuft nur nach dem ausdrücklichen Ja des Nutzers.",
+  "suchwoerter": [
+    "effekt entfernen",
+    "effekt löschen",
+    "effekt raus",
+    "effekt weg",
+    "slot leeren",
+    "plugin entfernen"
+  ],
+  "stand": "ungeprueft",
+  "destruktiv": true,
+  "angaben": {
+    "spur": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer der Mixer-Spur"
+    },
+    "slot": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer des Effekt-Platzes (0 bis 9, aus fl_zustand)"
+    },
+    "erwartet": {
+      "typ": "str",
+      "pflicht": false,
+      "text": "Name des Plugins aus der Rückfrage (Pflicht mit bestaetigt; das Ja gilt nur ihm)"
+    }
+  },
+  "ermitteln": {
+    "alt": {
+      "mit": "plugin_im_slot",
+      "spur": "{{spur}}",
+      "slot": "{{slot}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "mixer.slot_entfernen",
+      "params": {
+        "spur": "{{spur}}",
+        "slot": "{{slot}}"
+      }
+    }
+  ],
+  "startwerte": {},
+  "meldung": "„{{alt}}“ ist aus Slot {{slot}} der Mixer-Spur {{spur}} entfernt."
+}

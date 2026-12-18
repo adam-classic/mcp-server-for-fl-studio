@@ -1,0 +1,154 @@
+{
+  "name": "sidechain",
+  "beschreibung": "Sidechain-Kompression: Fruity Limiter auf die Zielspur, die Quellspur als Sidechain dorthin senden (Send an, Pegel 0), den Kompressor des Limiters mit festen Startwerten einstellen und seinen Sidechain-Eingang auf die Quelle stellen. Beispiel: Kick (Quelle) duckt den Bass (Ziel). Geht nur, wenn außer der Quelle keine Spur ins Ziel sendet.",
+  "suchwoerter": [
+    "sidechain",
+    "side chain",
+    "seitenkette",
+    "ducken",
+    "ducking",
+    "pumpen"
+  ],
+  "stand": "live",
+  "angaben": {
+    "quelle_spur": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Mixer-Spur der Quelle, die duckt (z. B. die Kick)"
+    },
+    "ziel_spur": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Mixer-Spur, die geduckt wird (z. B. der Bass)"
+    }
+  },
+  "ermitteln": {
+    "eingaenge": {
+      "mit": "sidechain_frei",
+      "quelle": "{{quelle_spur}}",
+      "ziel": "{{ziel_spur}}"
+    },
+    "slot": {
+      "mit": "freier_slot",
+      "spur": "{{ziel_spur}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "plugin.effekt_hinzufuegen",
+      "params": {
+        "plugin": "Fruity Limiter",
+        "spur": "{{ziel_spur}}"
+      },
+      "erwartet": {
+        "slot": "{{slot}}"
+      }
+    },
+    {
+      "action": "mixer.setRouteTo",
+      "params": {
+        "index": "{{quelle_spur}}",
+        "destIndex": "{{ziel_spur}}",
+        "value": true
+      }
+    },
+    {
+      "action": "mixer.setRouteToLevel",
+      "params": {
+        "index": "{{quelle_spur}}",
+        "destIndex": "{{ziel_spur}}",
+        "level": 0
+      }
+    },
+    {
+      "action": "mixer.afterRoutingChanged",
+      "params": {}
+    },
+    {
+      "action": "plugin.fruity_limiter.klick.reiter_comp",
+      "params": {
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    },
+    {
+      "action": "plugin.fruity_limiter.klick.sidechain_erster_eingang",
+      "params": {
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    },
+    {
+      "action": "plugins.setParamValue",
+      "startwert": "ratio",
+      "params": {
+        "value": "{{p.ratio.wert}}",
+        "paramIndex": "{{p.ratio.index}}",
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    },
+    {
+      "action": "plugins.setParamValue",
+      "startwert": "threshold_db",
+      "params": {
+        "value": "{{p.threshold_db.wert}}",
+        "paramIndex": "{{p.threshold_db.index}}",
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    },
+    {
+      "action": "plugins.setParamValue",
+      "startwert": "attack_ms",
+      "params": {
+        "value": "{{p.attack_ms.wert}}",
+        "paramIndex": "{{p.attack_ms.index}}",
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    },
+    {
+      "action": "plugins.setParamValue",
+      "startwert": "release_ms",
+      "params": {
+        "value": "{{p.release_ms.wert}}",
+        "paramIndex": "{{p.release_ms.index}}",
+        "index": "{{ziel_spur}}",
+        "slotIndex": "{{slot}}"
+      },
+      "nachsatz": true
+    }
+  ],
+  "startwerte": {
+    "ratio": 4.0,
+    "threshold_db": -24,
+    "attack_ms": 1,
+    "release_ms": 150
+  },
+  "parameter": {
+    "ratio": {
+      "index": 9,
+      "wert": 0.777344
+    },
+    "threshold_db": {
+      "index": 8,
+      "wert": 0.165039
+    },
+    "attack_ms": {
+      "index": 11,
+      "wert": 0.06543
+    },
+    "release_ms": {
+      "index": 12,
+      "wert": 0.587158
+    }
+  },
+  "meldung": "Sidechain steht: Fruity Limiter auf Mixer-Spur {{ziel_spur}} (Slot {{slot}}), Spur {{quelle_spur}} sendet als Sidechain dorthin (Pegel 0), der Sidechain-Eingang des Limiters steht auf dieser Quelle. Startwerte des Kompressors: Ratio 4:1, Threshold −24 dB, Attack 1 ms, Release 150 ms. Drehen kannst du Threshold (wie stark geduckt wird) und Release (wie schnell es zurückkommt).",
+  "messung": "Live 17.11. (data/abnahme/rezepte/messung_m1.json, messung_m1_d4.json): Kompressor-Regler 9 Verhältnis (4,0:1), 8 Schwellenwert (−24,0 dB), 11 Attack (1,00 ms), 12 Release (149,96 ms). Der Kompressor arbeitet laut Handbuch immer; der Reiter COMP zeigt nur seine Regler und das Feld SIDECHAIN."
+}

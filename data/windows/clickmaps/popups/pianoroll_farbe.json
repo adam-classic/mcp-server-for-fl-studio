@@ -1,0 +1,202 @@
+{
+ "fenster": "Farbgruppen-Menü der Piano Roll",
+ "fl_version": "26.2",
+ "gemessen": "2026-12-05, Windows 11, FL 26.2, Bildschirm 1920 x 1080 bei 100 %; Popup 164 x 164; Bilder und Lage unter Windows über die Texterkennung neu (windows/popup_einmessen.py, Checkliste 56). Mac: 2026-11-17",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "farbe_1": {
+   "x": 20,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_1.png"
+   }
+  },
+  "farbe_2": {
+   "x": 20,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_2.png"
+   }
+  },
+  "farbe_3": {
+   "x": 20,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_3.png"
+   }
+  },
+  "farbe_4": {
+   "x": 20,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_4.png"
+   }
+  },
+  "farbe_5": {
+   "x": 60,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_5.png"
+   }
+  },
+  "farbe_6": {
+   "x": 60,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_6.png"
+   }
+  },
+  "farbe_7": {
+   "x": 60,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_7.png"
+   }
+  },
+  "farbe_8": {
+   "x": 60,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_8.png"
+   }
+  },
+  "farbe_9": {
+   "x": 100,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_9.png"
+   }
+  },
+  "farbe_10": {
+   "x": 100,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_10.png"
+   }
+  },
+  "farbe_11": {
+   "x": 100,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_11.png"
+   }
+  },
+  "farbe_12": {
+   "x": 100,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_12.png"
+   }
+  }
+ }
+}

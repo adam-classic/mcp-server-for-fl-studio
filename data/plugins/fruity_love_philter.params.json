@@ -1,0 +1,1445 @@
+{
+ "plugin": "Fruity Love Philter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 359,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Master-Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Master LFO-Pegel"
+  },
+  {
+   "i": 2,
+   "name": "Hüllkurven-Follower-Pegel"
+  },
+  {
+   "i": 3,
+   "name": "Hüllkurven-Folger Attack"
+  },
+  {
+   "i": 4,
+   "name": "Hüllkurven-Folger Release"
+  },
+  {
+   "i": 5,
+   "name": "Pattern-Nummer"
+  },
+  {
+   "i": 6,
+   "name": "Modulation X"
+  },
+  {
+   "i": 7,
+   "name": "Modulation Y"
+  },
+  {
+   "i": 8,
+   "name": "Filter 1 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 9,
+   "name": "Filter 1 - Cutoff Frequenz"
+  },
+  {
+   "i": 10,
+   "name": "Filter 1 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 11,
+   "name": "Filter 1 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 12,
+   "name": "Filter 1 - Band"
+  },
+  {
+   "i": 13,
+   "name": "Filter 1 - Hoch"
+  },
+  {
+   "i": 14,
+   "name": "Filter 1 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 15,
+   "name": "Filter 1 - Waveshaper Mix"
+  },
+  {
+   "i": 16,
+   "name": "Filter 1 - Output Pan"
+  },
+  {
+   "i": 17,
+   "name": "Filter 1 - Ausgangslautstärke"
+  },
+  {
+   "i": 18,
+   "name": "Filter 1 - Eingangs Lautstärke"
+  },
+  {
+   "i": 19,
+   "name": "Filter 1 - Zum nächsten Filter"
+  },
+  {
+   "i": 20,
+   "name": "Filter 1 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 21,
+   "name": "Filter 1 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 22,
+   "name": "Filter 1 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 23,
+   "name": "Filter 1 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 24,
+   "name": "Filter 1 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 25,
+   "name": "Filter 1 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 26,
+   "name": "Filter 1 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 27,
+   "name": "Filter 1 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 28,
+   "name": "Filter 1 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 29,
+   "name": "Filter 1 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 30,
+   "name": "Filter 1 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 31,
+   "name": "Filter 1 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 32,
+   "name": "Filter 1 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 33,
+   "name": "Filter 1 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 34,
+   "name": "Filter 1 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 35,
+   "name": "Filter 1 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 36,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 37,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 38,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 39,
+   "name": "Filter 1 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 40,
+   "name": "Filter 1 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 41,
+   "name": "Filter 1 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 42,
+   "name": "Filter 1 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 43,
+   "name": "Filter 1 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 44,
+   "name": "Filter 1 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 45,
+   "name": "Filter 1 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 46,
+   "name": "Filter 1 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 47,
+   "name": "Filter 1 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 48,
+   "name": "Filter 1 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 49,
+   "name": "Filter 1 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 50,
+   "name": "Filter 1 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 51,
+   "name": "Filter 1 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 52,
+   "name": "Filter 2 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 53,
+   "name": "Filter 2 - Cutoff Frequenz"
+  },
+  {
+   "i": 54,
+   "name": "Filter 2 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 55,
+   "name": "Filter 2 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 56,
+   "name": "Filter 2 - Band"
+  },
+  {
+   "i": 57,
+   "name": "Filter 2 - Hoch"
+  },
+  {
+   "i": 58,
+   "name": "Filter 2 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 59,
+   "name": "Filter 2 - Waveshaper Mix"
+  },
+  {
+   "i": 60,
+   "name": "Filter 2 - Output Pan"
+  },
+  {
+   "i": 61,
+   "name": "Filter 2 - Ausgangslautstärke"
+  },
+  {
+   "i": 62,
+   "name": "Filter 2 - Eingangs Lautstärke"
+  },
+  {
+   "i": 63,
+   "name": "Filter 2 - Zum nächsten Filter"
+  },
+  {
+   "i": 64,
+   "name": "Filter 2 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 65,
+   "name": "Filter 2 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 66,
+   "name": "Filter 2 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 67,
+   "name": "Filter 2 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 68,
+   "name": "Filter 2 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 69,
+   "name": "Filter 2 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 70,
+   "name": "Filter 2 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 71,
+   "name": "Filter 2 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 72,
+   "name": "Filter 2 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 73,
+   "name": "Filter 2 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 74,
+   "name": "Filter 2 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 75,
+   "name": "Filter 2 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 76,
+   "name": "Filter 2 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 77,
+   "name": "Filter 2 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 78,
+   "name": "Filter 2 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 79,
+   "name": "Filter 2 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 80,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 81,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 82,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 83,
+   "name": "Filter 2 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 84,
+   "name": "Filter 2 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 85,
+   "name": "Filter 2 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 86,
+   "name": "Filter 2 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 87,
+   "name": "Filter 2 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 88,
+   "name": "Filter 2 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 89,
+   "name": "Filter 2 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 90,
+   "name": "Filter 2 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 91,
+   "name": "Filter 2 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 92,
+   "name": "Filter 2 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 93,
+   "name": "Filter 2 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 94,
+   "name": "Filter 2 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 95,
+   "name": "Filter 2 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 96,
+   "name": "Filter 3 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 97,
+   "name": "Filter 3 - Cutoff Frequenz"
+  },
+  {
+   "i": 98,
+   "name": "Filter 3 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 99,
+   "name": "Filter 3 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 100,
+   "name": "Filter 3 - Band"
+  },
+  {
+   "i": 101,
+   "name": "Filter 3 - Hoch"
+  },
+  {
+   "i": 102,
+   "name": "Filter 3 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 103,
+   "name": "Filter 3 - Waveshaper Mix"
+  },
+  {
+   "i": 104,
+   "name": "Filter 3 - Output Pan"
+  },
+  {
+   "i": 105,
+   "name": "Filter 3 - Ausgangslautstärke"
+  },
+  {
+   "i": 106,
+   "name": "Filter 3 - Eingangs Lautstärke"
+  },
+  {
+   "i": 107,
+   "name": "Filter 3 - Zum nächsten Filter"
+  },
+  {
+   "i": 108,
+   "name": "Filter 3 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 109,
+   "name": "Filter 3 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 110,
+   "name": "Filter 3 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 111,
+   "name": "Filter 3 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 112,
+   "name": "Filter 3 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 113,
+   "name": "Filter 3 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 114,
+   "name": "Filter 3 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 115,
+   "name": "Filter 3 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 116,
+   "name": "Filter 3 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 117,
+   "name": "Filter 3 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 118,
+   "name": "Filter 3 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 119,
+   "name": "Filter 3 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 120,
+   "name": "Filter 3 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 121,
+   "name": "Filter 3 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 122,
+   "name": "Filter 3 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 123,
+   "name": "Filter 3 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 124,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 125,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 126,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 127,
+   "name": "Filter 3 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 128,
+   "name": "Filter 3 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 129,
+   "name": "Filter 3 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 130,
+   "name": "Filter 3 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 131,
+   "name": "Filter 3 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 132,
+   "name": "Filter 3 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 133,
+   "name": "Filter 3 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 134,
+   "name": "Filter 3 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 135,
+   "name": "Filter 3 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 136,
+   "name": "Filter 3 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 137,
+   "name": "Filter 3 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 138,
+   "name": "Filter 3 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 139,
+   "name": "Filter 3 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 140,
+   "name": "Filter 4 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 141,
+   "name": "Filter 4 - Cutoff Frequenz"
+  },
+  {
+   "i": 142,
+   "name": "Filter 4 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 143,
+   "name": "Filter 4 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 144,
+   "name": "Filter 4 - Band"
+  },
+  {
+   "i": 145,
+   "name": "Filter 4 - Hoch"
+  },
+  {
+   "i": 146,
+   "name": "Filter 4 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 147,
+   "name": "Filter 4 - Waveshaper Mix"
+  },
+  {
+   "i": 148,
+   "name": "Filter 4 - Output Pan"
+  },
+  {
+   "i": 149,
+   "name": "Filter 4 - Ausgangslautstärke"
+  },
+  {
+   "i": 150,
+   "name": "Filter 4 - Eingangs Lautstärke"
+  },
+  {
+   "i": 151,
+   "name": "Filter 4 - Zum nächsten Filter"
+  },
+  {
+   "i": 152,
+   "name": "Filter 4 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 153,
+   "name": "Filter 4 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 154,
+   "name": "Filter 4 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 155,
+   "name": "Filter 4 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 156,
+   "name": "Filter 4 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 157,
+   "name": "Filter 4 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 158,
+   "name": "Filter 4 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 159,
+   "name": "Filter 4 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 160,
+   "name": "Filter 4 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 161,
+   "name": "Filter 4 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 162,
+   "name": "Filter 4 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 163,
+   "name": "Filter 4 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 164,
+   "name": "Filter 4 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 165,
+   "name": "Filter 4 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 166,
+   "name": "Filter 4 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 167,
+   "name": "Filter 4 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 168,
+   "name": "Filter 4 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 169,
+   "name": "Filter 4 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 170,
+   "name": "Filter 4 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 171,
+   "name": "Filter 4 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 172,
+   "name": "Filter 4 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 173,
+   "name": "Filter 4 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 174,
+   "name": "Filter 4 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 175,
+   "name": "Filter 4 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 176,
+   "name": "Filter 4 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 177,
+   "name": "Filter 4 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 178,
+   "name": "Filter 4 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 179,
+   "name": "Filter 4 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 180,
+   "name": "Filter 4 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 181,
+   "name": "Filter 4 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 182,
+   "name": "Filter 4 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 183,
+   "name": "Filter 4 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 184,
+   "name": "Filter 5 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 185,
+   "name": "Filter 5 - Cutoff Frequenz"
+  },
+  {
+   "i": 186,
+   "name": "Filter 5 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 187,
+   "name": "Filter 5 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 188,
+   "name": "Filter 5 - Band"
+  },
+  {
+   "i": 189,
+   "name": "Filter 5 - Hoch"
+  },
+  {
+   "i": 190,
+   "name": "Filter 5 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 191,
+   "name": "Filter 5 - Waveshaper Mix"
+  },
+  {
+   "i": 192,
+   "name": "Filter 5 - Output Pan"
+  },
+  {
+   "i": 193,
+   "name": "Filter 5 - Ausgangslautstärke"
+  },
+  {
+   "i": 194,
+   "name": "Filter 5 - Eingangs Lautstärke"
+  },
+  {
+   "i": 195,
+   "name": "Filter 5 - Zum nächsten Filter"
+  },
+  {
+   "i": 196,
+   "name": "Filter 5 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 197,
+   "name": "Filter 5 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 198,
+   "name": "Filter 5 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 199,
+   "name": "Filter 5 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 200,
+   "name": "Filter 5 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 201,
+   "name": "Filter 5 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 202,
+   "name": "Filter 5 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 203,
+   "name": "Filter 5 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 204,
+   "name": "Filter 5 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 205,
+   "name": "Filter 5 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 206,
+   "name": "Filter 5 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 207,
+   "name": "Filter 5 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 208,
+   "name": "Filter 5 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 209,
+   "name": "Filter 5 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 210,
+   "name": "Filter 5 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 211,
+   "name": "Filter 5 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 212,
+   "name": "Filter 5 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 213,
+   "name": "Filter 5 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 214,
+   "name": "Filter 5 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 215,
+   "name": "Filter 5 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 216,
+   "name": "Filter 5 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 217,
+   "name": "Filter 5 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 218,
+   "name": "Filter 5 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 219,
+   "name": "Filter 5 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 220,
+   "name": "Filter 5 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 221,
+   "name": "Filter 5 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 222,
+   "name": "Filter 5 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 223,
+   "name": "Filter 5 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 224,
+   "name": "Filter 5 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 225,
+   "name": "Filter 5 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 226,
+   "name": "Filter 5 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 227,
+   "name": "Filter 5 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 228,
+   "name": "Filter 6 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 229,
+   "name": "Filter 6 - Cutoff Frequenz"
+  },
+  {
+   "i": 230,
+   "name": "Filter 6 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 231,
+   "name": "Filter 6 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 232,
+   "name": "Filter 6 - Band"
+  },
+  {
+   "i": 233,
+   "name": "Filter 6 - Hoch"
+  },
+  {
+   "i": 234,
+   "name": "Filter 6 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 235,
+   "name": "Filter 6 - Waveshaper Mix"
+  },
+  {
+   "i": 236,
+   "name": "Filter 6 - Output Pan"
+  },
+  {
+   "i": 237,
+   "name": "Filter 6 - Ausgangslautstärke"
+  },
+  {
+   "i": 238,
+   "name": "Filter 6 - Eingangs Lautstärke"
+  },
+  {
+   "i": 239,
+   "name": "Filter 6 - Zum nächsten Filter"
+  },
+  {
+   "i": 240,
+   "name": "Filter 6 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 241,
+   "name": "Filter 6 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 242,
+   "name": "Filter 6 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 243,
+   "name": "Filter 6 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 244,
+   "name": "Filter 6 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 245,
+   "name": "Filter 6 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 246,
+   "name": "Filter 6 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 247,
+   "name": "Filter 6 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 248,
+   "name": "Filter 6 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 249,
+   "name": "Filter 6 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 250,
+   "name": "Filter 6 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 251,
+   "name": "Filter 6 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 252,
+   "name": "Filter 6 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 253,
+   "name": "Filter 6 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 254,
+   "name": "Filter 6 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 255,
+   "name": "Filter 6 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 256,
+   "name": "Filter 6 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 257,
+   "name": "Filter 6 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 258,
+   "name": "Filter 6 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 259,
+   "name": "Filter 6 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 260,
+   "name": "Filter 6 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 261,
+   "name": "Filter 6 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 262,
+   "name": "Filter 6 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 263,
+   "name": "Filter 6 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 264,
+   "name": "Filter 6 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 265,
+   "name": "Filter 6 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 266,
+   "name": "Filter 6 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 267,
+   "name": "Filter 6 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 268,
+   "name": "Filter 6 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 269,
+   "name": "Filter 6 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 270,
+   "name": "Filter 6 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 271,
+   "name": "Filter 6 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 272,
+   "name": "Filter 7 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 273,
+   "name": "Filter 7 - Cutoff Frequenz"
+  },
+  {
+   "i": 274,
+   "name": "Filter 7 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 275,
+   "name": "Filter 7 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 276,
+   "name": "Filter 7 - Band"
+  },
+  {
+   "i": 277,
+   "name": "Filter 7 - Hoch"
+  },
+  {
+   "i": 278,
+   "name": "Filter 7 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 279,
+   "name": "Filter 7 - Waveshaper Mix"
+  },
+  {
+   "i": 280,
+   "name": "Filter 7 - Output Pan"
+  },
+  {
+   "i": 281,
+   "name": "Filter 7 - Ausgangslautstärke"
+  },
+  {
+   "i": 282,
+   "name": "Filter 7 - Eingangs Lautstärke"
+  },
+  {
+   "i": 283,
+   "name": "Filter 7 - Zum nächsten Filter"
+  },
+  {
+   "i": 284,
+   "name": "Filter 7 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 285,
+   "name": "Filter 7 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 286,
+   "name": "Filter 7 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 287,
+   "name": "Filter 7 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 288,
+   "name": "Filter 7 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 289,
+   "name": "Filter 7 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 290,
+   "name": "Filter 7 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 291,
+   "name": "Filter 7 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 292,
+   "name": "Filter 7 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 293,
+   "name": "Filter 7 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 294,
+   "name": "Filter 7 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 295,
+   "name": "Filter 7 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 296,
+   "name": "Filter 7 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 297,
+   "name": "Filter 7 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 298,
+   "name": "Filter 7 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 299,
+   "name": "Filter 7 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 300,
+   "name": "Filter 7 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 301,
+   "name": "Filter 7 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 302,
+   "name": "Filter 7 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 303,
+   "name": "Filter 7 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 304,
+   "name": "Filter 7 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 305,
+   "name": "Filter 7 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 306,
+   "name": "Filter 7 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 307,
+   "name": "Filter 7 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 308,
+   "name": "Filter 7 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 309,
+   "name": "Filter 7 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 310,
+   "name": "Filter 7 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 311,
+   "name": "Filter 7 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 312,
+   "name": "Filter 7 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 313,
+   "name": "Filter 7 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 314,
+   "name": "Filter 7 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 315,
+   "name": "Filter 7 - Waveshaper - LFO-Pulsbreite"
+  },
+  {
+   "i": 316,
+   "name": "Filter 8 - Hüllkurven Cutoff / LFO / IEF stärke"
+  },
+  {
+   "i": 317,
+   "name": "Filter 8 - Cutoff Frequenz"
+  },
+  {
+   "i": 318,
+   "name": "Filter 8 - Resonanz / Bandbreite"
+  },
+  {
+   "i": 319,
+   "name": "Filter 8 - Niedrig / Lautstärke / Verzerrung"
+  },
+  {
+   "i": 320,
+   "name": "Filter 8 - Band"
+  },
+  {
+   "i": 321,
+   "name": "Filter 8 - Hoch"
+  },
+  {
+   "i": 322,
+   "name": "Filter 8 - Waveshaper Pre-Amp"
+  },
+  {
+   "i": 323,
+   "name": "Filter 8 - Waveshaper Mix"
+  },
+  {
+   "i": 324,
+   "name": "Filter 8 - Output Pan"
+  },
+  {
+   "i": 325,
+   "name": "Filter 8 - Ausgangslautstärke"
+  },
+  {
+   "i": 326,
+   "name": "Filter 8 - Eingangs Lautstärke"
+  },
+  {
+   "i": 327,
+   "name": "Filter 8 - Panning - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 328,
+   "name": "Filter 8 - Panning - LFO-Spannung"
+  },
+  {
+   "i": 329,
+   "name": "Filter 8 - Panning - LFO-Schräglage"
+  },
+  {
+   "i": 330,
+   "name": "Filter 8 - Panning - LFO-Pulsbreite"
+  },
+  {
+   "i": 331,
+   "name": "Filter 8 - Lautstärke - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 332,
+   "name": "Filter 8 - Lautstärke - LFO-Spannung"
+  },
+  {
+   "i": 333,
+   "name": "Filter 8 - Lautstärke - LFO-Schräglage"
+  },
+  {
+   "i": 334,
+   "name": "Filter 8 - Lautstärke - LFO-Pulsbreite"
+  },
+  {
+   "i": 335,
+   "name": "Filter 8 - Filter Cutoff - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 336,
+   "name": "Filter 8 - Filter Cutoff - LFO-Spannung"
+  },
+  {
+   "i": 337,
+   "name": "Filter 8 - Filter Cutoff - LFO-Schräglage"
+  },
+  {
+   "i": 338,
+   "name": "Filter 8 - Filter Cutoff - LFO-Pulsbreite"
+  },
+  {
+   "i": 339,
+   "name": "Filter 8 - Filterresonanz - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 340,
+   "name": "Filter 8 - Filterresonanz - LFO-Spannung"
+  },
+  {
+   "i": 341,
+   "name": "Filter 8 - Filterresonanz - LFO-Schräglage"
+  },
+  {
+   "i": 342,
+   "name": "Filter 8 - Filterresonanz - LFO-Pulsbreite"
+  },
+  {
+   "i": 343,
+   "name": "Filter 8 - Filter Tief / Lautstärke / Verzerrung - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 344,
+   "name": "Filter 8 - Filter Tief / Lautstärke / Verzerrung - LFO-Spannung"
+  },
+  {
+   "i": 345,
+   "name": "Filter 8 - Filter Tief / Lautstärke / Verzerrung - LFO-Schräglage"
+  },
+  {
+   "i": 346,
+   "name": "Filter 8 - Filter Tief / Lautstärke / Verzerrung - LFO-Pulsbreite"
+  },
+  {
+   "i": 347,
+   "name": "Filter 8 - Filter Band - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 348,
+   "name": "Filter 8 - Filter Band - LFO-Spannung"
+  },
+  {
+   "i": 349,
+   "name": "Filter 8 - Filter Band - LFO-Schräglage"
+  },
+  {
+   "i": 350,
+   "name": "Filter 8 - Filter Band - LFO-Pulsbreite"
+  },
+  {
+   "i": 351,
+   "name": "Filter 8 - Filter Hoch - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 352,
+   "name": "Filter 8 - Filter Hoch - LFO-Spannung"
+  },
+  {
+   "i": 353,
+   "name": "Filter 8 - Filter Hoch - LFO-Schräglage"
+  },
+  {
+   "i": 354,
+   "name": "Filter 8 - Filter Hoch - LFO-Pulsbreite"
+  },
+  {
+   "i": 355,
+   "name": "Filter 8 - Waveshaper - LFO Geschwindigkeit (Phase)"
+  },
+  {
+   "i": 356,
+   "name": "Filter 8 - Waveshaper - LFO-Spannung"
+  },
+  {
+   "i": 357,
+   "name": "Filter 8 - Waveshaper - LFO-Schräglage"
+  },
+  {
+   "i": 358,
+   "name": "Filter 8 - Waveshaper - LFO-Pulsbreite"
+  }
+ ]
+}

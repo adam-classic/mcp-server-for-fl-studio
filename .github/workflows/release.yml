@@ -1,0 +1,23 @@
+# Turns every version tag (v1.2.3) into a GitHub release. The text is that version's section in CHANGELOG.md.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/contents/CHANGELOG.md?ref=$TAG" -H "Accept: application/vnd.github.raw" > changelog.md
+          awk -v head="## ${TAG#v} " 'index($0 " ", head) == 1 { on = 1; next } /^## / { on = 0 } on' changelog.md > notes.md
+          grep -q '[^[:space:]]' notes.md || { echo "No section for $TAG in CHANGELOG.md"; exit 1; }
+          gh release create "$TAG" --verify-tag --title "$TAG" --notes-file notes.md

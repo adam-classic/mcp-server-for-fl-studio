@@ -1,0 +1,2114 @@
+{
+ "quelle": "L10: Preset-Feld je Plugin (tests/abnahme/etappe2.py --kopf)",
+ "stuecke": {
+  "Control Surface": {
+   "beginn": "2026-11-17 13:50:07",
+   "slug": "control_surface",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Control Surface",
+    "Maximieren / wiederherstellen",
+    "Schließen",
+    "Untertitel"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Formula Controller": {
+   "beginn": "2026-11-17 13:51:55",
+   "slug": "fruity_formula_controller",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Formula Controller",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    421,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Peak Controller": {
+   "beginn": "2026-11-17 13:53:46",
+   "slug": "fruity_peak_controller",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Peak Controller",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    421,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity X-Y Controller": {
+   "beginn": "2026-11-17 13:59:21",
+   "slug": "fruity_x_y_controller",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity X-Y Controller",
+    "Mixer Layout",
+    "Multitouch-Steuerung",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity X-Y-Z Controller": {
+   "beginn": "2026-11-17 14:00:54",
+   "slug": "fruity_x_y_z_controller",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Fruity X-Y-Z Controller",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    325,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Convolver": {
+   "beginn": "2026-11-17 14:02:33",
+   "slug": "fruity_convolver",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Convolver",
+    "Maximieren / wiederherstellen",
+    "Nächstes Preset",
+    "Plugin erlauben, Tasteneingaben vor dem Host anzunehmen",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    595,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Delay 2": {
+   "beginn": "2026-11-17 14:04:34",
+   "slug": "fruity_delay_2",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Delay 2",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    295,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Delay 3": {
+   "beginn": "2026-11-17 14:06:16",
+   "slug": "fruity_delay_3",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Delay 3",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    643,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Delay Bank": {
+   "beginn": "2026-11-17 14:08:22",
+   "slug": "fruity_delay_bank",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Delay Bank",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    475,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Reeverb 2": {
+   "beginn": "2026-11-17 14:10:14",
+   "slug": "fruity_reeverb_2",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Reeverb 2",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    427,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "LuxeVerb": {
+   "beginn": "2026-11-17 14:12:00",
+   "slug": "luxeverb",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "LuxeVerb"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Multiband Delay": {
+   "beginn": "2026-11-17 14:14:09",
+   "slug": "multiband_delay",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Maximieren / wiederherstellen",
+    "Multiband Delay",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    439,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Distructor": {
+   "beginn": "2026-11-17 14:16:03",
+   "slug": "distructor",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Distructor"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Blood Overdrive": {
+   "beginn": "2026-11-17 14:18:09",
+   "slug": "fruity_blood_overdrive",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Blood Overdrive",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    319,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Fast Dist": {
+   "beginn": "2026-11-17 14:19:47",
+   "slug": "fruity_fast_dist",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Fast Dist",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    277,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Soft Clipper": {
+   "beginn": "2026-11-17 14:21:22",
+   "slug": "fruity_soft_clipper",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Soft Clipper",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Squeeze": {
+   "beginn": "2026-11-17 14:22:56",
+   "slug": "fruity_squeeze",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Squeeze",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity WaveShaper": {
+   "beginn": "2026-11-17 14:24:28",
+   "slug": "fruity_waveshaper",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity WaveShaper",
+    "Maximieren / wiederherstellen",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Hardcore": {
+   "beginn": "2026-11-17 14:26:00",
+   "slug": "hardcore",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Hardcore"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Emphasis": {
+   "beginn": "2026-11-17 14:28:04",
+   "slug": "emphasis",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Emphasis",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    637,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Emphasizer": {
+   "beginn": "2026-11-17 14:30:13",
+   "slug": "emphasizer",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Emphasizer",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    475,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Multiband Compressor": {
+   "beginn": "2026-11-17 14:32:06",
+   "slug": "fruity_multiband_compressor",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Multiband Compressor",
+    "Preset auswählen"
+   ],
+   "punkt": [
+    685,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Maximus": {
+   "beginn": "2026-11-17 14:34:14",
+   "slug": "maximus",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Maximieren / wiederherstellen",
+    "Maximus",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    505,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Soundgoodizer": {
+   "beginn": "2026-11-17 14:36:12",
+   "slug": "soundgoodizer",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Mixer Layout",
+    "Mixer Optionen",
+    "Multitouch-Steuerung",
+    "Schließen",
+    "Soundgoodizer",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Transient Processor": {
+   "beginn": "2026-11-17 14:37:48",
+   "slug": "transient_processor",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Transient Processor",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    445,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "EQUO": {
+   "beginn": "2026-11-17 14:39:40",
+   "slug": "equo",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "EQUO",
+    "Maximieren / wiederherstellen",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    445,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Frequency Splitter": {
+   "beginn": "2026-11-17 14:41:33",
+   "slug": "frequency_splitter",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Frequency Splitter",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    649,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Filter": {
+   "beginn": "2026-11-17 14:43:38",
+   "slug": "fruity_filter",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Filter",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    397,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Love Philter": {
+   "beginn": "2026-11-17 14:45:21",
+   "slug": "fruity_love_philter",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Fruity Love Philter",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    565,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Parametric EQ": {
+   "beginn": "2026-11-17 14:47:20",
+   "slug": "fruity_parametric_eq",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Parametric EQ",
+    "Mixer Layout",
+    "Multitouch-Steuerung",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Parametric EQ 2": {
+   "beginn": "2026-11-17 14:48:51",
+   "slug": "fruity_parametric_eq_2",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Parametric EQ 2",
+    "Maximieren / wiederherstellen",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    577,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Flanger": {
+   "beginn": "2026-11-17 14:50:55",
+   "slug": "fruity_flanger",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Flanger",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    397,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Flangus": {
+   "beginn": "2026-11-17 14:52:38",
+   "slug": "fruity_flangus",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Flangus",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    259,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Phaser": {
+   "beginn": "2026-11-17 14:54:15",
+   "slug": "fruity_phaser",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Phaser",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    397,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Hyper Chorus": {
+   "beginn": "2026-11-17 14:55:58",
+   "slug": "hyper_chorus",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Hyper Chorus",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    643,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Vintage Chorus": {
+   "beginn": "2026-11-17 14:58:02",
+   "slug": "vintage_chorus",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vintage Chorus",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    643,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Vintage Phaser": {
+   "beginn": "2026-11-17 15:00:10",
+   "slug": "vintage_phaser",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vintage Phaser",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    643,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Balance": {
+   "beginn": "2026-11-17 15:02:13",
+   "slug": "fruity_balance",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Balance",
+    "Mixer Layout",
+    "Multitouch-Steuerung",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity PanOMatic": {
+   "beginn": "2026-11-17 15:03:47",
+   "slug": "fruity_panomatic",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity PanOMatic",
+    "Maximieren / wiederherstellen",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Send": {
+   "beginn": "2026-11-17 15:05:22",
+   "slug": "fruity_send",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Send",
+    "Mixer Layout",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Stereo Enhancer": {
+   "beginn": "2026-11-17 15:06:56",
+   "slug": "fruity_stereo_enhancer",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Fruity Stereo Enhancer",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    295,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Stereo Shaper": {
+   "beginn": "2026-11-17 15:08:32",
+   "slug": "fruity_stereo_shaper",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Stereo Shaper",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Spreader": {
+   "beginn": "2026-11-17 15:10:05",
+   "slug": "spreader",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Maximieren / wiederherstellen",
+    "Schließen",
+    "Spreader",
+    "Untertitel"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Edison": {
+   "beginn": "2026-11-17 15:11:55",
+   "slug": "edison",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Edison",
+    "Nächstes Preset",
+    "Plugin erlauben, Tasteneingaben vor dem Host anzunehmen",
+    "Preset auswählen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    625,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Effector": {
+   "beginn": "2026-11-17 15:13:56",
+   "slug": "effector",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Effector",
+    "Schließen",
+    "Untertitel"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Frequency Shifter": {
+   "beginn": "2026-11-17 15:15:36",
+   "slug": "frequency_shifter",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Frequency Shifter",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    355,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Scratcher": {
+   "beginn": "2026-11-17 15:17:16",
+   "slug": "fruity_scratcher",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Einen neuen Track nach dem ausgewählten Track hinzufügen",
+    "Fruity Scratcher",
+    "Mixer Layout",
+    "Multitouch-Steuerung",
+    "Schließen",
+    "Spur-Inspektor ein- / ausblenden",
+    "Untertitel",
+    "Wellenformen anzeigen",
+    "Zusätzliche Pegel- / Stereo-Eigenschaften einblenden"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Vocoder": {
+   "beginn": "2026-11-17 15:18:51",
+   "slug": "fruity_vocoder",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Fruity Vocoder",
+    "Mixer Layout",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    301,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Gross Beat": {
+   "beginn": "2026-11-17 15:20:30",
+   "slug": "gross_beat",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Gross Beat",
+    "Preset auswählen"
+   ],
+   "punkt": [
+    691,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Low Lifter": {
+   "beginn": "2026-11-17 15:22:37",
+   "slug": "low_lifter",
+   "art": "effekt",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Low Lifter",
+    "Maximieren / wiederherstellen",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    559,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Envelope Controller": {
+   "beginn": "2026-11-17 15:24:46",
+   "slug": "fruity_envelope_controller",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    637,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Keyboard Controller": {
+   "beginn": "2026-11-17 15:26:00",
+   "slug": "fruity_keyboard_controller",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "11:15:10",
+    "12:02:14",
+    "12:05:19",
+    "12:09:00",
+    "12:12:05",
+    "12:15:10",
+    "13:02:14",
+    "13:05:19",
+    "13:09:00",
+    "13:12:05",
+    "13:15:10",
+    "14:02:14",
+    "14:05:19",
+    "14:09:00",
+    "14:12:05",
+    "14:15:10",
+    "15:02:14",
+    "15:05:19",
+    "15:09:00",
+    "15:12:05",
+    "15:15:10",
+    "16:02:14",
+    "16:05:19",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    457,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BassDrum": {
+   "beginn": "2026-11-17 15:27:12",
+   "slug": "bassdrum",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "10:03:16",
+    "10:06:21",
+    "10:10:02",
+    "10:13:06",
+    "10:16:11",
+    "11:03:16",
+    "11:06:21",
+    "11:10:02",
+    "11:13:06",
+    "11:16:11",
+    "12:03:16",
+    "12:06:21",
+    "12:10:02",
+    "12:13:06",
+    "12:16:11",
+    "13:03:16",
+    "13:06:21",
+    "13:10:02",
+    "13:13:06",
+    "13:16:11",
+    "14:03:16",
+    "14:06:21",
+    "14:10:02",
+    "14:13:06",
+    "14:16:11",
+    "15:03:16",
+    "15:06:21",
+    "15:10:02",
+    "15:13:06",
+    "15:16:11",
+    "16:03:16",
+    "16:06:21",
+    "16:10:02",
+    "16:13:06",
+    "16:16:11",
+    "17:03:16",
+    "7:03:16",
+    "7:06:21",
+    "7:10:02",
+    "7:13:06",
+    "7:16:11",
+    "8:03:16",
+    "8:06:21",
+    "8:10:02",
+    "8:13:06",
+    "8:16:11",
+    "9:03:16",
+    "9:06:21",
+    "9:10:02",
+    "9:13:06",
+    "9:16:11",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    289,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Drumpad": {
+   "beginn": "2026-11-17 15:28:21",
+   "slug": "drumpad",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Abschließen",
+    "Preset auswählen"
+   ],
+   "punkt": [
+    685,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FPC": {
+   "beginn": "2026-11-17 15:29:33",
+   "slug": "fpc",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Preset auswählen"
+   ],
+   "punkt": [
+    679,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruit Kick": {
+   "beginn": "2026-11-17 15:30:49",
+   "slug": "fruit_kick",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:01:00",
+    "1:02:00",
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "1:13:00",
+    "1:14:00",
+    "Auswahl",
+    "Fruit Kick",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Sampler",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    277,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity DrumSynth Live": {
+   "beginn": "2026-11-17 15:32:24",
+   "slug": "fruity_drumsynth_live",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "1:13:00",
+    "1:14:00",
+    "1:15:00",
+    "1:16:00",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    475,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Slicer": {
+   "beginn": "2026-11-17 15:33:46",
+   "slug": "fruity_slicer",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Neuen Kanal hinzufügen",
+    "Schließen",
+    "Untertitel",
+    "Wiedergabe-Step"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Slicer 2": {
+   "beginn": "2026-11-17 15:35:18",
+   "slug": "fruity_slicer_2",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Slicex": {
+   "beginn": "2026-11-17 15:36:24",
+   "slug": "slicex",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Maximieren / wiederherstellen",
+    "Nächstes Preset",
+    "Plugin erlauben, Tasteneingaben vor dem Host anzunehmen",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    595,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "MIDI Out": {
+   "beginn": "2026-11-17 15:37:41",
+   "slug": "midi_out",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Haupt-Swing: 0%",
+    "Nächstes Preset",
+    "Pattern-Länge",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    457,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BooBass": {
+   "beginn": "2026-11-17 15:39:00",
+   "slug": "boobass",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:01:00",
+    "1:02:00",
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "Abschließen",
+    "Auswahl",
+    "Kanalpegel: 78%  -5.2dB  0.55",
+    "Sampler",
+    "Schließen",
+    "Untertitel",
+    "Zielspur im Mixer"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FL Keys": {
+   "beginn": "2026-11-17 15:40:26",
+   "slug": "fl_keys",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:01:00",
+    "1:02:00",
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "1:13:00",
+    "1:14:00",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    379,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Voltage Controller": {
+   "beginn": "2026-11-17 15:41:56",
+   "slug": "fruity_voltage_controller",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:01:00",
+    "1:02:00",
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "1:13:00",
+    "1:14:00",
+    "1:15:00",
+    "1:16:00",
+    "Auswahl",
+    "Fruity Voltage Controller",
+    "Schließen",
+    "Untertitel",
+    "Zielspur im Mixer"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "SoundFont Player": {
+   "beginn": "2026-11-17 15:43:30",
+   "slug": "soundfont_player",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Neuen Kanal hinzufügen",
+    "Schließen",
+    "Untertitel",
+    "Wiedergabe-Step"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Granulizer": {
+   "beginn": "2026-11-17 15:45:02",
+   "slug": "fruity_granulizer",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "10:01:13",
+    "10:04:18",
+    "10:07:22",
+    "10:11:03",
+    "10:14:08",
+    "11:01:13",
+    "11:04:18",
+    "11:07:22",
+    "11:11:03",
+    "11:14:08",
+    "12:01:13",
+    "12:04:18",
+    "12:07:22",
+    "12:11:03",
+    "12:14:08",
+    "13:01:13",
+    "13:04:18",
+    "13:07:22",
+    "13:11:03",
+    "13:14:08",
+    "14:01:13",
+    "14:04:18",
+    "14:07:22",
+    "14:11:03",
+    "14:14:08",
+    "15:01:13",
+    "15:04:18",
+    "15:07:22",
+    "5:11:03",
+    "5:14:08",
+    "6:01:13",
+    "6:04:18",
+    "6:07:22",
+    "6:11:03",
+    "6:14:08",
+    "7:01:13",
+    "7:04:18",
+    "7:07:22",
+    "7:11:03",
+    "7:14:08",
+    "8:01:13",
+    "8:04:18",
+    "8:07:22",
+    "8:11:03",
+    "8:14:08",
+    "9:01:13",
+    "9:04:18",
+    "9:07:22",
+    "9:11:03",
+    "9:14:08",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    289,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Wave Traveller": {
+   "beginn": "2026-11-17 15:46:05",
+   "slug": "wave_traveller",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    613,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "3x Osc": {
+   "beginn": "2026-11-17 15:47:20",
+   "slug": "3x_osc",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "12:13:06",
+    "12:16:11",
+    "13:03:16",
+    "13:06:21",
+    "13:10:02",
+    "13:13:06",
+    "13:16:11",
+    "14:03:16",
+    "14:06:21",
+    "14:10:02",
+    "14:13:06",
+    "14:16:11",
+    "15:03:16",
+    "15:06:21",
+    "15:10:02",
+    "15:13:06",
+    "15:16:11",
+    "16:03:16",
+    "16:06:21",
+    "16:10:02",
+    "16:13:06",
+    "16:16:11",
+    "17:03:16",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    457,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FLEX": {
+   "beginn": "2026-11-17 15:48:34",
+   "slug": "flex",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity DX10": {
+   "beginn": "2026-11-17 15:49:45",
+   "slug": "fruity_dx10",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "Abschließen",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    433,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "GMS": {
+   "beginn": "2026-11-17 15:51:10",
+   "slug": "gms",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Kepler": {
+   "beginn": "2026-11-17 15:52:18",
+   "slug": "kepler",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "MiniSynth": {
+   "beginn": "2026-11-17 15:53:25",
+   "slug": "minisynth",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    613,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Sytrus": {
+   "beginn": "2026-11-17 15:54:41",
+   "slug": "sytrus",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Transistor Bass": {
+   "beginn": "2026-11-17 15:55:47",
+   "slug": "transistor_bass",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    595,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Autogun": {
+   "beginn": "2026-11-17 15:57:03",
+   "slug": "autogun",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "10:03:16",
+    "10:06:21",
+    "10:10:02",
+    "10:13:06",
+    "10:16:11",
+    "11:03:16",
+    "11:06:21",
+    "11:10:02",
+    "11:13:06",
+    "11:16:11",
+    "12:03:16",
+    "12:06:21",
+    "12:10:02",
+    "12:13:06",
+    "12:16:11",
+    "13:03:16",
+    "13:06:21",
+    "13:10:02",
+    "13:13:06",
+    "13:16:11",
+    "14:03:16",
+    "14:06:21",
+    "14:10:02",
+    "14:13:06",
+    "14:16:11",
+    "15:03:16",
+    "15:06:21",
+    "15:10:02",
+    "15:13:06",
+    "15:16:11",
+    "16:03:16",
+    "16:06:21",
+    "16:10:02",
+    "16:13:06",
+    "16:16:11",
+    "17:03:16",
+    "3:10:02",
+    "3:13:06",
+    "3:16:11",
+    "4:03:16",
+    "4:06:21",
+    "4:10:02",
+    "4:13:06",
+    "4:16:11",
+    "5:03:16",
+    "5:06:21",
+    "5:10:02",
+    "5:13:06",
+    "5:16:11",
+    "6:03:16",
+    "6:06:21",
+    "6:10:02",
+    "6:13:06",
+    "6:16:11",
+    "7:03:16",
+    "7:06:21",
+    "7:10:02",
+    "7:13:06",
+    "7:16:11",
+    "8:03:16",
+    "8:06:21",
+    "8:10:02",
+    "8:13:06",
+    "8:16:11",
+    "9:03:16",
+    "9:06:21",
+    "9:10:02",
+    "9:13:06",
+    "9:16:11",
+    "Schließen",
+    "Untertitel"
+   ],
+   "status": "kein_preset",
+   "grund": "„Preset auswählen“ nicht genau einmal im Kopf",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BeepMap": {
+   "beginn": "2026-11-17 15:58:03",
+   "slug": "beepmap",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "Haupt-Swing: 0%",
+    "Kanal-Anzeigefilter",
+    "Klicken & ziehen, um Kanal-Schaltflächen zu skalieren",
+    "Nächstes Preset",
+    "Pattern wiedergeben / pausieren",
+    "Pattern-Länge",
+    "Preset auswählen",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset"
+   ],
+   "punkt": [
+    277,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Plucked!": {
+   "beginn": "2026-11-17 15:59:26",
+   "slug": "plucked",
+   "art": "generator",
+   "laden": "ok",
+   "map_window": 0,
+   "hinweise": [
+    "1:01:00",
+    "1:02:00",
+    "1:03:00",
+    "1:04:00",
+    "1:05:00",
+    "1:06:00",
+    "1:07:00",
+    "1:08:00",
+    "1:09:00",
+    "1:10:00",
+    "1:11:00",
+    "1:12:00",
+    "Auswahl",
+    "Nächstes Preset",
+    "Preset auswählen",
+    "Sampler",
+    "Schließen",
+    "Untertitel",
+    "Vorheriges Preset",
+    "Zielspur im Mixer"
+   ],
+   "punkt": [
+    259,
+    7
+   ],
+   "katalog_rc": 0,
+   "status": "fertig",
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  }
+ },
+ "stand": "2026-11-17 16:01:01"
+}

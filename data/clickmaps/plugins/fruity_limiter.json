@@ -1,0 +1,127 @@
+{
+ "fenster": "Fruity Limiter",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 16 Etappe 0, befestigter Editor auf Mixer-Spur 5, Slot 0",
+ "erkennung": {
+  "art": "os_plugin",
+  "anker": {
+   "bild": "fruity_limiter.anker.png",
+   "versatz": [
+    -94,
+    -180
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "plugin_optionen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Limiter: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Limiter: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Plugin-Optionen",
+   "x": 9,
+   "y": 11
+  },
+  "preset_auswaehlen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Limiter: Preset-Liste öffnen",
+   "name_en": "Fruity Limiter: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben rechts im Editor). Wählt selbst nichts; die Liste ist danach offen.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Preset auswählen",
+   "x": 512,
+   "y": 11
+  },
+  "detaillierte_einstellungen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Detailierte Einstellungen",
+   "x": 28,
+   "y": 11
+  },
+  "reiter_comp": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -19,
+     -9,
+     40,
+     18
+    ],
+    "datei": "fruity_limiter.reiter_comp.png"
+   },
+   "name_de": "Fruity Limiter: Reiter COMP zeigen",
+   "name_en": "Fruity Limiter: show COMP tab",
+   "beschreibung": "Zeigt im Editor die Regler des Kompressors (Reiter COMP). Nur Anzeige: der Kompressor arbeitet laut Handbuch immer, der Reiter wählt nur, welche Regler zu sehen sind; dort sitzt die Wahl des Sidechain-Eingangs.",
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "x": 175,
+   "y": 309,
+   "pruefung": {
+    "art": "pixel",
+    "rahmen": [
+     -60,
+     -9,
+     100,
+     18
+    ]
+   }
+  },
+  "sidechain_erster_eingang": {
+   "hinweis": "Sidechain input:",
+   "bezug": "oben_links",
+   "art": "rechtsklick",
+   "oeffnet_popup": false,
+   "pruefung": {
+    "art": "hinweis",
+    "soll": "Sidechain input:",
+    "nicht": "Sidechain input: (none)"
+   },
+   "name_de": "Fruity Limiter: Sidechain-Eingang auf die erste Quelle stellen",
+   "name_en": "Fruity Limiter: set sidechain input to the first source",
+   "beschreibung": "Stellt im Reiter COMP das Feld SIDECHAIN (Sidechain input) per Rechtsklick auf die erste Mixer-Spur, die als Sidechain in diese Spur sendet (im Menü die Zeile unter „(none)“). Erst nach dem Reiter COMP; nur sinnvoll, wenn genau eine Spur als Sidechain hineinsendet.",
+   "aendert_inhalt": true,
+   "ohne_verlauf": true,
+   "x": 370,
+   "y": 306,
+   "folge": [
+    {
+     "karte": "popups/limiter_sidechain",
+     "element": "erster_eingang"
+    }
+   ]
+  },
+  "sidechain_menue": {
+   "hinweis": "Sidechain input:",
+   "bezug": "oben_links",
+   "art": "rechtsklick",
+   "oeffnet_popup": true,
+   "pruefung": {
+    "art": "popup"
+   },
+   "name_de": "Fruity Limiter: Menü des Sidechain-Eingangs öffnen",
+   "name_en": "Fruity Limiter: open sidechain input menu",
+   "beschreibung": "Öffnet per Rechtsklick das Menü des Felds SIDECHAIN (Reiter COMP): „(none)“ und die Mixer-Spuren, die als Sidechain in diese Spur senden. Das Menü ist danach offen; schließen mit fl_fenster.",
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "x": 370,
+   "y": 306
+  }
+ }
+}

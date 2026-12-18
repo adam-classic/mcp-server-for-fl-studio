@@ -1,0 +1,57 @@
+{
+ "fenster": "Fruity Love Philter",
+ "fl_version": "26.1.7",
+ "gemessen": "2026-11-19, Windows 11, FL 26.1.7, Bildschirm 1920 x 1080 bei 100 %; befestigter Editor (Mixer-Spur 5, Slot 0), Ecke 400, 280 über das Kopfbild; Lage und Elemente aus der Mac-Karte, Bilder neu (windows/plugin_karten.py). Mac: 2026-11-17",
+ "erkennung": {
+  "art": "os_plugin",
+  "anker": {
+   "bild": "fruity_love_philter.anker.png",
+   "versatz": [
+    -40,
+    0
+   ]
+  }
+ },
+ "raster": {},
+ "elemente": {
+  "plugin_optionen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Love Philter: Menü Plugin-Optionen öffnen",
+   "name_en": "Fruity Love Philter: open plugin options menu",
+   "beschreibung": "Öffnet das Menü der Plugin-Optionen im Editor (Pfeil oben links). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Plugin-Optionen",
+   "x": 9,
+   "y": 11
+  },
+  "detaillierte_einstellungen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": "Detailierte Einstellungen",
+   "x": 28,
+   "y": 11
+  },
+  "preset_auswaehlen": {
+   "bezug": "oben_links",
+   "art": "klick",
+   "oeffnet_popup": true,
+   "name_de": "Fruity Love Philter: Preset-Liste öffnen",
+   "name_en": "Fruity Love Philter: open preset list",
+   "beschreibung": "Öffnet die Liste der Presets (Feld „Presets“ oben im Editor). Wählt selbst nichts; die Liste ist danach offen.",
+   "pruefung": {
+    "art": "popup"
+   },
+   "aendert_inhalt": false,
+   "ohne_verlauf": true,
+   "hinweis": "Preset auswählen",
+   "x": 565,
+   "y": 7
+  }
+ }
+}

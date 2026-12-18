@@ -1,0 +1,153 @@
+{
+ "plugin": "Kepler",
+ "art": "generator",
+ "fl_version": "26.1.3",
+ "anzahl": 36,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Arpeggio"
+  },
+  {
+   "i": 1,
+   "name": "Arpeggio-Modus"
+  },
+  {
+   "i": 2,
+   "name": "Arpeggio-Bereich"
+  },
+  {
+   "i": 3,
+   "name": "Arpeggio-Rate"
+  },
+  {
+   "i": 4,
+   "name": "Tempo-Sync-ARP-Rate"
+  },
+  {
+   "i": 5,
+   "name": "LFO Rate"
+  },
+  {
+   "i": 6,
+   "name": "Tempo-Sync-LFO-Rate"
+  },
+  {
+   "i": 7,
+   "name": "LFO Delay-Zeit"
+  },
+  {
+   "i": 8,
+   "name": "LFO-Triggermodus"
+  },
+  {
+   "i": 9,
+   "name": "LFO trigger"
+  },
+  {
+   "i": 10,
+   "name": "DCO LFO"
+  },
+  {
+   "i": 11,
+   "name": "DCO PWM"
+  },
+  {
+   "i": 12,
+   "name": "DCO Quelle"
+  },
+  {
+   "i": 13,
+   "name": "DCO-Impuls aktiv"
+  },
+  {
+   "i": 14,
+   "name": "DCO Sägezahn aktiv"
+  },
+  {
+   "i": 15,
+   "name": "DCO Sub aktiv"
+  },
+  {
+   "i": 16,
+   "name": "DCO Sub OSC"
+  },
+  {
+   "i": 17,
+   "name": "DCO Rauschen"
+  },
+  {
+   "i": 18,
+   "name": "HPF-Frequenz"
+  },
+  {
+   "i": 19,
+   "name": "VCF-Frequenz"
+  },
+  {
+   "i": 20,
+   "name": "VCF Reso"
+  },
+  {
+   "i": 21,
+   "name": "VCF Polarität"
+  },
+  {
+   "i": 22,
+   "name": "VCF Env"
+  },
+  {
+   "i": 23,
+   "name": "VCF LFO"
+  },
+  {
+   "i": 24,
+   "name": "VCF Keyboard"
+  },
+  {
+   "i": 25,
+   "name": "VCA Quelle"
+  },
+  {
+   "i": 26,
+   "name": "Envelope Attack"
+  },
+  {
+   "i": 27,
+   "name": "Envelope Decay"
+  },
+  {
+   "i": 28,
+   "name": "Hüllkurven-Sustain"
+  },
+  {
+   "i": 29,
+   "name": "Hüllkurven-Release"
+  },
+  {
+   "i": 30,
+   "name": "Mode"
+  },
+  {
+   "i": 31,
+   "name": "Halten"
+  },
+  {
+   "i": 32,
+   "name": "Oktave"
+  },
+  {
+   "i": 33,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 34,
+   "name": "LFO Retrig phase on"
+  },
+  {
+   "i": 35,
+   "name": "LFO-Phase"
+  }
+ ]
+}

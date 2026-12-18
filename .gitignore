@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Never commit: local data of an installation
+manual.db
+midi_schluessel
+*.flp

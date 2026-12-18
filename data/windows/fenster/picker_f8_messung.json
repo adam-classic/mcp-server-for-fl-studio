@@ -1,0 +1,16 @@
+{
+  "stand": "2026-11-21",
+  "was": "Plugin-Picker (TPlugListForm, Fenstertitel „PlugList“, Rahmen 0,0,1920,1032, modal) über Hinzufügen › Plugin Picker geöffnet, dann F8 an FL (FLs eigene Picker-Taste, SendInput nur mit FL vorne), nie Escape, nie WM_CLOSE",
+  "skript": "Scratchpad picker_f8.py (1 + 3 Runden), picker_route.py (wie die Route ihn sieht)",
+  "runden": 4,
+  "ergebnis": {
+    "zu_nach_s": 0.45,
+    "hauptfenster_danach_frei": "4 von 4",
+    "fl_vorne_danach": "4 von 4",
+    "kanaele_und_verlauf_gleich": "4 von 4"
+  },
+  "route_sieht": "rf.liste: modal True, titel „PlugList“, wie_projekt False; rf.popups(): leer -> der Picker ist unter Windows ein modales Fenster, kein Overlay ohne Titel",
+  "vergleich_wm_close": "WM_CLOSE schließt ihn auch, lässt aber FLs Hauptfenster gesperrt (IsWindowEnabled 0), siehe wm_close_messung.json",
+  "live_abnahme": "ui.showPicker bestanden (data/windows/abnahme/api_nacht_schreibend_teil.json, Fingerabdruck gleich, keine gesperrte Brücken-Anfrage)",
+  "nebenbefund": "Der Hintergrund-Leser des Undo-Titels (windows/verlauf.titel) fragte bei offenem Picker die Brücke (8 von der Wache gesperrte Anfragen, nichts gesendet); jetzt fragt er bei offenem Dialog, Popup oder gesperrtem Fenster gar nicht (verlauf._fl_haelt)"
+}

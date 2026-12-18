@@ -1,0 +1,202 @@
+{
+ "fenster": "Farbgruppen-Menü der Piano Roll",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; L10 Kette 19 (l10_pr_menues --farbe: Klick auf das Feld „Farbgruppe / MIDI-Kanal 1“ öffnet dieses Popup, 279 × 163 bei 266, 173; eingestellt war 1, mit Haken). Raster 4 × 4 Farbfelder, Spalten zu 40 Punkten, Zeilen zu 41; Elemente farbe_1 bis farbe_12 an der Mitte des Felds, belegt über das Bild der Ziffer oben links (16 × 16, ohne den Haken, genau ein Treffer). Felder 13 bis 16 liegen in der breiten Spalte mit „Sequenzen transponieren“ und sind nicht kartiert (kein Element).",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "farbe_1": {
+   "x": 20,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_1.png"
+   }
+  },
+  "farbe_2": {
+   "x": 20,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_2.png"
+   }
+  },
+  "farbe_3": {
+   "x": 20,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_3.png"
+   }
+  },
+  "farbe_4": {
+   "x": 20,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_4.png"
+   }
+  },
+  "farbe_5": {
+   "x": 60,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_5.png"
+   }
+  },
+  "farbe_6": {
+   "x": 60,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_6.png"
+   }
+  },
+  "farbe_7": {
+   "x": 60,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_7.png"
+   }
+  },
+  "farbe_8": {
+   "x": 60,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_8.png"
+   }
+  },
+  "farbe_9": {
+   "x": 100,
+   "y": 20,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_9.png"
+   }
+  },
+  "farbe_10": {
+   "x": 100,
+   "y": 61,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_10.png"
+   }
+  },
+  "farbe_11": {
+   "x": 100,
+   "y": 102,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_11.png"
+   }
+  },
+  "farbe_12": {
+   "x": 100,
+   "y": 143,
+   "bezug": "oben_links",
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -18,
+     -18,
+     16,
+     16
+    ],
+    "datei": "pianoroll_farbe.farbe_12.png"
+   }
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "plugin": "Frequency Shifter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 10,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Dry/Wet Mix"
+  },
+  {
+   "i": 1,
+   "name": "Typ"
+  },
+  {
+   "i": 2,
+   "name": "Frequenz"
+  },
+  {
+   "i": 3,
+   "name": "L/R Phase"
+  },
+  {
+   "i": 4,
+   "name": "Linke Form"
+  },
+  {
+   "i": 5,
+   "name": "Rechte Form"
+  },
+  {
+   "i": 6,
+   "name": "Feedback"
+  },
+  {
+   "i": 7,
+   "name": "Stereo"
+  },
+  {
+   "i": 8,
+   "name": "Typ"
+  },
+  {
+   "i": 9,
+   "name": "Start phase"
+  }
+ ]
+}

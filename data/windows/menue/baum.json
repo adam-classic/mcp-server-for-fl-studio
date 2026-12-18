@@ -1,0 +1,1898 @@
+[
+ {
+  "titel": "FL Studio",
+  "kinder": [
+   {
+    "titel": "Neu(Basic with limiter) (N)"
+   },
+   {
+    "titel": "Neu aus Vorlage (T)",
+    "kinder": [
+     {
+      "titel": "Advanced",
+      "kinder": [
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Electronic"
+       },
+       {
+        "titel": "Instrumental"
+       },
+       {
+        "titel": "Instrumental"
+       },
+       {
+        "titel": "Instrumental"
+       },
+       {
+        "titel": "Instrumental"
+       }
+      ]
+     },
+     {
+      "titel": "Minimal",
+      "kinder": [
+       {
+        "titel": "Basic with limiter"
+       },
+       {
+        "titel": "Basic"
+       },
+       {
+        "titel": "Delay and reverb"
+       },
+       {
+        "titel": "Empty with 4 sends"
+       },
+       {
+        "titel": "Empty"
+       }
+      ]
+     },
+     {
+      "titel": "Other",
+      "kinder": [
+       {
+        "titel": "All MIDI CC"
+       },
+       {
+        "titel": "Blocks"
+       },
+       {
+        "titel": "Patch bank"
+       },
+       {
+        "titel": "Video chopping"
+       }
+      ]
+     },
+     {
+      "titel": "Performance",
+      "kinder": [
+       {
+        "titel": "4x4"
+       },
+       {
+        "titel": "8x8"
+       },
+       {
+        "titel": "Touchscreen"
+       }
+      ]
+     },
+     {
+      "titel": "Power User",
+      "kinder": [
+       {
+        "titel": "Cheese's recording setup"
+       }
+      ]
+     },
+     {
+      "titel": "Utility",
+      "kinder": [
+       {
+        "titel": "Create a chord progression"
+       },
+       {
+        "titel": "Drum mix"
+       },
+       {
+        "titel": "Launch loop starter"
+       },
+       {
+        "titel": "Record Audio"
+       },
+       {
+        "titel": "Remix a song"
+       },
+       {
+        "titel": "SFX transitions"
+       },
+       {
+        "titel": "Surround mix"
+       },
+       {
+        "titel": "Vocoder"
+       }
+      ]
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Empty"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Change default template..."
+     }
+    ]
+   },
+   {
+    "titel": "Öffnen... (O)",
+    "taste": "cmd+o"
+   },
+   {
+    "titel": "",
+    "taste": "cmd+a"
+   },
+   {
+    "titel": "Speichern (S)",
+    "taste": "cmd+s"
+   },
+   {
+    "titel": "Speichern unter... (A)",
+    "taste": "cmd+shift+s"
+   },
+   {
+    "titel": "Speichern als neue Version",
+    "taste": "cmd+n"
+   },
+   {
+    "titel": "Save and back up to FL Cloud"
+   },
+   {
+    "titel": "In neuem Projektordner speichern..."
+   },
+   {
+    "titel": "Als Vorlage speichern..."
+   },
+   {
+    "titel": "Nicht verwendete Dateien löschen und Projekt speichern"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Importieren (I)",
+    "kinder": [
+     {
+      "titel": "MIDI-Datei... (M)"
+     }
+    ]
+   },
+   {
+    "titel": "Exportieren (E)",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Wave-Datei... (W)",
+      "taste": "cmd+r"
+     },
+     {
+      "titel": "MP3-Datei... (3)",
+      "taste": "cmd+shift+r"
+     },
+     {
+      "titel": "OGG-Datei... (O)"
+     },
+     {
+      "titel": "FLAC-Datei... (F)"
+     },
+     {
+      "titel": "MIDI-Datei... (M)",
+      "taste": "cmd+shift+m"
+     },
+     {
+      "titel": "M4A datei... (M)"
+     },
+     {
+      "titel": "Zuletzt exportierte/s Format/e..."
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Master...",
+      "taste": "cmd+opt+m"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Hochladen..."
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Alle Playlist Spuren (A)",
+      "kinder": [
+       {
+        "titel": "Vom Songstart... (F)"
+       },
+       {
+        "titel": "Von Trackstart... (T)"
+       },
+       {
+        "titel": "Zeitauswahl... (S)"
+       }
+      ]
+     },
+     {
+      "titel": "Alle Playlist Spur-Gruppen (G)",
+      "kinder": [
+       {
+        "titel": "Vom Songstart... (F)"
+       },
+       {
+        "titel": "Von Trackstart... (T)"
+       },
+       {
+        "titel": "Zeitauswahl... (S)"
+       }
+      ]
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Videodatei..."
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Zipped loop package... (Z)"
+     },
+     {
+      "titel": "Projekt-Bones (B)"
+     },
+     {
+      "titel": "Projekt Data Dateien... (D)"
+     }
+    ]
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Zum letzten Backup zurücksetzen"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Exit (X)"
+   }
+  ]
+ },
+ {
+  "titel": "Bearbeiten (E)",
+  "kinder": [
+   {
+    "titel": "Undo Claude: Messung",
+    "taste": "cmd+z"
+   },
+   {
+    "titel": "Redo Kanal einfügen",
+    "taste": "cmd+opt+z"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Ausschneiden (T)",
+    "taste": "cmd+x"
+   },
+   {
+    "titel": "Kopieren (C)",
+    "taste": "cmd+c"
+   },
+   {
+    "titel": "Einfügen (P)",
+    "taste": "cmd+v"
+   }
+  ]
+ },
+ {
+  "titel": "Hinzufügen (A)",
+  "kinder": [
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Weitere Plugins..."
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Controller",
+    "kinder": [
+     {
+      "titel": "Fruity Envelope Controller"
+     },
+     {
+      "titel": "Fruity Keyboard Controller"
+     }
+    ]
+   },
+   {
+    "titel": "Drum",
+    "kinder": [
+     {
+      "titel": "BassDrum"
+     },
+     {
+      "titel": "Drumaxx"
+     },
+     {
+      "titel": "Drumpad"
+     },
+     {
+      "titel": "FPC"
+     },
+     {
+      "titel": "Fruit Kick"
+     },
+     {
+      "titel": "Fruity DrumSynth Live"
+     },
+     {
+      "titel": "Fruity Slicer"
+     },
+     {
+      "titel": "Fruity Slicer 2"
+     },
+     {
+      "titel": "Ogun"
+     },
+     {
+      "titel": "Slicex"
+     }
+    ]
+   },
+   {
+    "titel": "MIDI",
+    "kinder": [
+     {
+      "titel": "MIDI Out"
+     }
+    ]
+   },
+   {
+    "titel": "Misc",
+    "kinder": [
+     {
+      "titel": "Audio Clip"
+     },
+     {
+      "titel": "Automation Clip"
+     },
+     {
+      "titel": "BooBass"
+     },
+     {
+      "titel": "FL Keys"
+     },
+     {
+      "titel": "FL Studio Mobile"
+     },
+     {
+      "titel": "FL Studio Mobile Rack"
+     },
+     {
+      "titel": "Fruity Voltage Controller"
+     },
+     {
+      "titel": "Layer"
+     },
+     {
+      "titel": "SoundFont Player"
+     }
+    ]
+   },
+   {
+    "titel": "Patcher",
+    "kinder": [
+     {
+      "titel": "Patcher"
+     },
+     {
+      "titel": "VFX Color Mapper"
+     },
+     {
+      "titel": "VFX Envelope"
+     },
+     {
+      "titel": "VFX Key Mapper"
+     },
+     {
+      "titel": "VFX Keyboard Splitter"
+     },
+     {
+      "titel": "VFX Level Scaler"
+     },
+     {
+      "titel": "VFX Script"
+     },
+     {
+      "titel": "VFX Sequencer"
+     }
+    ]
+   },
+   {
+    "titel": "Sampler",
+    "kinder": [
+     {
+      "titel": "DirectWave"
+     },
+     {
+      "titel": "Fruity Granulizer"
+     },
+     {
+      "titel": "Sampler"
+     },
+     {
+      "titel": "Wave Traveller"
+     }
+    ]
+   },
+   {
+    "titel": "Synth classic",
+    "kinder": [
+     {
+      "titel": "3x Osc"
+     },
+     {
+      "titel": "FLEX"
+     },
+     {
+      "titel": "Fruity DX10"
+     },
+     {
+      "titel": "GMS"
+     },
+     {
+      "titel": "Harmless"
+     },
+     {
+      "titel": "Kepler"
+     },
+     {
+      "titel": "Kepler Exo"
+     },
+     {
+      "titel": "MiniSynth"
+     },
+     {
+      "titel": "PoiZone"
+     },
+     {
+      "titel": "Sawer"
+     },
+     {
+      "titel": "SimSynth"
+     },
+     {
+      "titel": "Sytrus"
+     },
+     {
+      "titel": "Toxic Biohazard"
+     },
+     {
+      "titel": "Transistor Bass"
+     }
+    ]
+   },
+   {
+    "titel": "Synth special",
+    "kinder": [
+     {
+      "titel": "Autogun"
+     },
+     {
+      "titel": "BeepMap"
+     },
+     {
+      "titel": "Harmor"
+     },
+     {
+      "titel": "Morphine"
+     },
+     {
+      "titel": "Ogun"
+     },
+     {
+      "titel": "Plucked!"
+     },
+     {
+      "titel": "Sakura"
+     }
+    ]
+   },
+   {
+    "titel": "Visual",
+    "kinder": [
+     {
+      "titel": "Fruity Dance"
+     },
+     {
+      "titel": "Fruity Video Player"
+     }
+    ]
+   },
+   {
+    "titel": "Dubler Midi Capture"
+   },
+   {
+    "titel": "Splice Sounds"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Kategorien"
+   },
+   {
+    "titel": "Einfach"
+   },
+   {
+    "titel": "Baum"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Effekt (E)",
+    "kinder": [
+     {
+      "titel": "Weitere Plugins..."
+     },
+     {
+      "titel": "Plugin-Datenbank",
+      "taste": "shift+f8"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Controller",
+      "kinder": [
+       {
+        "titel": "Control Surface"
+       },
+       {
+        "titel": "Fruity Formula Controller"
+       },
+       {
+        "titel": "Fruity Peak Controller"
+       },
+       {
+        "titel": "Fruity X-Y Controller"
+       },
+       {
+        "titel": "Fruity X-Y-Z Controller"
+       }
+      ]
+     },
+     {
+      "titel": "Delay reverb",
+      "kinder": [
+       {
+        "titel": "Fruity Convolver"
+       },
+       {
+        "titel": "Fruity Delay 2"
+       },
+       {
+        "titel": "Fruity Delay 3"
+       },
+       {
+        "titel": "Fruity Delay Bank"
+       },
+       {
+        "titel": "Fruity Reeverb 2"
+       },
+       {
+        "titel": "LuxeVerb"
+       },
+       {
+        "titel": "Multiband Delay"
+       }
+      ]
+     },
+     {
+      "titel": "Distortion",
+      "kinder": [
+       {
+        "titel": "Distructor"
+       },
+       {
+        "titel": "Fruity Blood Overdrive"
+       },
+       {
+        "titel": "Fruity Fast Dist"
+       },
+       {
+        "titel": "Fruity Soft Clipper"
+       },
+       {
+        "titel": "Fruity Squeeze"
+       },
+       {
+        "titel": "Fruity WaveShaper"
+       },
+       {
+        "titel": "Hardcore"
+       }
+      ]
+     },
+     {
+      "titel": "Dynamics",
+      "kinder": [
+       {
+        "titel": "Emphasis"
+       },
+       {
+        "titel": "Emphasizer"
+       },
+       {
+        "titel": "Fruity Compressor"
+       },
+       {
+        "titel": "Fruity Limiter"
+       },
+       {
+        "titel": "Fruity Multiband Compressor"
+       },
+       {
+        "titel": "Fruity Soft Clipper"
+       },
+       {
+        "titel": "Maximus"
+       },
+       {
+        "titel": "Soundgoodizer"
+       },
+       {
+        "titel": "Transient Processor"
+       }
+      ]
+     },
+     {
+      "titel": "Filter",
+      "kinder": [
+       {
+        "titel": "EQUO"
+       },
+       {
+        "titel": "Frequency Splitter"
+       },
+       {
+        "titel": "Fruity Filter"
+       },
+       {
+        "titel": "Fruity Love Philter"
+       },
+       {
+        "titel": "Fruity Parametric EQ"
+       },
+       {
+        "titel": "Fruity Parametric EQ 2"
+       }
+      ]
+     },
+     {
+      "titel": "Flanger",
+      "kinder": [
+       {
+        "titel": "Fruity Chorus"
+       },
+       {
+        "titel": "Fruity Flanger"
+       },
+       {
+        "titel": "Fruity Flangus"
+       },
+       {
+        "titel": "Fruity Phaser"
+       },
+       {
+        "titel": "Hyper Chorus"
+       },
+       {
+        "titel": "Vintage Chorus"
+       },
+       {
+        "titel": "Vintage Phaser"
+       }
+      ]
+     },
+     {
+      "titel": "Gain",
+      "kinder": [
+       {
+        "titel": "Fruity Balance"
+       },
+       {
+        "titel": "Fruity PanOMatic"
+       },
+       {
+        "titel": "Fruity Send"
+       },
+       {
+        "titel": "Fruity Stereo Enhancer"
+       },
+       {
+        "titel": "Fruity Stereo Shaper"
+       },
+       {
+        "titel": "Spreader"
+       }
+      ]
+     },
+     {
+      "titel": "Misc",
+      "kinder": [
+       {
+        "titel": "Edison"
+       },
+       {
+        "titel": "Effector"
+       },
+       {
+        "titel": "FL Studio Mobile Rack FX"
+       },
+       {
+        "titel": "Frequency Shifter"
+       },
+       {
+        "titel": "Fruity Scratcher"
+       },
+       {
+        "titel": "Fruity Vocoder"
+       },
+       {
+        "titel": "Gross Beat"
+       },
+       {
+        "titel": "Low Lifter"
+       },
+       {
+        "titel": "Newtime"
+       },
+       {
+        "titel": "Newtone"
+       },
+       {
+        "titel": "Pitch Shifter"
+       },
+       {
+        "titel": "Pitcher"
+       },
+       {
+        "titel": "Transporter"
+       },
+       {
+        "titel": "Vocodex"
+       }
+      ]
+     },
+     {
+      "titel": "New",
+      "kinder": [
+       {
+        "titel": "Transmitter"
+       }
+      ]
+     },
+     {
+      "titel": "Patcher",
+      "kinder": [
+       {
+        "titel": "Patcher"
+       },
+       {
+        "titel": "VFX Color Mapper"
+       },
+       {
+        "titel": "VFX Envelope"
+       },
+       {
+        "titel": "VFX Key Mapper"
+       },
+       {
+        "titel": "VFX Keyboard Splitter"
+       },
+       {
+        "titel": "VFX Level Scaler"
+       },
+       {
+        "titel": "VFX Script"
+       },
+       {
+        "titel": "VFX Sequencer"
+       }
+      ]
+     },
+     {
+      "titel": "Visual",
+      "kinder": [
+       {
+        "titel": "Fruity Big Clock"
+       },
+       {
+        "titel": "Fruity dB Meter"
+       },
+       {
+        "titel": "Fruity HTML NoteBook"
+       },
+       {
+        "titel": "Fruity NoteBook"
+       },
+       {
+        "titel": "Fruity NoteBook 2"
+       },
+       {
+        "titel": "Fruity Spectroman"
+       },
+       {
+        "titel": "Tuner"
+       },
+       {
+        "titel": "Wave Candy"
+       },
+       {
+        "titel": "ZGameEditor Visualizer"
+       }
+      ]
+     },
+     {
+      "titel": "Splice Sounds Listener"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Kategorien"
+     },
+     {
+      "titel": "Einfach"
+     },
+     {
+      "titel": "Baum"
+     }
+    ]
+   },
+   {
+    "titel": "Plugin Picker",
+    "taste": "f8"
+   },
+   {
+    "titel": "Plugin-Datenbank durchsuchen"
+   },
+   {
+    "titel": "Alle installierten Plugins durchsuchen"
+   },
+   {
+    "titel": "Presets durchsuchen"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Plugin-Liste aktualisieren (schneller Scan)"
+   },
+   {
+    "titel": "Plugins verwalten (N)"
+   },
+   {
+    "titel": "FL Cloud Plugins verwalten..."
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Automation für zuletzt bearbeiteten Parameter (A)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Pattern (P)"
+   }
+  ]
+ },
+ {
+  "titel": "Pattern (P)",
+  "kinder": [
+   {
+    "titel": "Erstes leeres finden... (F)",
+    "taste": "shift+f4"
+   },
+   {
+    "titel": "Nächstes leeres finden... (N)",
+    "taste": "f4"
+   },
+   {
+    "titel": "Nächstes leeres finden (ohne Namenseingabe) (N)",
+    "taste": "cmd+f4"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "In Playlist auswählen"
+   },
+   {
+    "titel": "Umbenennen und Farbe... (R)",
+    "taste": "f2"
+   },
+   {
+    "titel": "Farbe ändern..."
+   },
+   {
+    "titel": "Zufällige Farbe"
+   },
+   {
+    "titel": "Im Projekt-Browser öffnen (P)",
+    "taste": "cmd+shift+p"
+   },
+   {
+    "titel": "Gruppenauswahl... (G)"
+   },
+   {
+    "titel": "Gruppe umbenennen..."
+   },
+   {
+    "titel": "Ausgewählte Entgruppieren..."
+   },
+   {
+    "titel": "Taktart festlegen... (T)"
+   },
+   {
+    "titel": "Transponieren..."
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Einen einfügen (I)"
+   },
+   {
+    "titel": "Klonen (C)",
+    "taste": "cmd+shift+c"
+   },
+   {
+    "titel": "Löschen"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Nach oben (U)"
+   },
+   {
+    "titel": "Nach unten (D)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Nach Kanal splitten (S)"
+   },
+   {
+    "titel": "Schnell als Audioclip rendern (Q)"
+   },
+   {
+    "titel": "Als Audioclip rendern... (A)"
+   },
+   {
+    "titel": "Rendern und ersetzen..."
+   }
+  ]
+ },
+ {
+  "titel": "Ansicht (V)",
+  "kinder": [
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Playlist (P)",
+    "taste": "f5"
+   },
+   {
+    "titel": "Piano Roll (I)",
+    "taste": "f7"
+   },
+   {
+    "titel": "Channel rack (C)",
+    "taste": "f6"
+   },
+   {
+    "titel": "Mixer (M)"
+   },
+   {
+    "titel": "Browser (B)",
+    "taste": "opt+f8"
+   },
+   {
+    "titel": "Project picker",
+    "taste": "cmd+f8"
+   },
+   {
+    "titel": "Plugin Picker",
+    "taste": "f8"
+   },
+   {
+    "titel": "Tempo-Tapper (T)",
+    "taste": "cmd+f5"
+   },
+   {
+    "titel": "Touch-Controller",
+    "taste": "opt+f7"
+   },
+   {
+    "titel": "Skript Ausgabe"
+   },
+   {
+    "titel": "Werkzeugleiste",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Bearbeiten"
+     },
+     {
+      "titel": "Trennlinien"
+     },
+     {
+      "titel": "Flache Knöpfe"
+     },
+     {
+      "titel": "Show FL Cloud status in the hint bar"
+     },
+     {
+      "titel": "Show detected MIDI chords near the hint bar"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Hinweisleiste"
+     },
+     {
+      "titel": "Verbergen"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Compact"
+     },
+     {
+      "titel": "Default (hint above menu)"
+     },
+     {
+      "titel": "Default (macOS)"
+     },
+     {
+      "titel": "Default"
+     },
+     {
+      "titel": "FL Studio 12"
+     },
+     {
+      "titel": "FL Studio 24 (macOS)"
+     },
+     {
+      "titel": "FL Studio 24 (Windows)"
+     },
+     {
+      "titel": "FL Studio 25 (macOS)"
+     },
+     {
+      "titel": "FL Studio 25 (Windows)"
+     },
+     {
+      "titel": "Single line centered"
+     },
+     {
+      "titel": "Single line"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Auto saved"
+     },
+     {
+      "titel": "The Spider Man Suit"
+     }
+    ]
+   },
+   {
+    "titel": "Tests"
+   },
+   {
+    "titel": "Plugin-Leistungsanzeige"
+   },
+   {
+    "titel": "Willkommen in FL Studio"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Alle Fenster schließen"
+   },
+   {
+    "titel": "Alle Plugin-Fenster schließen"
+   },
+   {
+    "titel": "Alle unfokussierte Fenster schließen"
+   },
+   {
+    "titel": "Alle Kanal-Editoren ausrichten"
+   },
+   {
+    "titel": "Fenster anordnen",
+    "kinder": [
+     {
+      "titel": "Neu ausrichten (R)",
+      "taste": "cmd+shift+h"
+     },
+     {
+      "titel": "Im Arbeitsbereich"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Desktop (Standard)"
+     },
+     {
+      "titel": "Desktop (alternativ)"
+     },
+     {
+      "titel": "Tablet (Standard)"
+     },
+     {
+      "titel": "Tablet (alternativ)"
+     },
+     {
+      "titel": "Benutzerdefiniert"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Benutzerdefiniertes Layout speichern (S)"
+     }
+    ]
+   },
+   {
+    "titel": "Hintergrund",
+    "kinder": [
+     {
+      "titel": "Hintergrundbild einrichten..."
+     },
+     {
+      "titel": "Dynamisches Hintergrundbild festlegen"
+     },
+     {
+      "titel": "Hintergrundfarbe festlegen..."
+     }
+    ]
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Undo-Verlauf (U)"
+   },
+   {
+    "titel": "Pattern (A)"
+   },
+   {
+    "titel": "Verwendete Generatoren (G)"
+   },
+   {
+    "titel": "Verwendete Effekte (E)"
+   },
+   {
+    "titel": "Fernsteuerung (R)"
+   },
+   {
+    "titel": "Plugin-Datenbank",
+    "taste": "shift+f8"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Downloads"
+   },
+   {
+    "titel": "News"
+   },
+   {
+    "titel": "Benachrichtigungen"
+   }
+  ]
+ },
+ {
+  "titel": "Optionen (O)",
+  "kinder": [
+   {
+    "titel": ""
+   },
+   {
+    "titel": "MIDI Einstellungen (M)"
+   },
+   {
+    "titel": "Audio Einstellungen (A)"
+   },
+   {
+    "titel": "Allgemeine Einstellungen (G)"
+   },
+   {
+    "titel": "Datei Einstellungen (F)"
+   },
+   {
+    "titel": "Theme einstellungen (T)"
+   },
+   {
+    "titel": "Plugins verwalten (N)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Allgemeine Projekt Einstellungen (P)"
+   },
+   {
+    "titel": "Projektinformationen (P)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Debugging-Log (D)"
+   },
+   {
+    "titel": "Account settings"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "MIDI-Fernsteuerung aktivieren"
+   },
+   {
+    "titel": "MIDI-Ausgabe aktivieren"
+   },
+   {
+    "titel": "MIDI-Master-Sync aktivieren"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Tastatur als Klaviatur",
+    "taste": "cmd+t"
+   },
+   {
+    "titel": "Metronom",
+    "taste": "cmd+m"
+   },
+   {
+    "titel": "Auftakt vor Aufname",
+    "taste": "cmd+p"
+   },
+   {
+    "titel": "Start bei Eingangssignal",
+    "taste": "cmd+i"
+   },
+   {
+    "titel": "Overdub-Aufnahme",
+    "taste": "cmd+b"
+   },
+   {
+    "titel": "Step Edit-Modus",
+    "taste": "cmd+e"
+   },
+   {
+    "titel": "Loop-Aufnahme"
+   },
+   {
+    "titel": "Automatisches Scrollen"
+   },
+   {
+    "titel": "Gruppen aktivieren (E)",
+    "taste": "opt+shift+g"
+   },
+   {
+    "titel": "Multi-Link zu Controllern",
+    "taste": "cmd+j"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Konten verwalten..."
+   }
+  ]
+ },
+ {
+  "titel": "Tools (T)",
+  "kinder": [
+   {
+    "titel": "Browser finden... (B)",
+    "taste": "cmd+f"
+   },
+   {
+    "titel": "Ein-Klick-Audioaufnahme (O)",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Mit dem Edison Audio-Editor/-Recorder (E)"
+     },
+     {
+      "titel": "Als Audio-Clip in Playlist einfügen (P)"
+     }
+    ]
+   },
+   {
+    "titel": "Remix a song..."
+   },
+   {
+    "titel": "Riff machine... (R)"
+   },
+   {
+    "titel": "Chord progression tool..."
+   },
+   {
+    "titel": "Control Creator (C)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Sounds"
+   },
+   {
+    "titel": "Mastering..."
+   },
+   {
+    "titel": "Distribution..."
+   },
+   {
+    "titel": "Manage cloud plugins..."
+   },
+   {
+    "titel": "My account..."
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Audio-Zwischenablage im Browser speichern"
+   },
+   {
+    "titel": "MIDI-Zwischenablage im Browser speichern"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Eingabe-Log in ausgewähltem Pattern speichern",
+    "kinder": [
+     {
+      "titel": "Letzten 2 Minuten"
+     },
+     {
+      "titel": "Letzten 5 Minuten"
+     },
+     {
+      "titel": "Letzten 10 Minuten"
+     },
+     {
+      "titel": "Letzten 20 Minuten"
+     },
+     {
+      "titel": "Letzten 30 Minuten"
+     }
+    ]
+   },
+   {
+    "titel": "Log löschen"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Aktiviert"
+   },
+   {
+    "titel": "Einstellungen",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "1 minute"
+     },
+     {
+      "titel": "2 minutes"
+     },
+     {
+      "titel": "5 minutes"
+     },
+     {
+      "titel": "10 minutes"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Pre effects"
+     },
+     {
+      "titel": "Post effects, pre fader"
+     }
+    ]
+   },
+   {
+    "titel": "Dump to audio editor"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Zuletzt bearbeitet",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Events bearbeiten (E)"
+     },
+     {
+      "titel": "Events in neuem Fenster bearbeiten"
+     },
+     {
+      "titel": "Events in Piano Roll beabeiten"
+     },
+     {
+      "titel": "Als Startwert für den Song festlegen (I)"
+     },
+     {
+      "titel": "Startwert löschen (D)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Automation-Clip erstellen (A)"
+     },
+     {
+      "titel": "Automations-Clip bearbeiten (U)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Mit Controller verlinken... (L)"
+     },
+     {
+      "titel": "Globale Verbindung überschreiben... (O)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Wert kopieren (C)"
+     },
+     {
+      "titel": "Wert  einfügen (V)"
+     },
+     {
+      "titel": "Wert eingeben... (T)"
+     },
+     {
+      "titel": "Einstellen... (S)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Vorübergehenden Link überschreiben..."
+     }
+    ]
+   },
+   {
+    "titel": "Vorletzte Bearbeitung",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Events bearbeiten (E)"
+     },
+     {
+      "titel": "Events in neuem Fenster bearbeiten"
+     },
+     {
+      "titel": "Events in Piano Roll beabeiten"
+     },
+     {
+      "titel": "Als Startwert für den Song festlegen (I)"
+     },
+     {
+      "titel": "Startwert löschen (D)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Automation-Clip erstellen (A)"
+     },
+     {
+      "titel": "Automations-Clip bearbeiten (U)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Mit Controller verlinken... (L)"
+     },
+     {
+      "titel": "Globale Verbindung überschreiben... (O)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Wert kopieren (C)"
+     },
+     {
+      "titel": "Wert  einfügen (V)"
+     },
+     {
+      "titel": "Wert eingeben... (T)"
+     },
+     {
+      "titel": "Einstellen... (S)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Vorübergehenden Link überschreiben..."
+     }
+    ]
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Sound-Ausgabe stoppen (S)",
+    "taste": "cmd+h"
+   },
+   {
+    "titel": "Aufnahme abbrechen (C)"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Für Performance-Modus vorbereiten (P)"
+   },
+   {
+    "titel": "Für MIDI-Export vorbereiten (M)"
+   },
+   {
+    "titel": "Unbenutzte Kanäle auswählen (S)"
+   },
+   {
+    "titel": "Nicht verwendete Audio-Clips entfernen (U)"
+   },
+   {
+    "titel": "Intelligentes Abschalten für alle Plugins aktivieren (D)"
+   },
+   {
+    "titel": "Alle Audioclip-Kanäle umschalten auf (W)",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Resample (R)"
+     },
+     {
+      "titel": "Strech (S)"
+     },
+     {
+      "titel": "Strech Pro (P)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "e3 generic (G)"
+     },
+     {
+      "titel": "e3 mono (M)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Slice-Stretching"
+     },
+     {
+      "titel": "Slice-Map"
+     },
+     {
+      "titel": "Auto (A)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "e2 generic"
+     },
+     {
+      "titel": "e2 transient"
+     },
+     {
+      "titel": "e2 mono"
+     },
+     {
+      "titel": "e2 speech"
+     }
+    ]
+   },
+   {
+    "titel": "Wechsel ausgewählte Audioclip-Kanäle auf",
+    "kinder": [
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Resample (R)"
+     },
+     {
+      "titel": "Strech (S)"
+     },
+     {
+      "titel": "Strech Pro (P)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "e3 generic (G)"
+     },
+     {
+      "titel": "e3 mono (M)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "Slice-Stretching"
+     },
+     {
+      "titel": "Slice-Map"
+     },
+     {
+      "titel": "Auto (A)"
+     },
+     {
+      "titel": ""
+     },
+     {
+      "titel": "e2 generic"
+     },
+     {
+      "titel": "e2 transient"
+     },
+     {
+      "titel": "e2 mono"
+     },
+     {
+      "titel": "e2 speech"
+     }
+    ]
+   },
+   {
+    "titel": "Alle Playlist-Spuren zu inhalt sperren (L)"
+   },
+   {
+    "titel": "Inhalt aller Playlist-Spuren entsperren (U)"
+   },
+   {
+    "titel": "Leere Playlist-Spuren zurücksetzen (R)"
+   },
+   {
+    "titel": "Entferne alle Edison-Instanzen (E)"
+   },
+   {
+    "titel": "Nicht verwendete Dateien löschen und Projekt speichern"
+   },
+   {
+    "titel": "Wechsel alle Plugin-Editoren zu",
+    "kinder": [
+     {
+      "titel": "Befestigt"
+     },
+     {
+      "titel": "Losgelöst"
+     }
+    ]
+   },
+   {
+    "titel": "Set keyboard focus for all plugins to",
+    "kinder": [
+     {
+      "titel": "Aktiviert"
+     },
+     {
+      "titel": "Deaktiviert"
+     }
+    ]
+   },
+   {
+    "titel": "Änder Declicking für ausgewählte Kanäle zu",
+    "kinder": [
+     {
+      "titel": "Nur Ausgang (kein Bleeding)"
+     },
+     {
+      "titel": "Transiente (kein Bleeding)"
+     },
+     {
+      "titel": "Transiente (Bleeding)"
+     },
+     {
+      "titel": "Generisch (Bleeding)"
+     },
+     {
+      "titel": "Geglättet (Bleeding)"
+     },
+     {
+      "titel": "Crossfade (Bleeding)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titel": "Hilfe",
+  "kinder": [
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Hilfe-Index (H)"
+   },
+   {
+    "titel": "Gopher (Chat-Assistent) (G)"
+   },
+   {
+    "titel": "Tutorials",
+    "kinder": [
+     {
+      "titel": "Loop starter tutorial"
+     },
+     {
+      "titel": "Step sequencer tutorial"
+     }
+    ]
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "FL Studio Freischalten"
+   },
+   {
+    "titel": "Mein Konto"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Diagnose"
+   },
+   {
+    "titel": "Was ist neu"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "FL Studio und Upgrades Kaufen"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "FL Studio homepage"
+   },
+   {
+    "titel": "FL Studio Mobile"
+   },
+   {
+    "titel": "FL Studio tutorials"
+   },
+   {
+    "titel": "Support - Forum"
+   },
+   {
+    "titel": "Support - Knowledgebase"
+   },
+   {
+    "titel": ""
+   },
+   {
+    "titel": "Über... (A)"
+   }
+  ]
+ }
+]

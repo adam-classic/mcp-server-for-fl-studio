@@ -1,0 +1,33 @@
+{
+ "plugin": "Fruity Compressor",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 6,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Schwellenwert"
+  },
+  {
+   "i": 1,
+   "name": "Verhältnis"
+  },
+  {
+   "i": 2,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 3,
+   "name": "Attack"
+  },
+  {
+   "i": 4,
+   "name": "Release"
+  },
+  {
+   "i": 5,
+   "name": "Typ"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "fenster": "Untermenü Symbole und Text auf Tabs anzeigen (Browser)",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B. FL hebt die Zeile der aktuellen Einstellung hervor; jedes Bild zeigt seine Zeile, wenn sie nicht die aktuelle ist (die aktuelle Zeile wird darum nicht gefunden und nicht geklickt). Die Optionspunkte liegen außerhalb der Bilder.",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "automatisch": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.automatisch.png"
+   }
+  },
+  "nur_symbole": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.nur_symbole.png"
+   }
+  },
+  "nur_text": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -35,
+     -7,
+     70,
+     15
+    ],
+    "datei": "browser_tabs.nur_text.png"
+   }
+  }
+ }
+}

@@ -1,0 +1,705 @@
+{
+ "quelle": "Handbuch-Seiten browser.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu. Der Reiter „Sounds“ (FL Cloud: Kaufen, Abo, Anmelden, Herunterladen, Synchronisieren) ist bewusst ausgeschlossen und steht nur mit seinen Hauptelementen da.",
+ "elemente": [
+  {
+   "name": "Collapse structure",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "collapse_structure"
+  },
+  {
+   "name": "Refresh content",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "refresh_content"
+  },
+  {
+   "name": "Minimize",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "minimize"
+  },
+  {
+   "name": "Close",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "api:ui.hideWindow"
+  },
+  {
+   "name": "Search",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "search"
+  },
+  {
+   "name": "The Divider",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "the_divider"
+  },
+  {
+   "name": "Pop-out file-name view",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "pop_out_file_name_view"
+  },
+  {
+   "name": "Scroll bar",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "scroll_bar"
+  },
+  {
+   "name": "Quick Zoom",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "quick_zoom"
+  },
+  {
+   "name": "Show parent folders in search results",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "show_parent_folders_in_search_results",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Expand folders",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "expand_folders",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Search for folders",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "search_for_folders",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Search box on top",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "search_box_on_top",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Type to filter",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "type_to_filter",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Find previous / next",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "find_previous_next",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Load plugin tags",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "load_plugin_tags",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Enable indexing",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "enable_indexing",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Re-index changed folders on startup",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "re_index_changed_folders_on_startup",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Search FL Cloud",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "search_fl_cloud",
+   "karte": "popups/browser_suche"
+  },
+  {
+   "name": "Previous",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "previous"
+  },
+  {
+   "name": "Next",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "next"
+  },
+  {
+   "name": "Send previous / next to selected channel",
+   "handbuch": "browser.htm#Browser Menu",
+   "weg": "clicks",
+   "element": "send_previous_next_to_selected_channel"
+  },
+  {
+   "name": "Auto-hide",
+   "handbuch": "browser.htm#View",
+   "weg": "api:ui.setBrowserAutoHide"
+  },
+  {
+   "name": "Hide while dragging (when detached)",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "hide_while_dragging_when_detached",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Auto contrast text",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "auto_contrast_text",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Icons",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "icons",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Text",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "text",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Full sample preview",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "full_sample_preview",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Collapse structure",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "collapse_structure",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Reread structure",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "reread_structure",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Configure extra folders",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "configure_extra_folders",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Refresh plugin list (fast scan)",
+   "handbuch": "browser.htm#View",
+   "weg": "menubar:menue.hinzufuegen.plugin_liste_aktualisieren_schneller_scan"
+  },
+  {
+   "name": "Hide (for user Tabs)",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "hide_for_user_tabs",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show hidden",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_hidden",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Delete (for user Tabs)",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "delete_for_user_tabs",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Clone this tab",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "clone_this_tab",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Move right / left",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "move_right_left",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Save search result as tab",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "save_search_result_as_tab",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Zoom",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "zoom",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show only one folder content",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_only_one_folder_content",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show folder icons",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_folder_icons",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show images",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_images",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show preview",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_preview",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show sample waveform",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_sample_waveform",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show parent folders (Favorites Tab)",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_parent_folders_favorites_tab",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show file extensions",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_file_extensions",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Show unknown file types",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "show_unknown_file_types",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Frozen",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "frozen",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Name",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "name",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Type",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "type",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Group",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "group",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Standard",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "standard",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Columns",
+   "handbuch": "browser.htm#View",
+   "weg": "clicks",
+   "element": "columns",
+   "karte": "popups/browser_menue"
+  },
+  {
+   "name": "Open in new tab",
+   "handbuch": "browser.htm#Folder Menus",
+   "weg": "clicks",
+   "element": "open_in_new_tab",
+   "karte": "popups/browser_ordner"
+  },
+  {
+   "name": "Add folder to tab",
+   "handbuch": "browser.htm#Folder Menus",
+   "weg": "clicks",
+   "element": "add_folder_to_tab",
+   "karte": "popups/browser_ordner"
+  },
+  {
+   "name": "Change color",
+   "handbuch": "browser.htm#Folder Menus",
+   "weg": "clicks",
+   "element": "change_color",
+   "karte": "popups/browser_ordner"
+  },
+  {
+   "name": "Change icon",
+   "handbuch": "browser.htm#Folder Menus",
+   "weg": "clicks",
+   "element": "change_icon",
+   "karte": "popups/browser_ordner"
+  },
+  {
+   "name": "Open",
+   "handbuch": "browser.htm#Folder Menus",
+   "weg": "clicks",
+   "element": "open",
+   "karte": "popups/browser_ordner"
+  },
+  {
+   "name": "Send to selected channel or focused plugins",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "send_to_selected_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open in new channel",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_in_new_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Add to plugin database (flag as favorite)",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "add_to_plugin_database_flag_as_favorite",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Edit in audio editor",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "edit_in_audio_editor",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Edit in pitch corrector",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "edit_in_pitch_corrector",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Edit in tine warper",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "edit_in_tine_warper",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open in new sampler channel",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_in_new_sampler_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open in new Fruity Granulizer channel",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_in_new_fruity_granulizer_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open in new Fruity Slicer channel",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_in_new_fruity_slicer_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open in new Slicex channel",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_in_new_slicex_channel",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Open parent folder",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "open_parent_folder",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Locate file",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "locate_file",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Delete file",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "delete_file",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Favorite",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "favorite",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Add a tag",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "add_a_tag",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Edit tags",
+   "handbuch": "browser.htm#File options",
+   "weg": "clicks",
+   "element": "edit_tags",
+   "karte": "popups/browser_datei"
+  },
+  {
+   "name": "Step through items in a folder",
+   "handbuch": "browser.htm#File options",
+   "weg": "keys:taste.browser_step_through_items_with_preview_down"
+  },
+  {
+   "name": "Save and back up to FL Cloud",
+   "handbuch": "browser.htm#FL Cloud Folder",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "save_and_back_up_to_fl_cloud"
+  },
+  {
+   "name": "Download",
+   "handbuch": "browser.htm#FL Cloud Folder",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "download"
+  },
+  {
+   "name": "Project sync",
+   "handbuch": "browser.htm#FL Cloud Folder",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "project_sync"
+  },
+  {
+   "name": "Preview samples",
+   "handbuch": "browser.htm#Working with Audio Previews",
+   "weg": "api:ui.previewBrowserMenuItem"
+  },
+  {
+   "name": "Play to end",
+   "handbuch": "browser.htm#Working with Audio Previews",
+   "weg": "clicks",
+   "element": "play_to_end",
+   "live": "nur_gemeinsam"
+  },
+  {
+   "name": "Play from mouse position",
+   "handbuch": "browser.htm#Working with Audio Previews",
+   "weg": "wissen:wissen.browser_start_playback_from_cursor_position"
+  },
+  {
+   "name": "Sync to tempo & pitch",
+   "handbuch": "browser.htm#Working with Audio Previews",
+   "weg": "clicks",
+   "element": "sync_to_tempo_pitch"
+  },
+  {
+   "name": "Type (filter)",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "clicks",
+   "element": "type_filter"
+  },
+  {
+   "name": "Any / All (Tag search logic)",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "clicks",
+   "element": "any_all_tag_search_logic"
+  },
+  {
+   "name": "Star (icon)",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "clicks",
+   "element": "star_icon"
+  },
+  {
+   "name": "Browser find",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "menubar:menue.tools.browser_finden"
+  },
+  {
+   "name": "Find previous",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "clicks",
+   "element": "find_previous"
+  },
+  {
+   "name": "Find next",
+   "handbuch": "browser.htm#Search bar options",
+   "weg": "clicks",
+   "element": "find_next"
+  },
+  {
+   "name": "Jump to an undo point",
+   "handbuch": "browser.htm#History",
+   "weg": "clicks",
+   "element": "jump_to_an_undo_point"
+  },
+  {
+   "name": "Set maximum undo steps",
+   "handbuch": "browser.htm#History",
+   "weg": "clicks",
+   "element": "set_maximum_undo_steps"
+  },
+  {
+   "name": "Include knob tweaks in the undo list",
+   "handbuch": "browser.htm#History",
+   "weg": "clicks",
+   "element": "include_knob_tweaks_in_the_undo_list"
+  },
+  {
+   "name": "Clicking on Patterns",
+   "handbuch": "browser.htm#Patterns",
+   "weg": "api:patterns.jumpToPattern"
+  },
+  {
+   "name": "Tweak parameter",
+   "handbuch": "browser.htm#Patterns",
+   "weg": "clicks",
+   "element": "tweak_parameter",
+   "karte": "popups/browser_parameter"
+  },
+  {
+   "name": "Automate a parameter",
+   "handbuch": "browser.htm#Patterns",
+   "weg": "clicks",
+   "element": "automate_a_parameter",
+   "karte": "popups/browser_parameter"
+  },
+  {
+   "name": "Link to controller",
+   "handbuch": "browser.htm#Patterns",
+   "weg": "clicks",
+   "element": "link_to_controller",
+   "karte": "popups/browser_parameter"
+  },
+  {
+   "name": "Make plugin thumbnail",
+   "handbuch": "browser.htm#Patterns",
+   "weg": "clicks",
+   "element": "make_plugin_thumbnail",
+   "karte": "popups/browser_parameter"
+  },
+  {
+   "name": "Purchase content",
+   "handbuch": "browser.htm#Presets",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "purchase_content"
+  },
+  {
+   "name": "Sign out",
+   "handbuch": "browser.htm#Menu Bar",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "sign_out"
+  },
+  {
+   "name": "Manage subscription",
+   "handbuch": "browser.htm#Menu Bar",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "manage_subscription"
+  },
+  {
+   "name": "Upgrade options",
+   "handbuch": "browser.htm#Menu Bar",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "upgrade_options"
+  },
+  {
+   "name": "Sync my sounds",
+   "handbuch": "browser.htm#Menu Bar",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "sync_my_sounds"
+  },
+  {
+   "name": "Discover Tab",
+   "handbuch": "browser.htm#Browser Tabs",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "discover_tab"
+  },
+  {
+   "name": "Sounds Tab",
+   "handbuch": "browser.htm#Browser Tabs",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "sounds_tab"
+  },
+  {
+   "name": "Packs Tab",
+   "handbuch": "browser.htm#Browser Tabs",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "packs_tab"
+  },
+  {
+   "name": "Download / Send",
+   "handbuch": "browser.htm#Working with sample content",
+   "weg": "ausgeschlossen",
+   "grund": "docs/bewusst-nicht-eingebaut.md, Abschnitt 1 (Geld, Konto und Internet)",
+   "element": "download_send"
+  }
+ ]
+}

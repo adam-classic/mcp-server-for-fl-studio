@@ -1,0 +1,57 @@
+{
+ "plugin": "Fruity Flanger",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 12,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Delay"
+  },
+  {
+   "i": 1,
+   "name": "Tiefe"
+  },
+  {
+   "i": 2,
+   "name": "Rate"
+  },
+  {
+   "i": 3,
+   "name": "Phase"
+  },
+  {
+   "i": 4,
+   "name": "Dämpfen"
+  },
+  {
+   "i": 5,
+   "name": "Form"
+  },
+  {
+   "i": 6,
+   "name": "Feedback"
+  },
+  {
+   "i": 7,
+   "name": "Invertiertes Feedback"
+  },
+  {
+   "i": 8,
+   "name": "Wet invertieren"
+  },
+  {
+   "i": 9,
+   "name": "Dry"
+  },
+  {
+   "i": 10,
+   "name": "Wet"
+  },
+  {
+   "i": 11,
+   "name": "Übergang"
+  }
+ ]
+}

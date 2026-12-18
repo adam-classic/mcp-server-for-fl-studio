@@ -1,0 +1,954 @@
+{
+ "quelle": "Erzeugt von tools/build_click_catalog.py aus den Klick-Karten in data/clickmaps/ und aus data/clickmaps/_aktionen.json. Nicht von Hand ändern: Karte oder _aktionen.json ändern und neu erzeugen.",
+ "eintraege": [
+  {
+   "id": "browser.tabs_anzeige",
+   "name_de": "Browser: Reiter als Symbole oder Text anzeigen",
+   "name_en": "Browser: show tabs as icons or text",
+   "beschreibung": "Stellt im Menü der Browser-Optionen unter „Symbole und Text auf Tabs anzeigen“ ein, wie die Reiter oben im Browser erscheinen (`name`: Automatisch oder Nur Text; Automatisch ist der Stand im Testprojekt). „Nur Symbole“ wählt FL auch, sieht bei schmalem Browser aber aus wie Automatisch, die Prüfung meldet dann „nicht bestanden“. Die aktuelle Einstellung lässt sich nicht noch einmal wählen (ihre Zeile ist hervorgehoben und wird nicht gefunden). Nur Ansicht; FL führt es nicht im Verlauf, zurück mit dem vorigen Namen. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Browser",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "browser",
+    "element": "menue",
+    "folge": [
+     {
+      "karte": "popups/browser_menue",
+      "element": "tabs_anzeige"
+     },
+     {
+      "karte": "popups/browser_tabs",
+      "element": "$name"
+     }
+    ],
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -6,
+      15,
+      240,
+      24
+     ]
+    },
+    "aendert_inhalt": false
+   },
+   "params": [
+    {
+     "name": "name",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "kanal.sample_laden",
+   "name_de": "Gewähltes Sample in einen neuen Kanal laden",
+   "name_en": "Load the selected sample into a new channel",
+   "beschreibung": "Lädt das Sample, das im Browser gerade gewählt ist, in einen neuen Kanal: fokussiert den Browser, öffnet sein Kontextmenü (ui.selectBrowserMenuItem; nur wenn FL für den gewählten Knoten den Dateityp 7, Audio, nennt) und klickt darin „In neuem Kanal Öffnen (O)“; die Zeile wird über ihr Bild gesucht. Andere Zeilen des Menüs (auch „Datei löschen...“) klickt es nie. Zurück über fl_rueckgaengig. Das Sample wählt man vorher im Browser (Navigation per Tastatur oder durch den Nutzer). Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Browser",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "oeffner": {
+     "action": "ui.selectBrowserMenuItem",
+     "fokus": 4,
+     "wenn": {
+      "action": "ui.getFocusedNodeFileType",
+      "soll": 7
+     }
+    },
+    "folge": [
+     {
+      "karte": "popups/browser_sample",
+      "element": "in_neuem_kanal"
+     }
+    ],
+    "pruefung": {
+     "art": "api",
+     "action": "channels.channelCount",
+     "params": {
+      "globalCount": true
+     },
+     "aendert": true
+    },
+    "aendert_inhalt": true
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "klick.browser.menue",
+   "name_de": "Browser: Menü Browser-Optionen öffnen",
+   "name_en": "Browser: open browser options menu",
+   "beschreibung": "Öffnet das Menü der Browser-Optionen (Pfeil oben links im Browser). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Browser",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "browser",
+    "element": "menue",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.channel_rack.channel_display_filter",
+   "name_de": "Channel Rack: Kanal-Anzeigefilter öffnen",
+   "name_en": "Channel rack: open channel display filter",
+   "beschreibung": "Öffnet die Liste des Kanal-Anzeigefilters (Feld „Alle“). Die Liste ist danach offen; schließen mit fl_fenster.",
+   "ort": "Channel Rack",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "channel_rack",
+    "element": "channel_display_filter",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.channel_rack.kanaloptionen",
+   "name_de": "Channel Rack: Menü Kanaloptionen öffnen",
+   "name_en": "Channel rack: open channel options menu",
+   "beschreibung": "Öffnet das Menü der Kanaloptionen (Pfeil oben links im Channel Rack). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Channel Rack",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "channel_rack",
+    "element": "kanaloptionen",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.channel_rack.neuer_kanal",
+   "name_de": "Channel Rack: Menü „Neuen Kanal hinzufügen“ öffnen",
+   "name_en": "Channel rack: open add channel menu",
+   "beschreibung": "Öffnet das Menü zum Hinzufügen eines Kanals (Plus unter den Kanälen). Es fügt selbst nichts hinzu; das Menü ist danach offen.",
+   "ort": "Channel Rack",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "channel_rack",
+    "element": "neuer_kanal",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.mixer.extra_mixer_track_properties",
+   "name_de": "Mixer: zusätzliche Pegel- und Stereo-Eigenschaften ein/aus",
+   "name_en": "Mixer: toggle extra mixer track properties",
+   "beschreibung": "Blendet die zusätzlichen Pegel- und Stereo-Eigenschaften der Mixer-Spuren ein oder aus (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "extra_mixer_track_properties",
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -8,
+      -8,
+      16,
+      16
+     ]
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.mixer.menue",
+   "name_de": "Mixer: Menü Mixer-Optionen öffnen",
+   "name_en": "Mixer: open mixer options menu",
+   "beschreibung": "Öffnet das Menü der Mixer-Optionen (Pfeil oben links im Mixer). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "menue",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.mixer.mixer_layout_menu",
+   "name_de": "Mixer: Menü Mixer-Layout öffnen",
+   "name_en": "Mixer: open mixer layout menu",
+   "beschreibung": "Öffnet das Menü des Mixer-Layouts (Feld „Breit“). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "mixer_layout_menu",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.mixer.multi_touch_control",
+   "name_de": "Mixer: Multitouch-Steuerung ein/aus",
+   "name_en": "Mixer: toggle multi-touch control",
+   "beschreibung": "Schaltet die Multitouch-Steuerung des Mixers um (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "multi_touch_control",
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -8,
+      -8,
+      16,
+      16
+     ]
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.mixer.track_inspector_fx_panel",
+   "name_de": "Mixer: Spur-Inspektor ein/aus",
+   "name_en": "Mixer: toggle track inspector and FX panel",
+   "beschreibung": "Blendet den Spur-Inspektor mit den Effekt-Slots ein oder aus (nur Ansicht). Noch einmal klicken stellt zurück.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "track_inspector_fx_panel",
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -8,
+      -8,
+      16,
+      16
+     ]
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.pianoroll.chord_stamp",
+   "name_de": "Piano Roll: Menü Stempel (Akkorde und Skalen) öffnen",
+   "name_en": "Piano Roll: open chord stamp menu",
+   "beschreibung": "Öffnet das Menü des Stempels mit Akkorden und Skalen (Knopf „Stempeln“ in der Werkzeugleiste der Piano Roll). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "chord_stamp",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.pianoroll.fang",
+   "name_de": "Piano Roll: Menü Fang (Magnet) öffnen",
+   "name_en": "Piano Roll: open snap menu",
+   "beschreibung": "Öffnet das Menü des Fangs der Piano Roll (Magnet in der Werkzeugleiste, Hinweis „Am Raster ausrichten“). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "fang",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.pianoroll.snap_to_scale",
+   "name_de": "Piano Roll: An Skala ausrichten ein/aus",
+   "name_en": "Piano Roll: toggle snap to scale",
+   "beschreibung": "Schaltet „An Skala ausrichten“ der Piano Roll um (Knopf in der Werkzeugleiste; ändert keine Noten). Noch einmal klicken stellt zurück.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "snap_to_scale",
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -8,
+      -8,
+      16,
+      16
+     ]
+    },
+    "oeffnet_popup": false,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.pianoroll.target_channel",
+   "name_de": "Piano Roll: Menü Zielkanal öffnen",
+   "name_en": "Piano Roll: open target channel menu",
+   "beschreibung": "Öffnet das Menü des Zielkanals (Feld mit dem Kanalnamen oben in der Piano Roll). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "target_channel",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.playlist.arrangements",
+   "name_de": "Playlist: Menü Arrangements öffnen",
+   "name_en": "Playlist: open arrangements menu",
+   "beschreibung": "Öffnet das Menü der Arrangements (Feld mit dem Namen des aktuellen Arrangements). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Playlist",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "playlist",
+    "element": "arrangements",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "klick.playlist.menue",
+   "name_de": "Playlist: Menü Playlist-Optionen öffnen",
+   "name_en": "Playlist: open playlist options menu",
+   "beschreibung": "Öffnet das Menü der Playlist-Optionen (Pfeil oben links in der Playlist). Das Menü ist danach offen; schließen mit fl_fenster.",
+   "ort": "Playlist",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "playlist",
+    "element": "menue",
+    "pruefung": {
+     "art": "popup"
+    },
+    "oeffnet_popup": true,
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "mixer.slot_entfernen",
+   "name_de": "Mixer: Effekt aus einem Slot entfernen",
+   "name_en": "Mixer: remove the effect from a slot",
+   "beschreibung": "Entfernt das Effekt-Plugin aus Slot `slot` (0 bis 9) der Mixer-Spur `spur` über das Slot-Menü („Löschen... (E)“); FLs Rückfrage „Bestätigen“ („Das ausgewählte Plugin wird gelöscht.“) beantwortet es mit „Ok (O)“, den Haken „Remember my choice“ nie. Macht die Spur dazu zur aktiven Mixer-Spur. Zerstörend: nur nach dem Ja des Nutzers; zurück über fl_rueckgaengig (Plugin-Rückgängig über das Menü). Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "slot_pfeil",
+    "vorher": [
+     {
+      "action": "mixer.setActiveTrack",
+      "params": {
+       "index": "$spur"
+      }
+     }
+    ],
+    "folge": [
+     {
+      "karte": "popups/mixer_slot",
+      "element": "loeschen"
+     }
+    ],
+    "oeffnet_popup": false,
+    "pruefung": {
+     "art": "api",
+     "action": "mixer.isTrackPluginValid",
+     "params": {
+      "index": "$spur",
+      "plugIndex": "$slot"
+     },
+     "soll": 0
+    },
+    "aendert_inhalt": true,
+    "dialog_taste": {
+     "titel_beginnt": "Bestätigen",
+     "taste": "o"
+    }
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": 125,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": 9,
+     "index_von": "slot"
+    }
+   ],
+   "destruktiv": true,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "mixer.slot_ersetzen",
+   "name_de": "Mixer: Effekt in einem Slot ersetzen",
+   "name_en": "Mixer: replace the effect in a slot",
+   "beschreibung": "Ersetzt das Effekt-Plugin in Slot `slot` (0 bis 9) der Mixer-Spur `spur` durch `plugin` (exakter Name aus FLs Effekt-Liste): erst leert es den Slot über das Slot-Menü („Löschen... (E)“, FLs Rückfrage „Bestätigen“ mit „Ok (O)“, den Haken „Remember my choice“ nie), dann fügt es den neuen Effekt über „Hinzufügen (A) › Effekt (E)“ ein; FL nimmt dafür den ersten freien Slot, darum geht es nur, wenn alle Slots davor belegt sind (sonst lehnt es vorher ab, nichts geklickt). Danach liest es den Namen in genau diesem Slot zurück. Macht die Spur zur aktiven Mixer-Spur. Zerstörend: nur nach dem Ja des Nutzers; zurück über fl_rueckgaengig (zwei Plugin-Schritte, über das Menü). Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "slot_pfeil",
+    "vorher": [
+     {
+      "action": "mixer.setActiveTrack",
+      "params": {
+       "index": "$spur"
+      }
+     }
+    ],
+    "folge": [
+     {
+      "karte": "popups/mixer_slot",
+      "element": "loeschen"
+     }
+    ],
+    "oeffnet_popup": false,
+    "pruefung": {
+     "art": "api",
+     "action": "mixer.isTrackPluginValid",
+     "params": {
+      "index": "$spur",
+      "plugIndex": "$slot"
+     },
+     "soll": 0
+    },
+    "aendert_inhalt": true,
+    "dialog_taste": {
+     "titel_beginnt": "Bestätigen",
+     "taste": "o"
+    },
+    "danach_einfuegen": "effekt"
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": 125,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": 9,
+     "index_von": "slot"
+    },
+    {
+     "name": "plugin",
+     "typ": "effekt",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": true,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "mixer.slot_menue",
+   "name_de": "Mixer: Menü eines Effekt-Slots öffnen",
+   "name_en": "Mixer: open the menu of an effect slot",
+   "beschreibung": "Öffnet das Menü des Effekt-Slots `slot` (0 bis 9) der Mixer-Spur `spur` (Klick auf den Slot-Pfeil im Feld rechts im Mixer). Macht die Spur dazu zur aktiven Mixer-Spur, denn der Mixer zeigt die Slots nur für sie. Das Menü ist das Ergebnis und bleibt offen (mit fl_fenster ansehen und schließen). Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Mixer",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "mixer",
+    "element": "slot_pfeil",
+    "vorher": [
+     {
+      "action": "mixer.setActiveTrack",
+      "params": {
+       "index": "$spur"
+      }
+     }
+    ],
+    "oeffnet_popup": true,
+    "pruefung": {
+     "art": "popup"
+    },
+    "aendert_inhalt": false,
+    "antwort": "Die Spur ist jetzt die aktive Mixer-Spur; das Slot-Menü ist offen."
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 0,
+     "max": 125,
+     "index_von": "mixer"
+    },
+    {
+     "name": "slot",
+     "typ": "int",
+     "min": 0,
+     "max": 9,
+     "index_von": "slot"
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "pianoroll.fang_schritt",
+   "name_de": "Piano Roll: Fang auf „Step“ stellen",
+   "name_en": "Piano Roll: set snap to step",
+   "beschreibung": "Stellt den Fang der Piano Roll (Magnet „Am Raster ausrichten“ in der Werkzeugleiste) auf „Step“ (ein Schritt): Menü öffnen, Zeile „Step“ über ihr Bild suchen und klicken. Ändert keine Noten; gilt fürs Zeichnen, Verschieben und für Quick Chop (teilt nach dem Fang). Zurück stellt man den vorigen Fang im selben Menü. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "fang",
+    "folge": [
+     {
+      "karte": "popups/pianoroll_fang",
+      "element": "step"
+     }
+    ],
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "pianoroll.fang_takt",
+   "name_de": "Piano Roll: Fang auf „Takt“ stellen",
+   "name_en": "Piano Roll: set snap to bar",
+   "beschreibung": "Stellt den Fang der Piano Roll (Magnet „Am Raster ausrichten“ in der Werkzeugleiste) auf „Takt“: Menü öffnen, Zeile „Takt“ über ihr Bild suchen und klicken (live 17.11.: Step und zurück auf Takt, das Menü zeigte danach Takt wie vorher). Ändert keine Noten. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "fang",
+    "folge": [
+     {
+      "karte": "popups/pianoroll_fang",
+      "element": "takt"
+     }
+    ],
+    "aendert_inhalt": false
+   },
+   "params": [],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "pianoroll.farbgruppe_waehlen",
+   "name_de": "Piano Roll: Farbgruppe (Notenfarbe) wählen",
+   "name_en": "Piano Roll: choose note color group",
+   "beschreibung": "Wählt die Farbgruppe der Piano Roll (Feld „Farbgruppe / MIDI-Kanal“ links oben über der Klaviatur), `name`: farbe_1 bis farbe_12. Neue Noten bekommen diese Farbe; die Taste „Farbe der gewählten Noten ändern“ färbt gewählte Noten in sie, „Nach Farbe auswählen“ wählt Noten dieser Farbe. Ändert selbst keine Noten. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "farbgruppe",
+    "folge": [
+     {
+      "karte": "popups/pianoroll_farbe",
+      "element": "$name"
+     }
+    ],
+    "aendert_inhalt": false
+   },
+   "params": [
+    {
+     "name": "name",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  },
+  {
+   "id": "pianoroll.stempel_waehlen",
+   "name_de": "Piano Roll: Stempel (Akkord) wählen",
+   "name_en": "Piano Roll: choose chord stamp",
+   "beschreibung": "Wählt im Menü des Knopfs „Stempeln“ der Piano Roll einen Akkord für den Stempel (`name`: Augmented, Diminished, Fifth, Fifth 9th, Fifth Octave, Major, Major 7th, Minor, Minor 7th, Minor 9th, Octave, Suspended 2 oder Suspended 4; „nichts“ schaltet den Stempel wieder ab; Skalen und Schlagzeug-Muster des Menüs sind noch nicht kartiert). Die Zeile wird im Menü über ihr Bild gesucht. Ändert keine Noten; der Stempel gilt für das nächste Zeichnen in der Piano Roll. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Piano Roll",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "pianoroll",
+    "element": "chord_stamp",
+    "folge": [
+     {
+      "karte": "popups/pianoroll_stamp",
+      "element": "$name"
+     }
+    ],
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -8,
+      -8,
+      16,
+      16
+     ],
+     "zustand": {
+      "aus": "nichts",
+      "farbton_an": 290,
+      "farbton_aus": 24
+     }
+    },
+    "aendert_inhalt": false
+   },
+   "params": [
+    {
+     "name": "name",
+     "typ": "str",
+     "min": null,
+     "max": null,
+     "index_von": null
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": true
+  },
+  {
+   "id": "playlist.pattern_setzen",
+   "name_de": "Pattern in die Playlist setzen",
+   "name_en": "Place pattern in the playlist",
+   "beschreibung": "Legt Pattern `pattern` als Clip in die Playlist: Spur `spur`, Beginn am Anfang von Takt `takt` (ein Klick mit dem Zeichnen-Werkzeug in die Zelle). Die Lage der Zelle misst die Route direkt vor dem Klick, unabhängig vom Zoom: waagrecht über die Abspielmarke bei Takt `takt` und `takt` + 1 (danach steht sie wieder wie vorher), senkrecht über die Knöpfe der Spurköpfe; vorher scrollt sie die Playlist senkrecht an den Anfang (Spur 1 oben). Stellt den Fang auf „Takt“ und danach zurück, springt zum Pattern; für die Messung steht FL kurz im Song-Modus (danach wie vorher). Erst wenn die Messung gelingt, wählt sie das Zeichnen-Werkzeug; scheitert sie, bleibt das Werkzeug, wie es war. Der Takt muss in der Playlist zu sehen sein. Bewegt kurz die Maus und holt FL nach vorne.",
+   "ort": "Playlist",
+   "shortcut_mac": null,
+   "menue": null,
+   "route": "clicks",
+   "ziel": {
+    "karte": "playlist",
+    "element": "zelle",
+    "vorher": [
+     {
+      "action": "ui.scrollWindow",
+      "params": {
+       "index": 2,
+       "value": 1,
+       "directionFlag": 0
+      }
+     },
+     {
+      "action": "ui.getSnapMode",
+      "merke": "fang"
+     },
+     {
+      "action": "ui.setSnapMode",
+      "params": {
+       "value": 14
+      }
+     },
+     {
+      "action": "patterns.jumpToPattern",
+      "params": {
+       "index": "$pattern"
+      }
+     }
+    ],
+    "nachher": [
+     {
+      "action": "ui.setSnapMode",
+      "params": {
+       "value": "$fang"
+      }
+     }
+    ],
+    "pruefung": {
+     "art": "pixel",
+     "rahmen": [
+      -40,
+      -20,
+      80,
+      40
+     ],
+     "schwelle": 12
+    },
+    "antwort": "In der Playlist ist jetzt das Zeichnen-Werkzeug gewählt; die Ansicht der Playlist (Zoom, Scroll-Lage) bleibt, wie sie war.",
+    "aendert_inhalt": true
+   },
+   "params": [
+    {
+     "name": "spur",
+     "typ": "int",
+     "min": 1,
+     "max": 500,
+     "index_von": null
+    },
+    {
+     "name": "takt",
+     "typ": "int",
+     "min": 1,
+     "max": 999,
+     "index_von": null
+    },
+    {
+     "name": "pattern",
+     "typ": "int",
+     "min": 1,
+     "max": 999,
+     "index_von": "patterns"
+    }
+   ],
+   "destruktiv": false,
+   "gegenschritt": null,
+   "getestet": false,
+   "lesend": false,
+   "ungeprueft": false,
+   "eigenes_undo": false,
+   "ohne_verlauf": false
+  }
+ ]
+}

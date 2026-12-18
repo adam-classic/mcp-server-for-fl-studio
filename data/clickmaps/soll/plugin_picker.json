@@ -1,0 +1,47 @@
+{
+ "quelle": "Handbuch-Seiten browser.htm aus dem lokalen Handbuch-Index (manual.db, Stand 27.10.2026), gelesen am 13.11.2026 für Task 15 Teil A. Jeder Name steht wörtlich auf seiner Seite; der Abschnitt ist die nächste Überschrift davor. Weg: aus dem Katalog (data/catalog), was dort keinen Eintrag hat: clicks. Die Elementnamen sind die Vorgabe für das Kartieren in Teil B; was dort im Bild steht und hier fehlt, kommt dazu. Der Plugin Picker hat im Handbuch nur diesen einen Abschnitt. Ein Plugin wird nie über die Lage seines Symbols gewählt (die Liste wechselt mit jeder Installation), sondern per Name über die Einfüge-Einträge des Katalogs.",
+ "elemente": [
+  {
+   "name": "The Plugin Picker",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:menue.hinzufuegen.plugin_picker"
+  },
+  {
+   "name": "click, hold & drag the icon of the plugin",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:plugin.generator_hinzufuegen"
+  },
+  {
+   "name": "double-clicking a plugin will load it into a new channel",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:plugin.generator_hinzufuegen"
+  },
+  {
+   "name": "double-clicking an effect will load it into the currently selected mixer track",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:plugin.effekt_hinzufuegen"
+  },
+  {
+   "name": "Start typing the name of plugins",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:plugin.generator_hinzufuegen"
+  },
+  {
+   "name": "Project picker",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "menubar:menue.ansicht.project_picker"
+  },
+  {
+   "name": "Select Plugins",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "clicks",
+   "element": "select_plugins"
+  },
+  {
+   "name": "Select Plugin categories",
+   "handbuch": "browser.htm#Plugin Picker",
+   "weg": "clicks",
+   "element": "select_plugin_categories"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "plugin": "Transporter",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 22,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Dry-Pegel"
+  },
+  {
+   "i": 1,
+   "name": "Loop-Pegel A"
+  },
+  {
+   "i": 2,
+   "name": "Loop-Pegel B"
+  },
+  {
+   "i": 3,
+   "name": "Umkehr-Bias"
+  },
+  {
+   "i": 4,
+   "name": "Oktavverschiebungsbias"
+  },
+  {
+   "i": 5,
+   "name": "Oktave abwärts/aufwärts Bias"
+  },
+  {
+   "i": 6,
+   "name": "Verbreitern und automatisches Panning"
+  },
+  {
+   "i": 7,
+   "name": "Minimallänge A"
+  },
+  {
+   "i": 8,
+   "name": "A/B-Verhältnis"
+  },
+  {
+   "i": 9,
+   "name": "Transientsensitivität"
+  },
+  {
+   "i": 10,
+   "name": "Springen-Rate"
+  },
+  {
+   "i": 11,
+   "name": "Transienten ignorieren"
+  },
+  {
+   "i": 12,
+   "name": "Puffer leeren (löschen)"
+  },
+  {
+   "i": 13,
+   "name": "Loop-Modus"
+  },
+  {
+   "i": 14,
+   "name": "Bypass"
+  },
+  {
+   "i": 15,
+   "name": "Aktualisiert Loop A"
+  },
+  {
+   "i": 16,
+   "name": "Aktualisiert Loop B"
+  },
+  {
+   "i": 17,
+   "name": "Aktualisiert Loop A und B"
+  },
+  {
+   "i": 18,
+   "name": "Wahrscheinlichkeiten"
+  },
+  {
+   "i": 19,
+   "name": "Tempoverhältnislänge"
+  },
+  {
+   "i": 20,
+   "name": "Tempoverhältnis-Trigger"
+  },
+  {
+   "i": 21,
+   "name": "Bias ignorieren"
+  }
+ ]
+}

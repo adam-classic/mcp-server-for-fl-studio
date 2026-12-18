@@ -1,0 +1,25 @@
+{
+ "fenster": "Menü der Browser-Optionen",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-16, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; Task 15 Teil B (Popup des Pfeils oben links im Browser)",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "tabs_anzeige": {
+   "suchen": true,
+   "art": "zeigen",
+   "hinweis": null,
+   "oeffnet_popup": true,
+   "bild": {
+    "rahmen": [
+     -106,
+     -7,
+     200,
+     15
+    ],
+    "datei": "browser_menue.tabs_anzeige.png"
+   }
+  }
+ }
+}

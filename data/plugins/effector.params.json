@@ -1,0 +1,57 @@
+{
+ "plugin": "Effector",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 12,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Effect kind"
+  },
+  {
+   "i": 1,
+   "name": "FX Bypass"
+  },
+  {
+   "i": 2,
+   "name": "Wet Mix"
+  },
+  {
+   "i": 3,
+   "name": "Param X"
+  },
+  {
+   "i": 4,
+   "name": "Param Y"
+  },
+  {
+   "i": 5,
+   "name": "Mod Rate"
+  },
+  {
+   "i": 6,
+   "name": "Tempo reduce"
+  },
+  {
+   "i": 7,
+   "name": "Mod Amount X"
+  },
+  {
+   "i": 8,
+   "name": "Mod Amount Y"
+  },
+  {
+   "i": 9,
+   "name": "Mod shape"
+  },
+  {
+   "i": 10,
+   "name": "Input Level"
+  },
+  {
+   "i": 11,
+   "name": "Output Gain"
+  }
+ ]
+}

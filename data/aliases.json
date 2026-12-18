@@ -1,0 +1,17 @@
+{
+  "Reeverb": "Fruity Reeverb 2",
+  "3x Oscillator": "3x Osc",
+  "Fruity Kick": "Fruit Kick",
+  "SimSynth Live": "SimSynth",
+  "Kompressor": ["Fruity Compressor", "Fruity Limiter", "Fruity Multiband Compressor", "Maximus"],
+  "Compressor": ["Fruity Compressor", "Fruity Limiter", "Fruity Multiband Compressor", "Maximus"],
+  "Limiter": ["Fruity Limiter", "Maximus", "Fruity Multiband Compressor", "Fruity Soft Clipper"],
+  "Vocoder": ["Fruity Vocoder", "Vocodex"],
+  "Delay": ["Fruity Delay 2", "Fruity Delay 3", "Fruity Delay Bank", "Fruity Delay", "Multiband Delay"],
+  "Reverb": ["Fruity Reeverb 2", "Fruity Reeverb", "LuxeVerb", "Fruity Convolver"],
+  "Chorus": ["Fruity Chorus", "Hyper Chorus", "Vintage Chorus"],
+  "Phaser": ["Fruity Phaser", "Vintage Phaser"],
+  "Flanger": ["Fruity Flanger", "Fruity Flangus"],
+  "EQ": ["Fruity Parametric EQ 2", "Fruity Parametric EQ", "Fruity 7 Band EQ", "EQUO"],
+  "Filter": ["Fruity Filter", "Fruity Free Filter", "Fruity Fast LP"]
+}

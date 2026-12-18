@@ -1,0 +1,3806 @@
+{
+ "quelle": "Task 16 Etappe 2: Fortschritt je Effekt (tests/abnahme/etappe2.py)",
+ "begonnen": "2026-11-17 00:06:50",
+ "stuecke": {
+  "Control Surface": {
+   "beginn": "2026-11-17 00:16:57",
+   "slug": "control_surface",
+   "zeiten": {
+    "live_s": 10.5,
+    "gesamt_s": 24.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Control Surface",
+   "editor": {
+    "plugin": "Control Surface",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Control Surface (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/control_surface",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.control_surface.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Formula Controller": {
+   "beginn": "2026-11-17 00:17:21",
+   "slug": "fruity_formula_controller",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 22.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity formula controller",
+   "editor": {
+    "plugin": "Fruity formula controller",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Formula Controller (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_formula_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_formula_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Peak Controller": {
+   "beginn": "2026-11-17 00:17:44",
+   "slug": "fruity_peak_controller",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 23.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity peak controller",
+   "editor": {
+    "plugin": "Fruity peak controller",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Peak Controller (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_peak_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_peak_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity X-Y Controller": {
+   "beginn": "2026-11-17 00:18:30",
+   "slug": "fruity_x_y_controller",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity X-Y controller",
+   "editor": {
+    "plugin": "Fruity X-Y controller",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity X-Y Controller (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_x_y_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_x_y_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity X-Y-Z Controller": {
+   "beginn": "2026-11-17 00:18:54",
+   "slug": "fruity_x_y_z_controller",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity X-Y-Z Controller",
+   "editor": {
+    "plugin": "Fruity X-Y-Z Controller",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity X-Y-Z Controller (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_x_y_z_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_x_y_z_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Convolver": {
+   "beginn": "2026-11-17 00:19:17",
+   "slug": "fruity_convolver",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Convolver",
+   "editor": {
+    "plugin": "Fruity Convolver",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Convolver (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_convolver",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_convolver.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Delay 2": {
+   "beginn": "2026-11-17 00:19:40",
+   "slug": "fruity_delay_2",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 23.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity delay 2",
+   "editor": {
+    "plugin": "Fruity delay 2",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Delay 2 (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_delay_2",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_delay_2.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Delay Bank": {
+   "beginn": "2026-11-17 00:20:04",
+   "slug": "fruity_delay_bank",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity delay bank",
+   "editor": {
+    "plugin": "Fruity delay bank",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Delay Bank (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_delay_bank",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_delay_bank.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Reeverb 2": {
+   "beginn": "2026-11-17 00:20:27",
+   "slug": "fruity_reeverb_2",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 23.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Reeverb 2",
+   "editor": {
+    "plugin": "Fruity Reeverb 2",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Reeverb 2 (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_reeverb_2",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_reeverb_2.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "LuxeVerb": {
+   "beginn": "2026-11-17 00:20:51",
+   "slug": "luxeverb",
+   "zeiten": {
+    "live_s": 10.5,
+    "gesamt_s": 24.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "LuxeVerb",
+   "editor": {
+    "plugin": "LuxeVerb",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "LuxeVerb TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/luxeverb",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.luxeverb.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Multiband Delay": {
+   "beginn": "2026-11-17 00:21:15",
+   "slug": "multiband_delay",
+   "zeiten": {
+    "live_s": 10.0,
+    "gesamt_s": 23.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Multiband Delay",
+   "editor": {
+    "plugin": "Multiband Delay",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Multiband Delay (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/multiband_delay",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.multiband_delay.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Distructor": {
+   "beginn": "2026-11-17 00:21:39",
+   "slug": "distructor",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Distructor",
+   "editor": {
+    "plugin": "Distructor",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Distructor (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/distructor",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.distructor.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Blood Overdrive": {
+   "beginn": "2026-11-17 00:22:03",
+   "slug": "fruity_blood_overdrive",
+   "zeiten": {
+    "live_s": 10.7,
+    "gesamt_s": 24.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Blood Overdrive",
+   "editor": {
+    "plugin": "Fruity Blood Overdrive",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Blood Overdrive (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_blood_overdrive",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_blood_overdrive.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Fast Dist": {
+   "beginn": "2026-11-17 00:22:27",
+   "slug": "fruity_fast_dist",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Fast Dist",
+   "editor": {
+    "plugin": "Fruity Fast Dist",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Fast Dist (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_fast_dist",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_fast_dist.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Soft Clipper": {
+   "beginn": "2026-11-17 00:22:50",
+   "slug": "fruity_soft_clipper",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 22.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity soft clipper",
+   "editor": {
+    "plugin": "Fruity soft clipper",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Soft Clipper (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_soft_clipper",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_soft_clipper.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Squeeze": {
+   "beginn": "2026-11-17 00:23:13",
+   "slug": "fruity_squeeze",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Squeeze",
+   "editor": {
+    "plugin": "Fruity Squeeze",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Squeeze (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_squeeze",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_squeeze.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity WaveShaper": {
+   "beginn": "2026-11-17 00:23:36",
+   "slug": "fruity_waveshaper",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity WaveShaper",
+   "editor": {
+    "plugin": "Fruity WaveShaper",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity WaveShaper (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_waveshaper",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_waveshaper.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Hardcore": {
+   "beginn": "2026-11-17 00:24:00",
+   "slug": "hardcore",
+   "zeiten": {
+    "live_s": 10.2,
+    "gesamt_s": 24.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Hardcore",
+   "editor": {
+    "plugin": "Hardcore",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Hardcore TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/hardcore",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.hardcore.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Emphasis": {
+   "beginn": "2026-11-17 00:24:24",
+   "slug": "emphasis",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Emphasis",
+   "editor": {
+    "plugin": "Emphasis",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Emphasis TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/emphasis",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.emphasis.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Emphasizer": {
+   "beginn": "2026-11-17 00:24:49",
+   "slug": "emphasizer",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 25.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Emphasizer",
+   "editor": {
+    "plugin": "Emphasizer",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Emphasizer (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/emphasizer",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.emphasizer.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Multiband Compressor": {
+   "beginn": "2026-11-17 00:25:14",
+   "slug": "fruity_multiband_compressor",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 24.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Multiband Compressor",
+   "editor": {
+    "plugin": "Fruity Multiband Compressor",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Multiband Compressor (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_multiband_compressor",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_multiband_compressor.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Maximus": {
+   "beginn": "2026-11-17 00:25:38",
+   "slug": "maximus",
+   "zeiten": {
+    "live_s": 10.4,
+    "gesamt_s": 23.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Maximus",
+   "editor": {
+    "plugin": "Maximus",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Maximus (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/maximus",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.maximus.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Soundgoodizer": {
+   "beginn": "2026-11-17 00:26:02",
+   "slug": "soundgoodizer",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Soundgoodizer",
+   "editor": {
+    "plugin": "Soundgoodizer",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Soundgoodizer (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/soundgoodizer",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.soundgoodizer.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Transient Processor": {
+   "beginn": "2026-11-17 00:26:26",
+   "slug": "transient_processor",
+   "zeiten": {
+    "live_s": 10.4,
+    "gesamt_s": 24.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Transient Processor",
+   "editor": {
+    "plugin": "Transient Processor",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Transient Processor TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/transient_processor",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.transient_processor.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "EQUO": {
+   "beginn": "2026-11-17 00:26:50",
+   "slug": "equo",
+   "zeiten": {
+    "live_s": 10.9,
+    "gesamt_s": 24.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "EQUO",
+   "editor": {
+    "plugin": "EQUO",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "EQUO (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/equo",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.equo.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Frequency Splitter": {
+   "beginn": "2026-11-17 00:27:15",
+   "slug": "frequency_splitter",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 23.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Frequency Splitter",
+   "editor": {
+    "plugin": "Frequency Splitter",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Frequency Splitter (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/frequency_splitter",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.frequency_splitter.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Filter": {
+   "beginn": "2026-11-17 00:27:38",
+   "slug": "fruity_filter",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Filter",
+   "editor": {
+    "plugin": "Fruity Filter",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Filter (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_filter",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_filter.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Love Philter": {
+   "beginn": "2026-11-17 00:28:02",
+   "slug": "fruity_love_philter",
+   "zeiten": {
+    "live_s": 10.0,
+    "gesamt_s": 23.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Love Philter",
+   "editor": {
+    "plugin": "Fruity Love Philter",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Love Philter (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_love_philter",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_love_philter.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Parametric EQ": {
+   "beginn": "2026-11-17 00:28:25",
+   "slug": "fruity_parametric_eq",
+   "zeiten": {
+    "live_s": 10.9,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity parametric EQ",
+   "editor": {
+    "plugin": "Fruity parametric EQ",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Parametric EQ (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_parametric_eq",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_parametric_eq.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Parametric EQ 2": {
+   "beginn": "2026-11-17 00:28:49",
+   "slug": "fruity_parametric_eq_2",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 23.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity parametric EQ 2",
+   "editor": {
+    "plugin": "Fruity parametric EQ 2",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Parametric EQ 2 (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_parametric_eq_2",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_parametric_eq_2.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Flanger": {
+   "beginn": "2026-11-17 00:29:13",
+   "slug": "fruity_flanger",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 22.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Flanger",
+   "editor": {
+    "plugin": "Fruity Flanger",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Flanger (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_flanger",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_flanger.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Flangus": {
+   "beginn": "2026-11-17 00:29:36",
+   "slug": "fruity_flangus",
+   "zeiten": {
+    "live_s": 12.1,
+    "gesamt_s": 26.0
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Flangus",
+   "editor": {
+    "plugin": "Fruity Flangus",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Flangus (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_flangus",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_flangus.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Phaser": {
+   "beginn": "2026-11-17 00:30:02",
+   "slug": "fruity_phaser",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 27.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Phaser",
+   "editor": {
+    "plugin": "Fruity Phaser",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Phaser (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_phaser",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_phaser.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Hyper Chorus": {
+   "beginn": "2026-11-17 00:30:29",
+   "slug": "hyper_chorus",
+   "zeiten": {
+    "live_s": 10.9,
+    "gesamt_s": 25.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Hyper Chorus",
+   "editor": {
+    "plugin": "Hyper Chorus",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Hyper Chorus (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/hyper_chorus",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.hyper_chorus.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Vintage Chorus": {
+   "beginn": "2026-11-17 00:30:54",
+   "slug": "vintage_chorus",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 24.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Vintage Chorus",
+   "editor": {
+    "plugin": "Vintage Chorus",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Vintage Chorus TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/vintage_chorus",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.vintage_chorus.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Vintage Phaser": {
+   "beginn": "2026-11-17 00:31:19",
+   "slug": "vintage_phaser",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Vintage Phaser",
+   "editor": {
+    "plugin": "Vintage Phaser",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Vintage Phaser TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/vintage_phaser",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.vintage_phaser.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Balance": {
+   "beginn": "2026-11-17 00:31:43",
+   "slug": "fruity_balance",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Balance",
+   "editor": {
+    "plugin": "Fruity Balance",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Balance (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_balance",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_balance.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity PanOMatic": {
+   "beginn": "2026-11-17 00:32:06",
+   "slug": "fruity_panomatic",
+   "zeiten": {
+    "live_s": 9.7,
+    "gesamt_s": 23.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity PanOMatic",
+   "editor": {
+    "plugin": "Fruity PanOMatic",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity PanOMatic (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_panomatic",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_panomatic.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Send": {
+   "beginn": "2026-11-17 00:32:29",
+   "slug": "fruity_send",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity send",
+   "editor": {
+    "plugin": "Fruity send",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Send (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_send",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_send.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Stereo Enhancer": {
+   "beginn": "2026-11-17 00:32:53",
+   "slug": "fruity_stereo_enhancer",
+   "zeiten": {
+    "live_s": 11.7,
+    "gesamt_s": 25.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Stereo Enhancer",
+   "editor": {
+    "plugin": "Fruity Stereo Enhancer",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Stereo Enhancer (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_stereo_enhancer",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_stereo_enhancer.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Stereo Shaper": {
+   "beginn": "2026-11-17 00:33:18",
+   "slug": "fruity_stereo_shaper",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Stereo Shaper",
+   "editor": {
+    "plugin": "Fruity Stereo Shaper",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Stereo Shaper (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_stereo_shaper",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_stereo_shaper.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Spreader": {
+   "beginn": "2026-11-17 00:33:41",
+   "slug": "spreader",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Spreader",
+   "editor": {
+    "plugin": "Spreader",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Spreader (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/spreader",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.spreader.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Edison": {
+   "beginn": "2026-11-17 00:34:05",
+   "slug": "edison",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Edison",
+   "editor": {
+    "plugin": "Edison",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Edison (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/edison",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.edison.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Effector": {
+   "beginn": "2026-11-17 00:34:30",
+   "slug": "effector",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 24.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Effector",
+   "editor": {
+    "plugin": "Effector",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Effector (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/effector",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.effector.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Frequency Shifter": {
+   "beginn": "2026-11-17 00:34:55",
+   "slug": "frequency_shifter",
+   "zeiten": {
+    "live_s": 10.0,
+    "gesamt_s": 23.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Frequency Shifter",
+   "editor": {
+    "plugin": "Frequency Shifter",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Frequency Shifter (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/frequency_shifter",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.frequency_shifter.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Scratcher": {
+   "beginn": "2026-11-17 00:35:18",
+   "slug": "fruity_scratcher",
+   "zeiten": {
+    "live_s": 10.2,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Scratcher",
+   "editor": {
+    "plugin": "Fruity Scratcher",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Scratcher (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_scratcher",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_scratcher.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Vocoder": {
+   "beginn": "2026-11-17 00:35:42",
+   "slug": "fruity_vocoder",
+   "zeiten": {
+    "live_s": 10.0,
+    "gesamt_s": 24.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Fruity Vocoder",
+   "editor": {
+    "plugin": "Fruity Vocoder",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Fruity Vocoder (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_vocoder",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_vocoder.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Gross Beat": {
+   "beginn": "2026-11-17 00:36:06",
+   "slug": "gross_beat",
+   "zeiten": {
+    "live_s": 11.0,
+    "gesamt_s": 25.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Gross Beat",
+   "editor": {
+    "plugin": "Gross Beat",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Gross Beat TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/gross_beat",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.gross_beat.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Low Lifter": {
+   "beginn": "2026-11-17 00:36:32",
+   "slug": "low_lifter",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "name_gelesen": "Low Lifter",
+   "editor": {
+    "plugin": "Low Lifter",
+    "ort": "Mixer-Spur 5, Slot 0",
+    "form_id": 20971520,
+    "caption": {
+     "daten": "Low Lifter TESTVERSION (Insert 5)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/low_lifter",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.low_lifter.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Newtime": {
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster (Newtime (Insert 5) und ein Unterfenster); keine Karte, die Klick-Route klickt nur befestigte; Abbau 00:37 von Hand über Rückgängig, Bezug gleich"
+  },
+  "Newtone": {
+   "beginn": "2026-11-17 00:37:33",
+   "slug": "newtone",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4713,
+     "titel": "",
+     "rahmen": [
+      377.0,
+      374.0,
+      657.0,
+      347.0
+     ],
+     "ebene": 3
+    },
+    {
+     "id": 4714,
+     "titel": "Newtone TESTVERSION (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      671.0,
+      470.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Pitch Shifter": {
+   "beginn": "2026-11-17 00:37:42",
+   "slug": "pitch_shifter",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4717,
+     "titel": "Pitch Shifter TESTVERSION (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      757.0,
+      311.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Transporter": {
+   "beginn": "2026-11-17 00:37:50",
+   "slug": "transporter",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4720,
+     "titel": "Transporter TESTVERSION (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      750.0,
+      397.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Vocodex": {
+   "beginn": "2026-11-17 00:37:58",
+   "slug": "vocodex",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4723,
+     "titel": "Vocodex (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      603.0,
+      634.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Patcher": {
+   "beginn": "2026-11-17 00:38:06",
+   "slug": "patcher",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4726,
+     "titel": "Patcher (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      614.0,
+      535.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Big Clock": {
+   "beginn": "2026-11-17 00:38:14",
+   "slug": "fruity_big_clock",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4729,
+     "titel": "Fruity Big Clock (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      214.0,
+      185.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity dB Meter": {
+   "beginn": "2026-11-17 00:38:22",
+   "slug": "fruity_db_meter",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4732,
+     "titel": "Fruity dB Meter (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      114.0,
+      305.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity HTML NoteBook": {
+   "beginn": "2026-11-17 00:38:29",
+   "slug": "fruity_html_notebook",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4735,
+     "titel": "Fruity HTML NoteBook (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      312.0,
+      323.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity NoteBook": {
+   "beginn": "2026-11-17 00:38:38",
+   "slug": "fruity_notebook",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4741,
+     "titel": "Fruity NoteBook (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      312.0,
+      247.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity NoteBook 2": {
+   "beginn": "2026-11-17 00:38:45",
+   "slug": "fruity_notebook_2",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4744,
+     "titel": "Fruity NoteBook 2 (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      312.0,
+      247.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Spectroman": {
+   "beginn": "2026-11-17 00:38:53",
+   "slug": "fruity_spectroman",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4747,
+     "titel": "Fruity Spectroman (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      299.0,
+      194.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Tuner": {
+   "beginn": "2026-11-17 00:39:01",
+   "slug": "tuner",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4750,
+     "titel": "Tuner (Insert 5)",
+     "rahmen": [
+      370.0,
+      258.0,
+      314.0,
+      395.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Wave Candy": {
+   "beginn": "2026-11-17 00:39:09",
+   "slug": "wave_candy",
+   "art": "effekt",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4755,
+     "titel": "",
+     "rahmen": [
+      300.0,
+      100.0,
+      301.0,
+      167.0
+     ],
+     "ebene": 3
+    },
+    {
+     "id": 4754,
+     "titel": "Wave Candy (Insert 5)",
+     "rahmen": [
+      372.0,
+      260.0,
+      602.0,
+      346.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Effekt Plugin einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Envelope Controller": {
+   "beginn": "2026-11-17 00:46:18",
+   "slug": "fruity_envelope_controller",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 11.3,
+    "gesamt_s": 25.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity Envelope Controller",
+   "editor": {
+    "plugin": "Fruity Envelope Controller",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Envelope Controller"
+    }
+   },
+   "ecke": [
+    350,
+    206
+   ],
+   "karte": "plugins/fruity_envelope_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_envelope_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Keyboard Controller": {
+   "beginn": "2026-11-17 00:46:43",
+   "slug": "fruity_keyboard_controller",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 24.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity Keyboard Controller",
+   "editor": {
+    "plugin": "Fruity Keyboard Controller",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Keyboard Controller"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_keyboard_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_keyboard_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BassDrum": {
+   "beginn": "2026-11-17 00:47:16",
+   "slug": "bassdrum",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.8,
+    "gesamt_s": 24.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Bassdrum",
+   "editor": {
+    "plugin": "Bassdrum",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "BassDrum (Master)"
+    }
+   },
+   "ecke": [
+    402,
+    258
+   ],
+   "karte": "plugins/bassdrum",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.bassdrum.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Drumpad": {
+   "beginn": "2026-11-17 00:47:41",
+   "slug": "drumpad",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 24.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Drumpad",
+   "editor": {
+    "plugin": "Drumpad",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Drumpad (Master)"
+    }
+   },
+   "ecke": [
+    428,
+    284
+   ],
+   "karte": "plugins/drumpad",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.drumpad.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FPC": {
+   "beginn": "2026-11-17 00:48:05",
+   "slug": "fpc",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.6,
+    "gesamt_s": 25.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "FPC",
+   "editor": {
+    "plugin": "FPC",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "FPC (Master)"
+    }
+   },
+   "ecke": [
+    454,
+    310
+   ],
+   "karte": "plugins/fpc",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fpc.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruit Kick": {
+   "beginn": "2026-11-17 00:48:31",
+   "slug": "fruit_kick",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.8,
+    "gesamt_s": 24.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruit kick",
+   "editor": {
+    "plugin": "Fruit kick",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruit Kick (Master)"
+    }
+   },
+   "ecke": [
+    272,
+    128
+   ],
+   "karte": "plugins/fruit_kick",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruit_kick.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity DrumSynth Live": {
+   "beginn": "2026-11-17 00:48:56",
+   "slug": "fruity_drumsynth_live",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity DrumSynth Live",
+   "editor": {
+    "plugin": "Fruity DrumSynth Live",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity DrumSynth Live (Master)"
+    }
+   },
+   "ecke": [
+    298,
+    154
+   ],
+   "karte": "plugins/fruity_drumsynth_live",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_drumsynth_live.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Slicer": {
+   "beginn": "2026-11-17 00:49:20",
+   "slug": "fruity_slicer",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity Slicer",
+   "editor": {
+    "plugin": "Fruity Slicer",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Slicer (Master)"
+    }
+   },
+   "ecke": [
+    324,
+    180
+   ],
+   "karte": "plugins/fruity_slicer",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_slicer.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Slicer 2": {
+   "beginn": "2026-11-17 00:49:43",
+   "slug": "fruity_slicer_2",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 23.8
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity Slicer 2",
+   "editor": {
+    "plugin": "Fruity Slicer 2",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Slicer 2 (Master)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/fruity_slicer_2",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_slicer_2.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Slicex": {
+   "beginn": "2026-11-17 00:50:07",
+   "slug": "slicex",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.5
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Slicex",
+   "editor": {
+    "plugin": "Slicex",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Slicex (Master)"
+    }
+   },
+   "ecke": [
+    402,
+    258
+   ],
+   "karte": "plugins/slicex",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.slicex.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "MIDI Out": {
+   "beginn": "2026-11-17 00:50:31",
+   "slug": "midi_out",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.2,
+    "gesamt_s": 23.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "MIDI Out",
+   "editor": {
+    "plugin": "MIDI Out",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "MIDI Out"
+    }
+   },
+   "ecke": [
+    428,
+    284
+   ],
+   "karte": "plugins/midi_out",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.midi_out.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BooBass": {
+   "beginn": "2026-11-17 00:50:55",
+   "slug": "boobass",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "BooBass",
+   "editor": {
+    "plugin": "BooBass",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "BooBass (Master)"
+    }
+   },
+   "ecke": [
+    454,
+    310
+   ],
+   "karte": "plugins/boobass",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.boobass.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FL Keys": {
+   "beginn": "2026-11-17 00:51:18",
+   "slug": "fl_keys",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.4,
+    "gesamt_s": 24.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "FL Keys",
+   "editor": {
+    "plugin": "FL Keys",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "FL Keys (Master)"
+    }
+   },
+   "ecke": [
+    272,
+    128
+   ],
+   "karte": "plugins/fl_keys",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fl_keys.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Voltage Controller": {
+   "beginn": "2026-11-17 00:51:43",
+   "slug": "fruity_voltage_controller",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.3
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity Voltage Controller",
+   "editor": {
+    "plugin": "Fruity Voltage Controller",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Voltage Controller (Master)"
+    }
+   },
+   "ecke": [
+    298,
+    154
+   ],
+   "karte": "plugins/fruity_voltage_controller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_voltage_controller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "SoundFont Player": {
+   "beginn": "2026-11-17 00:52:06",
+   "slug": "soundfont_player",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "SoundFont Player",
+   "editor": {
+    "plugin": "SoundFont Player",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "SoundFont Player (Master)"
+    }
+   },
+   "ecke": [
+    324,
+    180
+   ],
+   "karte": "plugins/soundfont_player",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.soundfont_player.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Granulizer": {
+   "beginn": "2026-11-17 00:52:29",
+   "slug": "fruity_granulizer",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.9,
+    "gesamt_s": 23.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity granulizer",
+   "editor": {
+    "plugin": "Fruity granulizer",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity Granulizer (Master)"
+    }
+   },
+   "ecke": [
+    350,
+    206
+   ],
+   "karte": "plugins/fruity_granulizer",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_granulizer.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Wave Traveller": {
+   "beginn": "2026-11-17 00:52:53",
+   "slug": "wave_traveller",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 9.8,
+    "gesamt_s": 23.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Wave Traveller",
+   "editor": {
+    "plugin": "Wave Traveller",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Wave Traveller (Master)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/wave_traveller",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.wave_traveller.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "3x Osc": {
+   "beginn": "2026-11-17 00:53:16",
+   "slug": "3x_osc",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "3x Osc",
+   "editor": {
+    "plugin": "3x Osc",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "3x Osc (Master)"
+    }
+   },
+   "ecke": [
+    402,
+    258
+   ],
+   "karte": "plugins/3x_osc",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.3x_osc.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "FLEX": {
+   "beginn": "2026-11-17 00:53:40",
+   "slug": "flex",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.7,
+    "gesamt_s": 27.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "FLEX",
+   "editor": {
+    "plugin": "FLEX",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "FLEX (Master)"
+    }
+   },
+   "ecke": [
+    428,
+    284
+   ],
+   "karte": "plugins/flex",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.flex.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity DX10": {
+   "beginn": "2026-11-17 00:54:07",
+   "slug": "fruity_dx10",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.5,
+    "gesamt_s": 24.1
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Fruity DX10",
+   "editor": {
+    "plugin": "Fruity DX10",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Fruity DX10 (Master)"
+    }
+   },
+   "ecke": [
+    454,
+    310
+   ],
+   "karte": "plugins/fruity_dx10",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.fruity_dx10.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "GMS": {
+   "beginn": "2026-11-17 00:54:32",
+   "slug": "gms",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.3,
+    "gesamt_s": 25.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "GMS",
+   "editor": {
+    "plugin": "GMS",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "GMS (Master)"
+    }
+   },
+   "ecke": [
+    272,
+    128
+   ],
+   "karte": "plugins/gms",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.gms.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Kepler": {
+   "beginn": "2026-11-17 00:54:57",
+   "slug": "kepler",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.5,
+    "gesamt_s": 25.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Kepler",
+   "editor": {
+    "plugin": "Kepler",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Kepler (Master)"
+    }
+   },
+   "ecke": [
+    298,
+    154
+   ],
+   "karte": "plugins/kepler",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.kepler.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "MiniSynth": {
+   "beginn": "2026-11-17 00:55:22",
+   "slug": "minisynth",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.1,
+    "gesamt_s": 24.4
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "MiniSynth",
+   "editor": {
+    "plugin": "MiniSynth",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "MiniSynth (Master)"
+    }
+   },
+   "ecke": [
+    324,
+    180
+   ],
+   "karte": "plugins/minisynth",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.minisynth.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Sytrus": {
+   "beginn": "2026-11-17 00:55:47",
+   "slug": "sytrus",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 11.1,
+    "gesamt_s": 24.9
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Sytrus",
+   "editor": {
+    "plugin": "Sytrus",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Sytrus (Master)"
+    }
+   },
+   "ecke": [
+    350,
+    206
+   ],
+   "karte": "plugins/sytrus",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.sytrus.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Transistor Bass": {
+   "beginn": "2026-11-17 00:56:12",
+   "slug": "transistor_bass",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.7,
+    "gesamt_s": 24.6
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Transistor Bass",
+   "editor": {
+    "plugin": "Transistor Bass",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Transistor Bass (Master)"
+    }
+   },
+   "ecke": [
+    376,
+    232
+   ],
+   "karte": "plugins/transistor_bass",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.transistor_bass.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Autogun": {
+   "beginn": "2026-11-17 00:56:36",
+   "slug": "autogun",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.8,
+    "gesamt_s": 24.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "Autogun",
+   "editor": {
+    "plugin": "Autogun",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Autogun (Master)"
+    }
+   },
+   "ecke": [
+    402,
+    258
+   ],
+   "karte": "plugins/autogun",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.autogun.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "BeepMap": {
+   "beginn": "2026-11-17 00:57:01",
+   "slug": "beepmap",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.4,
+    "gesamt_s": 24.2
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "BeepMap",
+   "editor": {
+    "plugin": "BeepMap",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "BeepMap (Master)"
+    }
+   },
+   "ecke": [
+    428,
+    284
+   ],
+   "karte": "plugins/beepmap",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.beepmap.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Plucked!": {
+   "beginn": "2026-11-17 00:57:25",
+   "slug": "plucked",
+   "art": "generator",
+   "zeiten": {
+    "live_s": 10.0,
+    "gesamt_s": 23.7
+   },
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "ort": {
+    "index": 1,
+    "slotIndex": -1
+   },
+   "name_gelesen": "PLUCKED!",
+   "editor": {
+    "plugin": "PLUCKED!",
+    "ort": "Kanal 1",
+    "form_id": 1,
+    "caption": {
+     "daten": "Plucked! (Master)"
+    }
+   },
+   "ecke": [
+    454,
+    310
+   ],
+   "karte": "plugins/plucked",
+   "katalog_rc": 0,
+   "live": "pytest rc 0",
+   "urteile": {
+    "plugin.plucked.klick.plugin_optionen": "bestanden"
+   },
+   "status": "fertig",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  },
+  "Fruity Dance": {
+   "beginn": "2026-11-17 00:57:49",
+   "slug": "fruity_dance",
+   "art": "generator",
+   "zeiten": {},
+   "laden": {
+    "status": "ok",
+    "ausgang": "fertig",
+    "hinweis": ""
+   },
+   "fenster": [
+    {
+     "id": 4921,
+     "titel": "",
+     "rahmen": [
+      151.0,
+      122.0,
+      110.0,
+      171.0
+     ],
+     "ebene": 3
+    }
+   ],
+   "status": "losgeloest",
+   "grund": "Editor öffnet als eigenes Fenster; die Klick-Route klickt nur befestigte",
+   "abbau": [
+    "Undo Kanal einfügen",
+    "Undo Claude: Abnahme Task 16 Etappe 2"
+   ],
+   "bezug": {
+    "abweichungen": [],
+    "projektdatei_gleich": true
+   }
+  }
+ },
+ "stand": "2026-11-17 00:57:57"
+}

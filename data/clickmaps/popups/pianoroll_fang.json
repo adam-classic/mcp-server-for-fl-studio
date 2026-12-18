@@ -1,0 +1,38 @@
+{
+ "fenster": "Fang-Menü der Piano Roll (Am Raster ausrichten)",
+ "fl_version": "26.1.3",
+ "gemessen": "2026-11-17, FL 26.1.3, Thema Standard, Bildschirm 1440 x 900; L10 l10_pr_menues (Kette 17, Popup 83 × 354 bei 306, 133; eingestellt war „Takt“, FL zeichnet die eingestellte Zeile hell hinterlegt mit Punkt): „Step“ als gesuchtes Element (Bild der Zeile ab dem Radio-Punkt, 54 × 16, in der Aufnahme genau einmal). „Takt“ folgt aus der Aufnahme mit Step eingestellt (l10_pr_menues --fang), weil die eingestellte Zeile anders aussieht.",
+ "erkennung": {
+  "art": "os_popup"
+ },
+ "elemente": {
+  "step": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -27,
+     -8,
+     54,
+     16
+    ],
+    "datei": "pianoroll_fang.step.png"
+   }
+  },
+  "takt": {
+   "suchen": true,
+   "art": "klick",
+   "hinweis": null,
+   "bild": {
+    "rahmen": [
+     -27,
+     -8,
+     54,
+     16
+    ],
+    "datei": "pianoroll_fang.takt.png"
+   }
+  }
+ }
+}

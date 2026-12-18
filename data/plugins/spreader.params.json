@@ -1,0 +1,29 @@
+{
+ "plugin": "Spreader",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 5,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Verbreitern"
+  },
+  {
+   "i": 1,
+   "name": "Stereo-Separation"
+  },
+  {
+   "i": 2,
+   "name": "Tief-Frequenz Bypass"
+  },
+  {
+   "i": 3,
+   "name": "Mono"
+  },
+  {
+   "i": 4,
+   "name": "Aktiviert"
+  }
+ ]
+}

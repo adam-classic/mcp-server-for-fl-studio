@@ -1,0 +1,121 @@
+{
+ "plugin": "Fruity Multiband Compressor",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 28,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Master Lautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Limiter"
+  },
+  {
+   "i": 2,
+   "name": "Filter-Typ"
+  },
+  {
+   "i": 3,
+   "name": "Hochband Status"
+  },
+  {
+   "i": 4,
+   "name": "H Freq"
+  },
+  {
+   "i": 5,
+   "name": "H Ausgang"
+  },
+  {
+   "i": 6,
+   "name": "H Schwellenwert"
+  },
+  {
+   "i": 7,
+   "name": "H Verhältnis"
+  },
+  {
+   "i": 8,
+   "name": "H Attack"
+  },
+  {
+   "i": 9,
+   "name": "H Release"
+  },
+  {
+   "i": 10,
+   "name": "H Knie"
+  },
+  {
+   "i": 11,
+   "name": "Mittelband Status"
+  },
+  {
+   "i": 12,
+   "name": "M Freq H"
+  },
+  {
+   "i": 13,
+   "name": "M Freq L"
+  },
+  {
+   "i": 14,
+   "name": "M Ausgang"
+  },
+  {
+   "i": 15,
+   "name": "M Schwellenwert"
+  },
+  {
+   "i": 16,
+   "name": "M Verhältnis"
+  },
+  {
+   "i": 17,
+   "name": "M Attack"
+  },
+  {
+   "i": 18,
+   "name": "M Release"
+  },
+  {
+   "i": 19,
+   "name": "M Knie"
+  },
+  {
+   "i": 20,
+   "name": "Tiefband Status"
+  },
+  {
+   "i": 21,
+   "name": "L Freq"
+  },
+  {
+   "i": 22,
+   "name": "L Ausgang"
+  },
+  {
+   "i": 23,
+   "name": "L Schwellenwert"
+  },
+  {
+   "i": 24,
+   "name": "L Verhältnis"
+  },
+  {
+   "i": 25,
+   "name": "L Attack"
+  },
+  {
+   "i": 26,
+   "name": "L Release"
+  },
+  {
+   "i": 27,
+   "name": "L Knie"
+  }
+ ]
+}

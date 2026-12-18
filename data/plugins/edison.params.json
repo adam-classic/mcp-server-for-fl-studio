@@ -1,0 +1,21 @@
+{
+ "plugin": "Edison",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 3,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Wiedergabe / Pause"
+  },
+  {
+   "i": 1,
+   "name": "Aufnahme"
+  },
+  {
+   "i": 2,
+   "name": "Live selection"
+  }
+ ]
+}

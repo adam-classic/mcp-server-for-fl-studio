@@ -1,0 +1,57 @@
+{
+ "plugin": "Fruity Squeeze",
+ "art": "effekt",
+ "fl_version": "26.1.3",
+ "anzahl": 12,
+ "ohne_namen": 0,
+ "parameter": [
+  {
+   "i": 0,
+   "name": "Lautstärke"
+  },
+  {
+   "i": 1,
+   "name": "Mix"
+  },
+  {
+   "i": 2,
+   "name": "Steps"
+  },
+  {
+   "i": 3,
+   "name": "Filter"
+  },
+  {
+   "i": 4,
+   "name": "Filter-Typ"
+  },
+  {
+   "i": 5,
+   "name": "Filter Resonanz"
+  },
+  {
+   "i": 6,
+   "name": "Filter Cutoff"
+  },
+  {
+   "i": 7,
+   "name": "Filter Position"
+  },
+  {
+   "i": 8,
+   "name": "Verbindung"
+  },
+  {
+   "i": 9,
+   "name": "Einfluss"
+  },
+  {
+   "i": 10,
+   "name": "Erhalten"
+  },
+  {
+   "i": 11,
+   "name": "Anteil"
+  }
+ ]
+}

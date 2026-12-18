@@ -1,0 +1,3983 @@
+{
+ "quelle": "Bekannte FL-Dialoge, je einmal live aus dem Fensterbild gemessen (fl_fenster ansehen). groesse = [breite, hoehe] des Fensters in Punkten. meldung: rahmen = [x, y, breite, hoehe] der Meldungsfläche in Punkten ab der linken oberen Fensterecke, bild = Referenzbild dieser Fläche in voller Auflösung (PNG unter data/fenster/). Je Knopf: rahmen, bild (wie bei meldung), destruktiv (löscht, verwirft oder überschreibt etwas; nur nach dem Ja des Nutzers), schliesst (Standard true: der Knopf schließt den Dialog). Vor jeder Tabellen-Aktion vergleicht die Route Meldung und betroffenen Knopf Pixel für Pixel mit ihren Referenzbildern (fenster.pixel_gleich); passt es nicht, gilt der Dialog als unbekannt. Je Dialog: art \"hinweis\" = reiner Hinweis, \"ok\" schließt ohne Auswahl; escape_sicher: live gemessen, dass Escape (FLs ui.escape bzw. Escape an FLs pid) abbricht und nichts auswählt; ax_sicher: ebenso für die AX-Schließen-Aktion; nicht_modal: ein nicht modales Fenster, das die Route trotzdem schließen und beklicken darf.",
+ "dialoge": [
+  {
+   "titel": "Halbtöne",
+   "groesse": [
+    210,
+    52
+   ],
+   "geoeffnet_von": "menue.pattern.transponieren",
+   "gemessen": "2026-10-30, FL 26.1.3, Fensterbild hinten (inaktiv) und vorne (aktiv)",
+   "text": "Eingabefeld für die Halbtöne (leer, Schreibmarke), unten links ✓ (übernehmen) und ✗ (abbrechen), Beschriftung „Halbtöne“",
+   "meldung": {
+    "rahmen": [
+     43,
+     33,
+     56,
+     16
+    ],
+    "bild": "halbtoene.meldung.png",
+    "bild_aktiv": "halbtoene.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      26,
+      33,
+      15,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "halbtoene.x.png",
+     "bild_aktiv": "halbtoene.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      5,
+      33,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "halbtoene.ok.png",
+     "bild_aktiv": "halbtoene.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: FLs ui.escape mit FL vorne schloss ohne Auswahl (FL meldete „Halbtöne“ als fokussiertes Formular)"
+  },
+  {
+   "titel": "Pattern 1 Name",
+   "groesse": [
+    260,
+    52
+   ],
+   "geoeffnet_von": "menue.pattern.umbenennen_und_farbe",
+   "gemessen": "2026-10-30, FL 26.1.3, Fensterbild hinten (inaktiv) und vorne (aktiv)",
+   "text": "Textfeld mit dem Pattern-Namen (markiert), unten ▸, ✓ (übernehmen), ✗ (abbrechen), Beschriftung „Pattern 1 Name“, rechts eine Farbfläche",
+   "meldung": {
+    "rahmen": [
+     64,
+     35,
+     88,
+     14
+    ],
+    "bild": "umbenennen.meldung.png",
+    "bild_aktiv": "umbenennen.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      47,
+      35,
+      14,
+      14
+     ],
+     "destruktiv": false,
+     "bild": "umbenennen.x.png",
+     "bild_aktiv": "umbenennen.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      26,
+      35,
+      15,
+      14
+     ],
+     "destruktiv": false,
+     "bild": "umbenennen.ok.png",
+     "bild_aktiv": "umbenennen.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL hinten) schloss ohne Auswahl; Patterns danach unverändert 0. Gemessen, weil der Dialog einmal unten links bei (0, 807) erschien und sein ✗ im Dock-Streifen lag."
+  },
+  {
+   "titel": "Tempo (BPM)",
+   "groesse": [
+    210,
+    52
+   ],
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.wert_eingeben (zuletzt bearbeitet: Tempo)",
+   "gemessen": "2026-10-30, FL 26.1.3, Fensterbild hinten (inaktiv) und vorne (aktiv)",
+   "text": "Textfeld mit dem Wert (140, markiert), unten ✓ (übernehmen) und ✗ (abbrechen), Beschriftung „Tempo (BPM)“",
+   "meldung": {
+    "rahmen": [
+     43,
+     33,
+     76,
+     16
+    ],
+    "bild": "wert.meldung.png",
+    "bild_aktiv": "wert.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      26,
+      33,
+      15,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "wert.x.png",
+     "bild_aktiv": "wert.x.aktiv.png"
+    },
+    "ok": {
+     "rahmen": [
+      5,
+      33,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "wert.ok.png",
+     "bild_aktiv": "wert.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL hinten) schloss ohne Auswahl; Tempo danach unverändert 140. Gemessen, weil der Dialog unten links bei (0, 807) erschien (FL legt Eingabe-Popups an den Zeiger) und sein ✗ im Dock-Streifen lag."
+  },
+  {
+   "titel": "Aufnahme",
+   "groesse": [
+    514,
+    472
+   ],
+   "geoeffnet_von": "transport.record",
+   "gemessen": "2026-10-30, FL 26.1.3, Fensterbild hinten (inaktiv) und vorne (aktiv); FL zeigt das Fenster erst mit 510 x 470 und setzt es nach unter 0,5 s auf 514 x 472",
+   "text": "Frage „Was soll aufgenommen werden?“ mit Anmerkungen, Kästchen „Zukünftig nicht mehr anzeigen“, fünf Auswahl-Knöpfe (Audio Edison, Audio-Clip, Noten und Automation, Alles, Hilfe); oben rechts × (schließen ohne Auswahl). transport.record schaltet die Aufnahme dabei schon scharf.",
+   "meldung": {
+    "rahmen": [
+     90,
+     42,
+     210,
+     20
+    ],
+    "bild": "aufnahme.meldung.png",
+    "bild_aktiv": "aufnahme.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      493,
+      7,
+      15,
+      15
+     ],
+     "destruktiv": false,
+     "bild": "aufnahme.x.png",
+     "bild_aktiv": "aufnahme.x.aktiv.png"
+    },
+    "noten_und_automation": {
+     "rahmen": [
+      148,
+      356,
+      220,
+      29
+     ],
+     "destruktiv": true,
+     "bild": "aufnahme.noten_und_automation.png",
+     "bild_aktiv": "aufnahme.noten_und_automation.aktiv.png",
+     "wahl": "Noten und Automation (B7, Entscheidung 17.11.: Aufnahme erlaubt); schaltet die Aufnahme auf Noten und Automation"
+    }
+   },
+   "escape_sicher": true,
+   "escape_gemessen": "2026-10-30: Escape an FLs pid (FL kurz vorne) schloss ohne Auswahl; isRecording danach 0 (vorher 1)",
+   "knoepfe_gemessen": "2026-11-17, L10 pe Stufe A: Knopf „Noten und Automation“ aus data/fenster/gemessen/aufnahme.voll.aktiv.png (514 × 472, FL vorne); das inaktive Bild der Stufe A war 516 × 474 (FL setzt die Größe nach dem Öffnen), darum beide Referenzen aus dem aktiven Bild: geklickt wird nur mit FL vorne"
+  },
+  {
+   "titel": "Claude Notes",
+   "groesse": [
+    494,
+    166
+   ],
+   "geoeffnet_von": "noten.schreiben und pianoroll.script_starten (Piano-Roll-Skript „Claude Notes“)",
+   "gemessen": "2026-11-16, FL 26.1.3, Fensterbild hinten (inaktiv) und vorne (aktiv); Block N, Messung N2",
+   "text": "Skript-Dialog: oben rechts der Schalter „Preview“ (an), darunter der Text des Skripts, unten „Reset“ und „Regenerate“, rechts „Accept“; kein Abbrechen-Knopf. Laut AX modal. Return übernimmt (gemessen 16.11.: zu nach 0,1 s, ein Verlaufs-Eintrag „Piano Roll Skript“). „Accept“ gilt als destruktiv: Er übernimmt, was das Skript schreibt; die Noten-Route bestätigt selbst mit Return.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      426,
+      126,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "claude_notes.ok.png",
+     "bild_aktiv": "claude_notes.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     34,
+     260,
+     18
+    ],
+    "bild": "claude_notes.meldung.png",
+    "bild_aktiv": "claude_notes.meldung.aktiv.png"
+   },
+   "escape_gemessen": "16.11., 2 Läufe (N.lauf.escape und .wiederholung2, Wegwerf-Kanal, acht Noten „hinzufuegen“): Escape über fenster.schliessen schloss den Dialog, die Vorschau ist zurückgenommen (Pattern-Länge 16 und isPatternDefault 1 wie vorher), es wurde nichts ausgewählt. FL legt dabei trotzdem einen Verlaufs-Eintrag „Piano Roll Skript“ ohne Änderung an."
+  },
+  {
+   "titel": "Randomized Arpeggiator",
+   "groesse": [
+    494,
+    302
+   ],
+   "geoeffnet_von": "pianoroll.script_starten (Piano-Roll-Skript „Randomized Arpeggiator“)",
+   "gemessen": "2026-11-16, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog des FL-Skripts „Arpeggiator“ (Titel „Randomized Arpeggiator“, erschien 3,8 s nach dem Klick), Bedienelemente wie bei ScriptDialog üblich, rechts unten „Accept“. Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      426,
+      262,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "randomized_arpeggiator.ok.png",
+     "bild_aktiv": "randomized_arpeggiator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "randomized_arpeggiator.meldung.png",
+    "bild_aktiv": "randomized_arpeggiator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "16.11., Block N (N2.fremd.Arpeggiator): Skript „Arpeggiator“ über pianoroll.script_starten in einem leeren Pattern gestartet, Dialog über fenster.schliessen mit Escape geschlossen: zu, Pattern-Länge 16 und isPatternDefault 1 wie vorher; FL legt einen leeren Verlaufs-Eintrag „Piano Roll Skript“ an (wie bei „Claude Notes“). Weitere Läufe in Step 16."
+  },
+  {
+   "titel": "Piano Roll - Flamer",
+   "groesse": [
+    198,
+    241
+   ],
+   "geoeffnet_von": "taste.piano_roll_flam",
+   "gemessen": "2026-11-16, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Werkzeug-Dialog „Flamer“ der Piano Roll (Opt+F, taste.piano_roll_flam), 198 × 241, laut AX modal. Gemessen 16.11.: Escape über fenster.schliessen schloss ihn (1 von 1, Länge und isPatternDefault danach wie vorher); etwa 18 s danach stürzte FL ab (EAccessViolation, Zusammenhang offen, Beleg messung_phase45.json „N-b.absturz“). escape_sicher bleibt darum false.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      130,
+      201,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_flamer.ok.png",
+     "bild_aktiv": "piano_roll_flamer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_flamer.meldung.png",
+    "bild_aktiv": "piano_roll_flamer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_flam, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher"
+  },
+  {
+   "titel": "Piano Roll - Arpeggiator",
+   "groesse": [
+    304,
+    331
+   ],
+   "geoeffnet_von": "taste.piano_roll_arpeggiator",
+   "gemessen": "2026-11-16, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Werkzeug-Dialog „Arpeggiator“ der Piano Roll (Opt+A, taste.piano_roll_arpeggiator), 304 × 331, laut AX modal. Gemessen 16.11. 11:07: Escape über fenster.schliessen schloss ihn (1 von 1, Länge und isPatternDefault danach wie vorher); wenige Sekunden später stürzte FL ab, an derselben Stelle wie nach „Piano Roll - Flamer“ (messung_phase45.json „N-b.absturz2“). escape_sicher bleibt false.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      236,
+      291,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_arpeggiator.ok.png",
+     "bild_aktiv": "piano_roll_arpeggiator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_arpeggiator.meldung.png",
+    "bild_aktiv": "piano_roll_arpeggiator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_arpeggiator, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher"
+  },
+  {
+   "titel": "Warnung",
+   "groesse": [
+    542,
+    202
+   ],
+   "geoeffnet_von": "general.dumpScoreLog (Pattern nicht leer)",
+   "gemessen": "2026-11-16 11:48, FL 26.1.3, Fensterbild hinten und vorne; Block N, Gruppe N-d",
+   "text": "Rückfrage von FL nach general.dumpScoreLog, wenn das Pattern nicht leer ist: „Das aktuelle Pattern ist nicht leer. Soll der Eingabelog mit der existierenden Daten zusammengeführt werden, oder sie ersetzen?“ Knöpfe Zusammenführen, Ersetzen (beide destruktiv), Abbrechen (schließt ohne Auswahl). Laut AX modal.",
+   "knoepfe": {
+    "abbrechen": {
+     "rahmen": [
+      446,
+      162,
+      64,
+      22
+     ],
+     "destruktiv": false,
+     "bild": "warnung.abbrechen.png",
+     "bild_aktiv": "warnung.abbrechen.aktiv.png"
+    },
+    "ersetzen": {
+     "rahmen": [
+      330,
+      162,
+      70,
+      22
+     ],
+     "destruktiv": true,
+     "bild": "warnung.ersetzen.png",
+     "bild_aktiv": "warnung.ersetzen.aktiv.png"
+    },
+    "zusammenfuehren": {
+     "rahmen": [
+      212,
+      162,
+      100,
+      22
+     ],
+     "destruktiv": true,
+     "bild": "warnung.zusammenfuehren.png",
+     "bild_aktiv": "warnung.zusammenfuehren.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     95,
+     40,
+     300,
+     18
+    ],
+    "bild": "warnung.meldung.png",
+    "bild_aktiv": "warnung.meldung.aktiv.png"
+   }
+  },
+  {
+   "titel": "Piano Roll - Artikulator",
+   "groesse": [
+    216,
+    258
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_articulate_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      148,
+      218,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_artikulator.ok.png",
+     "bild_aktiv": "piano_roll_artikulator.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_artikulator.meldung.png",
+    "bild_aktiv": "piano_roll_artikulator.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:10, L10 Gruppe nb (taste.piano_roll_open_articulate_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Chopper",
+   "groesse": [
+    282,
+    296
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_chop_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      256,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_chopper.ok.png",
+     "bild_aktiv": "piano_roll_chopper.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_chopper.meldung.png",
+    "bild_aktiv": "piano_roll_chopper.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_chop_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Claw Machine",
+   "groesse": [
+    172,
+    245
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_claw_machine_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      104,
+      205,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_claw_machine.ok.png",
+     "bild_aktiv": "piano_roll_claw_machine.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_claw_machine.meldung.png",
+    "bild_aktiv": "piano_roll_claw_machine.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_claw_machine_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - LFO",
+   "groesse": [
+    214,
+    323
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_lfo_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      146,
+      283,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_lfo.ok.png",
+     "bild_aktiv": "piano_roll_lfo.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_lfo.meldung.png",
+    "bild_aktiv": "piano_roll_lfo.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:11, L10 Gruppe nb (taste.piano_roll_open_lfo_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Limiter / Transposer",
+   "groesse": [
+    432,
+    295
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_limit_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      364,
+      255,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_limiter_transposer.ok.png",
+     "bild_aktiv": "piano_roll_limiter_transposer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_limiter_transposer.meldung.png",
+    "bild_aktiv": "piano_roll_limiter_transposer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:12, L10 Gruppe nb (taste.piano_roll_open_limit_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Randomizer",
+   "groesse": [
+    282,
+    439
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_randomize_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      399,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_randomizer.ok.png",
+     "bild_aktiv": "piano_roll_randomizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_randomizer.meldung.png",
+    "bild_aktiv": "piano_roll_randomizer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:12, L10 Gruppe nb (taste.piano_roll_open_randomize_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Pegel-Skalierung",
+   "groesse": [
+    172,
+    277
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_scale_levels_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      104,
+      237,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_pegel_skalierung.ok.png",
+     "bild_aktiv": "piano_roll_pegel_skalierung.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_pegel_skalierung.meldung.png",
+    "bild_aktiv": "piano_roll_pegel_skalierung.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_scale_levels_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Partitur spiegeln",
+   "groesse": [
+    162,
+    160
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_score_flipper_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      94,
+      120,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_partitur_spiegeln.ok.png",
+     "bild_aktiv": "piano_roll_partitur_spiegeln.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_partitur_spiegeln.meldung.png",
+    "bild_aktiv": "piano_roll_partitur_spiegeln.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_score_flipper_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Strumizer",
+   "groesse": [
+    312,
+    219
+   ],
+   "geoeffnet_von": "taste.piano_roll_open_strum_tool",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      244,
+      179,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_strumizer.ok.png",
+     "bild_aktiv": "piano_roll_strumizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_strumizer.meldung.png",
+    "bild_aktiv": "piano_roll_strumizer.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:13, L10 Gruppe nb (taste.piano_roll_open_strum_tool, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Taktart ändern",
+   "groesse": [
+    156,
+    143
+   ],
+   "geoeffnet_von": "taste.piano_roll_set_a_time_signature",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe nb (Bilder abnahme-bilder/block_n/l10_nb_piano_roll_set_a_time_signature_*.png), nach dem Abbruch neu eingetragen",
+   "text": "Taktart-Dialog der Piano Roll (Opt+Shift+T): Felder „Zähler“ und „Nenner“, Knopf „Bestätigen“ (Fläche ok, übernimmt: destruktiv), × oben rechts; keine Meldung, als Meldung dient die Titelzeile (8, 4, 140, 18; 150 lag außerhalb des 156 breiten Fensters). Laut AX modal.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      88,
+      103,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "taktart_ndern.ok.png",
+     "bild_aktiv": "taktart_ndern.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     140,
+     18
+    ],
+    "bild": "taktart_ndern.meldung.png",
+    "bild_aktiv": "taktart_ndern.meldung.aktiv.png"
+   },
+   "escape_gemessen": "2026-11-17 12:40, L10 Gruppe nb (taste.piano_roll_set_a_time_signature, 3 Läufe, Sammel-Ja 2026-11-17): Escape über fenster.schliessen schloss den Dialog ohne Auswahl, danach Menüleiste gelesen, kein Absturz, Noten wie vorher",
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild"
+  },
+  {
+   "titel": "Piano Roll - Quantizer",
+   "groesse": [
+    282,
+    309
+   ],
+   "geoeffnet_von": "taste.piano_roll_quantize",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; Block N, Step 16",
+   "text": "Skript-Dialog von FL (wie „Claude Notes“: Preview, Reset, Regenerate, Accept). Laut AX modal. „Accept“ gilt als destruktiv.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      214,
+      269,
+      60,
+      20
+     ],
+     "destruktiv": true,
+     "bild": "piano_roll_quantizer.ok.png",
+     "bild_aktiv": "piano_roll_quantizer.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "piano_roll_quantizer.meldung.png",
+    "bild_aktiv": "piano_roll_quantizer.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): meldung/bild",
+   "escape_gemessen": "2026-12-15, FL 26.2.2.5735 deutsch, 4 Läufe (2 aus dem Hintergrund): Escape mit FL vorne schloss ohne Auswahl, danach Menüleiste gelesen, kein Absturz; bei 3 Läufen Noten und Verlauf verglichen: wie vorher"
+  },
+  {
+   "titel": "Einstellungen - Audiogeräte / Mixer",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_audioger_te_mixer.x.png",
+     "bild_aktiv": "einstellungen_audioger_te_mixer.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_audioger_te_mixer.meldung.png",
+    "bild_aktiv": "einstellungen_audioger_te_mixer.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737"
+  },
+  {
+   "titel": "Einstellungen - System / Verschiedenes",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_system_verschiedenes.x.png",
+     "bild_aktiv": "einstellungen_system_verschiedenes.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_system_verschiedenes.meldung.png",
+    "bild_aktiv": "einstellungen_system_verschiedenes.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - Dateien & Ordner",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_dateien_ordner.x.png",
+     "bild_aktiv": "einstellungen_dateien_ordner.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_dateien_ordner.meldung.png",
+    "bild_aktiv": "einstellungen_dateien_ordner.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - Optik und Haptik",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_optik_und_haptik.x.png",
+     "bild_aktiv": "einstellungen_optik_und_haptik.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_optik_und_haptik.meldung.png",
+    "bild_aktiv": "einstellungen_optik_und_haptik.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - Aktuelles Projekt",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_aktuelles_projekt.x.png",
+     "bild_aktiv": "einstellungen_aktuelles_projekt.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_aktuelles_projekt.meldung.png",
+    "bild_aktiv": "einstellungen_aktuelles_projekt.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - Debugging-Log",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_debugging_log.x.png",
+     "bild_aktiv": "einstellungen_debugging_log.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_debugging_log.meldung.png",
+    "bild_aktiv": "einstellungen_debugging_log.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - Projekt-Informationen",
+   "groesse": [
+    668,
+    737
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_projekt_informationen.x.png",
+     "bild_aktiv": "einstellungen_projekt_informationen.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_projekt_informationen.meldung.png",
+    "bild_aktiv": "einstellungen_projekt_informationen.meldung.aktiv.png"
+   },
+   "nachgemessen": "2026-12-15, FL 26.2.2.5735 (hinten: eine andere App vorne): Höhe 850 -> 737, meldung/bild"
+  },
+  {
+   "titel": "Einstellungen - MIDI-Ein- / Ausgangsgeräte",
+   "groesse": [
+    668,
+    850
+   ],
+   "geoeffnet_von": "Optionen (L10 e8)",
+   "nicht_modal": true,
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe e8",
+   "text": "Einstellungsfenster (Optionen), laut AX nicht modal; Reiter wechseln über die Menüpunkte unter „Optionen“ im selben Fenster. Geschlossen wird über das X oben rechts (Kette 7, 17.11.).",
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      644,
+      6,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "einstellungen_midi_ein_ausgangsger_te.x.png",
+     "bild_aktiv": "einstellungen_midi_ein_ausgangsger_te.x.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     300,
+     18
+    ],
+    "bild": "einstellungen_midi_ein_ausgangsger_te.meldung.png",
+    "bild_aktiv": "einstellungen_midi_ein_ausgangsger_te.meldung.aktiv.png"
+   }
+  },
+  {
+   "titel": "Python message",
+   "groesse": [
+    360,
+    182
+   ],
+   "art": "hinweis",
+   "geoeffnet_von": "Utils.ShowMessage eines Piano-Roll-Skripts (Test-Skript „Claude Probe“, L10 pf)",
+   "gemessen": "2026-11-17, FL 26.1.3, Fensterbild hinten und vorne; L10 Gruppe pf, Stufe A (data/fenster/gemessen/pf_hinweis*.png)",
+   "text": "Reiner Hinweis eines Skripts (Utils.ShowMessage): Häkchen-Symbol, Text, Knopf „Ok (O)“, × oben rechts. Laut AX modal, ohne AX-Knöpfe. „OK“ schließt ihn, nichts geändert.",
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      286,
+      141,
+      60,
+      28
+     ],
+     "destruktiv": false,
+     "bild": "python_message.ok.png",
+     "bild_aktiv": "python_message.ok.aktiv.png"
+    }
+   },
+   "escape_sicher": false,
+   "meldung": {
+    "rahmen": [
+     90,
+     40,
+     260,
+     22
+    ],
+    "bild": "python_message.meldung.png",
+    "bild_aktiv": "python_message.meldung.aktiv.png"
+   }
+  },
+  {
+   "titel": "Welcome to FL Studio",
+   "groesse": [
+    874,
+    573
+   ],
+   "geoeffnet_von": "FL-Start (nach jedem Neustart, auch mit Projektdatei; nach dem ersten Start einer neuen Version auch versteckt auf einem anderen Schreibtisch); menue.ansicht.willkommen_in_fl_studio",
+   "gemessen": "2026-11-21, FL 26.1.7.5421, Fensterbild hinten (inaktiv, Claude-App vorne) und vorne (aktiv); T18 phase-7, Rezept FL-Neustart (docs/update-rezepte.md)",
+   "text": "Startfenster „Welcome to FL Studio“, laut AX modal und im Fokus; sperrt die Brücke, bis es zu ist. Links „Starte ein neues Projekt“ (Vorlagen), rechts News und „Letzte Projekte“ (darin auch das Original in testdata/: nie anklicken), unten „Zukünftig nicht mehr anzeigen“ (Einstellung: nie anklicken). Geschlossen wird über das × oben rechts (live 21.11. mit fenster.klicken an 860, 15: zu, danach „Claude Test - FL Studio 2026“ mit Verlauf 1/1). Escape gemessen 21.11. (escape_gemessen); im anderen Theme gilt theme_frei.",
+   "meldung": {
+    "rahmen": [
+     8,
+     4,
+     150,
+     18
+    ],
+    "bild": "willkommen.meldung.png",
+    "bild_aktiv": "willkommen.meldung.aktiv.png"
+   },
+   "knoepfe": {
+    "x": {
+     "rahmen": [
+      852,
+      7,
+      16,
+      16
+     ],
+     "destruktiv": false,
+     "bild": "willkommen.x.png",
+     "bild_aktiv": "willkommen.x.aktiv.png"
+    }
+   },
+   "escape_sicher": true,
+   "theme_frei": true,
+   "escape_gemessen": "2026-11-21, FL 26.1.7.5421 (phase-7, Theme-Endtest Mac): einmal Escape an FLs pid mit FL vorne schloss „Welcome to FL Studio“ ohne Auswahl, danach „Claude Test“ mit Verlauf 1/1; im bisherigen Theme (über Ansicht › Willkommen geöffnet) und zweimal nach einem FL-Start im anderen Theme, dessen eingefärbte Titelzeile nicht mehr zum Referenzbild passt (darum theme_frei: AX-Titel, Größe, modal). AX bietet dort nur AXRaise, keinen Schließknopf. Belege: side-session-notes …/Endtest-Theme-Mac/b_c/w_probe.json, b_c2/c1_willkommen.json, d_nur_theme/d3_willkommen.json."
+  },
+  {
+   "titel": "Bestätigen|",
+   "groesse": [
+    402,
+    228
+   ],
+   "geoeffnet_von": "menue.pattern.loeschen (das Pattern steht im Arrangement)",
+   "gemessen": "2026-12-18, FL 26.2.2, Fensterbild hinten und vorne; Live-Test-Fixes, Fixliste G (Ok ohne Ja gesperrt, schliessen und abbrechen live geprüft)",
+   "text": "Rückfrage von FL nach Pattern › Löschen, wenn das Pattern im Arrangement steht: „Das ausgewählte Pattern wird gelöscht. Dieses Pattern wird in einem Arrangement verwendet.“ Knöpfe Ok (löscht, destruktiv) und Abbrechen (schließt ohne Auswahl); der Haken „Remember my choice“ wird nie angeklickt. Laut AX modal.",
+   "escape_sicher": false,
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      218,
+      189,
+      76,
+      22
+     ],
+     "destruktiv": true,
+     "bild": "bestaetigen_pattern_loeschen.ok.png",
+     "bild_aktiv": "bestaetigen_pattern_loeschen.ok.aktiv.png"
+    },
+    "abbrechen": {
+     "rahmen": [
+      309,
+      189,
+      78,
+      22
+     ],
+     "destruktiv": false,
+     "bild": "bestaetigen_pattern_loeschen.abbrechen.png",
+     "bild_aktiv": "bestaetigen_pattern_loeschen.abbrechen.aktiv.png"
+    }
+   },
+   "meldung": {
+    "rahmen": [
+     95,
+     42,
+     290,
+     44
+    ],
+    "bild": "bestaetigen_pattern_loeschen.meldung.png",
+    "bild_aktiv": "bestaetigen_pattern_loeschen.meldung.aktiv.png"
+   }
+  },
+  {
+   "titel": "Filtergruppenname",
+   "groesse": [
+    210,
+    52
+   ],
+   "geoeffnet_von": "taste.channel_rack_group_selected_channels (Opt+G im Channel Rack)",
+   "gemessen": "2026-12-18, FL 26.2.2, Fensterbild hinten und vorne; Live-Test-Fixes, Fixliste A (tippen „Drums“ live: Gruppe entstand, FL zeigt Gruppennamen klein; Großbuchstaben kommen im Feld an, Versuch „AbCd“)",
+   "text": "Namensfeld für eine neue Filtergruppe des Channel Racks (Textfeld, Return übernimmt). eingabe: fl_fenster tippen schreibt den Namen und übernimmt ihn mit Return.",
+   "eingabe": true,
+   "escape_sicher": false,
+   "knoepfe": {
+    "ok": {
+     "rahmen": [
+      6,
+      33,
+      14,
+      15
+     ],
+     "destruktiv": false,
+     "bild": "filtergruppenname.ok.png",
+     "bild_aktiv": "filtergruppenname.ok.aktiv.png"
+    },
+    "x": {
+     "rahmen": [
+      26,
+      33,
+      14,
+      15
+     ],
+     "destruktiv": false,
+     "bild": "filtergruppenname.x.png",
+     "bild_aktiv": "filtergruppenname.x.aktiv.png"
+    }
+   },
+   "meldung": {
+    "rahmen": [
+     45,
+     33,
+     104,
+     16
+    ],
+    "bild": "filtergruppenname.meldung.png",
+    "bild_aktiv": "filtergruppenname.meldung.aktiv.png"
+   }
+  }
+ ],
+ "gemessen": [
+  {
+   "geoeffnet_von": "menue.ansicht.benachrichtigungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:52:47",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.55
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.downloads",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:52:55",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.93
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.hintergrund.hintergrundfarbe_festlegen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:05:58",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Farbauswahl“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21043 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.339,
+   "titel": "Farbauswahl",
+   "groesse": [
+    349.0,
+    538.0
+   ],
+   "rahmen": [
+    542.0,
+    357.0,
+    349.0,
+    538.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.hintergrund.hintergrundfarbe_festlegen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 4.86
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.news",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:07",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.65
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.plugin_leistungsanzeige",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:52:29",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.884,
+   "titel": "Plugin-Leistungsanzeige",
+   "groesse": [
+    516.0,
+    280.0
+   ],
+   "rahmen": [
+    85.0,
+    57.0,
+    516.0,
+    280.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.plugin_leistungsanzeige.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.006,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 5.35
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.project_picker",
+   "route": "menubar",
+   "art": "overlay",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:24:34",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.922,
+   "titel": "",
+   "groesse": [
+    1440.0,
+    900.0
+   ],
+   "rahmen": [
+    0.0,
+    0.0,
+    1440.0,
+    900.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.project_picker.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.014,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "hinweis": "Overlay ohne Titel: schließt live mit Escape an FL (Block 5, 2026-10-31)",
+   "dauer_s": 9.0
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.skript_ausgabe",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:19",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.83,
+   "titel": "Skript Ausgabe",
+   "groesse": [
+    630.0,
+    680.0
+   ],
+   "rahmen": [
+    405.0,
+    86.0,
+    630.0,
+    680.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.skript_ausgabe.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.59
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.tempo_tapper",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:28",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.735,
+   "titel": "Tempo-Tapper",
+   "groesse": [
+    156.0,
+    296.0
+   ],
+   "rahmen": [
+    642.0,
+    302.0,
+    156.0,
+    296.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.tempo_tapper.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.007,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 25
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": false,
+   "dauer_s": 9.97
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.touch_controller",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:38",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.764,
+   "titel": "Touch Tastatur",
+   "groesse": [
+    495.0,
+    388.0
+   ],
+   "rahmen": [
+    0.0,
+    30.0,
+    495.0,
+    388.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.ansicht.touch_controller.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.008,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 25
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 25
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.42
+  },
+  {
+   "geoeffnet_von": "menue.ansicht.willkommen_in_fl_studio",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:48",
+   "status": "nicht_pruefbar",
+   "grund": "ausgelassen: das Fenster blockierte Menüs und Skript (live 2026-11-01, Logbuch 11:20); nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.datei.exportieren.flac_datei",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:28:37",
+   "status": "blockiert",
+   "grund": "Unerwartete Frage nach dem Abbrechen: Fenster „Bestätigen|“ (21574, 332 x 182, modal, AX ohne Elemente), im Bild „nderungen an Claude Test.flp speichern?“ (erster Buchstabe im Bild abgeschnitten) mit den Knöpfen „Ja (Y)“, „Nein (N)“, „Abbrechen (C)“. Nichts gedrückt, offen gelassen.",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 2.666,
+   "titel": "Sichern",
+   "groesse": [
+    370.0,
+    273.0
+   ],
+   "rahmen": [
+    535.0,
+    160.0,
+    370.0,
+    273.0
+   ],
+   "modal": true,
+   "hauptfenster": true,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [
+    {
+     "rolle": "AXSplitGroup",
+     "titel": "",
+     "wert": ""
+    },
+    {
+     "rolle": "AXStaticText",
+     "titel": "",
+     "wert": "Sichern"
+    },
+    {
+     "rolle": "AXSplitter",
+     "titel": "",
+     "wert": "-1.0"
+    },
+    {
+     "rolle": "AXStaticText",
+     "titel": "",
+     "wert": "Where:"
+    },
+    {
+     "rolle": "AXPopUpButton",
+     "titel": "Where:",
+     "wert": "testprojekt"
+    },
+    {
+     "rolle": "AXDisclosureTriangle",
+     "titel": "",
+     "wert": ""
+    },
+    {
+     "rolle": "AXStaticText",
+     "titel": "",
+     "wert": "Save As:"
+    },
+    {
+     "rolle": "AXTextField",
+     "titel": "",
+     "wert": "Claude Test"
+    },
+    {
+     "rolle": "AXStaticText",
+     "titel": "",
+     "wert": "Tags:"
+    },
+    {
+     "rolle": "AXTextField",
+     "titel": "",
+     "wert": ""
+    },
+    {
+     "rolle": "AXStaticText",
+     "titel": "",
+     "wert": "File Format:"
+    },
+    {
+     "rolle": "AXPopUpButton",
+     "titel": "",
+     "wert": "FLAC audio file (.flac)"
+    },
+    {
+     "rolle": "AXButton",
+     "titel": "Cancel",
+     "wert": ""
+    },
+    {
+     "rolle": "AXButton",
+     "titel": "Save",
+     "wert": ""
+    }
+   ],
+   "abdruck": {
+    "bild": "gemessen/menue.datei.exportieren.flac_datei.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax_knopf:Cancel"
+   ],
+   "geschlossen_mit": "ax_knopf:Cancel",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 42
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 42
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": false,
+   "dauer_s": 6.69,
+   "folgedialog": {
+    "titel": "Bestätigen|",
+    "id": 21574,
+    "groesse": [
+     332,
+     182
+    ],
+    "modal": true,
+    "bild": "gemessen/unerwartet.nach_flac_abbrechen.png"
+   }
+  },
+  {
+   "geoeffnet_von": "menue.hilfe.ueber",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:05",
+   "status": "nicht_pruefbar",
+   "grund": "nicht prüfbar: „Über“ holt das versteckte Einstellungsfenster auf dem Reiter „Über“ nach vorne und öffnet ein bewegtes Logo-Fenster ohne Titel (live 2026-11-01 12:06); beide bieten per AX nur AXRaise, kein Schließen; nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.hilfe.was_ist_neu",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:48",
+   "status": "nicht_pruefbar",
+   "grund": "ausgelassen: öffnet laut Handbuch eine Textdatei außerhalb von FL; nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.alle_installierten_plugins_durchsuchen",
+   "route": "menubar",
+   "art": "overlay",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:18:06",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 3
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 3
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 13.23
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.effekt.weitere_plugins",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:06:17",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Select effect plugin“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21045 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.362,
+   "titel": "Select effect plugin",
+   "groesse": [
+    500.0,
+    764.0
+   ],
+   "rahmen": [
+    268.0,
+    79.0,
+    500.0,
+    764.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.hinzufuegen.effekt.weitere_plugins.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.22
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.fl_cloud_plugins_verwalten",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:05",
+   "status": "nicht_pruefbar",
+   "grund": "nicht prüfbar: startet ein externes Programm, das danach nie beendet wird; Öffnen am 01.11. einmal belegt; nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.pattern",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:18:57",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21445 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.406,
+   "titel": "Pattern 3 Name",
+   "groesse": [
+    260.0,
+    52.0
+   ],
+   "rahmen": [
+    398.0,
+    807.0,
+    260.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.hinzufuegen.pattern.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 42
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 42
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 7.24
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.plugin_datenbank_durchsuchen",
+   "route": "menubar",
+   "art": "overlay",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:18:20",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 3
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 3
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.78
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.plugin_picker",
+   "route": "menubar",
+   "art": "overlay",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:25:09",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 1.203,
+   "titel": "",
+   "groesse": [
+    1440.0,
+    900.0
+   ],
+   "rahmen": [
+    0.0,
+    0.0,
+    1440.0,
+    900.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 3,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.hinzufuegen.plugin_picker.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.011,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "hinweis": "Overlay ohne Titel: schließt live mit Escape an FL (Block 5, 2026-10-31)",
+   "dauer_s": 9.18
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.presets_durchsuchen",
+   "route": "menubar",
+   "art": "overlay",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:18:31",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 3
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 3
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.87
+  },
+  {
+   "geoeffnet_von": "menue.hinzufuegen.weitere_plugins",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:06:42",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Select generator plugin“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21053 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.463,
+   "titel": "Select generator plugin",
+   "groesse": [
+    500.0,
+    764.0
+   ],
+   "rahmen": [
+    268.0,
+    79.0,
+    500.0,
+    764.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.hinzufuegen.weitere_plugins.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.007,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.29
+  },
+  {
+   "geoeffnet_von": "menue.optionen.allgemeine_einstellungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:53:48",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.762,
+   "titel": "Einstellungen - System / Verschiedenes",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.allgemeine_einstellungen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 25
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 25
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 9.83
+  },
+  {
+   "geoeffnet_von": "menue.optionen.allgemeine_projekt_einstellungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:15:46",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.803,
+   "titel": "Einstellungen - Aktuelles Projekt",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.allgemeine_projekt_einstellungen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.004,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 84
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 84
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.27
+  },
+  {
+   "geoeffnet_von": "menue.optionen.audio_einstellungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:14:59",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.867,
+   "titel": "Einstellungen - Audiogeräte / Mixer",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.audio_einstellungen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 84
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 84
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 5.91
+  },
+  {
+   "geoeffnet_von": "menue.optionen.datei_einstellungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:15:05",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.792,
+   "titel": "Einstellungen - Dateien & Ordner",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.datei_einstellungen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 84
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 84
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.51
+  },
+  {
+   "geoeffnet_von": "menue.optionen.debugging_log",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:15:14",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.779,
+   "titel": "Einstellungen - Debugging-Log",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.debugging_log.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 84
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 84
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.08
+  },
+  {
+   "geoeffnet_von": "menue.optionen.theme_einstellungen",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:15:24",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": 0.827,
+   "titel": "Einstellungen - Optik und Haptik",
+   "groesse": [
+    668.0,
+    850.0
+   ],
+   "rahmen": [
+    386.0,
+    30.0,
+    668.0,
+    850.0
+   ],
+   "modal": false,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.optionen.theme_einstellungen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "ax:AXClose",
+    "ax:AXCloseButton",
+    "escape_vorne"
+   ],
+   "geschlossen_mit": "escape_vorne",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 84
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 84
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.28
+  },
+  {
+   "geoeffnet_von": "menue.pattern.ausgewaehlte_entgruppieren",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:05",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 64,
+     "pos": 92
+    },
+    "nachher": {
+     "anzahl": 64,
+     "pos": 92
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.23
+  },
+  {
+   "geoeffnet_von": "menue.pattern.einen_einfuegen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:22:21",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Pattern 2 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21486 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.403,
+   "titel": "Pattern 2 Name",
+   "groesse": [
+    260.0,
+    52.0
+   ],
+   "rahmen": [
+    398.0,
+    807.0,
+    260.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.einen_einfuegen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 42
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 42
+    }
+   },
+   "fingerabdruck_gleich": false,
+   "ohne_auswahl": false,
+   "hinweis": "fügt beim Druck ein leeres Muster ein; Escape im Namensdialog nimmt es nicht zurück (live 2026-11-01 23:19), FLs Verlauf führt es nicht",
+   "abweichungen": [
+    "patterns[1].name"
+   ],
+   "dauer_s": 7.28
+  },
+  {
+   "geoeffnet_von": "menue.pattern.erstes_leeres_finden",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:23:15",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21526 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.39,
+   "titel": "Pattern 3 Name",
+   "groesse": [
+    260.0,
+    52.0
+   ],
+   "rahmen": [
+    398.0,
+    807.0,
+    260.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.erstes_leeres_finden.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.011,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 42
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 42
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 7.25
+  },
+  {
+   "geoeffnet_von": "menue.pattern.farbe_aendern",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:07:06",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Farbauswahl“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21054 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.415,
+   "titel": "Farbauswahl",
+   "groesse": [
+    349.0,
+    538.0
+   ],
+   "rahmen": [
+    542.0,
+    357.0,
+    349.0,
+    538.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.farbe_aendern.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.01,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.46
+  },
+  {
+   "geoeffnet_von": "menue.pattern.gruppe_umbenennen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:16",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 64,
+     "pos": 92
+    },
+    "nachher": {
+     "anzahl": 64,
+     "pos": 92
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 14.76
+  },
+  {
+   "geoeffnet_von": "menue.pattern.gruppenauswahl",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:07:31",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Patterngruppenname“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21055 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.443,
+   "titel": "Patterngruppenname",
+   "groesse": [
+    210.0,
+    52.0
+   ],
+   "rahmen": [
+    382.0,
+    578.0,
+    210.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.gruppenauswahl.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.008,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 8.19
+  },
+  {
+   "geoeffnet_von": "menue.pattern.naechstes_leeres_finden",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:23:22",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Pattern 3 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21527 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.407,
+   "titel": "Pattern 3 Name",
+   "groesse": [
+    260.0,
+    52.0
+   ],
+   "rahmen": [
+    398.0,
+    807.0,
+    260.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.naechstes_leeres_finden.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 42
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 42
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 11.41
+  },
+  {
+   "geoeffnet_von": "menue.pattern.taktart_festlegen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:18:49",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Taktart ändern“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21057 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.407,
+   "titel": "Taktart ändern",
+   "groesse": [
+    156.0,
+    143.0
+   ],
+   "rahmen": [
+    642.0,
+    379.0,
+    156.0,
+    143.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.taktart_festlegen.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.011,
+   "oeffnet_zusaetzlich": [
+    "Piano Roll"
+   ],
+   "hinweis": "öffnet zusätzlich: Piano Roll",
+   "fokus_zurueck": {
+    "fenster": "Mixer",
+    "weg": "direkt",
+    "ok": true
+   },
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 13.29
+  },
+  {
+   "geoeffnet_von": "menue.pattern.transponieren",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:19:03",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Halbtöne“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21058 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.406,
+   "titel": "Halbtöne",
+   "groesse": [
+    210.0,
+    52.0
+   ],
+   "rahmen": [
+    382.0,
+    578.0,
+    210.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.transponieren.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.014,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 9.81
+  },
+  {
+   "geoeffnet_von": "menue.pattern.umbenennen_und_farbe",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:19:13",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Pattern 1 Name“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21059 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.414,
+   "titel": "Pattern 1 Name",
+   "groesse": [
+    260.0,
+    52.0
+   ],
+   "rahmen": [
+    332.0,
+    578.0,
+    260.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.pattern.umbenennen_und_farbe.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.019,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 9.96
+  },
+  {
+   "geoeffnet_von": "menue.tools.browser_finden",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:31",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 64,
+     "pos": 92
+    },
+    "nachher": {
+     "anzahl": 64,
+     "pos": 92
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 14.44
+  },
+  {
+   "geoeffnet_von": "menue.tools.chord_progression_tool",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:19:39",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Piano roll – Akkordfolge erzeugen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21060 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.399,
+   "titel": "Piano roll – Akkordfolge erzeugen",
+   "groesse": [
+    714.0,
+    461.0
+   ],
+   "rahmen": [
+    363.0,
+    220.0,
+    714.0,
+    461.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.chord_progression_tool.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.013,
+   "oeffnet_zusaetzlich": [
+    "Piano Roll"
+   ],
+   "hinweis": "öffnet zusätzlich: Piano Roll",
+   "fokus_zurueck": null,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 13.22
+  },
+  {
+   "geoeffnet_von": "menue.tools.control_creator",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T20:27:05",
+   "status": "nicht_pruefbar",
+   "grund": "nicht prüfbar: startet ein externes Programm, das danach nie beendet wird; Öffnen am 01.11. einmal belegt; nichts gedrückt"
+  },
+  {
+   "geoeffnet_von": "menue.tools.remix_a_song",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T12:19:52",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Remix“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21061 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.417,
+   "titel": "Remix",
+   "groesse": [
+    304.0,
+    286.0
+   ],
+   "rahmen": [
+    568.0,
+    307.0,
+    304.0,
+    286.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.remix_a_song.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.012,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 75,
+     "pos": 80
+    },
+    "nachher": {
+     "anzahl": 75,
+     "pos": 80
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 9.91
+  },
+  {
+   "geoeffnet_von": "menue.tools.riff_machine",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:46",
+   "status": "nicht_pruefbar",
+   "grund": "ausgelassen: legt beim Öffnen einen Kanal an und startet die Wiedergabe (live 2026-11-01 12:20; Handbuch: aus dem Tools-Menü „auto-create a channel“); nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.einstellen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:46",
+   "status": "nicht_pruefbar",
+   "grund": "nicht prüfbar: öffnet ein Drehregler-Panel ohne AX-Schließen (live 2026-11-01 12:32); nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.events_bearbeiten",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:56:51",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 27
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 27
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 14.4
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.events_in_neuem_fenster_bearbeiten",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:57:05",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: fehler",
+   "ausfuehren": {
+    "status": "fehler",
+    "hinweis": "Menüpunkt „Tools (T) › Vorletzte Bearbeitung › Events in neuem Fenster bearbeiten“ ist in FL gerade nicht verfügbar. (0 von 1 Schritten ausgeführt)"
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 32
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 32
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 14.5
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.globale_verbindung_ueberschreiben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:58:27",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21299 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.388,
+   "titel": "Globale Linkeinstellungen",
+   "groesse": [
+    270.0,
+    307.0
+   ],
+   "rahmen": [
+    585.0,
+    297.0,
+    270.0,
+    307.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.vorletzte_bearbeitung.globale_verbindung_ueberschreiben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 45
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 45
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 7.66
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.mit_controller_verlinken",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:58:35",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Fernsteuerungs-Einstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21300 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.39,
+   "titel": "Fernsteuerungs-Einstellungen",
+   "groesse": [
+    270.0,
+    373.0
+   ],
+   "rahmen": [
+    585.0,
+    264.0,
+    270.0,
+    373.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.vorletzte_bearbeitung.mit_controller_verlinken.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 50
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 50
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.9
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.voruebergehenden_link_ueberschreiben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:58:46",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21301 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.385,
+   "titel": "Globale Linkeinstellungen",
+   "groesse": [
+    270.0,
+    307.0
+   ],
+   "rahmen": [
+    585.0,
+    297.0,
+    270.0,
+    307.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.vorletzte_bearbeitung.voruebergehenden_link_ueberschreiben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 55
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 55
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.84
+  },
+  {
+   "geoeffnet_von": "menue.tools.vorletzte_bearbeitung.wert_eingeben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:46",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Wert für Insert 5 - Lautstärke“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21443 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.391,
+   "titel": "Wert für Insert 5 - Lautstärke",
+   "groesse": [
+    252.0,
+    52.0
+   ],
+   "rahmen": [
+    406.0,
+    807.0,
+    252.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.vorletzte_bearbeitung.wert_eingeben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 66,
+     "pos": 94
+    },
+    "nachher": {
+     "anzahl": 67,
+     "pos": 95
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": false,
+   "dauer_s": 11.02
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.einstellen",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:57",
+   "status": "nicht_pruefbar",
+   "grund": "nicht prüfbar: öffnet ein Drehregler-Panel ohne AX-Schließen (live 2026-11-01 12:32); nichts gedrückt",
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.events_bearbeiten",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:57:20",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: ok",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": ""
+   },
+   "erschienen_s": null,
+   "ping_s": 0.002,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 36
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 36
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 13.05
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.events_in_neuem_fenster_bearbeiten",
+   "route": "menubar",
+   "art": "fenster",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:57:33",
+   "status": "nicht_pruefbar",
+   "grund": "kein neues FL-Fenster innerhalb von 5 s (Window Server und AX); Ausführer: fehler",
+   "ausfuehren": {
+    "status": "fehler",
+    "hinweis": "Menüpunkt „Tools (T) › Zuletzt bearbeitet › Events in neuem Fenster bearbeiten“ ist in FL gerade nicht verfügbar. (0 von 1 Schritten ausgeführt)"
+   },
+   "erschienen_s": null,
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 40
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 40
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 13.01
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.globale_verbindung_ueberschreiben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:59:08",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21303 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.39,
+   "titel": "Globale Linkeinstellungen",
+   "groesse": [
+    270.0,
+    307.0
+   ],
+   "rahmen": [
+    585.0,
+    297.0,
+    270.0,
+    307.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.zuletzt_bearbeitet.globale_verbindung_ueberschreiben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.014,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 65
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 65
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 9.65
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.mit_controller_verlinken",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:59:18",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Fernsteuerungs-Einstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21304 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.384,
+   "titel": "Fernsteuerungs-Einstellungen",
+   "groesse": [
+    270.0,
+    373.0
+   ],
+   "rahmen": [
+    585.0,
+    264.0,
+    270.0,
+    373.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.zuletzt_bearbeitet.mit_controller_verlinken.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 69
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 69
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.91
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.voruebergehenden_link_ueberschreiben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:59:29",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Globale Linkeinstellungen“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21305 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.386,
+   "titel": "Globale Linkeinstellungen",
+   "groesse": [
+    270.0,
+    307.0
+   ],
+   "rahmen": [
+    585.0,
+    297.0,
+    270.0,
+    307.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.zuletzt_bearbeitet.voruebergehenden_link_ueberschreiben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 73
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 73
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 10.7
+  },
+  {
+   "geoeffnet_von": "menue.tools.zuletzt_bearbeitet.wert_eingeben",
+   "route": "menubar",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T23:17:57",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Wert für Insert 5 - Lautstärke“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21444 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.391,
+   "titel": "Wert für Insert 5 - Lautstärke",
+   "groesse": [
+    252.0,
+    52.0
+   ],
+   "rahmen": [
+    406.0,
+    807.0,
+    252.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 0,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/menue.tools.zuletzt_bearbeitet.wert_eingeben.png",
+    "aktiv": false
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.003,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 71,
+     "pos": 99
+    },
+    "nachher": {
+     "anzahl": 72,
+     "pos": 0
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": false,
+   "dauer_s": 9.63
+  },
+  {
+   "geoeffnet_von": "taste.channel_rack_group_selected_channels",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-05",
+   "zeit": "2026-11-05T00:54:39",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Filtergruppenname“ (Fenstertitel aus FL, nur Daten), fl_fenster id 24676 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.426,
+   "titel": "Filtergruppenname",
+   "groesse": [
+    210.0,
+    52.0
+   ],
+   "rahmen": [
+    423.0,
+    708.0,
+    210.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 8,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/taste.channel_rack_group_selected_channels.png",
+    "aktiv": true
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.001,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 69,
+     "pos": 90
+    },
+    "nachher": {
+     "anzahl": 69,
+     "pos": 90
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 5.35
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_arpeggiator",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_flam",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_articulate_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_chop_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_claw_machine_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_lfo_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_limit_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_randomize_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_scale_levels_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_score_flipper_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:26:59",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_open_strum_tool",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:27:00",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.piano_roll_set_a_time_signature",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:27:00",
+   "status": "wartet_auf_phase",
+   "grund": "Phase 4 (Piano Roll, Fokus-Weg)",
+   "phase": 4,
+   "dauer_s": 0.0
+  },
+  {
+   "geoeffnet_von": "taste.playlist_add_time_marker",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:33:20",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Markername“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21276 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.564,
+   "titel": "Markername",
+   "groesse": [
+    210.0,
+    52.0
+   ],
+   "rahmen": [
+    378.0,
+    714.0,
+    210.0,
+    52.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 8,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/taste.playlist_add_time_marker.png",
+    "aktiv": true
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.01,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 6.36
+  },
+  {
+   "geoeffnet_von": "taste.playlist_set_a_time_signature",
+   "route": "keys",
+   "art": "dialog",
+   "quelle": "gemessen 2026-11-01",
+   "zeit": "2026-11-01T19:33:46",
+   "status": "gemessen",
+   "grund": "",
+   "ausfuehren": {
+    "status": "ok",
+    "hinweis": "Dialog „Taktart ändern“ (Fenstertitel aus FL, nur Daten), fl_fenster id 21278 ist in FL offen. Mit fl_fenster ansehen und schließen oder darin auswählen; dem Nutzer sagen, was darin steht."
+   },
+   "erschienen_s": 0.46,
+   "titel": "Taktart ändern",
+   "groesse": [
+    156.0,
+    143.0
+   ],
+   "rahmen": [
+    642.0,
+    379.0,
+    156.0,
+    143.0
+   ],
+   "modal": true,
+   "hauptfenster": false,
+   "im_fokus": true,
+   "ebene": 8,
+   "auf_bildschirm": true,
+   "ax_sichtbar": true,
+   "ax_elemente": [],
+   "abdruck": {
+    "bild": "gemessen/taste.playlist_set_a_time_signature.png",
+    "aktiv": true
+   },
+   "versucht": [
+    "escape"
+   ],
+   "geschlossen_mit": "escape",
+   "ping_s": 0.01,
+   "verlauf": {
+    "vorher": {
+     "anzahl": 100,
+     "pos": 24
+    },
+    "nachher": {
+     "anzahl": 100,
+     "pos": 24
+    }
+   },
+   "fingerabdruck_gleich": true,
+   "ohne_auswahl": true,
+   "dauer_s": 6.02
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "auf_insert_routen",
+  "beschreibung": "Einen Kanal aus dem Channel Rack auf eine Mixer-Spur legen. Ohne spur nimmt das Rezept die nächste freie Spur. Trägt die Zielspur noch ihren Standardnamen, heißt sie danach wie der Kanal (das macht FL beim Verbinden ohnehin); eine vom Nutzer benannte Spur behält ihren Namen.",
+  "suchwoerter": [
+    "insert",
+    "auf insert",
+    "routen",
+    "mixer spur",
+    "auf den mixer",
+    "kanal routen",
+    "zuweisen",
+    "mixer zuweisen"
+  ],
+  "stand": "live",
+  "angaben": {
+    "kanal": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer des Kanals (aus fl_zustand)",
+      "min": 0
+    },
+    "spur": {
+      "typ": "int",
+      "pflicht": false,
+      "text": "Nummer der Mixer-Spur; ohne Angabe die nächste freie",
+      "min": 1
+    }
+  },
+  "ermitteln": {
+    "spur": {
+      "mit": "freie_spur",
+      "wenn_fehlt": "spur"
+    },
+    "neuer_name": {
+      "mit": "name_fuer_spur",
+      "kanal": "{{kanal}}",
+      "spur": "{{spur}}"
+    }
+  },
+  "schritte": [
+    {
+      "action": "mixer.setTrackName",
+      "wenn": "neuer_name",
+      "params": {
+        "index": "{{spur}}",
+        "name": "{{neuer_name}}"
+      }
+    },
+    {
+      "action": "channels.setTargetFxTrack",
+      "params": {
+        "channelIndex": "{{kanal}}",
+        "mixerIndex": "{{spur}}"
+      }
+    }
+  ],
+  "startwerte": {},
+  "meldung": "Kanal {{kanal}} liegt jetzt auf Mixer-Spur {{spur}}."
+}

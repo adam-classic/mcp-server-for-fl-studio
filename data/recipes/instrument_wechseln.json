@@ -1,0 +1,44 @@
+{
+  "name": "instrument_wechseln",
+  "beschreibung": "Das Instrument (Generator-Plugin) eines Kanals gegen ein anderes tauschen; Noten und Mixer-Zuweisung des Kanals bleiben. Zerstörend für die Einstellungen des alten Instruments: läuft nur nach dem ausdrücklichen Ja des Nutzers.",
+  "suchwoerter": [
+    "instrument wechseln",
+    "instrument tauschen",
+    "instrument ersetzen",
+    "anderes instrument",
+    "synth wechseln",
+    "synth tauschen",
+    "plugin tauschen"
+  ],
+  "stand": "wartet",
+  "destruktiv": true,
+  "wartet_auf": "das Kanal-Menü „Replace“ aus Phase 5 (Klick-Karte des Channel Racks)",
+  "offen": [
+    "Katalog-Eintrag zum Ersetzen des Kanal-Plugins aus Phase 5",
+    "das Ja an den Kanal und sein jetziges Plugin binden"
+  ],
+  "angaben": {
+    "kanal": {
+      "typ": "int",
+      "pflicht": true,
+      "text": "Nummer des Kanals (aus fl_zustand)",
+      "min": 0
+    },
+    "plugin": {
+      "typ": "str",
+      "pflicht": true,
+      "text": "Name des neuen Instruments"
+    }
+  },
+  "schritte": [
+    {
+      "action": "kanal.instrument_ersetzen",
+      "params": {
+        "kanal": "{{kanal}}",
+        "plugin": "{{plugin}}"
+      }
+    }
+  ],
+  "startwerte": {},
+  "meldung": "Kanal {{kanal}} spielt jetzt das neue Instrument (exakter Name im Ergebnis)."
+}

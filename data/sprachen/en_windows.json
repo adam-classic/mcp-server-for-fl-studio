@@ -1,0 +1,555 @@
+{
+ "hinweise": {
+  "Einen neuen Track nach dem ausgewählten Track hinzufügen": "Add a new track after the selected track"
+ },
+ "karten": {
+  "channel_rack": {
+   "anker": {
+    "bild": "channel_rack.anker.en.png"
+   }
+  },
+  "plugins/fruity_compressor": {
+   "anker": {
+    "bild": "fruity_compressor.anker.en.png"
+   }
+  },
+  "plugins/fruity_delay_3": {
+   "anker": {
+    "bild": "fruity_delay_3.anker.en.png"
+   }
+  },
+  "plugins/fruity_limiter": {
+   "anker": {
+    "bild": "fruity_limiter.anker.en.png"
+   }
+  },
+  "popups/browser_menue": {
+   "tabs_anzeige": {
+    "bild": {
+     "datei": "browser_menue.tabs_anzeige.en.png",
+     "rahmen": [
+      -106,
+      -7,
+      200,
+      15
+     ]
+    }
+   }
+  },
+  "popups/browser_tabs": {
+   "automatisch": {
+    "bild": {
+     "datei": "browser_tabs.automatisch.en.png",
+     "rahmen": [
+      -35,
+      -7,
+      70,
+      15
+     ]
+    }
+   },
+   "nur_symbole": {
+    "bild": {
+     "datei": "browser_tabs.nur_symbole.en.png",
+     "rahmen": [
+      -35,
+      -7,
+      70,
+      15
+     ]
+    }
+   },
+   "nur_text": {
+    "bild": {
+     "datei": "browser_tabs.nur_text.en.png",
+     "rahmen": [
+      -35,
+      -7,
+      70,
+      15
+     ]
+    }
+   }
+  },
+  "popups/mixer_slot": {
+   "ersetzen": {
+    "bild": {
+     "datei": "mixer_slot.ersetzen.en.png",
+     "rahmen": [
+      -32,
+      -7,
+      64,
+      14
+     ]
+    }
+   },
+   "loeschen": {
+    "bild": {
+     "datei": "mixer_slot.loeschen.en.png",
+     "rahmen": [
+      -40,
+      -7,
+      80,
+      14
+     ]
+    }
+   }
+  },
+  "popups/pianoroll_fang": {
+   "step": {
+    "bild": {
+     "datei": "pianoroll_fang.step.en.png",
+     "rahmen": [
+      -27,
+      -8,
+      54,
+      16
+     ]
+    }
+   },
+   "takt": {
+    "bild": {
+     "datei": "pianoroll_fang.takt.en.png",
+     "rahmen": [
+      -27,
+      -8,
+      54,
+      16
+     ]
+    }
+   }
+  },
+  "popups/pianoroll_menue": {
+   "tools": {
+    "bild": {
+     "datei": "pianoroll_menue.tools.en.png",
+     "rahmen": [
+      -26,
+      -7,
+      60,
+      16
+     ]
+    }
+   }
+  },
+  "popups/pianoroll_stamp": {
+   "augmented": {
+    "bild": {
+     "datei": "pianoroll_stamp.augmented.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "diminished": {
+    "bild": {
+     "datei": "pianoroll_stamp.diminished.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "fifth": {
+    "bild": {
+     "datei": "pianoroll_stamp.fifth.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "fifth_9th": {
+    "bild": {
+     "datei": "pianoroll_stamp.fifth_9th.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "fifth_octave": {
+    "bild": {
+     "datei": "pianoroll_stamp.fifth_octave.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "major": {
+    "bild": {
+     "datei": "pianoroll_stamp.major.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "major_7th": {
+    "bild": {
+     "datei": "pianoroll_stamp.major_7th.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "minor": {
+    "bild": {
+     "datei": "pianoroll_stamp.minor.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "minor_7th": {
+    "bild": {
+     "datei": "pianoroll_stamp.minor_7th.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "minor_9th": {
+    "bild": {
+     "datei": "pianoroll_stamp.minor_9th.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "nichts": {
+    "bild": {
+     "datei": "pianoroll_stamp.nichts.en.png",
+     "rahmen": [
+      -39,
+      -35,
+      80,
+      15
+     ]
+    }
+   },
+   "octave": {
+    "bild": {
+     "datei": "pianoroll_stamp.octave.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "suspended_2": {
+    "bild": {
+     "datei": "pianoroll_stamp.suspended_2.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   },
+   "suspended_4": {
+    "bild": {
+     "datei": "pianoroll_stamp.suspended_4.en.png",
+     "rahmen": [
+      -50,
+      -7,
+      100,
+      15
+     ]
+    }
+   }
+  },
+  "popups/pianoroll_tools": {
+   "claude_notes": {
+    "bild": {
+     "datei": "pianoroll_tools.claude_notes.en.png",
+     "rahmen": [
+      -36,
+      -8,
+      72,
+      16
+     ]
+    }
+   }
+  }
+ },
+ "menue": {
+  "Ansicht (V) › Alle Fenster schließen": "Close all windows",
+  "Ansicht (V) › Alle Kanal-Editoren ausrichten": "Align all channel editors",
+  "Ansicht (V) › Alle Plugin-Fenster schließen": "Close all plugin windows",
+  "Ansicht (V) › Alle unfokussierte Fenster schließen": "Close all unfocused windows",
+  "Ansicht (V) › Browser (B)": "Browser",
+  "Ansicht (V) › Channel rack (C)": "Channel rack",
+  "Ansicht (V) › Downloads": "Downloads",
+  "Ansicht (V) › Fenster anordnen": "Arrange windows",
+  "Ansicht (V) › Fenster anordnen › Benutzerdefiniert": "Custom",
+  "Ansicht (V) › Fenster anordnen › Benutzerdefiniertes Layout speichern (S)": "Save custom layout",
+  "Ansicht (V) › Fenster anordnen › Desktop (Standard)": "Desktop (default)",
+  "Ansicht (V) › Fenster anordnen › Desktop (alternativ)": "Desktop (alternate)",
+  "Ansicht (V) › Fenster anordnen › Im Arbeitsbereich": "Into workspace",
+  "Ansicht (V) › Fenster anordnen › Tablet (Standard)": "Tablet (default)",
+  "Ansicht (V) › Fenster anordnen › Tablet (alternativ)": "Tablet (alternate)",
+  "Ansicht (V) › Fernsteuerung (R)": "Remote control",
+  "Ansicht (V) › Hintergrund": "Background",
+  "Ansicht (V) › Hintergrund › Hintergrundfarbe festlegen...": "Set background color...",
+  "Ansicht (V) › Mixer (M)": "Mixer",
+  "Ansicht (V) › News": "News",
+  "Ansicht (V) › Pattern (A)": "Patterns",
+  "Ansicht (V) › Piano Roll (I)": "Piano roll",
+  "Ansicht (V) › Playlist (P)": "Playlist",
+  "Ansicht (V) › Plugin Picker": "Plugin picker",
+  "Ansicht (V) › Plugin-Datenbank": "Plugin database",
+  "Ansicht (V) › Plugin-Leistungsanzeige": "Plugin performance monitor",
+  "Ansicht (V) › Project picker": "Project picker",
+  "Ansicht (V) › Skript Ausgabe": "Script output",
+  "Ansicht (V) › Tempo-Tapper (T)": "Tempo tapper",
+  "Ansicht (V) › Tests": "Tests",
+  "Ansicht (V) › Touch-Controller": "Touch controller",
+  "Ansicht (V) › Undo-Verlauf (U)": "Undo history",
+  "Ansicht (V) › Verwendete Effekte (E)": "Effects in use",
+  "Ansicht (V) › Verwendete Generatoren (G)": "Generators in use",
+  "Ansicht (V) › Werkzeugleiste": "Toolbars",
+  "Ansicht (V) › Werkzeugleiste › Auto saved": "Auto saved",
+  "Ansicht (V) › Werkzeugleiste › Bearbeiten": "Edit",
+  "Ansicht (V) › Werkzeugleiste › Compact": "Compact",
+  "Ansicht (V) › Werkzeugleiste › Default": "Default",
+  "Ansicht (V) › Werkzeugleiste › Default (hint above menu)": "Default (hint above menu)",
+  "Ansicht (V) › Werkzeugleiste › Default (macOS)": "Default (macOS)",
+  "Ansicht (V) › Werkzeugleiste › FL Studio 12": "FL Studio 12",
+  "Ansicht (V) › Werkzeugleiste › FL Studio 24 (Windows)": "FL Studio 24 (Windows)",
+  "Ansicht (V) › Werkzeugleiste › FL Studio 24 (macOS)": "FL Studio 24 (macOS)",
+  "Ansicht (V) › Werkzeugleiste › FL Studio 25 (Windows)": "FL Studio 25 (Windows)",
+  "Ansicht (V) › Werkzeugleiste › FL Studio 25 (macOS)": "FL Studio 25 (macOS)",
+  "Ansicht (V) › Werkzeugleiste › Flache Knöpfe": "Flat buttons",
+  "Ansicht (V) › Werkzeugleiste › Hinweisleiste": "Hint bar",
+  "Ansicht (V) › Werkzeugleiste › Show FL Cloud status in the hint bar": "Show FL Cloud status in the hint bar",
+  "Ansicht (V) › Werkzeugleiste › Show detected MIDI chords near the hint bar": "Show detected MIDI chords near the hint bar",
+  "Ansicht (V) › Werkzeugleiste › Single line": "Single line",
+  "Ansicht (V) › Werkzeugleiste › Single line centered": "Single line centered",
+  "Ansicht (V) › Werkzeugleiste › The Spider Man Suit": "The Spider Man Suit",
+  "Ansicht (V) › Werkzeugleiste › Trennlinien": "Separators",
+  "Ansicht (V) › Werkzeugleiste › Verbergen": "Hide",
+  "Ansicht (V) › Willkommen in FL Studio": "Welcome to FL Studio",
+  "Datei (F) › Als Vorlage speichern...": "Save as template...",
+  "Datei (F) › Exit (X)": "Exit",
+  "Datei (F) › Exportieren (E)": "Export",
+  "Datei (F) › Importieren (I)": "Import",
+  "Datei (F) › In neuem Projektordner speichern...": "Save to new project folder...",
+  "Datei (F) › Neu aus Vorlage (T)": "New from template",
+  "Datei (F) › Nicht verwendete Dateien löschen und Projekt speichern": "Delete unused files and save project",
+  "Datei (F) › Save and back up to FL Cloud": "Save and back up to FL Cloud",
+  "Datei (F) › Speichern (S)": "Save",
+  "Datei (F) › Speichern als neue Version": "Save new version",
+  "Datei (F) › Speichern unter... (A)": "Save as...",
+  "Datei (F) › Zum letzten Backup zurücksetzen": "Revert to last backup",
+  "Hilfe › Diagnose": "Diagnostics",
+  "Hilfe › FL Studio Freischalten": "Unlock FL Studio",
+  "Hilfe › FL Studio Mobile": "FL Studio Mobile",
+  "Hilfe › FL Studio homepage": "FL Studio homepage",
+  "Hilfe › FL Studio tutorials": "FL Studio tutorials",
+  "Hilfe › FL Studio und Upgrades Kaufen": "Buy FL Studio and upgrades",
+  "Hilfe › Gopher (Chat-Assistent) (G)": "Gopher (chat assistant)",
+  "Hilfe › Hilfe-Index (H)": "Help index",
+  "Hilfe › Mein Konto": "My account",
+  "Hilfe › Support - Forum": "Support - Forum",
+  "Hilfe › Support - Knowledgebase": "Support - Knowledgebase",
+  "Hilfe › Tutorials": "Tutorials",
+  "Hilfe › Tutorials › Loop starter tutorial": "Loop starter tutorial",
+  "Hilfe › Tutorials › Step sequencer tutorial": "Step sequencer tutorial",
+  "Hilfe › Was ist neu": "What's new",
+  "Hilfe › Über... (A)": "About...",
+  "Hinzufügen (A) › Alle installierten Plugins durchsuchen": "Browse all installed plugins",
+  "Hinzufügen (A) › Automation für zuletzt bearbeiteten Parameter (A)": "Automation for last tweaked parameter",
+  "Hinzufügen (A) › Baum": "Tree",
+  "Hinzufügen (A) › Effekt (E)": "Effect",
+  "Hinzufügen (A) › Effekt (E) › Baum": "Tree",
+  "Hinzufügen (A) › Effekt (E) › Einfach": "Simple",
+  "Hinzufügen (A) › Effekt (E) › Kategorien": "Categories",
+  "Hinzufügen (A) › Effekt (E) › Plugin-Datenbank": "Plugin database",
+  "Hinzufügen (A) › Einfach": "Simple",
+  "Hinzufügen (A) › FL Cloud Plugins verwalten...": "Manage FL Cloud plugins...",
+  "Hinzufügen (A) › Kategorien": "Categories",
+  "Hinzufügen (A) › Pattern (P)": "Pattern",
+  "Hinzufügen (A) › Plugin Picker": "Plugin picker",
+  "Hinzufügen (A) › Plugin-Datenbank durchsuchen": "Browse plugin database",
+  "Hinzufügen (A) › Plugin-Liste aktualisieren (schneller Scan)": "Refresh plugin list (fast scan)",
+  "Hinzufügen (A) › Plugins verwalten (N)": "Manage plugins",
+  "Hinzufügen (A) › Presets durchsuchen": "Browse presets",
+  "Optionen (O) › Account settings": "Account settings",
+  "Optionen (O) › Allgemeine Einstellungen (G)": "General settings",
+  "Optionen (O) › Allgemeine Projekt Einstellungen (P)": "Project general settings",
+  "Optionen (O) › Audio Einstellungen (A)": "Audio settings",
+  "Optionen (O) › Auftakt vor Aufname": "Recording precount",
+  "Optionen (O) › Automatisches Scrollen": "Auto scrolling",
+  "Optionen (O) › Datei Einstellungen (F)": "File settings",
+  "Optionen (O) › Debugging-Log (D)": "Debugging log",
+  "Optionen (O) › Konten verwalten...": "Manage accounts...",
+  "Optionen (O) › Loop-Aufnahme": "Loop record",
+  "Optionen (O) › MIDI Einstellungen (M)": "MIDI settings",
+  "Optionen (O) › MIDI-Ausgabe aktivieren": "Enable MIDI output",
+  "Optionen (O) › MIDI-Fernsteuerung aktivieren": "Enable MIDI remote control",
+  "Optionen (O) › MIDI-Master-Sync aktivieren": "Enable MIDI master sync",
+  "Optionen (O) › Metronom": "Metronome",
+  "Optionen (O) › Multi-Link zu Controllern": "Multilink to controllers",
+  "Optionen (O) › Overdub-Aufnahme": "Blend recorded notes",
+  "Optionen (O) › Plugins verwalten (N)": "Manage plugins",
+  "Optionen (O) › Projektinformationen (P)": "Project info",
+  "Optionen (O) › Start bei Eingangssignal": "Start on input",
+  "Optionen (O) › Step Edit-Modus": "Step edit",
+  "Optionen (O) › Tastatur als Klaviatur": "Typing keyboard to piano",
+  "Optionen (O) › Theme einstellungen (T)": "Theme settings",
+  "Pattern (P) › Als Audioclip rendern... (A)": "Render as audio clip...",
+  "Pattern (P) › Einen einfügen (I)": "Insert one",
+  "Pattern (P) › Erstes leeres finden... (F)": "Find first empty...",
+  "Pattern (P) › Farbe ändern...": "Change color...",
+  "Pattern (P) › Im Projekt-Browser öffnen (P)": "Open in project browser",
+  "Pattern (P) › In Playlist auswählen": "Select in playlist",
+  "Pattern (P) › Klonen (C)": "Clone",
+  "Pattern (P) › Löschen": "Delete",
+  "Pattern (P) › Nach Kanal splitten (S)": "Split by channel",
+  "Pattern (P) › Nach oben (U)": "Move up",
+  "Pattern (P) › Nach unten (D)": "Move down",
+  "Pattern (P) › Nächstes leeres finden (ohne Namenseingabe) (N)": "Find next empty (no naming)",
+  "Pattern (P) › Nächstes leeres finden... (N)": "Find next empty...",
+  "Pattern (P) › Rendern und ersetzen...": "Render and replace...",
+  "Pattern (P) › Schnell als Audioclip rendern (Q)": "Quick render as audio clip",
+  "Pattern (P) › Taktart festlegen... (T)": "Set time signature...",
+  "Pattern (P) › Transponieren...": "Transpose...",
+  "Pattern (P) › Umbenennen und Farbe... (R)": "Rename and color...",
+  "Pattern (P) › Zufällige Farbe": "Random color",
+  "Tools (T) › Aktiviert": "Enabled",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W)": "Switch all audio clip channels to",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › Resample (R)": "Resample",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › Slice-Map": "Slice map",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › Slice-Stretching": "Slice stretch",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › Strech (S)": "Stretch",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › Strech Pro (P)": "Stretch Pro",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › e2 generic": "e2 generic",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › e2 mono": "e2 mono",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › e2 transient": "e2 transient",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › e3 generic (G)": "e3 generic",
+  "Tools (T) › Alle Audioclip-Kanäle umschalten auf (W) › e3 mono (M)": "e3 mono",
+  "Tools (T) › Alle Playlist-Spuren zu inhalt sperren (L)": "Lock all playlist tracks to content",
+  "Tools (T) › Audio-Zwischenablage im Browser speichern": "Save audio clipboard to browser",
+  "Tools (T) › Aufnahme abbrechen (C)": "Cancel recording",
+  "Tools (T) › Browser finden... (B)": "Browser find...",
+  "Tools (T) › Chord progression tool...": "Chord progression tool...",
+  "Tools (T) › Control Creator (C)": "Control creator",
+  "Tools (T) › Distribution...": "Distribution...",
+  "Tools (T) › Dump to audio editor": "Dump to audio editor",
+  "Tools (T) › Ein-Klick-Audioaufnahme (O)": "One-click audio recording",
+  "Tools (T) › Ein-Klick-Audioaufnahme (O) › Als Audio-Clip in Playlist einfügen (P)": "Into playlist as an audio clip",
+  "Tools (T) › Ein-Klick-Audioaufnahme (O) › Mit dem Edison Audio-Editor/-Recorder (E)": "Into Edison audio editor/recorder",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern": "Dump score log to selected pattern",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern › Letzten 10 Minuten": "Last 10 minutes",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern › Letzten 2 Minuten": "Last 2 minutes",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern › Letzten 20 Minuten": "Last 20 minutes",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern › Letzten 30 Minuten": "Last 30 minutes",
+  "Tools (T) › Eingabe-Log in ausgewähltem Pattern speichern › Letzten 5 Minuten": "Last 5 minutes",
+  "Tools (T) › Einstellungen": "Settings",
+  "Tools (T) › Einstellungen › 1 minute": "1 minute",
+  "Tools (T) › Einstellungen › 2 minutes": "2 minutes",
+  "Tools (T) › Einstellungen › Post effects, pre fader": "Post effects, pre fader",
+  "Tools (T) › Entferne alle Edison-Instanzen (E)": "Remove all Edison instances",
+  "Tools (T) › Für MIDI-Export vorbereiten (M)": "Prepare for MIDI export",
+  "Tools (T) › Für Performance-Modus vorbereiten (P)": "Prepare for performance mode",
+  "Tools (T) › Inhalt aller Playlist-Spuren entsperren (U)": "Unlock all playlist tracks from content",
+  "Tools (T) › Intelligentes Abschalten für alle Plugins aktivieren (D)": "Switch smart disable for all plugins",
+  "Tools (T) › Leere Playlist-Spuren zurücksetzen (R)": "Reset empty playlist tracks",
+  "Tools (T) › Log löschen": "Clear log",
+  "Tools (T) › Manage cloud plugins...": "Manage cloud plugins...",
+  "Tools (T) › Mastering...": "Mastering...",
+  "Tools (T) › My account...": "My account...",
+  "Tools (T) › Nicht verwendete Audio-Clips entfernen (U)": "Purge unused audio clips",
+  "Tools (T) › Nicht verwendete Dateien löschen und Projekt speichern": "Delete unused files and save project",
+  "Tools (T) › Remix a song...": "Remix a song...",
+  "Tools (T) › Riff machine... (R)": "Riff machine...",
+  "Tools (T) › Set keyboard focus for all plugins to": "Set keyboard focus for all plugins to",
+  "Tools (T) › Set keyboard focus for all plugins to › Aktiviert": "Enabled",
+  "Tools (T) › Set keyboard focus for all plugins to › Deaktiviert": "Disabled",
+  "Tools (T) › Sound-Ausgabe stoppen (S)": "Stop sound",
+  "Tools (T) › Sounds": "Sounds",
+  "Tools (T) › Unbenutzte Kanäle auswählen (S)": "Select unused channels",
+  "Tools (T) › Vorletzte Bearbeitung": "Next to last tweaked",
+  "Tools (T) › Vorletzte Bearbeitung › Automation-Clip erstellen (A)": "Create automation clip",
+  "Tools (T) › Vorletzte Bearbeitung › Automations-Clip bearbeiten (U)": "Edit automation clip...",
+  "Tools (T) › Vorletzte Bearbeitung › Einstellen... (S)": "Set...",
+  "Tools (T) › Vorletzte Bearbeitung › Events bearbeiten (E)": "Edit events",
+  "Tools (T) › Vorletzte Bearbeitung › Events in Piano Roll beabeiten": "Edit events in piano roll",
+  "Tools (T) › Vorletzte Bearbeitung › Events in neuem Fenster bearbeiten": "Edit events in new window",
+  "Tools (T) › Vorletzte Bearbeitung › Globale Verbindung überschreiben... (O)": "Override global link...",
+  "Tools (T) › Vorletzte Bearbeitung › Mit Controller verlinken... (L)": "Link to controller...",
+  "Tools (T) › Vorletzte Bearbeitung › Startwert löschen (D)": "Delete initial value",
+  "Tools (T) › Vorletzte Bearbeitung › Vorübergehenden Link überschreiben...": "Override volatile link...",
+  "Tools (T) › Vorletzte Bearbeitung › Wert eingeben... (T)": "Type in value...",
+  "Tools (T) › Vorletzte Bearbeitung › Wert kopieren (C)": "Copy value",
+  "Tools (T) › Wechsel alle Plugin-Editoren zu": "Switch all plugin editors to",
+  "Tools (T) › Wechsel alle Plugin-Editoren zu › Befestigt": "Attached",
+  "Tools (T) › Wechsel alle Plugin-Editoren zu › Losgelöst": "Detached",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf": "Switch selected audio clip channels to",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › Resample (R)": "Resample",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › Slice-Map": "Slice map",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › Slice-Stretching": "Slice stretch",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › Strech (S)": "Stretch",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › Strech Pro (P)": "Stretch Pro",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › e2 generic": "e2 generic",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › e2 mono": "e2 mono",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › e2 transient": "e2 transient",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › e3 generic (G)": "e3 generic",
+  "Tools (T) › Wechsel ausgewählte Audioclip-Kanäle auf › e3 mono (M)": "e3 mono",
+  "Tools (T) › Zuletzt bearbeitet": "Last tweaked",
+  "Tools (T) › Zuletzt bearbeitet › Automation-Clip erstellen (A)": "Create automation clip",
+  "Tools (T) › Zuletzt bearbeitet › Automations-Clip bearbeiten (U)": "Edit automation clip...",
+  "Tools (T) › Zuletzt bearbeitet › Einstellen... (S)": "Set...",
+  "Tools (T) › Zuletzt bearbeitet › Events bearbeiten (E)": "Edit events",
+  "Tools (T) › Zuletzt bearbeitet › Events in Piano Roll beabeiten": "Edit events in piano roll",
+  "Tools (T) › Zuletzt bearbeitet › Events in neuem Fenster bearbeiten": "Edit events in new window",
+  "Tools (T) › Zuletzt bearbeitet › Globale Verbindung überschreiben... (O)": "Override global link...",
+  "Tools (T) › Zuletzt bearbeitet › Mit Controller verlinken... (L)": "Link to controller...",
+  "Tools (T) › Zuletzt bearbeitet › Startwert löschen (D)": "Delete initial value",
+  "Tools (T) › Zuletzt bearbeitet › Vorübergehenden Link überschreiben...": "Override volatile link...",
+  "Tools (T) › Zuletzt bearbeitet › Wert eingeben... (T)": "Type in value...",
+  "Tools (T) › Zuletzt bearbeitet › Wert kopieren (C)": "Copy value",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu": "Change declicking for selected channels to",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Crossfade (Bleeding)": "Crossfade (bleeding)",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Geglättet (Bleeding)": "Smooth (bleeding)",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Generisch (Bleeding)": "Generic (bleeding)",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Nur Ausgang (kein Bleeding)": "Out only (no bleeding)",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Transiente (Bleeding)": "Transient (bleeding)",
+  "Tools (T) › Änder Declicking für ausgewählte Kanäle zu › Transiente (kein Bleeding)": "Transient (no bleeding)"
+ },
+ "ohne_messung": {
+  "Sidechain Eingangs-Nummer": "nicht gemessen: {'ort': ['plugins/fruity_limiter', 'sidechain_menue'], 'fehler': 'FL zeigt „Limiter Release-Kurve: 3“'}"
+ },
+ "titel": {},
+ "undo_plugin": []
+}
