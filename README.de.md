@@ -22,8 +22,12 @@
   <a href="#installieren">Installieren</a> &nbsp;&nbsp; <a href="#was-du-sagen-kannst">Was du sagen kannst</a> &nbsp;&nbsp; <a href="#dein-projekt-bleibt-sicher">Sicherheit</a> &nbsp;&nbsp; <a href="#so-funktioniert-es">So funktioniert es</a> &nbsp;&nbsp; <a href="README.md">English</a>
 </p>
 
-Das hier ist ein [MCP](https://modelcontextprotocol.io)-Server, also ein kleines Programm, das Claude mit dem FL Studio
-auf deinem Rechner verbindet. Du schreibst oder diktierst, was du willst, und Claude übernimmt die Klicks in FL: Es fügt
+<p align="center">
+  <a href="https://ko-fi.com/adam_classic"><img src="docs/assets/tip-de.svg" height="40" alt="Schick mir auf Ko-fi einen Taler"></a>
+</p>
+
+Das hier ist ein [MCP](https://modelcontextprotocol.io)-Server für FL Studio, also ein kleines Programm, das Claude mit
+dem FL Studio auf deinem Rechner verbindet. Du schreibst oder diktierst, was du willst, und Claude übernimmt die Klicks in FL: Es fügt
 den Effekt ein, legt den Kanal auf die richtige Spur oder richtet den Sidechain ein. Oder du fragst, wie etwas geht, und
 bekommst das Tastenkürzel und den Weg durchs Menü.
 
