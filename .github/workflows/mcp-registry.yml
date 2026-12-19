@@ -1,0 +1,57 @@
+# Lists every version in the official MCP Registry (registry.modelcontextprotocol.io).
+# The version number comes from .claude-plugin/plugin.json, so server.json only changes when its text changes.
+name: MCP Registry
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths: [server.json]   # only for main, GitHub ignores it for tags
+permissions:
+  contents: read
+  id-token: write          # signs in to the registry as this repository, no stored password
+concurrency: mcp-registry
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PUBLISHER: v1.8.28
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - name: Set the version and see if it is already listed
+        id: check
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version .claude-plugin/plugin.json)
+          jq --arg v "$version" '.version = $v' server.json > server.tmp && mv server.tmp server.json
+          name=$(jq -er '.name | @uri' server.json)
+          code=$(curl -sS -o /dev/null -w '%{http_code}' "https://registry.modelcontextprotocol.io/v0.1/servers/$name/versions/$version")
+          echo "Version $version, registry answers $code"
+          case "$code" in
+            200) echo "new=false" >> "$GITHUB_OUTPUT" ;;
+            404) echo "new=true" >> "$GITHUB_OUTPUT" ;;
+            *) exit 1 ;;
+          esac
+      - name: Install cosign
+        if: steps.check.outputs.new == 'true'
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download the publisher and check its signature
+        if: steps.check.outputs.new == 'true'
+        run: |
+          set -euo pipefail
+          file=mcp-publisher_linux_amd64.tar.gz
+          url="https://github.com/modelcontextprotocol/registry/releases/download/$PUBLISHER/$file"
+          curl -fsSL -o "$file" "$url"
+          curl -fsSL -o "$file.sigstore.json" "$url.sigstore.json"
+          cosign verify-blob --bundle "$file.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$PUBLISHER" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" "$file"
+          tar xzf "$file" mcp-publisher
+      - name: Publish
+        if: steps.check.outputs.new == 'true'
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adam-classic/mcp-server-for-fl-studio",
+  "title": "MCP Server for FL Studio (Beta)",
+  "description": "BETA: control FL Studio with Claude in your own words. macOS and Windows. Not by Image-Line.",
+  "version": "0.2.20",
+  "repository": {
+    "url": "https://github.com/adam-classic/mcp-server-for-fl-studio",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/adam-classic/mcp-server-for-fl-studio#install"
+}
